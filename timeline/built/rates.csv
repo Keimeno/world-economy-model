@@ -34,11 +34,16 @@ petrol_tax,DE,2000-01-01,,,531.74,562.42,1100 DM,euros per 1000 litres,by decisi
 petrol_tax,DE,2001-01-01,,,562.42,593.1,1160 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 petrol_tax,DE,2002-01-01,,,593.1,623.80,,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 petrol_tax,DE,2003-01-01,,,623.80,654.50,,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+renewables_payment_years,DE,2000-04-01,,,none,20,,years,,2000-02-25,,DE-2000-02-renewable-energy-act,draft,https://www.clearingstelle-eeg-kwkg.de/sites/default/files/5-EEG_2000_BGBl-I-305.pdf
 rent_cap_highest,DE-BE,2020-02-23,2020-11-23,2021-03-25,none,9.80,,euros per square metre and month,not given,2020-01-30,,DE-2020-01-berlin-rent-cap,checked,https://www.noerr.com/de/insights/berliner-mietendeckel-in-kraft-getreten
 rent_freeze,DE-BE,2020-02-23,,2021-03-25,0,1,,yes or no,,2020-01-30,,DE-2020-01-berlin-rent-cap,checked,https://www.noerr.com/de/insights/berliner-mietendeckel-in-kraft-getreten
 retirement_age,DE,2012-01-01,2031,,65,67,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
 second_zone_from,DE,2025-01-01,,,17005,17443,,euros a year,by decision,2024-12-19,,DE-2024-12-income-tax-relief,checked,https://dserver.bundestag.de/brd/2024/0637-24.pdf
 second_zone_from,DE,2026-01-01,,,17443,17799,,euros a year,by decision,2024-12-19,,DE-2024-12-income-tax-relief,checked,https://dserver.bundestag.de/brd/2024/0637-24.pdf
+self_use_surcharge_share,DE,2014-08-01,,,none,0.30,,share,,2014-06-27,,DE-2014-06-renewables-reform,draft,https://dserver.bundestag.de/btd/18/018/1801891.pdf
+self_use_surcharge_share,DE,2016-01-01,,,0.30,0.35,,share,,2014-06-27,,DE-2014-06-renewables-reform,draft,https://dserver.bundestag.de/btd/18/018/1801891.pdf
+self_use_surcharge_share,DE,2017-01-01,,,0.35,0.40,,share,,2014-06-27,,DE-2014-06-renewables-reform,draft,https://dserver.bundestag.de/btd/18/018/1801891.pdf
+solar_payment_new_roof,DE,2000-04-01,,,none,506.18,990 DM,euros per megawatt hour,not at all,2000-02-25,,DE-2000-02-renewable-energy-act,draft,https://www.clearingstelle-eeg-kwkg.de/sites/default/files/5-EEG_2000_BGBl-I-305.pdf
 solidarity_free_tax,DE,2025-01-01,,,18130,19950,,euros a year,by decision,2024-12-19,,DE-2024-12-income-tax-relief,checked,https://dserver.bundestag.de/brd/2024/0637-24.pdf
 solidarity_free_tax,DE,2026-01-01,,,19950,20350,,euros a year,by decision,2024-12-19,,DE-2024-12-income-tax-relief,checked,https://dserver.bundestag.de/brd/2024/0637-24.pdf
 top_rate_from,DE,2025-01-01,,,66760,68480,,euros a year,by decision,2024-12-19,,DE-2024-12-income-tax-relief,checked,https://dserver.bundestag.de/brd/2024/0637-24.pdf
@@ -47,3 +52,4 @@ unemployment_contribution_rate,DE,2007-01-01,,,0.065,0.045,,share,,2006-05-19,"D
 unemployment_contribution_rate,DE,2007-01-01,,,,0.042,,share,,2006-11-30,,,checked,https://dserver.bundestag.de/btd/16/036/1603637.pdf
 vat_standard_rate,DE,1998-04-01,,,,0.16,,share,,,,,checked,https://www.bundestag.de/resource/blob/410468/8ceeef0b94cdfa0b39a9925dece2aa75/WD-4-040-10-pdf-data.pdf
 vat_standard_rate,DE,2007-01-01,,,0.16,0.19,,share,,2006-05-19,,DE-2006-05-vat-19-percent,checked,https://dserver.bundestag.de/brd/2006/0332-06.pdf
+wind_payment_new,DE,2000-04-01,,,none,91.01,178 DM,euros per megawatt hour,not at all,2000-02-25,,DE-2000-02-renewable-energy-act,draft,https://www.clearingstelle-eeg-kwkg.de/sites/default/files/5-EEG_2000_BGBl-I-305.pdf

@@ -1,7 +1,7 @@
 <!-- Built by tools/timeline.mjs. Do not edit: change the event files and build again. -->
 # Timeline
 
-16 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
+18 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
 
 ## 1999
 
@@ -12,6 +12,8 @@
 
 - **2000-01-01** [Germany fixes four more yearly rises of fuel and electricity taxes until 2003](../events/DE/1999-11-energy-tax-steps-to-2003.md) (DE, draft)
   petrol_tax 1040 DM → 1100 DM; petrol_tax 1100 DM → 1160 DM from 2001-01-01; petrol_tax 1160 DM → 623.80 from 2002-01-01; petrol_tax 623.80 → 654.50 from 2003-01-01; diesel_tax 680 DM → 740 DM; diesel_tax 740 DM → 800 DM from 2001-01-01; diesel_tax 800 DM → 439.70 from 2002-01-01; diesel_tax 439.70 → 470.40 from 2003-01-01; electricity_tax 20 DM → 25 DM; electricity_tax 25 DM → 30 DM from 2001-01-01; electricity_tax 30 DM → 17.90 from 2002-01-01; electricity_tax 17.90 → 20.50 from 2003-01-01. 4 expectations
+- **2000-04-01** [Germany guarantees fixed payments for renewable electricity over 20 years](../events/DE/2000-02-renewable-energy-act.md) (DE, draft)
+  solar_payment_new_roof none → 990 DM; wind_payment_new none → 178 DM; renewables_payment_years none → 20. 1 expectations
 
 ## 2002
 
@@ -49,6 +51,8 @@
 
 - **2014-07-01** [Germany allows a full pension at 63 after 45 years and credits more child years](../events/DE/2014-05-pension-at-63.md) (DE)
   early_full_pension_age 65 → 63; early_full_pension_age 63 → 65 from 2016; child_years_before_1992 1 → 2. 9 expectations
+- **2014-08-01** [Germany cuts payments for new renewable plants and limits how much is built each year](../events/DE/2014-06-renewables-reform.md) (DE, draft)
+  self_use_surcharge_share none → 0.30; self_use_surcharge_share 0.30 → 0.35 from 2016-01-01; self_use_surcharge_share 0.35 → 0.40 from 2017-01-01. 1 expectations
 
 ## 2015
 
