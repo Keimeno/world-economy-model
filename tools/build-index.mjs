@@ -5,6 +5,7 @@
 import { readdirSync, readFileSync, writeFileSync, existsSync, statSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { fileURLToPath } from "node:url";
+import { list, front, table, csv } from "./notes.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIR = join(ROOT, "research");
@@ -77,35 +78,6 @@ const AREAS = [
 ];
 const areaOf = (lever) => AREAS.find(([, re]) => re.test(String(lever).toLowerCase()))?.[0] ?? "other";
 
-const list = (v) => (Array.isArray(v) ? v : v ? [v] : []);
-function front(text) {
-  const m = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(text);
-  if (!m) return null;
-  const meta = {};
-  for (const line of m[1].split(/\r?\n/)) {
-    if (!line.trim() || line.trim().startsWith("#")) continue;
-    const k = /^([a-z_]+):\s*(.*)$/.exec(line);
-    if (!k) return { error: `cannot read this line: "${line.slice(0, 60)}"` };
-    let v = k[2].trim();
-    if (/^\[.*\]$/.test(v)) v = v.slice(1, -1).split(",").map((s) => s.trim().replace(/^["']|["']$/g, "")).filter(Boolean);
-    else v = v.replace(/^"(.*)"$/, "$1").replace(/^'(.*)'$/, "$1");
-    meta[k[1]] = v;
-  }
-  return { meta, body: m[2] };
-}
-const cells = (line) => line.trim().replace(/^\||\|$/g, "").split(/(?<!\\)\|/).map((c) => c.trim().replace(/\\\|/g, "|"));
-function table(body, heading) {
-  const lines = body.split(/\r?\n/);
-  const at = lines.findIndex((l) => new RegExp(`^##\\s+${heading}\\s*$`, "i").test(l));
-  if (at < 0) return null;
-  const rows = [];
-  for (const l of lines.slice(at + 1)) {
-    if (/^##\s/.test(l)) break;
-    if (l.trim().startsWith("|")) rows.push(cells(l));
-  }
-  return rows.length ? { head: rows[0].map((h) => h.toLowerCase()), rows: rows.slice(2) } : null;
-}
-
 function readTopic(topic) {
   const dir = join(DIR, topic), notes = [], problems = [];
   if (!existsSync(dir)) return { notes, problems };
@@ -158,7 +130,6 @@ if (args[0] === "--check") {
 
 const all = [], problems = [];
 for (const t of Object.keys(TOPICS)) { const r = readTopic(t); all.push(...r.notes); problems.push(...r.problems); }
-const csv = (rows) => rows.map((r) => r.map((c) => (/[",\n]/.test(String(c ?? "")) ? `"${String(c).replace(/"/g, '""')}"` : String(c ?? ""))).join(",")).join("\n") + "\n";
 const line = (n, from) => `- [${n.title}](${relative(from, join(DIR, n.path))}): ${n.result} **For us:** ${n.meaning} _(trust ${n.trust}, ${n.kind}, ${n.year}${n.read === "full" ? "" : `, read: ${n.read}`})_`;
 const rank = (a, b) => a.trust.localeCompare(b.trust) || READ.indexOf(a.read) - READ.indexOf(b.read) || String(b.year).localeCompare(String(a.year));
 const mark = "<!-- Built by tools/build-index.mjs. Do not edit: change the notes and build again. -->\n";
