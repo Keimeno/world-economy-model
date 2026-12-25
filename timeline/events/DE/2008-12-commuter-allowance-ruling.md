@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-2006-06-highest-income-tax-rate]
 clouded_by: [DE-2008-12-first-stimulus-package]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -28,6 +28,13 @@ reason. Until parliament passed a new rule, the deduction of 0.30 euros had to b
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | commuter_allowance_near | DE | 0 | 0.30 | euros per kilometre | 2007-01-01 |  |  | by decision | draft2009, ruling |
 
+## Expected at the time
+
+| who | made | version | outcome | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft of the law that made it lasting | 2009-03-03 | event | tax revenue, all levels | 2010 |  |  | -3.06 | billion euros | draft2009 |
+| governing parties, in the draft of the law that made it lasting | 2009-03-03 | event | tax revenue, all levels | 2011 |  |  | -2.53 | billion euros | draft2009 |
+
 ## Sources
 
 | key | what | published | read | url |
@@ -37,6 +44,6 @@ reason. Until parliament passed a new rule, the deduction of 0.30 euros had to b
 
 ## Not covered
 
-No estimate from before the ruling was found. The draft of the law that turned it into a lasting rule expected 5.44 billion euros less tax in 2009, 3.06 in 2010 and 2.53
-in later years ([draft2009]); that law also let people deduct higher fares for buses and trains again. The value of the deduction for one person depends on the number of
-working days and the tax rate.
+No estimate from before the ruling was found. The two estimates come from the draft of the law that turned it into a lasting rule. It expected 5.44 billion euros less for
+2009 and 2.53 for each year from 2011 to 2013 ([draft2009]); it reached back to 2007. That law also let people deduct higher fares for buses and trains and the cost of
+accidents again, so its figures cover a little more than the ruling. The value of the deduction for one person depends on the number of working days and the tax rate.

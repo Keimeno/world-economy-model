@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-2009-05-debt-rule]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -26,7 +26,7 @@ years. The reason given was the Russian attack on Ukraine. The Bundestag voted 5
 
 | lever | place | from | to | unit | starts | full from | ends | moves | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| special_fund_size | DE | none | 100 | billion euros | 2022-07-01 |  |  | not at all | fund, code |
+| special_fund_size | DE | none | 100 | billion euros | 2022-07-01 |  |  | not at all | fund, committee, code |
 
 ## Sources
 
@@ -34,7 +34,7 @@ years. The reason given was the Russian attack on Ukraine. The Bundestag voted 5
 | --- | --- | --- | --- | --- |
 | constitution | Bundestag paper 20/1410, draft of the change of the constitution, page 1 | 2022-04-13 | part | https://dserver.bundestag.de/btd/20/014/2001410.pdf |
 | fund | Bundestag paper 20/1409, draft of the law on the fund, pages 1, 2, 5 and 10 | 2022-04-13 | part | https://dserver.bundestag.de/btd/20/014/2001409.pdf |
-| committee | Bundestag paper 20/2090, report of the budget committee, pages 1, 2 and 11 | 2022-06-01 | part | https://dserver.bundestag.de/btd/20/020/2002090.pdf |
+| committee | Bundestag paper 20/2090, report of the budget committee, pages 1 to 4 and 11 | 2022-06-01 | part | https://dserver.bundestag.de/btd/20/020/2002090.pdf |
 | code | Act on the fund, text in force, sections 1 and 4 | 2022-07-07 | part | https://www.gesetze-im-internet.de/bwfinsvermg/BJNR103010022.html |
 | vote | Bundestag, record of session 42, pages 94, 95 and 111 | 2022-06-03 | part | https://dserver.bundestag.de/btp/20/20042.pdf |
 

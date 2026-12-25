@@ -5,7 +5,7 @@ kind: law
 areas: [energy and climate]
 decided_by: DE
 places: [DE]
-announced: 2020-06-15
+announced: 2020-05-22
 decided: 2020-10-08
 effective: 2021-01-01
 ended:
@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-2019-11-national-co2-price]
 clouded_by: []
 research: [carbon-pricing-emissions-meta-analysis, carbon-taxes-no-gdp-loss-europe]
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -32,6 +32,7 @@ CDU/CSU, SPD and Greens against AfD, FDP and Left, without a count [vote].
 | co2_price_heat_transport | DE | 30 | 35 | euros per tonne of CO2 | 2023-01-01 |  |  | by decision | law |
 | co2_price_heat_transport | DE | 35 | 45 | euros per tonne of CO2 | 2024-01-01 |  |  | by decision | law |
 | co2_price_heat_transport | DE | 45 | 55 | euros per tonne of CO2 | 2025-01-01 |  |  | by decision | law |
+| co2_price_heat_transport | DE | 55 | 55 to 65 | euros per tonne of CO2 | 2026-01-01 |  | 2026-12-31 | by decision | law |
 
 ## Expected at the time
 
@@ -45,12 +46,13 @@ CDU/CSU, SPD and Greens against AfD, FDP and Left, without a count [vote].
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 19/19929, draft law, pages 1, 3, 7, 8 and 10 | 2020-06-15 | part | https://dserver.bundestag.de/btd/19/199/1919929.pdf |
-| law | Bundestag paper 19/23184, version of the environment committee that was passed, page 3 | 2020-10 | part | https://dserver.bundestag.de/btd/19/231/1923184.pdf |
+| first | Bundesrat paper 266/20, the draft as first sent out, page 1 | 2020-05-22 | part | https://dserver.bundestag.de/brd/2020/0266-20.pdf |
+| law | Bundestag paper 19/23184, version of the environment committee that was passed, pages 3 and 4 | 2020-10 | part | https://dserver.bundestag.de/btd/19/231/1923184.pdf |
 | vote | Bundestag, record of session 183, page 47 | 2020-10-08 | part | https://dserver.bundestag.de/btp/19/19183.pdf |
 | revenue | Bundestag paper 19/21638, answer of the government, page 4 | 2020-08-17 | part | https://dserver.bundestag.de/btd/19/216/1921638.pdf |
 | effect | Bundestag paper 19/26034, answer of the government, page 4 | 2021-01-21 | part | https://dserver.bundestag.de/btd/19/260/1926034.pdf |
 
 ## Not covered
 
-The draft [draft] had the same prices. The revenue is given as "just under" 40 billion euros. The effect on emissions compares with a path without the price and already counts the lower surcharge and the
+The draft first went to the Bundesrat on 22 May 2020 [first]. The draft [draft] had the same prices. The revenue is given as "just under" 40 billion euros. The effect on emissions compares with a path without the price and already counts the lower surcharge and the
 higher deduction for commuters. Later laws moved the steps of 2023 to 2025; they are in the list of rates.

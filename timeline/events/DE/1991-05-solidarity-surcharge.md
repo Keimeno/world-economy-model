@@ -13,15 +13,15 @@ part_of:
 reacts_to: [DE-1990-09-unification-treaty]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-For the twelve months from July 1991 every taxpayer paid a surcharge of 7.5% on top of the income tax taken from wages, and companies on their advance payments. Spread
-over two tax years, this was 3.75% of the yearly tax of 1991 and of 1992. The law set its end itself. The same law raised the taxes on petrol, insurance and tobacco. The
-draft named costs from the Middle East, from Eastern Europe and from the new eastern states as the reason.
+For the twelve months from July 1991 a surcharge of 7.5% came on top of the income tax taken from wages and interest, and of the advance payments of income tax and
+corporate tax. Spread over two tax years, this was 3.75% of the yearly tax of 1991 and of 1992. The law set its end itself. The same law raised the taxes on petrol,
+insurance and tobacco. The draft named new tasks from the changes in the Middle East, in Eastern Europe and in the new eastern states as the reason.
 
 ## Changes
 
@@ -50,5 +50,5 @@ draft named costs from the Middle East, from Eastern Europe and from the new eas
 
 ## Not covered
 
-Second and third reading: [vote]. The higher taxes on petrol, insurance and tobacco are not in the table of changes. A yearly model has to use 3.75% for 1991 and for
-1992. The committee's figures cover all taxes in the law, and count the surcharge 100 million DM a year lower than the draft.
+Second and third reading: [vote]. The higher taxes on petrol, insurance and tobacco are not in the table of changes. A yearly model has to use 3.75% for 1991 and for 1992.
+The committee's figures cover all taxes in the law, and count the surcharge 100 million DM a year lower than the draft.

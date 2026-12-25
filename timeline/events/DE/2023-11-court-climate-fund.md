@@ -5,7 +5,7 @@ kind: court
 areas: [public budget, energy and climate]
 decided_by: DE
 places: [DE]
-announced: 
+announced:
 decided: 2023-11-15
 effective: 2023-11-15
 ended:
@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-2009-05-debt-rule]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -22,6 +22,13 @@ checked:
 In 2021 parliament had allowed 60 billion euros of extra loans because of the pandemic. They were not needed, and in February 2022 a changed budget for 2021 moved them to the climate fund for later years. The court declared this
 void. Loans in an emergency must have to do with that emergency, must be used in the year for which it was declared, and a budget cannot be changed after its year is over. The climate fund lost the 60 billion euros at once.
 Members of the parliamentary group CDU/CSU had brought the case.
+
+## Expected at the time
+
+| who | made | version | outcome | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DIW Berlin | 2023-12-14 | event | growth of GDP, effect of the cuts that follow from the ruling and of the uncertainty | 2024 |  |  | -0.3 | percentage points | diw |
+| DIW Berlin | 2023-12-14 | event | growth of GDP, effect of the cuts that follow from the ruling and of the uncertainty | 2025 |  |  | -0.2 | percentage points | diw |
 
 ## Sources
 
@@ -33,6 +40,5 @@ Members of the parliamentary group CDU/CSU had brought the case.
 
 ## Not covered
 
-One month after the ruling the institute DIW Berlin expected the cuts that follow from it to lower growth by 0.3 percentage points in 2024 and 0.2 in 2025 [diw]; it is no row, because the format takes no forecast made after
-a change without steps. What changed rests on [ruling] and [press]. No row, because the lever for special funds does not say which fund is meant. The new budgets for 2023 and 2024 that followed in December 2023 have no entry; one of their parts, the higher
-CO2 price from 2024, is in the list of rates.
+What changed rests on [ruling] and [press]. There is no row under Changes, because the lever for special funds means loans a fund may take up itself, and the climate fund had got its 60 billion euros from the budget. When DIW made its
+forecast, the cuts had been agreed by the government but not yet voted on [diw]. The budgets that followed have no entry; the higher CO2 price from 2024 is in the list of rates.

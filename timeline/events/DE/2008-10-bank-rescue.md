@@ -13,14 +13,14 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
 A fund for the stabilisation of the financial market was set up within one week. It could guarantee new debts of banks and insurers for up to 36 months and buy shares in them or take over risky papers with borrowed
-money. Help could be asked for until the end of 2009. Losses at the end are shared 65 to 35 between the federal state and the states, whose part is limited to 7.7 billion euros. The Bundestag voted 476 to 99 with one
+money. If guarantees had to be paid, it could borrow 20 billion euros more. Help was possible until the end of 2009. Losses at the end are shared 65 to 35 between the federal state and the states, whose part is limited to 7.7 billion euros. The Bundestag voted 476 to 99 with one
 abstention [vote].
 
 ## Changes
@@ -29,12 +29,6 @@ abstention [vote].
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | bank_guarantees | DE | none | 400 | billion euros | 2008-10-18 |  | 2009-12-31 | not at all | draft, committee, start |
 | special_fund_size | DE | none | 70 | billion euros | 2008-10-18 |  | 2009-12-31 | not at all | draft, committee, start |
-
-## Expected at the time
-
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2008-10-14 | draft | extra loans allowed if guarantees have to be paid, upper end | whole time |  |  | 20 | billion euros | draft |
 
 ## Sources
 
@@ -47,5 +41,5 @@ abstention [vote].
 
 ## Not covered
 
-The 80 billion in the title are 70 billion plus 10 billion that the budget committee of the Bundestag had to release. The draft gives no estimate of the losses. The rescue of single banks has no entry. Later laws changed the fund; they
+The 80 billion in the title are 70 billion plus 10 billion that the budget committee of the Bundestag had to release. The draft gives no estimate of the losses, only that the burden should stay limited [draft]. The rescue of single banks has no entry. Later laws changed the fund; they
 were not looked up.

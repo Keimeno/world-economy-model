@@ -13,14 +13,14 @@ part_of:
 reacts_to: [DE-2025-02-federal-election]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-From January 2026 value added tax on restaurant meals and other catering is 7%, drinks stay at 19%. The same lower rate had applied from July 2020 to the end of 2023 as
-help in the pandemic. The deduction for the way to work became 0.38 euros from the first kilometre; until then it was 0.30 for the first twenty. Clubs and volunteers got
+From January 2026 value added tax on restaurant meals and other catering is 7%, drinks stay at 19%. The reduced rate had applied to them before,
+from July 2020 to the end of 2023, as a temporary measure in the crisis; in the second half of 2020 it was 5%. The deduction for the way to work became 0.38 euros from the first kilometre; until then it was 0.30 for the first twenty. Clubs and volunteers got
 higher tax-free amounts.
 
 ## Changes
@@ -44,10 +44,11 @@ higher tax-free amounts.
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 21/1974, draft law, pages 1 to 3, 10, 11, 20 and 21 | 2025-10-06 | part | https://dserver.bundestag.de/btd/21/019/2101974.pdf |
+| draft | Bundestag paper 21/1974, draft law, pages 1 to 3, 10, 11, 20, 21 and 35 | 2025-10-06 | part | https://dserver.bundestag.de/btd/21/019/2101974.pdf |
 | law | Bundesrat paper 745/25, the law as passed on 4 December 2025, pages 1 and 4 to 6 | 2025-12-11 | part | https://dserver.bundestag.de/brd/2025/0745-25.pdf |
 | history | Bundestag paper 21/5839, government answer, page 4, dates of the earlier lower rates | 2026-05-06 | part | https://dserver.bundestag.de/btd/21/058/2105839.pdf |
 
 ## Not covered
 
-Day of the vote: [law]. We found no forecast of prices or jobs from before the law that we could read. The tax-free amounts for volunteers have no lever.
+Day of the vote: [law]. Parliament added more, for example union dues that count on top of the flat deduction for work expenses and higher tax breaks for gifts to parties
+[law]; the estimates belong to the draft. The 5% of 2020 is in `rates/DE-taxes.csv`. We found no forecast of prices or jobs from before the law that we could read. The tax-free amounts for volunteers have no lever.

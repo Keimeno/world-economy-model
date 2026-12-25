@@ -13,22 +13,22 @@ part_of:
 reacts_to: [DE-1994-04-care-insurance]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
 The contribution to care insurance rose from 3.05% to 3.4% of pay. People without children pay 0.6 points more, up from 0.35. Parents of several children pay 0.25 points less for each child under 25 from the
-second to the fifth. The constitutional court had asked for a difference by number of children in April 2022. The government may now raise the rate by decree when money runs short. The Bundestag voted 377 to 275, with 2 abstentions.
+second to the fifth. The constitutional court had asked for a difference by number of children in April 2022. The government may now raise the rate by decree, by up to 0.5 points and with the consent of the Bundesrat, when money runs short. The Bundestag voted 377 to 275, with 2 abstentions.
 
 ## Changes
 
 | lever | place | from | to | unit | starts | full from | ends | moves | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| care_contribution_rate | DE | 0.0305 | 0.034 | share | 2023-07-01 |  |  |  | law, history |
-| care_contribution_childless_extra | DE | 0.0035 | 0.006 | share | 2023-07-01 |  |  |  | law, history |
-| care_discount_per_child | DE | none | 0.0025 | share | 2023-07-01 |  |  |  | draft |
+| care_contribution_rate | DE | 0.0305 | 0.034 | share | 2023-07-01 |  |  |  | history, law |
+| care_contribution_childless_extra | DE | 0.0035 | 0.006 | share | 2023-07-01 |  |  |  | draft, law |
+| care_discount_per_child | DE | none | 0.0025 | share | 2023-07-01 |  |  |  | draft, law |
 
 ## Expected at the time
 
@@ -42,12 +42,13 @@ second to the fifth. The constitutional court had asked for a difference by numb
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 20/6544, draft law, pages 1 to 4 | 2023-04-25 | part | https://dserver.bundestag.de/btd/20/065/2006544.pdf |
-| law | Bundesrat paper 220/23, the law as passed on 26 May 2023, pages 14 and 15 | 2023-05-26 | part | https://dserver.bundestag.de/brd/2023/0220-23.pdf |
+| draft | Bundestag paper 20/6544, draft law, pages 1 to 4, 36 and 67 | 2023-04-25 | part | https://dserver.bundestag.de/btd/20/065/2006544.pdf |
+| law | Bundesrat paper 220/23, the law as passed on 26 May 2023, pages 14, 15 and 38 of the file | 2023-05-26 | part | https://dserver.bundestag.de/brd/2023/0220-23.pdf |
 | vote | Bundestag, record of session 107, page 33 of the file | 2023-05-26 | part | https://dserver.bundestag.de/btp/20/20107.pdf |
 | court | Federal ministry of health, page on financing the care insurance: ruling of 7 April 2022 |  | part | https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung |
 | history | lohn-info.de, care contribution rates since 1995 with their first day |  | part | https://lohn-info.de/pflegeversicherung_entwicklung_beitragssatz.html |
 
 ## Not covered
 
-Vote: [vote]; ruling: [court]. The care payments that rose from 2024 on have no lever. The old rates come from a private site that lists every step with its day; they agree with table II.6 of the University of Duisburg-Essen.
+Vote: [vote]; ruling: [court]. The care payments that rose from 2024 on have no lever. The old rate of 3.05% comes from a private site that lists every step with its day [history];
+it fits the draft, which names a rise of 0.35 points to 3.4%. People under 23 and those born before 1940 do not pay the extra for the childless [law].

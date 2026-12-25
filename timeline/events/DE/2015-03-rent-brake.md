@@ -5,7 +5,7 @@ kind: law
 areas: [housing]
 decided_by: DE
 places: [DE]
-announced: 2014-11-10
+announced: 2014-10-06
 decided: 2015-03-05
 effective: 2015-06-01
 ended:
@@ -13,13 +13,13 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: [german-rent-brake-cuts-building]
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-States may name areas with a tight housing market, each time for at most five years. There the rent in a new contract for an existing flat may lie at most 10% above the
+Up to the end of 2020 states may name areas with a tight housing market, for at most five years. There the rent in a new contract for an existing flat may lie at most 10% above the
 usual local rent. Flats first used and let after 1 October 2014 and the first letting after a full modernisation are free, and a higher rent agreed before may stay. In the
 whole country, whoever orders an estate agent now pays him. Berlin was the first state to use the law, on the first day.
 
@@ -42,7 +42,8 @@ whole country, whoever orders an estate agent now pays him. Berlin was the first
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 18/3121, draft law, passed without changes, pages 1 to 3 and 8 | 2014-11-10 | part | https://dserver.bundestag.de/btd/18/031/1803121.pdf |
+| draft | Bundestag paper 18/3121, draft law, passed without changes, pages 1 to 3, 7, 8 and 10 | 2014-11-10 | part | https://dserver.bundestag.de/btd/18/031/1803121.pdf |
+| first | Bundesrat paper 447/14, the same draft as sent to the Bundesrat, page 1 | 2014-10-06 | part | https://dserver.bundestag.de/brd/2014/0447-14.pdf |
 | committee | Bundestag paper 18/4220, report of the legal committee: no changes | 2015-03-04 | part | https://dserver.bundestag.de/btd/18/042/1804220.pdf |
 | vote | Bundestag, record of session 91, page 44 | 2015-03-05 | part | https://dserver.bundestag.de/btp/18/18091.pdf |
 | start | Federal Agency for Civic Education, the rent brake takes effect | 2015-06-10 | part | https://www.bpb.de/kurz-knapp/hintergrund-aktuell/208048/die-mietpreisbremse-tritt-in-kraft/ |
@@ -51,6 +52,6 @@ whole country, whoever orders an estate agent now pays him. Berlin was the first
 
 ## Not covered
 
-No changes in committee: [committee]. Vote: [vote]. Start and first state: [start]. The row says DE, but the limit applies only in the areas a state has named; we have no
-list of them. States had to act by the end of 2020; today their rules may last until the end of 2029: [code]. The laws that changed the brake in between have no entry. The
+First text of the draft: [first]. No changes in committee: [committee]. Vote: [vote]. Start and first state: [start]. The row says DE, but the limit applies only in the areas a state has named; we have no
+list of them. Later laws gave the states more time, today until the end of 2029: [code]. These laws have no entry, so the row has no end. The
 rule on agents' fees has no lever.

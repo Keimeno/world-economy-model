@@ -13,8 +13,8 @@ part_of:
 reacts_to: []
 clouded_by: [DE-2020-03-pandemic-budget-and-rescue-fund]
 research: [short-time-work-saves-jobs-for-a-while]
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -40,7 +40,9 @@ None with a number. The draft gives "none" as cost, because it only allows decre
 | draft | Bundestag paper 19/17893, draft law, page 1 | 2020-03-12 | part | https://dserver.bundestag.de/btd/19/178/1917893.pdf |
 | vote | Bundestag, record of session 153, page 20 of the file | 2020-03-13 | part | https://dserver.bundestag.de/btp/19/19153.pdf |
 | decree | Federal Law Gazette 2020 I page 595, decree on easier short-time work, copy at the University of Duisburg-Essen | 2020-03-27 | part | https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_Politikfelder/Arbeitsmarkt/Dokumente/2020_03_Bgbl_Verordnung_Kurzarbeit.pdf |
+| second | Bundestag paper 19/18966, draft of the second law, pages 4 and 9 | 2020-05-05 | part | https://dserver.bundestag.de/btd/19/189/1918966.pdf |
 
 ## Not covered
 
-Vote: [vote]. "A third" is written as 0.33. Later decrees extended the rules; they are not covered. In May 2020 a second law raised the pay itself from the fourth and seventh month on; that is a separate decision without an entry.
+Vote: [vote]. "A third" is written as 0.33. Whether later decrees extended the rules is not covered. In May 2020 a second draft law proposed higher pay from the fourth and
+seventh month on [second]; that is a separate decision without an entry.

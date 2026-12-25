@@ -13,15 +13,15 @@ part_of:
 reacts_to: [DE-2001-01-lower-pension-level]
 clouded_by: [DE-2001-01-lower-pension-level]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
 Employees in the public pension insurance who save in an approved contract get a yearly subsidy, with an addition for each child, or a tax deduction if that is worth
-more. The full subsidy needs savings of 1% of pay in 2002, rising to 4% from 2008. The Bundesrat had refused a first version; both houses then agreed on a changed one.
-The Bundestag voted 294 to 250, with 4 abstentions, and the Bundesrat agreed the same day.
+more. The full subsidy needs savings of 1% of last year's pay in 2002 and 2003, rising to 4% from 2008; the subsidy itself counts towards that. The Bundesrat had
+refused a first version; both houses then agreed on a changed one. The Bundestag voted 294 to 250, with 4 abstentions, and the Bundesrat agreed the same day.
 
 ## Changes
 
@@ -49,7 +49,8 @@ The Bundestag voted 294 to 250, with 4 abstentions, and the Bundesrat agreed the
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| law | Bundestag paper 14/5970, result of the talks between Bundestag and Bundesrat, pages 5 and 6 | 2001-05-09 | part | https://dserver.bundestag.de/btd/14/059/1405970.pdf |
+| law | Law of 26 June 2001 as printed, Federal Law Gazette 2001 part I number 31, pages 9 and 10 of the file | 2001-06-29 | part | https://media.offenegesetze.de/bgbl1/2001/bgbl1_2001_31.pdf |
+| talks | Bundestag paper 14/5970, result of the talks between Bundestag and Bundesrat, pages 5 and 6 (same amounts) | 2001-05-09 | part | https://dserver.bundestag.de/btd/14/059/1405970.pdf |
 | report | Bundestag paper 14/5146, committee recommendation, page 8 (table is a picture) | 2001-01-24 | part | https://dserver.bundestag.de/btd/14/051/1405146.pdf |
 | draft | Bundestag paper 14/4595, draft law, pages 24 and 40 | 2000-11-14 | part | https://dserver.bundestag.de/btd/14/045/1404595.pdf |
 | vote | Bundestag, record of session 168, page 23 of the file | 2001-05-11 | part | https://dserver.bundestag.de/btp/14/14168.pdf |
@@ -58,6 +59,6 @@ The Bundestag voted 294 to 250, with 4 abstentions, and the Bundesrat agreed the
 
 ## Not covered
 
-Vote: [vote], consent: [consent], first refusal: [refused]. The draft had 152 euros at the end instead of 154 [draft]. The cost table was made before the talks of
-spring 2001. The tax deduction, the savings needed and the basic support for old people with little money, part of the same law, have no row. We found no forecast from
-the time of how many people would sign a contract.
+Vote: [vote], consent: [consent], first refusal: [refused]. The draft had 152 euros at the end instead of 154, and 184 per child instead of 185 [draft]; the values here
+are those agreed in the talks [talks] and printed in the law. The cost table was made before the talks of spring 2001. The tax deduction, the savings needed and the
+basic support for old people with little money, part of the same law, have no row. We found no forecast from the time of how many people would sign a contract.

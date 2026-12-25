@@ -13,14 +13,14 @@ part_of:
 reacts_to: [DE-1999-03-ecological-tax-reform]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-The tax on petrol and diesel goes up by 6 pfennigs a litre and the tax on electricity by 0.5 pfennigs a kilowatt hour every January from 2000 to 2003. All four steps were fixed at once, so
-people and firms knew them years ahead. The extra money serves to lower pension contributions. Fuel with more sulphur costs 3 pfennigs a litre more from November 2001. The Bundestag voted
+The tax on petrol and diesel went up by 6 pfennigs a litre and the tax on electricity by 0.5 pfennigs a kilowatt hour every January from 2000 to 2003. All four steps were fixed at once, so
+people and firms knew them years ahead. The extra money was meant to lower pension contributions. The tax on fuel with more sulphur was 3 pfennigs a litre higher from November 2001. The Bundestag voted
 331 to 285 with 2 abstentions [vote].
 
 ## Changes
@@ -54,12 +54,13 @@ people and firms knew them years ahead. The extra money serves to lower pension 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 14/1524, draft law, pages 1 to 4 | 1999-09-02 | part | https://dserver.bundestag.de/btd/14/015/1401524.pdf |
-| law | Bundestag paper 14/2027, version of the finance committee that was passed, pages 3, 5, 6, 19 and 24 | 1999-11-09 | part | https://dserver.bundestag.de/btd/14/020/1402027.pdf |
+| law | Bundestag paper 14/2027, version of the finance committee that was passed, pages 1 to 3, 5, 6, 19 and 24 | 1999-11-09 | part | https://dserver.bundestag.de/btd/14/020/1402027.pdf |
+| later | Bundestag paper 15/71, version of the finance committee, page 1 | 2002-11-13 | part | https://dserver.bundestag.de/btd/15/000/1500071.pdf |
 | before | Bundestag paper 14/408, the first step of the reform, pages 5 and 8 | 1999-02-24 | part | https://dserver.bundestag.de/btd/14/004/1400408.pdf |
 | vote | Bundestag, record of session 69, page 117 | 1999-11-11 | part | https://dserver.bundestag.de/btp/14/14069.pdf |
 
 ## Not covered
 
-The rows show petrol and diesel with little sulphur: at most 50 mg per kg until 2002, at most 10 mg from 2003. The draft [draft] had the same steps. A law of December 2002 raised the reduced rates
-for industry and the tax on heating gas; it has no entry. A model study of the reform by the research institute DIW of April 2001 expects more jobs and less energy use, but its figures could not be
-opened.
+The rows show petrol and diesel with little sulphur: at most 50 mg per kg until 2002, at most 10 mg from 2003. The draft [draft] had the same steps. A law that parliament worked on in November 2002
+raised the reduced rates for industry and the tax on heating gas [later]; it has no entry. We found no readable model study of the reform from the time. The votes are those of the printed final
+result; the number read out in the session was 331 to 287 [vote].

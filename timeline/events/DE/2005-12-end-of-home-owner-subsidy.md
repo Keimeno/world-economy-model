@@ -13,21 +13,22 @@ part_of:
 reacts_to: [DE-1995-10-home-owner-subsidy]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
 Whoever started building or signed a contract to buy from 1 January 2006 on got no subsidy any more. Before, it was at most 1,250 euros a year plus 800 euros for each
-child, for eight years. Cases from before that day went on to the end of their eight years, so the savings built up slowly. The reasons given were the state of public
-budgets, a good supply of housing, and research on people who would have bought anyway. All parties agreed in the second reading.
+child, for eight years. Cases from before that day keep the subsidy to the end of their eight years, so the savings were to build up slowly. The reasons given were the state of public
+budgets, a good supply of housing, and research on people who would have bought anyway. All parties voted for it.
 
 ## Changes
 
 | lever | place | from | to | unit | starts | full from | ends | moves | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | home_owner_subsidy | DE | 1250 | none | euros a year | 2006-01-01 |  |  | not at all | draft, code |
+| home_owner_subsidy_used | DE | 1250 | none | euros a year | 2006-01-01 |  |  | not at all | draft, code |
 | home_owner_subsidy_child | DE | 800 | none | euros a year | 2006-01-01 |  |  | not at all | draft, code |
 
 ## Expected at the time
@@ -43,12 +44,12 @@ budgets, a good supply of housing, and research on people who would have bought 
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 16/108, draft law, pages 1 to 3 | 2005-11-29 | part | https://dserver.bundestag.de/btd/16/001/1600108.pdf |
+| draft | Bundestag paper 16/108, draft law, pages 1 to 4 | 2005-11-29 | part | https://dserver.bundestag.de/btd/16/001/1600108.pdf |
 | committee | Bundestag paper 16/250, report of the finance committee: no changes, page 2 | 2005-12-14 | part | https://dserver.bundestag.de/btd/16/002/1600250.pdf |
-| code | Home owner subsidy law, section 9, last amounts | 2003-12-29 | part | https://www.gesetze-im-internet.de/eigzulg/BJNR178310995.html |
+| code | Home owner subsidy law, sections 9 and 19, last amounts, the same for new and existing homes | 2003-12-29 | part | https://www.gesetze-im-internet.de/eigzulg/BJNR178310995.html |
 | vote | Bundestag, record of session 8, page 50 | 2005-12-15 | part | https://dserver.bundestag.de/btp/16/16008.pdf |
 
 ## Not covered
 
-No changes in committee: [committee]. Vote: [vote]. We read the vote of the second reading; the final one follows in the same record. The amounts had been cut already for
+No changes in committee: [committee]. Vote: [vote], by show of hands, with the same majority in the final reading. The amounts had been cut already for
 cases from 2004 on, see our list of rates. The draft announced that homes would be built into the subsidised private pension from 2007; that change has no entry.

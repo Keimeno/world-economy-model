@@ -13,15 +13,15 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
 A new tax on electricity began, and the tax on petrol and diesel rose by 6 pfennigs a litre, on heating oil by 4 pfennigs a litre and on heating gas by 0.32 pfennigs a kilowatt hour. The
-money was meant to pay for a pension contribution rate that is 0.8 points lower from the same day. Industry and farming pay a reduced electricity tax of 4 DM per megawatt hour above 50
-megawatt hours a year; the draft had wanted to free energy-intensive industry completely. The Bundestag voted 332 to 299 [vote].
+money was meant to pay for a pension contribution rate that is 0.8 points lower from the same day, and for programmes for renewable energy. Industry and farming paid a reduced electricity
+tax of 4 DM per megawatt hour above 50 megawatt hours a year; the draft had wanted to free energy-intensive industry completely. The Bundestag voted 332 to 299 [vote].
 
 ## Changes
 

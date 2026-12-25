@@ -1,6 +1,6 @@
 ---
 id: DE-2024-02-growth-chances-law
-title: Germany lets firms write off new machines faster until the end of 2024, in a law much smaller than planned
+title: Germany lets firms write off new machines faster until the end of 2024, in a law smaller than planned
 kind: law
 areas: [business tax]
 decided_by: DE
@@ -13,13 +13,13 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-For machines bought from April to December 2024, firms could write off up to 20% of the falling value each year. The draft had wanted 25% from October 2023 on, and a
+For machines bought from April to December 2024, firms could write off up to 20% of the falling value each year, but at most twice the even yearly rate. The draft had wanted 25% from October 2023 on, and a
 premium for investment in climate protection. The states' chamber sent the law to the mediation committee, which took out the premium and several tax breaks, and lowered
 and shortened the faster write-off.
 
@@ -44,11 +44,12 @@ and shortened the faster write-off.
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 20/8628, draft law, pages 1, 3, 81, 83 and 122 | 2023-10-02 | part | https://dserver.bundestag.de/btd/20/086/2008628.pdf |
+| draft | Bundestag paper 20/8628, draft law, pages 1, 3, 10, 81, 83 and 122 | 2023-10-02 | part | https://dserver.bundestag.de/btd/20/086/2008628.pdf |
 | mediation | Bundestag paper 20/10410, result of the mediation committee, pages 1 to 3 and 10 | 2024-02-21 | part | https://dserver.bundestag.de/btd/20/104/2010410.pdf |
 | law | Bundesrat paper 87/24, vote of 23 February 2024, page 1 | 2024-02-23 | part | https://dserver.bundestag.de/brd/2024/0087-24.pdf |
 
 ## Not covered
 
-Day of the vote: [law]. The estimates belong to the much larger draft; the paper of the mediation committee gives no costs for the final version. Some smaller parts began
-on other days. New flats could be written off at 5% of the falling value a year; this has no lever.
+Day of the vote: [law]. The estimates belong to the larger draft; the paper of the mediation committee gives no costs for the final version. Some smaller parts began
+on other days. New flats can be written off at 5% of the falling value a year if building starts, or the contract is signed, from October
+2023 to September 2029; this has no lever.

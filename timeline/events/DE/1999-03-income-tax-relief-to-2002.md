@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-1998-09-federal-election]
 clouded_by: [DE-1999-03-ecological-tax-reform]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -50,11 +50,11 @@ for 1999, and child benefit for the first and second child rose to 250 DM.
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 14/23, draft law, pages 1 and 2 | 1998-11-09 | part | https://dserver.bundestag.de/btd/14/000/1400023.pdf |
-| committee | Bundestag paper 14/442, version of the finance committee, pages 1, 2, 5 and 24 | 1999-03-02 | part | https://dserver.bundestag.de/btd/14/004/1400442.pdf |
+| committee | Bundestag paper 14/442, version of the finance committee, pages 1, 2, 5, 24 and 86 | 1999-03-02 | part | https://dserver.bundestag.de/btd/14/004/1400442.pdf |
 | law | Bundesrat paper 129/99, the law as passed on 4 March 1999, scanned, first page | 1999-03-05 | part | https://dserver.bundestag.de/brd/1999/D129+99.pdf |
-| data | Finance ministry, Datensammlung zur Steuerpolitik 2026, PDF pages 26 to 31, tax curves since 1958 | 2026 | part | https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile |
+| data | Finance ministry, Datensammlung zur Steuerpolitik 2026, PDF pages 26, 29 and 76, tax curves and company tax rates | 2026 | part | https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile |
 
 ## Not covered
 
-Day of the vote: [law]. The rate for profits paid out to owners stayed at 30%. Business income of persons had its own highest rate, which fell from 47% to 45% in 1999 and
-43% in 2000; it has no lever. We found no independent forecast from before the law. The income from which the top rate applies moved too, see `rates/DE-taxes.csv`.
+Day of the vote: [law]. The rate for profits paid out to owners stayed at 30% ([data]). Business income of persons had its own highest rate, which fell from 47% to 45% in
+1999 and 43% in 2000; it has no lever. We found no independent forecast from before the law. The income from which the top rate applies moved too, see `rates/DE-taxes.csv`.

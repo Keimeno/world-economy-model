@@ -13,21 +13,21 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
 The wealth tax took one rate from all private net wealth, but counted land at values fixed decades earlier and other assets at present values. The court found this
-unequal. It let the old law apply until the end of 1996 at the latest and told parliament to pass a new one by then if it wanted to keep the tax. The rate for private
-persons was 1% a year, and 0.5% on business and farm assets.
+unequal. It obliged parliament to pass a new rule by the end of 1996 and let the old one apply until then at the latest. The rate for private persons was 1% a year, and
+0.5% on business and farm assets.
 
 ## Changes
 
 | lever | place | from | to | unit | starts | full from | ends | moves | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| wealth_tax_rate | DE | 0.01 | none | share | 1997-01-01 |  |  |  | code, ruling |
+| wealth_tax_rate | DE | 0.01 | none | share | 1997-01-01 |  |  |  | code, ruling, committee1996 |
 
 ## Expected at the time
 
@@ -45,9 +45,10 @@ persons was 1% a year, and 0.5% on business and farm assets.
 | ruling | Constitutional Court, 2 BvL 37/91, BVerfGE 93, 121 | 1995-06-22 | part | https://www.servat.unibe.ch/dfr/bv093121.html |
 | code | Vermögensteuergesetz, section 10 with its footnote | 1974 | part | https://www.gesetze-im-internet.de/vstg_1974/BJNR109490974.html |
 | draft1996 | Bundestag paper 13/4839, draft of the annual tax law 1997, pages 1 and 40 | 1996-06-11 | part | https://dserver.bundestag.de/btd/13/048/1304839.pdf |
+| committee1996 | Bundestag paper 13/5951, version of the finance committee for the same law, page 6: the tax stays in the books but may not be collected | 1996-11-05 | part | https://dserver.bundestag.de/btd/13/059/1305951.pdf |
 
 ## Not covered
 
-The wealth tax law was never repealed and still stands in the books, but parliament passed no new valuation, so the tax may not be collected. The rate for companies
-(0.6%) and the tax-free amounts are left out. The estimates come from the draft of the law that followed ([draft1996]), which wanted to end the tax and move part of it
-into the inheritance tax.
+The wealth tax law was not repealed and still stands in the books, but parliament passed no new rule for it, so the tax may not be collected ([committee1996]). The rate for
+companies (0.6%) and the tax-free amounts are left out. The estimates cover the tax of companies too. They come from the draft of the law that followed ([draft1996]), which
+wanted to end the tax and move the part paid by private persons into the inheritance tax.

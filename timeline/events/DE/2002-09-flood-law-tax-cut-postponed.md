@@ -13,15 +13,15 @@ part_of:
 reacts_to: [DE-2000-07-tax-reform-to-2005]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
 After the flood of August 2002 the step of the tax reform planned for 2003 moved to 2004, so the income tax of 2002 stayed in force for one more year. For 2003 alone,
-companies paid 26.5% instead of 25%. The money went into a fund of up to 7.1 billion euros for rebuilding roads, railways, homes and firms. Draft and vote were less than
-three weeks apart.
+companies paid 26.5% instead of 25%. The money went into a fund of up to 7.1 billion euros for households, firms, roads, railways and other public works. Draft and vote
+were less than three weeks apart.
 
 ## Changes
 
@@ -48,10 +48,11 @@ three weeks apart.
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 14/9894, draft law, pages 1, 3, 5 and 8 | 2002-08-26 | part | https://dserver.bundestag.de/btd/14/098/1409894.pdf |
-| law | Bundesrat paper 701/02, the law as passed on 12 September 2002, scanned, pages 1 and 2 | 2002-09-12 | part | https://dserver.bundestag.de/brd/2002/0701-02.pdf |
+| draft | Bundestag paper 14/9894, draft law, pages 1, 3 to 5 and 8 | 2002-08-26 | part | https://dserver.bundestag.de/btd/14/098/1409894.pdf |
+| law | Bundesrat paper 701/02, the law as passed on 12 September 2002, scanned, pages 1 to 3 | 2002-09-12 | part | https://dserver.bundestag.de/brd/2002/0701-02.pdf |
 
 ## Not covered
 
-Parliament changed nothing in the tax articles; its changes concern bankruptcy deadlines and the share of the municipalities ([law]). "From" in the first four rows is
-what the law of 2000 had planned for 2003, not what applied in 2002. A later law changed the values for 2004 again. The flood itself has no entry yet.
+Parliament changed nothing in the tax articles; its changes concern bankruptcy deadlines and the share of the municipalities ([law]). "From" in the first three rows is what
+the law of 2000 had planned for 2003, not what applied in 2002: "to" is the value of 2002, which stayed. The 25% for companies applied in 2002 and was planned for 2003. A
+later law changed the values for 2004 again. The flood itself has no entry yet.

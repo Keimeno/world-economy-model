@@ -13,21 +13,22 @@ part_of:
 reacts_to: [DE-2025-02-federal-election]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-Machines bought from July 2025 to the end of 2027 can be written off at up to 30% of the falling value a year. After that, the corporate tax falls by one point a year
-from 2028 on, down to 10% in 2032. Of the price of a new electric car, firms can write off 75% in the first year. Support for research grows. The Bundestag passed the
+Machines bought from July 2025 to the end of 2027 can be written off at up to 30% of the falling value a year, but at most three times the even yearly rate. After that, the corporate tax falls by one point a year
+from 2028 on, down to 10% in 2032. Of the price of a new electric car bought in the same two and a half years, firms can write off 75% in the first year. Support for research grows. The Bundestag passed the
 draft with one small change, 23 days after it came in.
 
 ## Changes
 
 | lever | place | from | to | unit | starts | full from | ends | moves | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| declining_write_off_rate | DE | none | 0.30 | share | 2025-07-01 |  | 2027-12-31 |  | draft |
+| declining_write_off_rate | DE | none | 0.30 | share | 2025-07-01 |  | 2027-12-31 |  | draft, law |
+| declining_write_off_rate | DE | 0.30 | none | share | 2028-01-01 |  |  |  | draft, law |
 | corporate_tax_rate | DE | 0.15 | 0.14 | share | 2028-01-01 |  |  |  | draft, code |
 | corporate_tax_rate | DE | 0.14 | 0.13 | share | 2029-01-01 |  |  |  | draft, code |
 | corporate_tax_rate | DE | 0.13 | 0.12 | share | 2030-01-01 |  |  |  | draft, code |
@@ -53,7 +54,7 @@ draft with one small change, 23 days after it came in.
 | law | Bundesrat paper 281/25, vote of 26 June 2025 with the only change to the draft | 2025-06-27 | full | https://dserver.bundestag.de/brd/2025/0281-25.pdf |
 | code | Corporate tax law, section 23 | 2025 | full | https://www.gesetze-im-internet.de/kstg_1977/__23.html |
 | diw | Stefan Bach, DIW, statement for the finance committee, page 1 | 2025-06-23 | part | https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.960813.de/bachdiw_stellungnahme_2025_06_23ba.pdf |
-| iw | IW-Kurzbericht 60/2025, web page | 2025-07-10 | part | https://www.iwkoeln.de/studien/tobias-hentze-galina-kolev-schaefer-wirtschaftliche-impulse-durch-das-steuerpaket-der-bundesregierung.html |
+| iw | IW-Kurzbericht 60/2025, web page, part 2 | 2025-07-10 | part | https://www.iwkoeln.de/studien/tobias-hentze-galina-kolev-schaefer-wirtschaftliche-impulse-durch-das-steuerpaket-der-bundesregierung.html |
 
 ## Not covered
 

@@ -3,6 +3,7 @@ DE-1989-11-pension-reform-1992,DE-1991-05-solidarity-surcharge,-6,,
 DE-1989-11-pension-reform-1992,DE-1991-06-pensions-east,0,,pensions
 DE-1989-11-pension-reform-1992,DE-1992-12-ethnic-german-quota,12,,
 DE-1989-11-pension-reform-1992,DE-1993-05-asylum-compromise,18,,
+DE-1989-11-pension-reform-1992,DE-1993-05-solidarity-pact,18,,
 DE-1990-06-currency-union,DE-1990-09-unification-treaty,3,,unification; public budget
 DE-1990-06-currency-union,DE-1990-12-federal-election,5,,
 DE-1990-06-currency-union,DE-1991-05-solidarity-surcharge,12,,
@@ -25,35 +26,32 @@ DE-1991-05-solidarity-surcharge,DE-1989-11-pension-reform-1992,6,,
 DE-1991-05-solidarity-surcharge,DE-1991-06-pensions-east,6,,
 DE-1991-05-solidarity-surcharge,DE-1992-12-ethnic-german-quota,18,,
 DE-1991-05-solidarity-surcharge,DE-1993-05-asylum-compromise,24,,
+DE-1991-05-solidarity-surcharge,DE-1993-05-solidarity-pact,24,,income tax
 DE-1991-06-pensions-east,DE-1991-05-solidarity-surcharge,-6,,
 DE-1991-06-pensions-east,DE-1989-11-pension-reform-1992,0,,pensions
 DE-1991-06-pensions-east,DE-1992-12-ethnic-german-quota,12,,unification
 DE-1991-06-pensions-east,DE-1993-05-asylum-compromise,18,,
+DE-1991-06-pensions-east,DE-1993-05-solidarity-pact,18,,unification
 DE-1992-12-ethnic-german-quota,DE-1989-11-pension-reform-1992,-12,,
 DE-1992-12-ethnic-german-quota,DE-1991-06-pensions-east,-12,,unification
 DE-1992-12-ethnic-german-quota,DE-1993-05-asylum-compromise,6,,migration
+DE-1992-12-ethnic-german-quota,DE-1993-05-solidarity-pact,6,,unification
 DE-1992-12-ethnic-german-quota,DE-1994-10-federal-election,21,,
-DE-1992-12-ethnic-german-quota,DE-1993-05-solidarity-pact,24,,unification
 DE-1992-12-ethnic-german-quota,DE-1994-04-care-insurance,24,,
 DE-1993-05-asylum-compromise,DE-1992-12-ethnic-german-quota,-6,,migration
+DE-1993-05-asylum-compromise,DE-1993-05-solidarity-pact,0,,
 DE-1993-05-asylum-compromise,DE-1994-10-federal-election,15,,
-DE-1993-05-asylum-compromise,DE-1993-05-solidarity-pact,18,,
 DE-1993-05-asylum-compromise,DE-1994-04-care-insurance,18,,
-DE-1993-05-solidarity-pact,DE-1994-10-federal-election,-3,,
-DE-1993-05-solidarity-pact,DE-1994-04-care-insurance,0,,
-DE-1993-05-solidarity-pact,DE-1995-10-home-owner-subsidy,12,,income tax
-DE-1993-05-solidarity-pact,DE-1996-12-annual-tax-law-1997,12,,
-DE-1993-05-solidarity-pact,DE-1996-09-sick-pay-cut,21,,
-DE-1993-05-solidarity-pact,DE-1995-06-wealth-tax-ruling,24,,
-DE-1993-05-solidarity-pact,DE-1996-09-early-pension-ages,24,,
+DE-1993-05-solidarity-pact,DE-1992-12-ethnic-german-quota,-6,,unification
+DE-1993-05-solidarity-pact,DE-1993-05-asylum-compromise,0,,
+DE-1993-05-solidarity-pact,DE-1994-10-federal-election,15,,
+DE-1993-05-solidarity-pact,DE-1994-04-care-insurance,18,,
 DE-1994-04-care-insurance,DE-1994-10-federal-election,-3,,
-DE-1994-04-care-insurance,DE-1993-05-solidarity-pact,0,,
 DE-1994-04-care-insurance,DE-1995-10-home-owner-subsidy,12,,
 DE-1994-04-care-insurance,DE-1996-12-annual-tax-law-1997,12,,
 DE-1994-04-care-insurance,DE-1996-09-sick-pay-cut,21,,
 DE-1994-04-care-insurance,DE-1995-06-wealth-tax-ruling,24,,
 DE-1994-04-care-insurance,DE-1996-09-early-pension-ages,24,,
-DE-1994-10-federal-election,DE-1993-05-solidarity-pact,3,,
 DE-1994-10-federal-election,DE-1994-04-care-insurance,3,,
 DE-1994-10-federal-election,DE-1995-10-home-owner-subsidy,15,,
 DE-1994-10-federal-election,DE-1996-12-annual-tax-law-1997,15,,
@@ -67,9 +65,8 @@ DE-1995-06-wealth-tax-ruling,DE-1998-09-federal-election,20,,
 DE-1995-06-wealth-tax-ruling,DE-1998-12-sick-pay-restored,24,,
 DE-1995-06-wealth-tax-ruling,DE-1999-03-income-tax-relief-to-2002,24,,
 DE-1995-06-wealth-tax-ruling,EU-1998-05-euro,24,,
-DE-1995-10-home-owner-subsidy,DE-1993-05-solidarity-pact,-12,,income tax
 DE-1995-10-home-owner-subsidy,DE-1994-04-care-insurance,-12,,
-DE-1995-10-home-owner-subsidy,DE-1996-12-annual-tax-law-1997,0,,housing
+DE-1995-10-home-owner-subsidy,DE-1996-12-annual-tax-law-1997,0,,housing; income tax
 DE-1995-10-home-owner-subsidy,DE-1996-09-sick-pay-cut,9,,
 DE-1995-10-home-owner-subsidy,DE-1995-06-wealth-tax-ruling,12,,
 DE-1995-10-home-owner-subsidy,DE-1996-09-early-pension-ages,12,,
@@ -88,9 +85,8 @@ DE-1996-09-sick-pay-cut,DE-1995-06-wealth-tax-ruling,3,,
 DE-1996-09-sick-pay-cut,DE-1996-09-early-pension-ages,3,,work
 DE-1996-09-sick-pay-cut,DE-1997-12-pension-demographic-factor,21,,
 DE-1996-09-sick-pay-cut,DE-1998-09-federal-election,23,,
-DE-1996-12-annual-tax-law-1997,DE-1993-05-solidarity-pact,-12,,
 DE-1996-12-annual-tax-law-1997,DE-1994-04-care-insurance,-12,,
-DE-1996-12-annual-tax-law-1997,DE-1995-10-home-owner-subsidy,0,,housing
+DE-1996-12-annual-tax-law-1997,DE-1995-10-home-owner-subsidy,0,,housing; income tax
 DE-1996-12-annual-tax-law-1997,DE-1996-09-sick-pay-cut,9,,
 DE-1996-12-annual-tax-law-1997,DE-1995-06-wealth-tax-ruling,12,,wealth taxes
 DE-1996-12-annual-tax-law-1997,DE-1996-09-early-pension-ages,12,,
@@ -333,7 +329,7 @@ DE-2003-12-tax-cut-brought-forward,DE-2004-07-immigration-law,12,,
 DE-2003-12-tax-cut-brought-forward,DE-2005-01-tuition-fees-allowed,12,,
 DE-2003-12-tax-cut-brought-forward,DE-2004-06-pension-sustainability-factor,18,,
 DE-2003-12-tax-cut-brought-forward,DE-2005-09-federal-election,20,,
-DE-2003-12-tax-cut-brought-forward,DE-2005-12-end-of-home-owner-subsidy,24,,public budget
+DE-2003-12-tax-cut-brought-forward,DE-2005-12-end-of-home-owner-subsidy,24,,public budget; housing
 DE-2004-03-eu-enlargement-work-limits,DE-2003-09-health-reform,-4,,
 DE-2004-03-eu-enlargement-work-limits,DE-2003-12-labour-market-law,-4,,work
 DE-2004-03-eu-enlargement-work-limits,DE-2003-12-tax-cut-brought-forward,-4,,
@@ -429,8 +425,8 @@ DE-2006-05-vat-19-percent,DE-2007-02-health-fund,3,,social contributions
 DE-2006-05-vat-19-percent,DE-2007-05-business-tax-reform,12,,
 DE-2006-05-vat-19-percent,DE-2008-01-longer-benefit-for-older,12,,
 DE-2006-05-vat-19-percent,DE-2008-10-bank-rescue,21,,
+DE-2006-05-vat-19-percent,DE-2008-12-first-stimulus-package,22,,
 DE-2006-05-vat-19-percent,DE-2008-11-inheritance-tax-reform,24,,
-DE-2006-05-vat-19-percent,DE-2008-12-first-stimulus-package,24,,
 DE-2006-05-vat-19-percent,DE-2009-02-second-stimulus-package,24,,
 DE-2006-06-highest-income-tax-rate,DE-2005-12-end-of-home-owner-subsidy,-12,,
 DE-2006-06-highest-income-tax-rate,DE-2006-05-vat-19-percent,0,yes,
@@ -440,8 +436,8 @@ DE-2006-06-highest-income-tax-rate,DE-2007-02-health-fund,3,,
 DE-2006-06-highest-income-tax-rate,DE-2007-05-business-tax-reform,12,,income tax
 DE-2006-06-highest-income-tax-rate,DE-2008-01-longer-benefit-for-older,12,,
 DE-2006-06-highest-income-tax-rate,DE-2008-10-bank-rescue,21,,
+DE-2006-06-highest-income-tax-rate,DE-2008-12-first-stimulus-package,22,,income tax
 DE-2006-06-highest-income-tax-rate,DE-2008-11-inheritance-tax-reform,24,,
-DE-2006-06-highest-income-tax-rate,DE-2008-12-first-stimulus-package,24,,income tax
 DE-2006-06-highest-income-tax-rate,DE-2009-02-second-stimulus-package,24,,income tax
 DE-2006-09-parental-benefit,DE-2005-12-end-of-home-owner-subsidy,-12,,
 DE-2006-09-parental-benefit,DE-2006-05-vat-19-percent,0,,
@@ -451,8 +447,8 @@ DE-2006-09-parental-benefit,DE-2007-02-health-fund,3,,
 DE-2006-09-parental-benefit,DE-2007-05-business-tax-reform,12,,
 DE-2006-09-parental-benefit,DE-2008-01-longer-benefit-for-older,12,,
 DE-2006-09-parental-benefit,DE-2008-10-bank-rescue,21,,
+DE-2006-09-parental-benefit,DE-2008-12-first-stimulus-package,22,,
 DE-2006-09-parental-benefit,DE-2008-11-inheritance-tax-reform,24,,
-DE-2006-09-parental-benefit,DE-2008-12-first-stimulus-package,24,,
 DE-2006-09-parental-benefit,DE-2009-02-second-stimulus-package,24,,
 DE-2007-02-health-fund,DE-2006-05-vat-19-percent,-3,,social contributions
 DE-2007-02-health-fund,DE-2006-06-highest-income-tax-rate,-3,,
@@ -461,8 +457,8 @@ DE-2007-02-health-fund,DE-2008-12-commuter-allowance-ruling,-3,,
 DE-2007-02-health-fund,DE-2007-05-business-tax-reform,9,,
 DE-2007-02-health-fund,DE-2008-01-longer-benefit-for-older,9,,
 DE-2007-02-health-fund,DE-2008-10-bank-rescue,18,,
+DE-2007-02-health-fund,DE-2008-12-first-stimulus-package,19,,
 DE-2007-02-health-fund,DE-2008-11-inheritance-tax-reform,21,,
-DE-2007-02-health-fund,DE-2008-12-first-stimulus-package,21,,
 DE-2007-02-health-fund,DE-2009-02-second-stimulus-package,21,,
 DE-2007-02-health-fund,DE-2009-02-short-time-work,22,,
 DE-2007-03-retirement-at-67,DE-2009-05-debt-rule,-12,,
@@ -480,8 +476,8 @@ DE-2007-05-business-tax-reform,DE-2008-12-commuter-allowance-ruling,-12,,income 
 DE-2007-05-business-tax-reform,DE-2007-02-health-fund,-9,,
 DE-2007-05-business-tax-reform,DE-2008-01-longer-benefit-for-older,0,,
 DE-2007-05-business-tax-reform,DE-2008-10-bank-rescue,9,yes,
+DE-2007-05-business-tax-reform,DE-2008-12-first-stimulus-package,10,,business tax; income tax
 DE-2007-05-business-tax-reform,DE-2008-11-inheritance-tax-reform,12,,
-DE-2007-05-business-tax-reform,DE-2008-12-first-stimulus-package,12,,business tax; income tax
 DE-2007-05-business-tax-reform,DE-2009-02-second-stimulus-package,12,,income tax
 DE-2007-05-business-tax-reform,DE-2009-02-short-time-work,13,,
 DE-2007-05-business-tax-reform,DE-2009-09-federal-election,20,,
@@ -493,8 +489,8 @@ DE-2008-01-longer-benefit-for-older,DE-2008-12-commuter-allowance-ruling,-12,,
 DE-2008-01-longer-benefit-for-older,DE-2007-02-health-fund,-9,,
 DE-2008-01-longer-benefit-for-older,DE-2007-05-business-tax-reform,0,,
 DE-2008-01-longer-benefit-for-older,DE-2008-10-bank-rescue,9,,
+DE-2008-01-longer-benefit-for-older,DE-2008-12-first-stimulus-package,10,,
 DE-2008-01-longer-benefit-for-older,DE-2008-11-inheritance-tax-reform,12,,
-DE-2008-01-longer-benefit-for-older,DE-2008-12-first-stimulus-package,12,,
 DE-2008-01-longer-benefit-for-older,DE-2009-02-second-stimulus-package,12,,
 DE-2008-01-longer-benefit-for-older,DE-2009-02-short-time-work,13,,work
 DE-2008-01-longer-benefit-for-older,DE-2009-09-federal-election,20,,
@@ -510,8 +506,8 @@ DE-2008-09-day-care-right,DE-2015-03-rent-brake,22,,
 DE-2008-09-day-care-right,DE-2015-07-stay-home-benefit-ruling,23,,family policy
 DE-2008-10-bank-rescue,DE-2007-05-business-tax-reform,-9,,
 DE-2008-10-bank-rescue,DE-2008-01-longer-benefit-for-older,-9,,
+DE-2008-10-bank-rescue,DE-2008-12-first-stimulus-package,1,,public budget
 DE-2008-10-bank-rescue,DE-2008-11-inheritance-tax-reform,3,,
-DE-2008-10-bank-rescue,DE-2008-12-first-stimulus-package,3,,public budget
 DE-2008-10-bank-rescue,DE-2009-02-second-stimulus-package,3,,public budget
 DE-2008-10-bank-rescue,DE-2009-02-short-time-work,4,,
 DE-2008-10-bank-rescue,DE-2009-09-federal-election,11,,
@@ -520,7 +516,7 @@ DE-2008-10-bank-rescue,DE-2009-06-pensions-may-not-fall,21,,
 DE-2008-11-inheritance-tax-reform,DE-2007-05-business-tax-reform,-12,,
 DE-2008-11-inheritance-tax-reform,DE-2008-01-longer-benefit-for-older,-12,,
 DE-2008-11-inheritance-tax-reform,DE-2008-10-bank-rescue,-3,,
-DE-2008-11-inheritance-tax-reform,DE-2008-12-first-stimulus-package,0,,
+DE-2008-11-inheritance-tax-reform,DE-2008-12-first-stimulus-package,-2,,
 DE-2008-11-inheritance-tax-reform,DE-2009-02-second-stimulus-package,0,,
 DE-2008-11-inheritance-tax-reform,DE-2009-02-short-time-work,1,,
 DE-2008-11-inheritance-tax-reform,DE-2009-09-federal-election,8,,
@@ -536,25 +532,23 @@ DE-2008-12-commuter-allowance-ruling,DE-2007-02-health-fund,3,,
 DE-2008-12-commuter-allowance-ruling,DE-2007-05-business-tax-reform,12,,income tax
 DE-2008-12-commuter-allowance-ruling,DE-2008-01-longer-benefit-for-older,12,,
 DE-2008-12-commuter-allowance-ruling,DE-2008-10-bank-rescue,21,,
+DE-2008-12-commuter-allowance-ruling,DE-2008-12-first-stimulus-package,22,yes,income tax
 DE-2008-12-commuter-allowance-ruling,DE-2008-11-inheritance-tax-reform,24,,
-DE-2008-12-commuter-allowance-ruling,DE-2008-12-first-stimulus-package,24,yes,income tax
 DE-2008-12-commuter-allowance-ruling,DE-2009-02-second-stimulus-package,24,,income tax
-DE-2008-12-first-stimulus-package,DE-2007-05-business-tax-reform,-12,,business tax; income tax
-DE-2008-12-first-stimulus-package,DE-2008-01-longer-benefit-for-older,-12,,
-DE-2008-12-first-stimulus-package,DE-2008-10-bank-rescue,-3,,public budget
-DE-2008-12-first-stimulus-package,DE-2008-11-inheritance-tax-reform,0,,
-DE-2008-12-first-stimulus-package,DE-2009-02-second-stimulus-package,0,yes,public budget; income tax
-DE-2008-12-first-stimulus-package,DE-2009-02-short-time-work,1,,
-DE-2008-12-first-stimulus-package,DE-2009-09-federal-election,8,,
-DE-2008-12-first-stimulus-package,DE-2009-12-growth-law-hotels,12,,business tax
-DE-2008-12-first-stimulus-package,DE-2009-06-pensions-may-not-fall,18,,
-DE-2008-12-first-stimulus-package,DE-2010-10-nuclear-plants-run-longer,23,,
-DE-2008-12-first-stimulus-package,DE-2009-05-debt-rule,24,,public budget
+DE-2008-12-first-stimulus-package,DE-2007-05-business-tax-reform,-10,,business tax; income tax
+DE-2008-12-first-stimulus-package,DE-2008-01-longer-benefit-for-older,-10,,
+DE-2008-12-first-stimulus-package,DE-2008-10-bank-rescue,-1,,public budget
+DE-2008-12-first-stimulus-package,DE-2008-11-inheritance-tax-reform,2,,
+DE-2008-12-first-stimulus-package,DE-2009-02-second-stimulus-package,2,yes,public budget; income tax
+DE-2008-12-first-stimulus-package,DE-2009-02-short-time-work,3,,
+DE-2008-12-first-stimulus-package,DE-2009-09-federal-election,10,,
+DE-2008-12-first-stimulus-package,DE-2009-12-growth-law-hotels,14,,business tax
+DE-2008-12-first-stimulus-package,DE-2009-06-pensions-may-not-fall,20,,
 DE-2009-02-second-stimulus-package,DE-2007-05-business-tax-reform,-12,,income tax
 DE-2009-02-second-stimulus-package,DE-2008-01-longer-benefit-for-older,-12,,
 DE-2009-02-second-stimulus-package,DE-2008-10-bank-rescue,-3,,public budget
+DE-2009-02-second-stimulus-package,DE-2008-12-first-stimulus-package,-2,yes,public budget; income tax
 DE-2009-02-second-stimulus-package,DE-2008-11-inheritance-tax-reform,0,,
-DE-2009-02-second-stimulus-package,DE-2008-12-first-stimulus-package,0,yes,public budget; income tax
 DE-2009-02-second-stimulus-package,DE-2009-02-short-time-work,1,,
 DE-2009-02-second-stimulus-package,DE-2009-09-federal-election,8,,
 DE-2009-02-second-stimulus-package,DE-2009-12-growth-law-hotels,12,,
@@ -562,8 +556,8 @@ DE-2009-02-second-stimulus-package,DE-2009-06-pensions-may-not-fall,18,,
 DE-2009-02-second-stimulus-package,DE-2010-10-nuclear-plants-run-longer,23,,energy and climate
 DE-2009-02-second-stimulus-package,DE-2009-05-debt-rule,24,,public budget
 DE-2009-02-short-time-work,DE-2008-10-bank-rescue,-4,,
+DE-2009-02-short-time-work,DE-2008-12-first-stimulus-package,-3,yes,
 DE-2009-02-short-time-work,DE-2008-11-inheritance-tax-reform,-1,,
-DE-2009-02-short-time-work,DE-2008-12-first-stimulus-package,-1,yes,
 DE-2009-02-short-time-work,DE-2009-02-second-stimulus-package,-1,,
 DE-2009-02-short-time-work,DE-2009-09-federal-election,7,,
 DE-2009-02-short-time-work,DE-2009-12-growth-law-hotels,11,,
@@ -586,8 +580,8 @@ DE-2009-06-pensions-may-not-fall,DE-2011-03-end-of-conscription,12,,
 DE-2009-06-pensions-may-not-fall,DE-2011-06-nuclear-exit-by-2022,13,,
 DE-2009-06-pensions-may-not-fall,DE-2007-03-retirement-at-67,18,,pensions
 DE-2009-09-federal-election,DE-2008-10-bank-rescue,-11,,
+DE-2009-09-federal-election,DE-2008-12-first-stimulus-package,-10,,
 DE-2009-09-federal-election,DE-2008-11-inheritance-tax-reform,-8,,
-DE-2009-09-federal-election,DE-2008-12-first-stimulus-package,-8,,
 DE-2009-09-federal-election,DE-2009-02-second-stimulus-package,-8,,
 DE-2009-09-federal-election,DE-2009-02-short-time-work,-7,,
 DE-2009-09-federal-election,DE-2009-12-growth-law-hotels,4,,
@@ -597,7 +591,6 @@ DE-2009-09-federal-election,DE-2009-05-debt-rule,16,,
 DE-2009-09-federal-election,DE-2011-03-end-of-conscription,22,,
 DE-2009-09-federal-election,DE-2011-06-nuclear-exit-by-2022,23,,
 DE-2009-12-growth-law-hotels,DE-2008-11-inheritance-tax-reform,-12,,
-DE-2009-12-growth-law-hotels,DE-2008-12-first-stimulus-package,-12,,business tax
 DE-2009-12-growth-law-hotels,DE-2009-02-second-stimulus-package,-12,yes,
 DE-2009-12-growth-law-hotels,DE-2009-02-short-time-work,-11,,
 DE-2009-12-growth-law-hotels,DE-2009-09-federal-election,-4,,
@@ -667,7 +660,7 @@ DE-2014-02-contribution-rate-kept,DE-2015-10-asylum-package-1,21,,
 DE-2014-05-pension-at-63,DE-2008-09-day-care-right,-11,,family policy
 DE-2014-05-pension-at-63,DE-2012-11-stay-home-benefit,-11,,family policy
 DE-2014-05-pension-at-63,DE-2013-09-federal-election,-10,,
-DE-2014-05-pension-at-63,DE-2014-02-contribution-rate-kept,-6,,pensions
+DE-2014-05-pension-at-63,DE-2014-02-contribution-rate-kept,-6,yes,pensions
 DE-2014-05-pension-at-63,DE-2014-06-renewables-reform,1,,
 DE-2014-05-pension-at-63,DE-2014-07-minimum-wage,6,yes,
 DE-2014-05-pension-at-63,DE-2015-03-rent-brake,11,,
@@ -836,8 +829,8 @@ DE-2019-10-property-tax-reform,DE-2025-10-end-of-fast-citizenship,9,,
 DE-2019-10-property-tax-reform,DE-2025-12-pension-level-until-2031,12,,
 DE-2019-10-property-tax-reform,DE-2025-12-restaurant-vat-seven-percent,12,,
 DE-2019-10-property-tax-reform,DE-2025-12-tax-free-pay-in-retirement,12,,
+DE-2019-10-property-tax-reform,DE-2026-03-basic-support-tighter,15,,
 DE-2019-10-property-tax-reform,DE-2026-04-fuel-tax-cut,16,,
-DE-2019-10-property-tax-reform,DE-2026-03-basic-support-tighter,18,,
 DE-2019-10-property-tax-reform,DE-2026-07-heating-rule-dropped,18,,housing
 DE-2019-10-property-tax-reform,DE-2026-03-private-pension-reform,24,,
 DE-2019-10-property-tax-reform,DE-2026-07-health-contributions-law,24,,
@@ -1045,7 +1038,7 @@ DE-2022-04-end-of-renewables-surcharge,DE-2023-09-heating-law,18,,energy and cli
 DE-2022-04-end-of-renewables-surcharge,DE-2024-02-growth-chances-law,21,,
 DE-2022-04-end-of-renewables-surcharge,DE-2024-01-citizenship-law,23,,
 DE-2022-05-fuel-tax-cut,DE-2021-09-federal-election,-9,,
-DE-2022-05-fuel-tax-cut,DE-2022-05-tax-relief-for-high-prices,-5,,
+DE-2022-05-fuel-tax-cut,DE-2022-05-tax-relief-for-high-prices,-5,yes,
 DE-2022-05-fuel-tax-cut,EU-2022-03-temporary-protection-ukraine,-3,,
 DE-2022-05-fuel-tax-cut,RU-2022-06-gas-stop,0,yes,
 DE-2022-05-fuel-tax-cut,DE-2022-04-end-of-renewables-surcharge,1,,energy and climate
@@ -1359,6 +1352,7 @@ DE-2024-01-citizenship-law,DE-2025-10-end-of-fast-citizenship,16,,migration; pol
 DE-2024-01-citizenship-law,DE-2025-12-pension-level-until-2031,19,,
 DE-2024-01-citizenship-law,DE-2025-12-restaurant-vat-seven-percent,19,,
 DE-2024-01-citizenship-law,DE-2025-12-tax-free-pay-in-retirement,19,,
+DE-2024-01-citizenship-law,DE-2026-03-basic-support-tighter,22,,
 DE-2024-01-citizenship-law,DE-2026-04-fuel-tax-cut,23,,
 DE-2024-02-growth-chances-law,DE-2023-05-care-rate-by-children,-9,,
 DE-2024-02-growth-chances-law,DE-2023-06-skilled-immigration-2,-5,,
@@ -1374,6 +1368,7 @@ DE-2024-02-growth-chances-law,DE-2025-10-end-of-fast-citizenship,18,,
 DE-2024-02-growth-chances-law,DE-2025-12-pension-level-until-2031,21,,
 DE-2024-02-growth-chances-law,DE-2025-12-restaurant-vat-seven-percent,21,,
 DE-2024-02-growth-chances-law,DE-2025-12-tax-free-pay-in-retirement,21,,
+DE-2024-02-growth-chances-law,DE-2026-03-basic-support-tighter,24,,
 DE-2024-12-income-tax-relief,DE-2023-09-heating-law,-12,,
 DE-2024-12-income-tax-relief,DE-2024-02-growth-chances-law,-9,,
 DE-2024-12-income-tax-relief,DE-2024-01-citizenship-law,-7,,
@@ -1385,8 +1380,8 @@ DE-2024-12-income-tax-relief,DE-2025-10-end-of-fast-citizenship,9,,
 DE-2024-12-income-tax-relief,DE-2025-12-pension-level-until-2031,12,,family policy
 DE-2024-12-income-tax-relief,DE-2025-12-restaurant-vat-seven-percent,12,,income tax
 DE-2024-12-income-tax-relief,DE-2025-12-tax-free-pay-in-retirement,12,,income tax
+DE-2024-12-income-tax-relief,DE-2026-03-basic-support-tighter,15,,
 DE-2024-12-income-tax-relief,DE-2026-04-fuel-tax-cut,16,,
-DE-2024-12-income-tax-relief,DE-2026-03-basic-support-tighter,18,,
 DE-2024-12-income-tax-relief,DE-2026-07-heating-rule-dropped,18,,
 DE-2024-12-income-tax-relief,DE-2026-03-private-pension-reform,24,,income tax
 DE-2024-12-income-tax-relief,DE-2026-07-health-contributions-law,24,,
@@ -1401,8 +1396,8 @@ DE-2025-02-federal-election,DE-2025-10-end-of-fast-citizenship,8,,politics
 DE-2025-02-federal-election,DE-2025-12-pension-level-until-2031,11,,
 DE-2025-02-federal-election,DE-2025-12-restaurant-vat-seven-percent,11,,
 DE-2025-02-federal-election,DE-2025-12-tax-free-pay-in-retirement,11,,
+DE-2025-02-federal-election,DE-2026-03-basic-support-tighter,14,,
 DE-2025-02-federal-election,DE-2026-04-fuel-tax-cut,15,,
-DE-2025-02-federal-election,DE-2026-03-basic-support-tighter,17,,
 DE-2025-02-federal-election,DE-2026-07-heating-rule-dropped,17,,
 DE-2025-02-federal-election,DE-2026-03-private-pension-reform,23,,
 DE-2025-02-federal-election,DE-2026-07-health-contributions-law,23,,
@@ -1417,8 +1412,8 @@ DE-2025-03-debt-rule-change,DE-2025-10-end-of-fast-citizenship,7,,
 DE-2025-03-debt-rule-change,DE-2025-12-pension-level-until-2031,10,,
 DE-2025-03-debt-rule-change,DE-2025-12-restaurant-vat-seven-percent,10,,
 DE-2025-03-debt-rule-change,DE-2025-12-tax-free-pay-in-retirement,10,,
+DE-2025-03-debt-rule-change,DE-2026-03-basic-support-tighter,13,,
 DE-2025-03-debt-rule-change,DE-2026-04-fuel-tax-cut,14,,
-DE-2025-03-debt-rule-change,DE-2026-03-basic-support-tighter,16,,
 DE-2025-03-debt-rule-change,DE-2026-07-heating-rule-dropped,16,,
 DE-2025-03-debt-rule-change,DE-2026-03-private-pension-reform,22,,
 DE-2025-03-debt-rule-change,DE-2026-07-health-contributions-law,22,,
@@ -1431,8 +1426,8 @@ DE-2025-06-investment-tax-law,DE-2025-10-end-of-fast-citizenship,3,,
 DE-2025-06-investment-tax-law,DE-2025-12-pension-level-until-2031,6,,
 DE-2025-06-investment-tax-law,DE-2025-12-restaurant-vat-seven-percent,6,,
 DE-2025-06-investment-tax-law,DE-2025-12-tax-free-pay-in-retirement,6,,
+DE-2025-06-investment-tax-law,DE-2026-03-basic-support-tighter,9,,
 DE-2025-06-investment-tax-law,DE-2026-04-fuel-tax-cut,10,,
-DE-2025-06-investment-tax-law,DE-2026-03-basic-support-tighter,12,,
 DE-2025-06-investment-tax-law,DE-2026-07-heating-rule-dropped,12,,
 DE-2025-06-investment-tax-law,DE-2026-03-private-pension-reform,18,,
 DE-2025-06-investment-tax-law,DE-2026-07-health-contributions-law,18,,
@@ -1445,8 +1440,8 @@ DE-2025-10-end-of-fast-citizenship,DE-2025-06-investment-tax-law,-3,,
 DE-2025-10-end-of-fast-citizenship,DE-2025-12-pension-level-until-2031,3,,
 DE-2025-10-end-of-fast-citizenship,DE-2025-12-restaurant-vat-seven-percent,3,,
 DE-2025-10-end-of-fast-citizenship,DE-2025-12-tax-free-pay-in-retirement,3,,
+DE-2025-10-end-of-fast-citizenship,DE-2026-03-basic-support-tighter,6,,
 DE-2025-10-end-of-fast-citizenship,DE-2026-04-fuel-tax-cut,7,,
-DE-2025-10-end-of-fast-citizenship,DE-2026-03-basic-support-tighter,9,,
 DE-2025-10-end-of-fast-citizenship,DE-2026-07-heating-rule-dropped,9,,
 DE-2025-10-end-of-fast-citizenship,DE-2026-03-private-pension-reform,15,,
 DE-2025-10-end-of-fast-citizenship,DE-2026-07-health-contributions-law,15,,
@@ -1459,8 +1454,8 @@ DE-2025-12-pension-level-until-2031,DE-2025-06-investment-tax-law,-6,,
 DE-2025-12-pension-level-until-2031,DE-2025-10-end-of-fast-citizenship,-3,,
 DE-2025-12-pension-level-until-2031,DE-2025-12-restaurant-vat-seven-percent,0,,
 DE-2025-12-pension-level-until-2031,DE-2025-12-tax-free-pay-in-retirement,0,yes,pensions
+DE-2025-12-pension-level-until-2031,DE-2026-03-basic-support-tighter,3,,
 DE-2025-12-pension-level-until-2031,DE-2026-04-fuel-tax-cut,4,,
-DE-2025-12-pension-level-until-2031,DE-2026-03-basic-support-tighter,6,,
 DE-2025-12-pension-level-until-2031,DE-2026-07-heating-rule-dropped,6,,
 DE-2025-12-pension-level-until-2031,DE-2026-03-private-pension-reform,12,,pensions
 DE-2025-12-pension-level-until-2031,DE-2026-07-health-contributions-law,12,,
@@ -1473,8 +1468,8 @@ DE-2025-12-restaurant-vat-seven-percent,DE-2025-06-investment-tax-law,-6,,
 DE-2025-12-restaurant-vat-seven-percent,DE-2025-10-end-of-fast-citizenship,-3,,
 DE-2025-12-restaurant-vat-seven-percent,DE-2025-12-pension-level-until-2031,0,,
 DE-2025-12-restaurant-vat-seven-percent,DE-2025-12-tax-free-pay-in-retirement,0,,income tax
+DE-2025-12-restaurant-vat-seven-percent,DE-2026-03-basic-support-tighter,3,,
 DE-2025-12-restaurant-vat-seven-percent,DE-2026-04-fuel-tax-cut,4,,
-DE-2025-12-restaurant-vat-seven-percent,DE-2026-03-basic-support-tighter,6,,
 DE-2025-12-restaurant-vat-seven-percent,DE-2026-07-heating-rule-dropped,6,,
 DE-2025-12-restaurant-vat-seven-percent,DE-2026-03-private-pension-reform,12,,income tax
 DE-2025-12-restaurant-vat-seven-percent,DE-2026-07-health-contributions-law,12,,
@@ -1487,27 +1482,27 @@ DE-2025-12-tax-free-pay-in-retirement,DE-2025-06-investment-tax-law,-6,,
 DE-2025-12-tax-free-pay-in-retirement,DE-2025-10-end-of-fast-citizenship,-3,,
 DE-2025-12-tax-free-pay-in-retirement,DE-2025-12-pension-level-until-2031,0,yes,pensions
 DE-2025-12-tax-free-pay-in-retirement,DE-2025-12-restaurant-vat-seven-percent,0,,income tax
+DE-2025-12-tax-free-pay-in-retirement,DE-2026-03-basic-support-tighter,3,,work
 DE-2025-12-tax-free-pay-in-retirement,DE-2026-04-fuel-tax-cut,4,,
-DE-2025-12-tax-free-pay-in-retirement,DE-2026-03-basic-support-tighter,6,,work
 DE-2025-12-tax-free-pay-in-retirement,DE-2026-07-heating-rule-dropped,6,,
 DE-2025-12-tax-free-pay-in-retirement,DE-2026-03-private-pension-reform,12,,income tax; pensions
 DE-2025-12-tax-free-pay-in-retirement,DE-2026-07-health-contributions-law,12,,
 DE-2025-12-tax-free-pay-in-retirement,DE-2026-12-care-reform,12,,
-DE-2026-03-basic-support-tighter,DE-2025-06-investment-tax-law,-12,,
-DE-2026-03-basic-support-tighter,DE-2025-10-end-of-fast-citizenship,-9,,
-DE-2026-03-basic-support-tighter,DE-2025-12-pension-level-until-2031,-6,,
-DE-2026-03-basic-support-tighter,DE-2025-12-restaurant-vat-seven-percent,-6,,
-DE-2026-03-basic-support-tighter,DE-2025-12-tax-free-pay-in-retirement,-6,,work
-DE-2026-03-basic-support-tighter,DE-2026-04-fuel-tax-cut,-2,,
-DE-2026-03-basic-support-tighter,DE-2026-07-heating-rule-dropped,0,,
-DE-2026-03-basic-support-tighter,DE-2026-03-private-pension-reform,6,,
-DE-2026-03-basic-support-tighter,DE-2026-07-health-contributions-law,6,,
-DE-2026-03-basic-support-tighter,DE-2026-12-care-reform,6,,
+DE-2026-03-basic-support-tighter,DE-2025-06-investment-tax-law,-9,,
+DE-2026-03-basic-support-tighter,DE-2025-10-end-of-fast-citizenship,-6,,
+DE-2026-03-basic-support-tighter,DE-2025-12-pension-level-until-2031,-3,,
+DE-2026-03-basic-support-tighter,DE-2025-12-restaurant-vat-seven-percent,-3,,
+DE-2026-03-basic-support-tighter,DE-2025-12-tax-free-pay-in-retirement,-3,,work
+DE-2026-03-basic-support-tighter,DE-2026-04-fuel-tax-cut,1,,
+DE-2026-03-basic-support-tighter,DE-2026-07-heating-rule-dropped,3,,
+DE-2026-03-basic-support-tighter,DE-2026-03-private-pension-reform,9,,
+DE-2026-03-basic-support-tighter,DE-2026-07-health-contributions-law,9,,
+DE-2026-03-basic-support-tighter,DE-2026-12-care-reform,9,,
 DE-2026-03-private-pension-reform,DE-2025-12-pension-level-until-2031,-12,,pensions
 DE-2026-03-private-pension-reform,DE-2025-12-restaurant-vat-seven-percent,-12,,income tax
 DE-2026-03-private-pension-reform,DE-2025-12-tax-free-pay-in-retirement,-12,,pensions; income tax
+DE-2026-03-private-pension-reform,DE-2026-03-basic-support-tighter,-9,,
 DE-2026-03-private-pension-reform,DE-2026-04-fuel-tax-cut,-8,,
-DE-2026-03-private-pension-reform,DE-2026-03-basic-support-tighter,-6,,
 DE-2026-03-private-pension-reform,DE-2026-07-heating-rule-dropped,-6,,
 DE-2026-03-private-pension-reform,DE-2026-07-health-contributions-law,0,,
 DE-2026-03-private-pension-reform,DE-2026-12-care-reform,0,,
@@ -1516,7 +1511,7 @@ DE-2026-04-fuel-tax-cut,DE-2025-10-end-of-fast-citizenship,-7,,
 DE-2026-04-fuel-tax-cut,DE-2025-12-pension-level-until-2031,-4,,
 DE-2026-04-fuel-tax-cut,DE-2025-12-restaurant-vat-seven-percent,-4,,
 DE-2026-04-fuel-tax-cut,DE-2025-12-tax-free-pay-in-retirement,-4,,
-DE-2026-04-fuel-tax-cut,DE-2026-03-basic-support-tighter,2,,
+DE-2026-04-fuel-tax-cut,DE-2026-03-basic-support-tighter,-1,,
 DE-2026-04-fuel-tax-cut,DE-2026-07-heating-rule-dropped,2,,energy and climate
 DE-2026-04-fuel-tax-cut,DE-2026-03-private-pension-reform,8,,
 DE-2026-04-fuel-tax-cut,DE-2026-07-health-contributions-law,8,,
@@ -1524,8 +1519,8 @@ DE-2026-04-fuel-tax-cut,DE-2026-12-care-reform,8,,
 DE-2026-07-health-contributions-law,DE-2025-12-pension-level-until-2031,-12,,
 DE-2026-07-health-contributions-law,DE-2025-12-restaurant-vat-seven-percent,-12,,
 DE-2026-07-health-contributions-law,DE-2025-12-tax-free-pay-in-retirement,-12,,
+DE-2026-07-health-contributions-law,DE-2026-03-basic-support-tighter,-9,,
 DE-2026-07-health-contributions-law,DE-2026-04-fuel-tax-cut,-8,,
-DE-2026-07-health-contributions-law,DE-2026-03-basic-support-tighter,-6,,
 DE-2026-07-health-contributions-law,DE-2026-07-heating-rule-dropped,-6,,
 DE-2026-07-health-contributions-law,DE-2026-03-private-pension-reform,0,,
 DE-2026-07-health-contributions-law,DE-2026-12-care-reform,0,,health and care; social contributions
@@ -1534,16 +1529,16 @@ DE-2026-07-heating-rule-dropped,DE-2025-10-end-of-fast-citizenship,-9,,
 DE-2026-07-heating-rule-dropped,DE-2025-12-pension-level-until-2031,-6,,
 DE-2026-07-heating-rule-dropped,DE-2025-12-restaurant-vat-seven-percent,-6,,
 DE-2026-07-heating-rule-dropped,DE-2025-12-tax-free-pay-in-retirement,-6,,
+DE-2026-07-heating-rule-dropped,DE-2026-03-basic-support-tighter,-3,,
 DE-2026-07-heating-rule-dropped,DE-2026-04-fuel-tax-cut,-2,,energy and climate
-DE-2026-07-heating-rule-dropped,DE-2026-03-basic-support-tighter,0,,
 DE-2026-07-heating-rule-dropped,DE-2026-03-private-pension-reform,6,,
 DE-2026-07-heating-rule-dropped,DE-2026-07-health-contributions-law,6,,
 DE-2026-07-heating-rule-dropped,DE-2026-12-care-reform,6,,
 DE-2026-12-care-reform,DE-2025-12-pension-level-until-2031,-12,,
 DE-2026-12-care-reform,DE-2025-12-restaurant-vat-seven-percent,-12,,
 DE-2026-12-care-reform,DE-2025-12-tax-free-pay-in-retirement,-12,,
+DE-2026-12-care-reform,DE-2026-03-basic-support-tighter,-9,,
 DE-2026-12-care-reform,DE-2026-04-fuel-tax-cut,-8,,
-DE-2026-12-care-reform,DE-2026-03-basic-support-tighter,-6,,
 DE-2026-12-care-reform,DE-2026-07-heating-rule-dropped,-6,,
 DE-2026-12-care-reform,DE-2026-03-private-pension-reform,0,,
 DE-2026-12-care-reform,DE-2026-07-health-contributions-law,0,yes,health and care; social contributions

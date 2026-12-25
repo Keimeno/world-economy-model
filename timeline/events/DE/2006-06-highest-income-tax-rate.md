@@ -13,8 +13,8 @@ part_of:
 reacts_to: []
 clouded_by: [DE-2006-05-vat-19-percent]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -36,8 +36,8 @@ and child benefit only up to the age of 24 instead of 26.
 
 | who | made | version | outcome | for | without | with | change | unit | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, highest rate alone | 2007 |  |  | 0.650 | billion euros | draft |
-| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, highest rate alone | full year |  |  | 1.300 | billion euros | draft |
+| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, highest rate alone, before the exception for business profits | 2007 |  |  | 0.650 | billion euros | draft |
+| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, highest rate alone, before the exception for business profits | full year |  |  | 1.300 | billion euros | draft |
 | governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, way to work alone | full year |  |  | 2.530 | billion euros | draft |
 | governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, whole law | 2007 |  |  | 2.123 | billion euros | draft |
 | governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, whole law | 2009 |  |  | 5.596 | billion euros | draft |
@@ -47,11 +47,12 @@ and child benefit only up to the age of 24 instead of 26.
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 16/1545, draft law, pages 1 to 4, 9, 10 and 14 | 2006-05-18 | part | https://dserver.bundestag.de/btd/16/015/1601545.pdf |
-| committee | Bundestag paper 16/2012, version of the finance committee, pages 2, 6 and 9 | 2006-06-29 | part | https://dserver.bundestag.de/btd/16/020/1602012.pdf |
+| committee | Bundestag paper 16/2012, version of the finance committee, pages 2 and 9 | 2006-06-29 | part | https://dserver.bundestag.de/btd/16/020/1602012.pdf |
 | law | Bundesrat paper 464/06, the law as passed on 29 June 2006, scanned, first page | 2006-06-30 | part | https://dserver.bundestag.de/brd/2006/0464-06.pdf |
-| data | Finance ministry, Datensammlung zur Steuerpolitik 2026, PDF pages 26, 27 and 66, tax curves and surcharge | 2026 | part | https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile |
+| data | Finance ministry, Datensammlung zur Steuerpolitik 2026, PDF pages 27 and 30, tax curve of 2007 | 2026 | part | https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile |
 
 ## Not covered
 
-Day of the vote: [law]. The limit for the highest rate is written as the last euro taxed at 42%, as the engine does it. From the 21st kilometre on, 0.30 euros could still
-be deducted. The age limit for child benefit and the end of the miners' bonus have no lever.
+Day of the vote: [law]. The exception for business profits was expected to cost 0.523 billion euros each in 2007 and 2008; the figures for the whole law include it. The
+limit for the highest rate is written as the last euro taxed at 42%, as the engine does it. From the 21st kilometre on, 0.30 euros could still be deducted. The age limit
+for child benefit and the end of the miners' bonus have no lever.

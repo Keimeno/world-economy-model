@@ -5,7 +5,7 @@ kind: budget
 areas: [consumption tax, social contributions]
 decided_by: DE
 places: [DE]
-announced: 2006-03-17
+announced: 2006-02-24
 decided: 2006-05-19
 effective: 2007-01-01
 ended:
@@ -20,7 +20,7 @@ checked: 2026-12-25
 ## What changed
 
 The standard rate of value added tax and the tax on insurance premiums rose by three points. One point of the new money paid for part of a cut in unemployment
-contributions. The reduced rate stayed. Shops and buyers knew seven months ahead, so purchases could be brought forward into 2006.
+contributions. The reduced rate stayed. The law was passed seven months before the rates changed; the draft named possible early purchases in 2006.
 
 ## Changes
 
@@ -42,10 +42,12 @@ contributions. The reduced rate stayed. Shops and buyers knew seven months ahead
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 16/752, draft law, pages 1 to 3 | 2006-03-17 | part | https://dserver.bundestag.de/btd/16/007/1600752.pdf |
-| law | Bundesrat paper 332/06, the law as passed on 19 May 2006 | 2006-05-26 | part | https://dserver.bundestag.de/brd/2006/0332-06.pdf |
+| first | Bundesrat paper 142/06, the same draft, first print, page 1 | 2006-02-24 | part | https://dserver.bundestag.de/brd/2006/0142-06.pdf |
+| draft | Bundestag paper 16/752, draft law, pages 1 to 3 and 14 | 2006-03-17 | part | https://dserver.bundestag.de/btd/16/007/1600752.pdf |
+| law | Bundesrat paper 332/06, the law as passed on 19 May 2006, PDF pages 1, 3 and 5 to 9 | 2006-05-26 | part | https://dserver.bundestag.de/brd/2006/0332-06.pdf |
 
 ## Not covered
 
-The 4.5% for unemployment insurance never applied: on 30 November 2006 the Bundestag replaced it with 4.2% (see `rates/DE-work-family-health.csv`). The package also halved the yearly
-bonus of federal civil servants and raised the flat contribution for mini-jobs from 25% to 30%. The draft expected higher prices but gave no number.
+First print of the draft: [first]. The 4.5% for unemployment insurance never applied: on 30 November 2006 the Bundestag replaced it with 4.2% (see
+`rates/DE-work-family-health.csv`). Other parts of the law began earlier, on 1 July 2006: it halved the yearly bonus of federal civil servants for 2006 to 2010 and raised the
+flat rate an employer pays for a mini-job from 25% to 30%, tax included (contributions alone: 28%, in the same list). The draft expected higher prices but gave no number.

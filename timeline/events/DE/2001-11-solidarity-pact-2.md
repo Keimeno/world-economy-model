@@ -4,7 +4,7 @@ title: Second solidarity pact: grants for the eastern states go on until 2019 an
 kind: law
 areas: [unification, public budget]
 decided_by: DE
-places: [DE]
+places: [DE, DE-EAST]
 announced: 2001-10-09
 decided: 2001-11-30
 effective: 2002-01-01
@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-1993-05-solidarity-pact]
 clouded_by: []
 research: [german-reunification-catch-up]
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -27,29 +27,29 @@ about it themselves. The law also reordered the sharing of taxes between all sta
 
 | lever | place | from | to | unit | starts | full from | ends | moves | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| east_special_grants | DE | 14 DM | 10.532613 | billion euros a year | 2002-01-01 |  |  | not at all | committee, pact1 |
-| east_investment_aid | DE | 6.6 DM | 0 | billion euros a year | 2002-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 10.532613 | 10.481484 | billion euros a year | 2006-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 10.481484 | 10.379225 | billion euros a year | 2007-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 10.379225 | 10.225838 | billion euros a year | 2008-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 10.225838 | 9.510029 | billion euros a year | 2009-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 9.510029 | 8.743091 | billion euros a year | 2010-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 8.743091 | 8.027283 | billion euros a year | 2011-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 8.027283 | 7.260345 | billion euros a year | 2012-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 7.260345 | 6.544536 | billion euros a year | 2013-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 6.544536 | 5.777598 | billion euros a year | 2014-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 5.777598 | 5.06179 | billion euros a year | 2015-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 5.06179 | 4.294852 | billion euros a year | 2016-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 4.294852 | 3.579043 | billion euros a year | 2017-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 3.579043 | 2.812105 | billion euros a year | 2018-01-01 |  |  | not at all | committee |
-| east_special_grants | DE | 2.812105 | 2.096297 | billion euros a year | 2019-01-01 |  | 2019-12-31 | not at all | committee |
+| east_special_grants | DE-EAST | 14 DM | 10.532613 | billion euros a year | 2002-01-01 |  |  | not at all | committee, pact1 |
+| east_investment_aid | DE-EAST | 6.6 DM | 0 | billion euros a year | 2002-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 10.532613 | 10.481484 | billion euros a year | 2006-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 10.481484 | 10.379225 | billion euros a year | 2007-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 10.379225 | 10.225838 | billion euros a year | 2008-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 10.225838 | 9.510029 | billion euros a year | 2009-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 9.510029 | 8.743091 | billion euros a year | 2010-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 8.743091 | 8.027283 | billion euros a year | 2011-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 8.027283 | 7.260345 | billion euros a year | 2012-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 7.260345 | 6.544536 | billion euros a year | 2013-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 6.544536 | 5.777598 | billion euros a year | 2014-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 5.777598 | 5.06179 | billion euros a year | 2015-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 5.06179 | 4.294852 | billion euros a year | 2016-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 4.294852 | 3.579043 | billion euros a year | 2017-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 3.579043 | 2.812105 | billion euros a year | 2018-01-01 |  |  | not at all | committee |
+| east_special_grants | DE-EAST | 2.812105 | 2.096297 | billion euros a year | 2019-01-01 |  | 2019-12-31 | not at all | committee |
 
 ## Expected at the time
 
 | who | made | version | outcome | for | without | with | change | unit | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DIW institute, paid for by the finance ministry | 2001-05-16 | event | public investment the eastern states and municipalities still need to catch up | at that time |  | 157 |  | billion DM | diw |
-| DIW institute, paid for by the eastern states | 2000 | event | public investment the eastern states and municipalities still need to catch up | at that time |  | 203 |  | billion DM | diw |
+| DIW institute, study for the finance ministry | 2001-05-16 | event | public investment the eastern states and municipalities still need to catch up | at that time |  | 157 |  | billion DM | diw |
+| DIW institute, study for the heads of the eastern states | 2000 | event | public investment the eastern states and municipalities still need to catch up | at that time |  | 203 |  | billion DM | diw |
 | governing parties, in the draft | 2001-10-09 | draft | special grants in total | 2005 to 2019 |  | 105.3 |  | billion euros | draft |
 
 ## Sources
@@ -64,7 +64,7 @@ about it themselves. The law also reordered the sharing of taxes between all sta
 
 ## Not covered
 
-Vote by standing up, not counted: [vote]. The amount from 2002 to 2004 is our sum of six amounts in the law; for 2005 it is the same in rounded form. About 100 billion DM
+Vote by standing up, not counted; the FDP and one member of the CDU/CSU were against [vote]. The amount from 2002 to 2004 is our sum of six amounts in the law; for 2005 it is the same in rounded form. About 100 billion DM
 of further support, agreed with the heads of the states in June 2001 as the PDS group says on page 30 of the committee report, is no legal amount and has no row. The DIW
 press release says that an earlier study for the eastern states had come to 203 billion DM about a year before; we give 2000 as its year. The rules for sharing taxes
 between all states have no lever.

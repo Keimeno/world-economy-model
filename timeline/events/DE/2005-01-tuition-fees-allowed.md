@@ -13,8 +13,8 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -28,6 +28,10 @@ government had no power to make it. From then on each state could decide for its
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | tuition_fee_ban | DE | 1 | 0 | yes or no | 2005-01-26 |  |  |  | ruling |
 
+## Expected at the time
+
+None found.
+
 ## Sources
 
 | key | what | published | read | url |
@@ -37,7 +41,6 @@ government had no power to make it. From then on each state could decide for its
 
 ## Not covered
 
-Seven states decided on general fees in 2005 and 2006 [states]: Baden-Württemberg, Bavaria, Hamburg, Hesse, Lower Saxony, North Rhine-Westphalia and Saarland. Their fees,
-with first and last day, are rows in our list of rates and have no entries of their own. We found no forecast in numbers from before the ruling of what fees would do to the
+Which states then charged general fees, how much and for how long, is in our list of rates (`tuition_fee`), with dates from [states]; those decisions have no entries of their own. We found no forecast in numbers from before the ruling of what fees would do to the
 number of students or to the budgets of universities. Fees for students who take very long, which many states had before 2005 [states], are left out. The same ruling struck
 down the duty of the states to set up student bodies.

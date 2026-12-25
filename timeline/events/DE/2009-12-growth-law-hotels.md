@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-2009-09-federal-election]
 clouded_by: [DE-2009-02-second-stimulus-package]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -28,6 +28,7 @@ time. The draft gave the crisis as the reason.
 | lever | place | from | to | unit | starts | full from | ends | moves | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | child_benefit_first_child | DE | 164 | 184 | euros a month | 2010-01-01 |  |  | by decision | draft |
+| child_benefit_third_child | DE | 170 | 190 | euros a month | 2010-01-01 |  |  | by decision | draft, agency |
 | child_tax_allowance | DE | 6024 | 7008 | euros a year | 2010-01-01 |  |  | by decision | draft |
 | vat_hotel_rate | DE | 0.19 | 0.07 | share | 2010-01-01 |  |  |  | law, draft |
 
@@ -47,8 +48,10 @@ time. The draft gave the crisis as the reason.
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 17/15, draft law, pages 1, 2, 5, 7, 8, 15 and 20 | 2009-11-09 | part | https://dserver.bundestag.de/btd/17/000/1700015.pdf |
 | law | Bundesrat paper 865/09, vote of 4 December 2009 with the changes to the draft, pages 1 and 3 | 2009-12-04 | part | https://dserver.bundestag.de/brd/2009/0865-09.pdf |
+| agency | Federal Employment Agency, Familienkasse, yearly figures 2022, table 3, page 25 | 2022 | part | https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/famka/famka-jz/famka-jz-d-0-202212-pdf.pdf |
 
 ## Not covered
 
-Parliament made the wording for hotels narrower, so that breakfast and other services stay at the normal rate, and left the rates and the child benefit as they were in
-the draft ([law]). Child benefit for the third child rose to 190 euros, for each further child to 215. The rules for losses, interest and heirs have no lever.
+Parliament made the wording for hotels narrower, so that breakfast and other services stay at the normal rate, and left the rates and the child benefit as they were in the
+draft ([law]). It named camp sites, too. Child benefit for the fourth and each further child rose to 215 euros. The shorter periods for heirs of firms also hold for 2009.
+Lower inheritance tax rates for brothers, sisters and their children, and the rules for losses, interest and heirs, have no lever.

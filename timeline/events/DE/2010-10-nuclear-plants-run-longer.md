@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-2001-12-nuclear-exit]
 clouded_by: [DE-2011-06-nuclear-exit-by-2022]
 research: [german-nuclear-exit-cost]
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -39,10 +39,12 @@ new plants stayed. The Bundestag voted 308 to 289 with 2 abstentions, as announc
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 17/3051, draft law, pages 1 to 3, 5 and 10 | 2010-09-28 | part | https://dserver.bundestag.de/btd/17/030/1703051.pdf |
-| vote | Bundestag, record of session 68, page 82 | 2010-10-28 | part | https://dserver.bundestag.de/btp/17/17068.pdf |
+| committee | Bundestag paper 17/3409, the committee recommends the draft without changes, page 3 | 2010-10-26 | part | https://dserver.bundestag.de/btd/17/034/1703409.pdf |
+| vote | Bundestag, record of session 68, pages 82, 93 and 96 | 2010-10-28 | part | https://dserver.bundestag.de/btp/17/17068.pdf |
 | court | Federal Constitutional Court, ruling 1 BvR 2821/11, pages 5, 6, 8 and 36 of our copy | 2016-12-06 | part | https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2016/12/rs20161206_1bvr282111.html |
 
 ## Not covered
 
-The list of names printed in the record counts 309 to 280 with 2 abstentions. 44 years is our sum: 32 years from the law of 2002 plus the average of twelve in the draft. The draft expects the longer operation to dampen electricity prices, but gives no figure. A tax on nuclear fuel
-and payments of the power companies into an energy and climate fund were agreed at the same time; both have no lever and were not looked up.
+The list of names printed in the record counts 309 to 280 with 2 abstentions. The committee recommended the draft unchanged [committee]. 44 years is our sum: 32 years from the law of 2002 plus the average of twelve in
+the draft. The draft expects the longer operation to dampen electricity prices, but gives no figure. A tax on nuclear fuel and an energy and climate fund were passed on the same day [vote]; the power companies agreed in
+January 2011 to pay into the fund [court]. Both have no lever, and their amounts were not looked up.

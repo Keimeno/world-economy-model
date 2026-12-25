@@ -13,14 +13,14 @@ part_of:
 reacts_to: [DE-2008-09-day-care-right]
 clouded_by: [DE-2008-09-day-care-right]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-Parents of children in their second and third year get a monthly payment if the child does not go to a publicly funded nursery or childminder: 100 euros at first, 150 euros from August 2014, for at
-most 24 months. It does not depend on work or income. It starts on the same day as the right to day care from age one. The Bundestag voted 310 to 282, with 2 abstentions.
+Parents get a monthly payment if their child does not go to a publicly funded nursery or childminder: 100 euros at first, 150 euros from August 2014. It runs from the 15th to the 36th month of the child's
+life, for at most 22 months; the draft had said 24. Parents may work, only very high incomes are shut out. It starts on the same day as the right to day care from age one. The Bundestag voted 310 to 282, with 2 abstentions.
 
 ## Changes
 
@@ -42,8 +42,8 @@ most 24 months. It does not depend on work or income. It starts on the same day 
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 17/9917, draft law, pages 2 and 3 | 2012-06-12 | part | https://dserver.bundestag.de/btd/17/099/1709917.pdf |
-| committee | Bundestag paper 17/11404, text of the family committee, pages 1, 3 and 7 | 2012-11-07 | part | https://dserver.bundestag.de/btd/17/114/1711404.pdf |
+| draft | Bundestag paper 17/9917, draft law, pages 2 to 4 and 6 | 2012-06-12 | part | https://dserver.bundestag.de/btd/17/099/1709917.pdf |
+| committee | Bundestag paper 17/11404, text of the family committee, pages 1 to 4, 7, 8 and 14 | 2012-11-07 | part | https://dserver.bundestag.de/btd/17/114/1711404.pdf |
 | vote | Bundestag, record of session 205, page 30 of the file | 2012-11-09 | part | https://dserver.bundestag.de/btp/17/17205.pdf |
 
 ## Not covered

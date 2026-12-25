@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-2002-12-hartz-i-and-ii]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -32,18 +32,18 @@ staff, or after 15 months if a collective agreement raises pay step by step. The
 
 | who | made | version | outcome | for | without | with | change | unit | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| federal government, in the draft | 2016-07-20 | draft | running paperwork cost of firms | full year |  |  | 0.45 | million euros | draft |
+| federal government, in the draft | 2016-07-20 | draft | yearly cost for firms of following the rules, without higher pay | full year |  |  | 0.45 | million euros | draft |
 
 ## Sources
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 18/9232, draft law, pages 2 and 3 | 2016-07-20 | part | https://dserver.bundestag.de/btd/18/092/1809232.pdf |
+| draft | Bundestag paper 18/9232, draft law, pages 2, 3 and 20 | 2016-07-20 | part | https://dserver.bundestag.de/btd/18/092/1809232.pdf |
 | first | Bundesrat paper 294/16, the same draft sent to the Bundesrat | 2016-06-02 | part | https://dserver.bundestag.de/brd/2016/0294-16.pdf |
 | law | Bundesrat paper 627/16, changes with which the draft was passed on 21 October 2016, pages 1 to 3 | 2016-11-04 | part | https://dserver.bundestag.de/brd/2016/0627-16.pdf |
 | vote | Bundestag, record of session 197, page 59 of the file | 2016-10-21 | part | https://dserver.bundestag.de/btp/18/18197.pdf |
 
 ## Not covered
 
-First published: [first]. Vote: the governing parties against the opposition, by show of hands [vote]. The draft says that the cost of equal pay cannot be estimated, and it had planned the start for January 2017. Time worked before
+First published: [first]. Vote: the governing parties against the opposition, by standing up [vote]. Before, agency work only had to be temporary, without a number of months [draft]. The draft says that the cost of equal pay cannot be estimated, and it had planned the start for January 2017. Time worked before
 April 2017 does not count [law], so nobody could reach the limit before October 2018. Equal pay has no lever.

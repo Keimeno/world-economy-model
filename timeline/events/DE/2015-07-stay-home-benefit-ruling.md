@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-2012-11-stay-home-benefit]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed

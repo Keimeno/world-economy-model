@@ -13,14 +13,14 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-For jobs up to 630 DM a month employers now pay 10% of the wage to health insurance and 12% to pension insurance. The limit is fixed at 630 DM in the whole country; before, it rose with
-average pay and stood at 530 DM in the eastern states. Workers can add their own pension contribution to earn full pension rights. Several jobs of one person are added up. The Bundestag voted 310 to 257.
+For jobs up to 630 DM a month employers now pay 12% of the wage to pension insurance and, for people in public health insurance, 10% to that. The limit is fixed at 630 DM in the whole country;
+before, it rose with average pay and stood at 530 DM in the eastern states. Workers can add their own pension contribution to earn full pension rights. Several jobs of one person are added up. The Bundestag voted 310 to 257.
 
 ## Changes
 
@@ -43,10 +43,10 @@ average pay and stood at 530 DM in the eastern states. Workers can add their own
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 14/280, draft law, page 1 (scanned: use picture) | 1999-01-19 | part | https://dserver.bundestag.de/btd/14/002/1400280.pdf |
-| committee | Bundestag paper 14/441, text of the labour committee, pages 1, 2, 5, 13 and 21 | 1999-03-01 | part | https://dserver.bundestag.de/btd/14/004/1400441.pdf |
+| committee | Bundestag paper 14/441, text of the labour committee, pages 1, 2, 5, 8, 13 and 21 | 1999-03-01 | part | https://dserver.bundestag.de/btd/14/004/1400441.pdf |
 | vote | Bundestag, record of session 25, pages 107 and 120 of the file | 1999-03-04 | part | https://dserver.bundestag.de/btp/14/14025.pdf |
 
 ## Not covered
 
-Draft: [draft]; vote and the limit of 530 DM in the east: [vote]. 22% is our sum of 10% and 12%; the health part is due only for people in public health insurance. The limit itself did not change in the west,
-so it stands in the rates file. The change in the tax on these jobs has no lever.
+Draft: [draft]; vote and the limit of 530 DM in the east: [vote]. The result was announced as 310 to 257; the printed list of names gives 308 to 256. 22% is our sum of 10% and 12%. The limit
+stands in the rates file for the whole country; that it rose from 530 to 630 DM in the east has no row of its own. The change in the tax on these jobs has no lever.

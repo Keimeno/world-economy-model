@@ -13,15 +13,16 @@ part_of:
 reacts_to: []
 clouded_by: [RU-2022-06-gas-stop, DE-2022-11-child-benefit-250]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-Pay that only keeps up with prices should not be taxed at a higher rate. So the tax-free amount and most corners of the tax curve moved up for 2023 and again for 2024,
-also the limit for the solidarity surcharge. The income from which the highest rate of 45% applies stayed where it was. The same law raised child benefit, which has its
-own entry.
+The aim was that pay rises which only match prices are not taxed at a higher rate. So the tax-free amount and most corners of the tax curve moved up for 2023 and again
+for 2024. The income from which the highest rate of 45% applies stayed where it was. The draft had smaller steps, based on the price forecast of spring 2022: a tax-free
+amount of 10,632 euros for 2023 and 10,932 for 2024. Parliament raised them after the forecast of autumn, and added a higher limit for the solidarity surcharge. The same
+law raised child benefit, which has its own entry.
 
 ## Changes
 
@@ -50,12 +51,12 @@ own entry.
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 20/3496, draft law, pages 1 to 3 | 2022-09-20 | part | https://dserver.bundestag.de/btd/20/034/2003496.pdf |
-| committee | Bundestag paper 20/4378, version of the finance committee, page 3 | 2022-11-09 | part | https://dserver.bundestag.de/btd/20/043/2004378.pdf |
+| draft | Bundestag paper 20/3496, draft law, pages 1 to 3, 6 and 7 | 2022-09-20 | part | https://dserver.bundestag.de/btd/20/034/2003496.pdf |
+| committee | Bundestag paper 20/4378, version of the finance committee, pages 2 and 3 | 2022-11-09 | part | https://dserver.bundestag.de/btd/20/043/2004378.pdf |
 | law | Bundesrat paper 576/22, the law as passed on 10 November 2022, pages 1, 3 and 5 to 7 | 2022-11-11 | part | https://dserver.bundestag.de/brd/2022/0576-22.pdf |
 | data | Finance ministry, Datensammlung zur Steuerpolitik 2026, PDF page 27 | 2026 | part | https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile |
 
 ## Not covered
 
-Aim of the law: [draft]. The estimates cover the whole law, child benefit included. A law of October 2024 raised the tax-free amount of 2024 once more, to 11,784 euros
+Aim of the law: [draft]. What parliament changed: [committee]. The estimates cover the whole law, child benefit included. A law of October 2024 raised the tax-free amount of 2024 once more, to 11,784 euros
 (see `rates/DE-taxes.csv`). Couples have twice the amounts.

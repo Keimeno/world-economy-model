@@ -13,8 +13,8 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: [energy-price-support-lowers-inflation]
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -36,6 +36,7 @@ abstention [vote].
 | who | made | version | outcome | for | without | with | change | unit | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | governing parties, in the draft | 2026-04-14 | draft | revenue from the energy tax | 2026 |  |  | -1.45 | billion euros | draft |
+| finance committee | 2026-04-22 | law | revenue from the energy tax | 2026 |  |  | -1.45 | billion euros | committee |
 | governing parties, in the draft | 2026-04-14 | draft | relief for users if the cut is passed on in full | May and June 2026 |  |  | 1.6 | billion euros | draft |
 
 ## Sources
@@ -43,9 +44,11 @@ abstention [vote].
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 21/5321, draft law, pages 1, 2, 5 and 8 | 2026-04-14 | part | https://dserver.bundestag.de/btd/21/053/2105321.pdf |
-| service | Bundestag research service, WD 4-034/26, page 5 | 2026 | part | https://www.bundestag.de/resource/blob/1191468/WD-4-034-26-WD-5-054-26.pdf |
+| committee | Bundestag paper 21/5546, version of the finance committee that was passed, pages 3 and 5 | 2026-04-22 | part | https://dserver.bundestag.de/btd/21/055/2105546.pdf |
+| service | Bundestag research service, WD 4-034/26, pages 2 and 5 | 2026-06-15 | part | https://www.bundestag.de/resource/blob/1191468/WD-4-034-26-WD-5-054-26.pdf |
 | vote | Bundestag, record of session 75, page 40 | 2026-04-24 | part | https://dserver.bundestag.de/btp/21/21075.pdf |
 
 ## Not covered
 
-The war in Iran has no entry. A second cut to the same rates from October to December 2026 was decided on 25 September 2026; it is in the list of rates. The report of the committee, 21/5546, was not opened.
+The war in Iran has no entry. A second cut to the same rates from October to December 2026 was decided on 25 September 2026; it is in the list of rates. The committee
+changed only how refunds are worked out while the lower rates hold [committee]. The votes are those of the printed final result; the number read out in the session was 453 to 134 [vote].

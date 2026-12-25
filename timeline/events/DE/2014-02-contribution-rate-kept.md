@@ -13,8 +13,8 @@ part_of:
 reacts_to: []
 clouded_by: [DE-2014-05-pension-at-63, DE-2014-07-minimum-wage]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -41,11 +41,13 @@ names steady and predictable financing as its goal. CDU/CSU, SPD and the Left vo
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 18/187, draft law, pages 1 and 2 | 2013-12-16 | part | https://dserver.bundestag.de/btd/18/001/1800187.pdf |
+| draft | Bundestag paper 18/187, draft law, pages 1, 2 and 6 | 2013-12-16 | part | https://dserver.bundestag.de/btd/18/001/1800187.pdf |
 | report | Bundestag paper 18/604, committee recommendation (draft unchanged), page 1 | 2014-02-19 | part | https://dserver.bundestag.de/btd/18/006/1800604.pdf |
-| vote | Bundestag, record of session 17, page 147 of the file | 2014-02-20 | part | https://dserver.bundestag.de/btp/18/18017.pdf |
+| vote | Bundestag, record of session 17, pages 147 and 148 of the file | 2014-02-20 | part | https://dserver.bundestag.de/btp/18/18017.pdf |
+| package | Bundesrat paper 25/14, first print of the pension law of spring 2014 | 2014-01-31 | part | https://dserver.bundestag.de/brd/2014/0025-14.pdf |
 
 ## Not covered
 
-Vote: [vote], by show of hands. "From" is the rate that the standing rule would have set, not the one people had paid: that was already 18.9% in 2013. So nobody saw a
-change on the pay slip. The draft does not link the money to the pension law of spring 2014, whose draft followed in March; the two should be looked at together.
+Vote: [vote], by show of hands. "From" is the rate that the standing rule would have set, not the one people had paid: that was already 18.9% in 2013 [draft]. So nobody saw a
+change on the pay slip. The draft does not mention the pension law of spring 2014, whose own draft was first printed on 31 January 2014, before this vote [package]; the two should be
+looked at together.

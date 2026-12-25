@@ -13,8 +13,8 @@ part_of:
 reacts_to: []
 clouded_by: [DE-2009-02-second-stimulus-package]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -34,18 +34,18 @@ voted 418 to 109 with 48 abstentions; two thirds were needed [vote].
 
 | who | made | version | outcome | for | without | with | change | unit | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2009-03-24 | draft | help for five states with weak budgets, a year | 2011 to 2019 |  |  | 0.8 | billion euros | draft |
+| governing parties, in the draft | 2009-03-24 | law | help for five states with weak budgets, a year, half from the federal state and half from all states | 2011 to 2019 |  |  | 0.8 | billion euros | draft, code |
 
 ## Sources
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 16/12410, draft of the change of the constitution, pages 1 to 4 | 2009-03-24 | part | https://dserver.bundestag.de/btd/16/124/1612410.pdf |
+| draft | Bundestag paper 16/12410, draft of the change of the constitution, pages 1 to 5 | 2009-03-24 | part | https://dserver.bundestag.de/btd/16/124/1612410.pdf |
 | law | Bundestag paper 16/13221, recommendation of the legal committee, passed with a small change, pages 1 and 3 | 2009-05-27 | part | https://dserver.bundestag.de/btd/16/132/1613221.pdf |
 | vote | Bundestag, record of session 225, page 27 | 2009-05-29 | part | https://dserver.bundestag.de/btp/16/16225.pdf |
 | code | Constitution, article 143d, from when the rule applies | 2009-08-01 | part | https://www.gesetze-im-internet.de/gg/art_143d.html |
 
 ## Not covered
 
-The rule before allowed borrowing up to the amount of investment and more in a downturn; it has no lever. No forecast of its effect on growth or debt was looked up. The vote of the Bundesrat, also needed with two thirds, was not
+The rule before allowed borrowing up to the amount of investment and more in a downturn [draft]; it has no lever. No forecast of its effect on growth or debt was looked up. The vote of the Bundesrat, also needed with two thirds, was not
 opened. The constitution has had the new text since 1 August 2009 [code].

@@ -13,8 +13,8 @@ part_of:
 reacts_to: [DE-2014-05-pension-at-63]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -26,7 +26,13 @@ A pension for being too ill to work is worked out as if the person had gone on w
 
 | lever | place | from | to | unit | starts | full from | ends | moves | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| disability_pension_counted_to_age | DE | 62 | 65 | years | 2018-01-01 | 2024-01-01 |  |  | draft, report |
+| disability_pension_counted_to_age | DE | 62 | 62.25 | years | 2018-01-01 |  |  |  | draft |
+| disability_pension_counted_to_age | DE | 62.25 | 62.5 | years | 2019-01-01 |  |  |  | draft |
+| disability_pension_counted_to_age | DE | 62.5 | 63 | years | 2020-01-01 |  |  |  | draft |
+| disability_pension_counted_to_age | DE | 63 | 63.5 | years | 2021-01-01 |  |  |  | draft |
+| disability_pension_counted_to_age | DE | 63.5 | 64 | years | 2022-01-01 |  |  |  | draft |
+| disability_pension_counted_to_age | DE | 64 | 64.5 | years | 2023-01-01 |  |  |  | draft |
+| disability_pension_counted_to_age | DE | 64.5 | 65 | years | 2024-01-01 |  |  |  | draft |
 
 ## Expected at the time
 
@@ -47,5 +53,6 @@ A pension for being too ill to work is worked out as if the person had gone on w
 
 ## Not covered
 
-Vote: [vote], first print: [first]. Steps in the draft: 62 years and 3 months in 2018, 62 and 6 months in 2019, then half a year more each year. The deduction of these
+Vote: [vote], first print: [first]. The law writes the steps in years and months: 62 years and 3 months in 2018, 62 and 6 months in 2019, then half a year more each year [draft]; the committee left them as they were [report]. They hold for
+pensions that start in that year, and also for pensions of widows and widowers. The deduction of these
 pensions for early retirement stayed; the draft names ending it as an alternative and rejects it.

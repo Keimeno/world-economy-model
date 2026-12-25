@@ -13,8 +13,8 @@ part_of:
 reacts_to: []
 clouded_by: [DE-2020-10-higher-co2-price]
 research: [carbon-pricing-emissions-meta-analysis, carbon-taxes-no-gdp-loss-europe]
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -31,16 +31,26 @@ between 35 and 60 euros. The law passed with the votes of the governing parties 
 | co2_price_heat_transport | DE | 20 | 25 | euros per tonne of CO2 | 2023-01-01 |  |  | by decision | draft, law |
 | co2_price_heat_transport | DE | 25 | 30 | euros per tonne of CO2 | 2024-01-01 |  |  | by decision | draft, law |
 | co2_price_heat_transport | DE | 30 | 35 | euros per tonne of CO2 | 2025-01-01 |  |  | by decision | draft, law |
+| co2_price_heat_transport | DE | 35 | 35 to 60 | euros per tonne of CO2 | 2026-01-01 |  | 2026-12-31 | by decision | draft, law |
+
+## Expected at the time
+
+| who | made | version | outcome | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2019-11-05 | draft | revenue from the CO2 price | 2021 |  |  | 3.6 | billion euros | draft |
+| governing parties, in the draft | 2019-11-05 | draft | revenue from the CO2 price | 2022 |  |  | 6.9 | billion euros | draft |
+| governing parties, in the draft | 2019-11-05 | draft | revenue from the CO2 price | 2023 |  |  | 8.275 | billion euros | draft |
 
 ## Sources
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 19/14746, draft law, pages 1, 2, 12, 22 and 37 | 2019-11-05 | part | https://dserver.bundestag.de/btd/19/147/1914746.pdf |
+| draft | Bundestag paper 19/14746, draft law, pages 1 to 3, 10, 12, 22 and 37 | 2019-11-05 | part | https://dserver.bundestag.de/btd/19/147/1914746.pdf |
 | law | Bundestag paper 19/15127, changes of the environment committee, none of them to the prices, page 3 | 2019-11-13 | part | https://dserver.bundestag.de/btd/19/151/1915127.pdf |
 | vote | Bundestag, record of session 128, page 32 | 2019-11-15 | part | https://dserver.bundestag.de/btp/19/19128.pdf |
 
 ## Not covered
 
-No forecast was found that could be opened: the draft gives neither revenue nor effect on emissions, and says the cost to the budget cannot be estimated. The assessment of the climate package by the
+The draft gives no figure for the effect on emissions and says the cost of help for firms cannot be estimated. In 2021 and 2022 the rule covers petrol, diesel, heating oil and gas, other fuels such as coal follow later. From
+2026 the certificates are sold by auction; how the price is set after 2026 was left open. The assessment of the climate package by the
 institutes MCC and PIK of October 2019 was not readable.

@@ -13,15 +13,15 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
 Everybody with health insurance also has to insure against the cost of long-term care. Employers and workers pay half each: 1% of pay from January 1995 and 1.7% from July 1996.
 Care at home is paid from April 1995, care in nursing homes from July 1996. To make up for the employers' half, states were to give up one public holiday; where a state kept all
-its holidays, workers pay the first 1% alone. The draft wanted to start one year earlier. Agreement came only in a second mediation between Bundestag and Bundesrat.
+its holidays, workers pay the contribution alone. The draft wanted to start one year earlier, and half a year earlier with the second step. Agreement came only in a second mediation between Bundestag and Bundesrat.
 
 ## Changes
 
@@ -46,9 +46,9 @@ its holidays, workers pay the first 1% alone. The draft wanted to start one year
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 12/5262, draft law, pages 2 to 5; signed on page 60 | 1993-06-24 | part | https://dserver.bundestag.de/btd/12/052/1205262.pdf |
 | committee | Bundestag paper 12/5920, text of the labour committee, section 52, page 51 | 1993-10-20 | part | https://dserver.bundestag.de/btd/12/059/1205920.pdf |
-| mediation1 | Bundestag paper 12/6424, first mediation, page 3: 1.7% from 1 July 1996 | 1993-12-10 | part | https://dserver.bundestag.de/btd/12/064/1206424.pdf |
-| mediation2 | Bundestag paper 12/7323, second mediation, pages 3, 4 and 15: start on 1 January 1995, holidays | 1994-04-21 | part | https://dserver.bundestag.de/btd/12/073/1207323.pdf |
-| vote | Bundestag, record of session 223, page 19282 | 1994-04-22 | part | https://dserver.bundestag.de/btp/12/12223.pdf |
+| mediation1 | Bundestag paper 12/6424, first mediation, pages 2 and 3: 1.7% and care in nursing homes from 1 July 1996 | 1993-12-10 | part | https://dserver.bundestag.de/btd/12/064/1206424.pdf |
+| mediation2 | Bundestag paper 12/7323, second mediation, pages 2 to 4: contributions from 1 January 1995, care at home from 1 April 1995, holidays | 1994-04-21 | part | https://dserver.bundestag.de/btd/12/073/1207323.pdf |
+| vote | Bundestag, record of session 223, page 19284 (page 8 of the file) | 1994-04-22 | part | https://dserver.bundestag.de/btp/12/12223.pdf |
 | report | Bundestag, article on the law with its steps through parliament | 2014-04-20 | part | https://www.bundestag.de/dokumente/textarchiv/1994-04-22-pflegeversicherung-217014 |
 
 ## Not covered

@@ -11,10 +11,10 @@ effective: 2022-06-01
 ended: 2022-08-31
 part_of:
 reacts_to: []
-clouded_by: [RU-2022-06-gas-stop]
+clouded_by: [RU-2022-06-gas-stop, DE-2022-05-tax-relief-for-high-prices]
 research: [energy-price-support-lowers-inflation]
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
@@ -47,5 +47,5 @@ after the Russian attack on Ukraine. The governing parties SPD, Greens and FDP v
 
 ## Not covered
 
-The draft expects a clear effect on pump prices, but gives no figure. Gas used as fuel was taxed less too. In the same weeks a single payment of 300 euros to people in work and a cheap public transport
-ticket were decided; neither has an entry here.
+The draft expects a clear effect on pump prices, but gives no figure. Gas used as fuel was taxed less too. The governing parties had agreed on the cut at the end of March 2022, before the
+draft [draft]. The same package held a single payment of 300 euros to people in work, which has its own entry, and a cheap public transport ticket for three months, which has none.

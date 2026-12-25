@@ -13,14 +13,14 @@ part_of: DE-2009-02-second-stimulus-package
 reacts_to: []
 clouded_by: [DE-2008-12-first-stimulus-package]
 research: [short-time-work-saves-jobs-for-a-while]
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
 When a firm cuts hours for lack of orders, the employment agency pays part of the lost wage, but the firm still owes social contributions on the lost hours. Until the end of 2010 the agency now refunds half
-of them, and all of them when workers are trained in that time. A firm can also get the pay when fewer than a third of its staff lose hours. The rules are part of the second package against the crisis.
+of them, and all of them when workers are trained for at least half of that time. A firm can also get the pay when fewer than a third of its staff lose hours, for those who lose more than a tenth of their pay. The rules are part of the second package against the crisis.
 
 ## Changes
 

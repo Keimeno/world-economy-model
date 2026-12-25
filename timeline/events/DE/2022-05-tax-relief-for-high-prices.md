@@ -13,15 +13,15 @@ part_of:
 reacts_to: []
 clouded_by: [DE-2022-05-fuel-tax-cut]
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-Employees, self-employed people and farmers got 300 euros once, employees with the pay of September 2022; the money counted as taxable income. The tax-free amount and the
-flat deduction for work expenses rose for the whole year, back to January. The draft had only the tax changes; the payment came in while parliament worked on it and made
-the law almost four times as expensive.
+Employees, self-employed people and farmers got 300 euros once, employees with the pay of September 2022; the money counted as taxable income, except in small jobs taxed at a flat
+rate. The tax-free amount and the flat deduction for work expenses rose for the whole year, back to January. The draft had only the tax changes; this payment and one of 100
+euros per child came in while parliament worked on it and made the law almost four times as expensive.
 
 ## Changes
 
@@ -35,7 +35,7 @@ the law almost four times as expensive.
 
 | who | made | version | outcome | for | without | with | change | unit | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2022-04-05 | draft | tax revenue, all levels, without the payment | 2022 |  |  | -4.460 | billion euros | draft |
+| governing parties, in the draft | 2022-04-05 | draft | tax revenue, all levels, without the payments | 2022 |  |  | -4.460 | billion euros | draft |
 | finance committee | 2022-05-11 | law | tax revenue, all levels | 2022 |  |  | -16.340 | billion euros | committee |
 | finance committee | 2022-05-11 | law | tax revenue, all levels | 2023 |  |  | -4.670 | billion euros | committee |
 
@@ -44,8 +44,8 @@ the law almost four times as expensive.
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
 | draft | Bundestag paper 20/1333, draft law, pages 1 and 2 | 2022-04-05 | part | https://dserver.bundestag.de/btd/20/013/2001333.pdf |
-| committee | Bundestag paper 20/1765, version of the finance committee, page 2 | 2022-05-11 | part | https://dserver.bundestag.de/btd/20/017/2001765.pdf |
-| law | Bundesrat paper 205/22, the law as passed on 12 May 2022, pages 1, 3 to 5 and 7 | 2022-05-13 | part | https://dserver.bundestag.de/brd/2022/0205-22.pdf |
+| committee | Bundestag paper 20/1765, version of the finance committee, pages 1 and 2 | 2022-05-11 | part | https://dserver.bundestag.de/btd/20/017/2001765.pdf |
+| law | Bundesrat paper 205/22, the law as passed on 12 May 2022, pages 1 and 3 to 7 | 2022-05-13 | part | https://dserver.bundestag.de/brd/2022/0205-22.pdf |
 
 ## Not covered
 

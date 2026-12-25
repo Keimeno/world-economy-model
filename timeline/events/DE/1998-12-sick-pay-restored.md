@@ -13,14 +13,14 @@ part_of:
 reacts_to: [DE-1996-09-sick-pay-cut]
 clouded_by: []
 research: []
-status: draft
-checked:
+status: checked
+checked: 2026-12-25
 ---
 
 ## What changed
 
-After the change of government the new majority took back the rules of 1996: sick pay is 100% again by law, and protection against dismissal applies again in firms with more than five workers.
-Overtime pay no longer counts for sick pay. The Bundestag voted 375 to 236. The same law changed pensions and their contribution rate.
+After the change of government the new majority took back most of the rules of 1996: sick pay is 100% again by law, and protection against dismissal applies again in firms with more than five workers.
+Overtime pay no longer counts for sick pay. The wait of four weeks for new staff was not touched. The Bundestag voted 375 to 236. The same law changed pensions and their contribution rate.
 
 ## Changes
 
@@ -37,8 +37,8 @@ None with a number. The draft says that employers who were not bound to full sic
 
 | key | what | published | read | url |
 | --- | --- | --- | --- | --- |
-| draft | Bundestag paper 14/45, draft law, pages 1 to 4 | 1998-11-17 | part | https://dserver.bundestag.de/btd/14/000/1400045.pdf |
-| committee | Bundestag paper 14/151, text of the labour committee, pages 2, 3 and 25 | 1998-12-04 | part | https://dserver.bundestag.de/btd/14/001/1400151.pdf |
+| draft | Bundestag paper 14/45, draft law, pages 1 to 4 and 11 | 1998-11-17 | part | https://dserver.bundestag.de/btd/14/000/1400045.pdf |
+| committee | Bundestag paper 14/151, text of the labour committee, pages 2, 3, 19, 20 and 25 | 1998-12-04 | part | https://dserver.bundestag.de/btd/14/001/1400151.pdf |
 | vote | Bundestag, record of session 14, page 102 of the file | 1998-12-10 | part | https://dserver.bundestag.de/btp/14/14014.pdf |
 
 ## Not covered
