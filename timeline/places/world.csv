@@ -1,4 +1,252 @@
-code,name,level,parent,from,to,eurostat
-world,World,world,,,,
-EU,European Union,group,world,,,
-RU,Russia,country,world,,,RU
+code,name,level,parent,from,to,eurostat,members,oecd,currency
+world,World,world,,,,,,,
+EU,European Union,group,world,,,,,,
+AD,Andorra,country,world,,,,,AND,EUR
+AE,United Arab Emirates,country,world,,,,,ARE,AED
+AF,Afghanistan,country,world,,,,,AFG,AFN
+AG,Antigua and Barbuda,country,world,,,,,ATG,XCD
+AI,Anguilla,country,world,,,,,AIA,XCD
+AL,Albania,country,world,,,AL,,ALB,ALL
+AM,Armenia,country,world,,,,,ARM,AMD
+AO,Angola,country,world,,,,,AGO,AOA
+AQ,Antarctica,country,world,,,,,ATA,
+AR,Argentina,country,world,,,,,ARG,ARS
+AS,American Samoa,country,world,,,,,ASM,USD
+AT,Austria,country,EU,,,AT,,AUT,EUR
+AU,Australia,country,world,,,,,AUS,AUD
+AW,Aruba,country,world,,,,,ABW,AWG
+AX,Aland Islands,country,world,,,,,ALA,EUR
+AZ,Azerbaijan,country,world,,,,,AZE,AZN
+BA,Bosnia and Herzegovina,country,world,,,BA,,BIH,BAM
+BB,Barbados,country,world,,,,,BRB,BBD
+BD,Bangladesh,country,world,,,,,BGD,BDT
+BE,Belgium,country,EU,,,BE,,BEL,EUR
+BF,Burkina Faso,country,world,,,,,BFA,XOF
+BG,Bulgaria,country,EU,,,BG,,BGR,BGN
+BH,Bahrain,country,world,,,,,BHR,BHD
+BI,Burundi,country,world,,,,,BDI,BIF
+BJ,Benin,country,world,,,,,BEN,XOF
+BL,Saint Barthelemy,country,world,,,,,BLM,EUR
+BM,Bermuda,country,world,,,,,BMU,BMD
+BN,Brunei,country,world,,,,,BRN,BND
+BO,Bolivia,country,world,,,,,BOL,BOB
+BQ,"Bonaire, Saint Eustatius and Saba ",country,world,,,,,BES,USD
+BR,Brazil,country,world,,,,,BRA,BRL
+BS,Bahamas,country,world,,,,,BHS,BSD
+BT,Bhutan,country,world,,,,,BTN,BTN
+BV,Bouvet Island,country,world,,,,,BVT,NOK
+BW,Botswana,country,world,,,,,BWA,BWP
+BY,Belarus,country,world,,,,,BLR,BYN
+BZ,Belize,country,world,,,,,BLZ,BZD
+CA,Canada,country,world,,,,,CAN,CAD
+CC,Cocos Islands,country,world,,,,,CCK,AUD
+CD,Democratic Republic of the Congo,country,world,,,,,COD,CDF
+CF,Central African Republic,country,world,,,,,CAF,XAF
+CG,Republic of the Congo,country,world,,,,,COG,XAF
+CH,Switzerland,country,world,,,CH,,CHE,CHF
+CI,Ivory Coast,country,world,,,,,CIV,XOF
+CK,Cook Islands,country,world,,,,,COK,NZD
+CL,Chile,country,world,,,,,CHL,CLP
+CM,Cameroon,country,world,,,,,CMR,XAF
+CN,China,country,world,,,,,CHN,CNY
+CO,Colombia,country,world,,,,,COL,COP
+CR,Costa Rica,country,world,,,,,CRI,CRC
+CU,Cuba,country,world,,,,,CUB,CUP
+CV,Cabo Verde,country,world,,,,,CPV,CVE
+CW,Curacao,country,world,,,,,CUW,XCG
+CX,Christmas Island,country,world,,,,,CXR,AUD
+CY,Cyprus,country,EU,,,CY,,CYP,EUR
+CZ,Czechia,country,EU,,,CZ,,CZE,CZK
+DJ,Djibouti,country,world,,,,,DJI,DJF
+DK,Denmark,country,EU,,,DK,,DNK,DKK
+DM,Dominica,country,world,,,,,DMA,XCD
+DO,Dominican Republic,country,world,,,,,DOM,DOP
+DZ,Algeria,country,world,,,,,DZA,DZD
+EC,Ecuador,country,world,,,,,ECU,USD
+EE,Estonia,country,EU,,,EE,,EST,EUR
+EG,Egypt,country,world,,,,,EGY,EGP
+EH,Western Sahara,country,world,,,,,ESH,MAD
+ER,Eritrea,country,world,,,,,ERI,ERN
+ES,Spain,country,EU,,,ES,,ESP,EUR
+ET,Ethiopia,country,world,,,,,ETH,ETB
+FI,Finland,country,EU,,,FI,,FIN,EUR
+FJ,Fiji,country,world,,,,,FJI,FJD
+FK,Falkland Islands,country,world,,,,,FLK,FKP
+FM,Micronesia,country,world,,,,,FSM,USD
+FO,Faroe Islands,country,world,,,,,FRO,DKK
+FR,France,country,EU,,,FR,,FRA,EUR
+GA,Gabon,country,world,,,,,GAB,XAF
+GB,United Kingdom,country,world,,,,,GBR,GBP
+GD,Grenada,country,world,,,,,GRD,XCD
+GE,Georgia,country,world,,,,,GEO,GEL
+GF,French Guiana,country,world,,,,,GUF,EUR
+GG,Guernsey,country,world,,,,,GGY,GBP
+GH,Ghana,country,world,,,,,GHA,GHS
+GI,Gibraltar,country,world,,,,,GIB,GIP
+GL,Greenland,country,world,,,,,GRL,DKK
+GM,Gambia,country,world,,,,,GMB,GMD
+GN,Guinea,country,world,,,,,GIN,GNF
+GP,Guadeloupe,country,world,,,,,GLP,EUR
+GQ,Equatorial Guinea,country,world,,,,,GNQ,XAF
+GR,Greece,country,EU,,,EL,,GRC,EUR
+GS,South Georgia and the South Sandwich Islands,country,world,,,,,SGS,GBP
+GT,Guatemala,country,world,,,,,GTM,GTQ
+GU,Guam,country,world,,,,,GUM,USD
+GW,Guinea-Bissau,country,world,,,,,GNB,XOF
+GY,Guyana,country,world,,,,,GUY,GYD
+HK,Hong Kong,country,world,,,,,HKG,HKD
+HM,Heard Island and McDonald Islands,country,world,,,,,HMD,AUD
+HN,Honduras,country,world,,,,,HND,HNL
+HR,Croatia,country,EU,,,HR,,HRV,EUR
+HT,Haiti,country,world,,,,,HTI,HTG
+HU,Hungary,country,EU,,,HU,,HUN,HUF
+ID,Indonesia,country,world,,,,,IDN,IDR
+IE,Ireland,country,EU,,,IE,,IRL,EUR
+IL,Israel,country,world,,,,,ISR,ILS
+IM,Isle of Man,country,world,,,,,IMN,GBP
+IN,India,country,world,,,,,IND,INR
+IO,British Indian Ocean Territory,country,world,,,,,IOT,USD
+IQ,Iraq,country,world,,,,,IRQ,IQD
+IR,Iran,country,world,,,,,IRN,IRR
+IS,Iceland,country,world,,,IS,,ISL,ISK
+IT,Italy,country,EU,,,IT,,ITA,EUR
+JE,Jersey,country,world,,,,,JEY,GBP
+JM,Jamaica,country,world,,,,,JAM,JMD
+JO,Jordan,country,world,,,,,JOR,JOD
+JP,Japan,country,world,,,,,JPN,JPY
+KE,Kenya,country,world,,,,,KEN,KES
+KG,Kyrgyzstan,country,world,,,,,KGZ,KGS
+KH,Cambodia,country,world,,,,,KHM,KHR
+KI,Kiribati,country,world,,,,,KIR,AUD
+KM,Comoros,country,world,,,,,COM,KMF
+KN,Saint Kitts and Nevis,country,world,,,,,KNA,XCD
+KP,North Korea,country,world,,,,,PRK,KPW
+KR,South Korea,country,world,,,,,KOR,KRW
+KW,Kuwait,country,world,,,,,KWT,KWD
+KY,Cayman Islands,country,world,,,,,CYM,KYD
+KZ,Kazakhstan,country,world,,,,,KAZ,KZT
+LA,Laos,country,world,,,,,LAO,LAK
+LB,Lebanon,country,world,,,,,LBN,LBP
+LC,Saint Lucia,country,world,,,,,LCA,XCD
+LI,Liechtenstein,country,world,,,LI,,LIE,CHF
+LK,Sri Lanka,country,world,,,,,LKA,LKR
+LR,Liberia,country,world,,,,,LBR,LRD
+LS,Lesotho,country,world,,,,,LSO,LSL
+LT,Lithuania,country,EU,,,LT,,LTU,EUR
+LU,Luxembourg,country,EU,,,LU,,LUX,EUR
+LV,Latvia,country,EU,,,LV,,LVA,EUR
+LY,Libya,country,world,,,,,LBY,LYD
+MA,Morocco,country,world,,,,,MAR,MAD
+MC,Monaco,country,world,,,,,MCO,EUR
+MD,Moldova,country,world,,,,,MDA,MDL
+ME,Montenegro,country,world,,,ME,,MNE,EUR
+MF,Saint Martin,country,world,,,,,MAF,EUR
+MG,Madagascar,country,world,,,,,MDG,MGA
+MH,Marshall Islands,country,world,,,,,MHL,USD
+MK,North Macedonia,country,world,,,MK,,MKD,MKD
+ML,Mali,country,world,,,,,MLI,XOF
+MM,Myanmar,country,world,,,,,MMR,MMK
+MN,Mongolia,country,world,,,,,MNG,MNT
+MO,Macao,country,world,,,,,MAC,MOP
+MP,Northern Mariana Islands,country,world,,,,,MNP,USD
+MQ,Martinique,country,world,,,,,MTQ,EUR
+MR,Mauritania,country,world,,,,,MRT,MRU
+MS,Montserrat,country,world,,,,,MSR,XCD
+MT,Malta,country,EU,,,MT,,MLT,EUR
+MU,Mauritius,country,world,,,,,MUS,MUR
+MV,Maldives,country,world,,,,,MDV,MVR
+MW,Malawi,country,world,,,,,MWI,MWK
+MX,Mexico,country,world,,,,,MEX,MXN
+MY,Malaysia,country,world,,,,,MYS,MYR
+MZ,Mozambique,country,world,,,,,MOZ,MZN
+NA,Namibia,country,world,,,,,NAM,NAD
+NC,New Caledonia,country,world,,,,,NCL,XPF
+NE,Niger,country,world,,,,,NER,XOF
+NF,Norfolk Island,country,world,,,,,NFK,AUD
+NG,Nigeria,country,world,,,,,NGA,NGN
+NI,Nicaragua,country,world,,,,,NIC,NIO
+NL,The Netherlands,country,EU,,,NL,,NLD,EUR
+NO,Norway,country,world,,,NO,,NOR,NOK
+NP,Nepal,country,world,,,,,NPL,NPR
+NR,Nauru,country,world,,,,,NRU,AUD
+NU,Niue,country,world,,,,,NIU,NZD
+NZ,New Zealand,country,world,,,,,NZL,NZD
+OM,Oman,country,world,,,,,OMN,OMR
+PA,Panama,country,world,,,,,PAN,PAB
+PE,Peru,country,world,,,,,PER,PEN
+PF,French Polynesia,country,world,,,,,PYF,XPF
+PG,Papua New Guinea,country,world,,,,,PNG,PGK
+PH,Philippines,country,world,,,,,PHL,PHP
+PK,Pakistan,country,world,,,,,PAK,PKR
+PL,Poland,country,EU,,,PL,,POL,PLN
+PM,Saint Pierre and Miquelon,country,world,,,,,SPM,EUR
+PN,Pitcairn,country,world,,,,,PCN,NZD
+PR,Puerto Rico,country,world,,,,,PRI,USD
+PS,Palestinian Territory,country,world,,,,,PSE,ILS
+PT,Portugal,country,EU,,,PT,,PRT,EUR
+PW,Palau,country,world,,,,,PLW,USD
+PY,Paraguay,country,world,,,,,PRY,PYG
+QA,Qatar,country,world,,,,,QAT,QAR
+RE,Reunion,country,world,,,,,REU,EUR
+RO,Romania,country,EU,,,RO,,ROU,RON
+RS,Serbia,country,world,,,RS,,SRB,RSD
+RU,Russia,country,world,,,,,RUS,RUB
+RW,Rwanda,country,world,,,,,RWA,RWF
+SA,Saudi Arabia,country,world,,,,,SAU,SAR
+SB,Solomon Islands,country,world,,,,,SLB,SBD
+SC,Seychelles,country,world,,,,,SYC,SCR
+SD,Sudan,country,world,,,,,SDN,SDG
+SE,Sweden,country,EU,,,SE,,SWE,SEK
+SG,Singapore,country,world,,,,,SGP,SGD
+SH,Saint Helena,country,world,,,,,SHN,SHP
+SI,Slovenia,country,EU,,,SI,,SVN,EUR
+SJ,Svalbard and Jan Mayen,country,world,,,,,SJM,NOK
+SK,Slovakia,country,EU,,,SK,,SVK,EUR
+SL,Sierra Leone,country,world,,,,,SLE,SLE
+SM,San Marino,country,world,,,,,SMR,EUR
+SN,Senegal,country,world,,,,,SEN,XOF
+SO,Somalia,country,world,,,,,SOM,SOS
+SR,Suriname,country,world,,,,,SUR,SRD
+SS,South Sudan,country,world,,,,,SSD,SSP
+ST,Sao Tome and Principe,country,world,,,,,STP,STN
+SV,El Salvador,country,world,,,,,SLV,USD
+SX,Sint Maarten,country,world,,,,,SXM,XCG
+SY,Syria,country,world,,,,,SYR,SYP
+SZ,Eswatini,country,world,,,,,SWZ,SZL
+TC,Turks and Caicos Islands,country,world,,,,,TCA,USD
+TD,Chad,country,world,,,,,TCD,XAF
+TF,French Southern Territories,country,world,,,,,ATF,EUR
+TG,Togo,country,world,,,,,TGO,XOF
+TH,Thailand,country,world,,,,,THA,THB
+TJ,Tajikistan,country,world,,,,,TJK,TJS
+TK,Tokelau,country,world,,,,,TKL,NZD
+TL,Timor Leste,country,world,,,,,TLS,USD
+TM,Turkmenistan,country,world,,,,,TKM,TMT
+TN,Tunisia,country,world,,,,,TUN,TND
+TO,Tonga,country,world,,,,,TON,TOP
+TR,Turkey,country,world,,,TR,,TUR,TRY
+TT,Trinidad and Tobago,country,world,,,,,TTO,TTD
+TV,Tuvalu,country,world,,,,,TUV,AUD
+TW,Taiwan,country,world,,,,,TWN,TWD
+TZ,Tanzania,country,world,,,,,TZA,TZS
+UA,Ukraine,country,world,,,UA,,UKR,UAH
+UG,Uganda,country,world,,,,,UGA,UGX
+UM,United States Minor Outlying Islands,country,world,,,,,UMI,USD
+US,United States,country,world,,,,,USA,USD
+UY,Uruguay,country,world,,,,,URY,UYU
+UZ,Uzbekistan,country,world,,,,,UZB,UZS
+VA,Vatican,country,world,,,,,VAT,EUR
+VC,Saint Vincent and the Grenadines,country,world,,,,,VCT,XCD
+VE,Venezuela,country,world,,,,,VEN,VES
+VG,British Virgin Islands,country,world,,,,,VGB,USD
+VI,U.S. Virgin Islands,country,world,,,,,VIR,USD
+VN,Vietnam,country,world,,,,,VNM,VND
+VU,Vanuatu,country,world,,,,,VUT,VUV
+WF,Wallis and Futuna,country,world,,,,,WLF,XPF
+WS,Samoa,country,world,,,,,WSM,WST
+XK,Kosovo,country,world,,,XK,,XKX,EUR
+YE,Yemen,country,world,,,,,YEM,YER
+YT,Mayotte,country,world,,,,,MYT,EUR
+ZA,South Africa,country,world,,,,,ZAF,ZAR
+ZM,Zambia,country,world,,,,,ZMB,ZMW
+ZW,Zimbabwe,country,world,,,,,ZWE,ZWG
