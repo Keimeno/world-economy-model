@@ -35,7 +35,7 @@ export type ValueInputs = {
     readonly netShareNow: number;
     /** What is left of the standard pension after the pensioner's contributions, this year. */
     readonly netSharePension: number;
-    /** The value already follows the floor since an earlier year (section 255i). */
+    /** The value already follows the floor (section 255i): true from the year after `rule` was "floor", and it stays true until that law ends. */
     readonly following: boolean;
   };
   /** Which rules apply on this 1 July. */
@@ -49,8 +49,11 @@ export type ValueRules = {
   readonly insuredPayCorrection: boolean;
   /** Whether a cut is ruled out for every factor or only for pay-damping factors (section 68a as it stood). */
   readonly guarantee: "none" | "damping factors only" | "no cut at all";
-  /** How skipped cuts are made up: not at all, by halving rises, or in full within a rise. */
-  readonly catchUp: "off" | "halve rises" | "in full";
+  /**
+   * How skipped cuts are made up: not recorded at all; recorded but not yet made up (2007 to 2010); by halving rises (from 2011); or, since 2022, by the
+   * highest of three values: the floor, half of the rise, or everything made up at once (section 255h (3)).
+   */
+  readonly catchUp: "off" | "record only" | "halve rises" | "in full";
   /** Changes set by a law of their own, for example a year without a rise. */
   readonly fixedRise?: number;
 };
@@ -134,6 +137,8 @@ export type PensionLaw = {
   readonly knownOn: string;
   readonly valueRules: (year: number) => ValueRules;
   readonly saving: (year: number) => number;
+  /** Inputs of the formula that a law set anew for one 1 July, for example the catch-up factor and net pay for 2022. */
+  readonly setByLaw: (year: number) => { readonly catchUpBefore?: number; readonly netPayBefore?: number };
   /** Guaranteed level on 1 July of the year, if any. */
   readonly floorLevel: (year: number) => number | undefined;
   readonly reserveMonths: (year: number) => { readonly lowest: number; readonly highest: number };

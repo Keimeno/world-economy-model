@@ -1,0 +1,302 @@
+{
+  "about": [
+    "German income tax and the contributions of employees and pensioners: every amount, limit and rate, as the law stood on 25 December 2026. Read by law.ts.",
+    "First taken over from Zenarios with the owner's agreement, then read again in the official source named with each value. 2024 was added from the same kind of sources.",
+    "steps: a value holds from the tax year `from` until the next step. The first step starts with the first year covered, even where the value is older. page: PDF page as tools/source.mjs counts it.",
+    "moves: what happens after the last step. with pay: a rule moves it. by decision: it stays until a new law or notice. not at all: a fixed amount that no rule moves and lawmakers rarely touch.",
+    "published: day of the document. Statutes have no such day, they were read in the version in force on 25 December 2026.",
+    "Whoever adds 2028: from then on a member whose partner is insured for free pays more, with exceptions (section 242b SGB V, section 55c SGB XI). contributions.ts does not know that yet."
+  ],
+  "place": "DE",
+  "entered": "2026-12-25",
+  "years": { "first": 2024, "last": 2027 },
+  "figures": {
+    "basicAllowance": {
+      "about": "income free of tax (Grundfreibetrag), section 32a (1) EStG", "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 11784, "source": "BGBl. 2024 I 386", "page": 1 },
+        { "from": 2025, "value": 12096, "source": "BGBl. 2024 I 449", "page": 1 },
+        { "from": 2026, "value": 12348, "source": "BGBl. 2024 I 449", "page": 2 }
+      ]
+    },
+    "zone2Limit": {
+      "about": "end of the first taxed zone, where the curve becomes flatter, section 32a (1) EStG", "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 17005, "source": "BGBl. 2024 I 386", "page": 1 },
+        { "from": 2025, "value": 17443, "source": "BGBl. 2024 I 449", "page": 1 },
+        { "from": 2026, "value": 17799, "source": "BGBl. 2024 I 449", "page": 2 }
+      ]
+    },
+    "zone3Limit": {
+      "about": "end of the second taxed zone; above it the top rate is due, section 32a (1) EStG", "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 66760, "source": "BGBl. 2024 I 386", "page": 1 },
+        { "from": 2025, "value": 68480, "source": "BGBl. 2024 I 449", "page": 2 },
+        { "from": 2026, "value": 69878, "source": "BGBl. 2024 I 449", "page": 2 }
+      ]
+    },
+    "zone4Limit": {
+      "about": "end of the zone with the top rate; above it the highest rate is due, section 32a (1) EStG", "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 277825, "source": "BGBl. 2024 I 386", "page": 1 },
+        { "from": 2025, "value": 277825, "source": "BGBl. 2024 I 449", "page": 2 }
+      ]
+    },
+    "zone2": {
+      "about": "a and b in (a y + b) y, y in 10,000 euros above the basic allowance, section 32a (1) EStG", "unit": "coefficients", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": [954.8, 1400], "source": "BGBl. 2024 I 386", "page": 1 },
+        { "from": 2025, "value": [932.3, 1400], "source": "BGBl. 2024 I 449", "page": 1 },
+        { "from": 2026, "value": [914.51, 1400], "source": "BGBl. 2024 I 449", "page": 2 }
+      ]
+    },
+    "zone3": {
+      "about": "a, b and c in (a z + b) z + c, z in 10,000 euros above the zone before, section 32a (1) EStG", "unit": "coefficients", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": [181.19, 2397, 991.21], "source": "BGBl. 2024 I 386", "page": 1 },
+        { "from": 2025, "value": [176.64, 2397, 1015.13], "source": "BGBl. 2024 I 449", "page": 2 },
+        { "from": 2026, "value": [173.1, 2397, 1034.87], "source": "BGBl. 2024 I 449", "page": 2 }
+      ]
+    },
+    "zone4": {
+      "about": "top rate and the amount taken off, in rate x - amount, section 32a (1) EStG", "unit": "coefficients", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": [0.42, 10636.31], "source": "BGBl. 2024 I 386", "page": 1 },
+        { "from": 2025, "value": [0.42, 10911.92], "source": "BGBl. 2024 I 449", "page": 2 },
+        { "from": 2026, "value": [0.42, 11135.63], "source": "BGBl. 2024 I 449", "page": 2 }
+      ]
+    },
+    "zone5": {
+      "about": "highest rate and the amount taken off, in rate x - amount, section 32a (1) EStG", "unit": "coefficients", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": [0.45, 18971.06], "source": "BGBl. 2024 I 386", "page": 1 },
+        { "from": 2025, "value": [0.45, 19246.67], "source": "BGBl. 2024 I 449", "page": 2 },
+        { "from": 2026, "value": [0.45, 19470.38], "source": "BGBl. 2024 I 449", "page": 2 }
+      ]
+    },
+    "employeeLumpSum": {
+      "about": "taken off pay for work expenses (Arbeitnehmer-Pauschbetrag), section 9a EStG", "unit": "euros a year", "moves": "by decision",
+      "steps": [{ "from": 2024, "value": 1230, "source": "EStH 2024 section 9a" }]
+    },
+    "pensionLumpSum": {
+      "about": "taken off the taxed part of a pension, section 9a EStG", "unit": "euros a year", "moves": "not at all",
+      "steps": [{ "from": 2024, "value": 102, "source": "EStH 2024 section 9a" }]
+    },
+    "specialExpensesLumpSum": {
+      "about": "taken off income for special expenses (Sonderausgaben-Pauschbetrag), section 10c EStG", "unit": "euros a year", "moves": "not at all",
+      "steps": [{ "from": 2024, "value": 36, "source": "EStH 2024 section 10c" }]
+    },
+    "otherInsuranceCap": {
+      "about": "unemployment insurance comes off income only as far as it fits under this cap together with health and care insurance, section 10 (4) EStG",
+      "unit": "euros a year", "moves": "not at all",
+      "steps": [{ "from": 2024, "value": 1900, "source": "EStH 2024 section 10" }]
+    },
+    "solidarityRate": {
+      "about": "solidarity surcharge on the income tax, section 4 SolzG", "unit": "share", "moves": "by decision",
+      "steps": [{ "from": 2024, "value": 0.055, "source": "SolzG section 4" }]
+    },
+    "solidarityPhaseInRate": {
+      "about": "the surcharge is at most this share of the tax above the exemption, section 4 SolzG", "unit": "share", "moves": "by decision",
+      "steps": [{ "from": 2024, "value": 0.119, "source": "SolzG section 4" }]
+    },
+    "solidarityExemptionSingle": {
+      "about": "income tax up to which one person owes no surcharge, section 3 (3) SolzG", "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 18130, "source": "BGBl. 2024 I 449", "page": 3 },
+        { "from": 2025, "value": 19950, "source": "BGBl. 2024 I 449", "page": 3 },
+        { "from": 2026, "value": 20350, "source": "BGBl. 2024 I 449", "page": 3 }
+      ]
+    },
+    "solidarityExemptionJoint": {
+      "about": "income tax up to which a couple taxed together owes no surcharge, section 3 (3) SolzG", "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 36260, "source": "BGBl. 2024 I 449", "page": 3 },
+        { "from": 2025, "value": 39900, "source": "BGBl. 2024 I 449", "page": 3 },
+        { "from": 2026, "value": 40700, "source": "BGBl. 2024 I 449", "page": 3 }
+      ]
+    },
+    "pensionCeiling": {
+      "about": "pay above it is free of pension and unemployment insurance, section 159 SGB VI. 2024: western states, 89,400 in the east", "unit": "euros a year", "moves": "with pay",
+      "steps": [
+        { "from": 2024, "value": 90600, "source": "SVBezGrV 2024", "page": 2 },
+        { "from": 2025, "value": 96600, "source": "SVBezGrV 2025", "page": 2 },
+        { "from": 2026, "value": 101400, "source": "SVBezGrV 2026", "page": 2 },
+        { "from": 2027, "value": 106200, "source": "SVBezGrV 2027", "page": 6 }
+      ]
+    },
+    "healthCeiling": {
+      "about": "pay and pension above it are free of health and care insurance, section 223 SGB V, section 55 (2) SGB XI", "unit": "euros a year", "moves": "with pay",
+      "steps": [
+        { "from": 2024, "value": 62100, "source": "SVBezGrV 2024", "page": 1 },
+        { "from": 2025, "value": 66150, "source": "SVBezGrV 2025", "page": 1 },
+        { "from": 2026, "value": 69750, "source": "SVBezGrV 2026", "page": 1 },
+        { "from": 2027, "value": 76500, "source": "SVBezGrV 2027", "page": 6 }
+      ]
+    },
+    "pensionRate": {
+      "about": "pension insurance, employee and employer together, section 158 SGB VI", "unit": "share", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 0.186, "source": "RVBeitrSBek 2024", "page": 1 },
+        { "from": 2025, "value": 0.186, "source": "RVBeitrSBek 2025", "page": 1 },
+        { "from": 2026, "value": 0.186, "source": "RVBeitrSBek 2026" },
+        { "from": 2027, "value": 0.186, "source": "RVBeitrSBek 2027" }
+      ]
+    },
+    "unemploymentRate": {
+      "about": "unemployment insurance, employee and employer together, section 341 SGB III", "unit": "share", "moves": "by decision",
+      "steps": [{ "from": 2024, "value": 0.026, "source": "SGB III section 341" }]
+    },
+    "healthRate": {
+      "about": "health insurance, general rate, both sides together, section 241 SGB V", "unit": "share", "moves": "by decision",
+      "steps": [{ "from": 2024, "value": 0.146, "source": "SGB V section 241" }]
+    },
+    "healthReducedRate": {
+      "about": "health insurance without sick pay, both sides together, section 243 SGB V", "unit": "share", "moves": "by decision",
+      "steps": [{ "from": 2024, "value": 0.14, "source": "SGB V section 243" }]
+    },
+    "healthExtraRate": {
+      "about": "average extra contribution of the health insurers, both sides together, section 242a SGB V", "unit": "share", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 0.017, "source": "BAnz AT 31.10.2023 B3", "page": 1 },
+        { "from": 2025, "value": 0.025, "source": "BAnz AT 07.11.2024 B4", "page": 1 },
+        { "from": 2026, "value": 0.029, "source": "BAnz AT 10.11.2025 B7", "page": 1 },
+        { "from": 2027, "value": 0.029, "source": "BAnz AT 30.10.2026 B5", "page": 1 }
+      ]
+    },
+    "careRate": {
+      "about": "care insurance, both sides together, section 55 (1) SGB XI", "unit": "share", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 0.034, "source": "SGB XI section 55" },
+        { "from": 2025, "value": 0.036, "source": "PBAV 2025", "page": 1 },
+        { "from": 2027, "value": 0.036, "source": "BR-Drs. 727/26", "page": 37 }
+      ]
+    },
+    "careSaxonyRate": {
+      "about": "part of the care contribution that employees in Saxony pay alone before the rest is halved, section 58 (3) SGB XI", "unit": "share", "moves": "by decision",
+      "steps": [{ "from": 2024, "value": 0.01, "source": "SGB XI section 58" }]
+    },
+    "careChildlessRate": {
+      "about": "extra care contribution of people without children, section 55 (3) SGB XI", "unit": "share", "moves": "by decision",
+      "steps": [
+        { "from": 2024, "value": 0.006, "source": "SGB XI section 55" },
+        { "from": 2027, "value": 0.009, "source": "BR-Drs. 727/26", "page": 37 }
+      ]
+    },
+    "careChildlessFromAge": {
+      "about": "age from which people without children pay the extra care contribution, section 55 (3) SGB XI", "unit": "years of age", "moves": "not at all",
+      "steps": [{ "from": 2024, "value": 23, "source": "SGB XI section 55" }]
+    },
+    "careChildDiscountRate": {
+      "about": "taken off the care contribution for each child under 25 from the second on, section 55 (3) SGB XI", "unit": "share", "moves": "by decision",
+      "steps": [{ "from": 2024, "value": 0.0025, "source": "SGB XI section 55" }]
+    },
+    "careDiscountLastChild": {
+      "about": "the last child that lowers the care contribution, section 55 (3) SGB XI", "unit": "number of children", "moves": "not at all",
+      "steps": [{ "from": 2024, "value": 5, "source": "SGB XI section 55" }]
+    },
+    "minijobLimitMonthly": {
+      "about": "monthly pay up to which a job is a Minijob (Geringfügigkeitsgrenze), section 8 (1a) SGB IV; it follows the minimum wage", "unit": "euros a month", "moves": "with pay",
+      "steps": [
+        { "from": 2024, "value": 538, "source": "BAnz AT 07.12.2023 B1", "page": 1 },
+        { "from": 2025, "value": 556, "source": "BAnz AT 07.12.2023 B1", "page": 1 },
+        { "from": 2026, "value": 603, "source": "BAnz AT 20.11.2025 B1", "page": 1 },
+        { "from": 2027, "value": 633, "source": "BAnz AT 20.11.2025 B1", "page": 1 }
+      ]
+    },
+    "transitionZoneLimitMonthly": {
+      "about": "monthly pay up to which employees pay reduced contributions (Übergangsbereich), section 20 (2) SGB IV", "unit": "euros a month", "moves": "by decision",
+      "steps": [{ "from": 2024, "value": 2000, "source": "SGB IV section 20" }]
+    }
+  },
+  "pensionTaxableShare": {
+    "about": "taxed share of a pension by the year it started, until 2005 and from 2058 on the same share, section 22 no. 1 sentence 3 a) aa) EStG",
+    "source": "EStG section 22", "first": 2005, "last": 2058,
+    "byStartYear": {
+      "2005": 0.5, "2006": 0.52, "2007": 0.54, "2008": 0.56, "2009": 0.58, "2010": 0.6, "2011": 0.62, "2012": 0.64, "2013": 0.66, "2014": 0.68,
+      "2015": 0.7, "2016": 0.72, "2017": 0.74, "2018": 0.76, "2019": 0.78, "2020": 0.8, "2021": 0.81, "2022": 0.82, "2023": 0.825, "2024": 0.83,
+      "2025": 0.835, "2026": 0.84, "2027": 0.845, "2028": 0.85, "2029": 0.855, "2030": 0.86, "2031": 0.865, "2032": 0.87, "2033": 0.875, "2034": 0.88,
+      "2035": 0.885, "2036": 0.89, "2037": 0.895, "2038": 0.9, "2039": 0.905, "2040": 0.91, "2041": 0.915, "2042": 0.92, "2043": 0.925, "2044": 0.93,
+      "2045": 0.935, "2046": 0.94, "2047": 0.945, "2048": 0.95, "2049": 0.955, "2050": 0.96, "2051": 0.965, "2052": 0.97, "2053": 0.975, "2054": 0.98,
+      "2055": 0.985, "2056": 0.99, "2057": 0.995, "2058": 1
+    }
+  },
+  "sources": {
+    "BGBl. 2024 I 386": {
+      "about": "Gesetz zur steuerlichen Freistellung des Existenzminimums 2024", "published": "2024-12-05",
+      "url": "https://www.recht.bund.de/bgbl/1/2024/386/regelungstext.pdf?__blob=publicationFile&v=2"
+    },
+    "BGBl. 2024 I 449": {
+      "about": "Steuerfortentwicklungsgesetz. The exemptions of 2024 stand in it as the amounts it replaces", "published": "2024-12-30",
+      "url": "https://www.recht.bund.de/bgbl/1/2024/449/regelungstext.pdf?__blob=publicationFile&v=2"
+    },
+    "EStH 2024 section 9a": {
+      "about": "income tax handbook of the finance ministry for 2024",
+      "url": "https://ao.bundesfinanzministerium.de/esth/2024/A-Einkommensteuergesetz/II-Einkommen-2-24b/4-Ueberschuss-der-Einnahmen-ueber-die-Wk-8-9a/Paragraf-9a/inhalt.html"
+    },
+    "EStH 2024 section 10": {
+      "about": "income tax handbook of the finance ministry for 2024",
+      "url": "https://ao.bundesfinanzministerium.de/esth/2024/A-Einkommensteuergesetz/II-Einkommen-2-24b/5-Sonderausgaben-10-10g/Paragraf-10/inhalt.html"
+    },
+    "EStH 2024 section 10c": {
+      "about": "income tax handbook of the finance ministry for 2024",
+      "url": "https://ao.bundesfinanzministerium.de/esth/2024/A-Einkommensteuergesetz/II-Einkommen-2-24b/5-Sonderausgaben-10-10g/Paragraf-10c/inhalt.html"
+    },
+    "EStG section 22": { "about": "statute", "url": "https://www.gesetze-im-internet.de/estg/__22.html" },
+    "SolzG section 4": { "about": "statute", "url": "https://www.gesetze-im-internet.de/solzg_1995/__4.html" },
+    "SVBezGrV 2024": {
+      "about": "Sozialversicherungsrechengrößen-Verordnung 2024", "published": "2023-11-24",
+      "url": "https://www.gesetze-im-internet.de/svbezgrv_2024/SVBezGrV_2024.pdf"
+    },
+    "SVBezGrV 2025": {
+      "about": "Sozialversicherungsrechengrößen-Verordnung 2025", "published": "2024-11-25",
+      "url": "https://www.gesetze-im-internet.de/svbezgrv_2025/SVBezGrV_2025.pdf"
+    },
+    "SVBezGrV 2026": {
+      "about": "Sozialversicherungsrechengrößen-Verordnung 2026", "published": "2025-11-24",
+      "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/SVBezGrV_2026.pdf"
+    },
+    "SVBezGrV 2027": {
+      "about": "Sozialversicherungsrechengrößen-Verordnung 2027, Bundesrat 576/26, approved on 20 November 2026", "published": "2026-10-07",
+      "url": "https://dserver.bundestag.de/brd/2026/0576-26.pdf"
+    },
+    "RVBeitrSBek 2024": { "about": "notice of the pension rate", "published": "2023-11-14", "url": "https://www.gesetze-im-internet.de/rvbeitrsbek_2024/RVBeitrSBek_2024.pdf" },
+    "RVBeitrSBek 2025": { "about": "notice of the pension rate", "published": "2024-11-19", "url": "https://www.gesetze-im-internet.de/rvbeitrsbek_2025/RVBeitrSBek_2025.pdf" },
+    "RVBeitrSBek 2026": { "about": "notice of the pension rate", "published": "2025-11-24", "url": "https://www.gesetze-im-internet.de/rvbeitrsbek_2026/BJNR1230A0025.html" },
+    "RVBeitrSBek 2027": { "about": "notice of the pension rate", "published": "2026-12-08", "url": "https://www.gesetze-im-internet.de/rvbeitrsbek_2027/BJNR1770A0026.html" },
+    "SGB III section 341": { "about": "statute", "url": "https://www.gesetze-im-internet.de/sgb_3/__341.html" },
+    "SGB IV section 20": { "about": "statute", "url": "https://www.gesetze-im-internet.de/sgb_4/__20.html" },
+    "SGB V section 241": { "about": "statute", "url": "https://www.gesetze-im-internet.de/sgb_5/__241.html" },
+    "SGB V section 243": { "about": "statute", "url": "https://www.gesetze-im-internet.de/sgb_5/__243.html" },
+    "SGB XI section 55": { "about": "statute", "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html" },
+    "SGB XI section 58": { "about": "statute", "url": "https://www.gesetze-im-internet.de/sgb_11/__58.html" },
+    "PBAV 2025": { "about": "Pflege-Beitragssatz-Anpassungsverordnung 2025", "published": "2024-12-20", "url": "https://www.gesetze-im-internet.de/pbav_2025/PBAV_2025.pdf" },
+    "BR-Drs. 727/26": {
+      "about": "Pflegeneuordnungsgesetz as passed by the Bundestag; the Bundesrat let it pass on 18 December 2026, not yet in the gazette", "published": "2026-12-11",
+      "url": "https://dserver.bundestag.de/brd/2026/0727-26.pdf"
+    },
+    "BAnz AT 31.10.2023 B3": {
+      "about": "notice of the health ministry, average extra contribution 2024", "published": "2023-10-31",
+      "url": "https://www.bundesanzeiger.de/pub/publication/lv5eHoYhOm7Elp1EaWa/content/lv5eHoYhOm7Elp1EaWa/BAnz%20AT%2031.10.2023%20B3.pdf"
+    },
+    "BAnz AT 07.11.2024 B4": {
+      "about": "notice of the health ministry, average extra contribution 2025", "published": "2024-11-07",
+      "url": "https://bundesanzeiger.de/pub/publication/lErtX3qtBqz33CLzogK/content/lErtX3qtBqz33CLzogK/BAnz%20AT%2007.11.2024%20B4.pdf?inline="
+    },
+    "BAnz AT 10.11.2025 B7": {
+      "about": "notice of the health ministry, average extra contribution 2026", "published": "2025-11-10",
+      "url": "https://www.bundesanzeiger.de/pub/publication/oUJYVk8GYRXybnb9Y4h/content/oUJYVk8GYRXybnb9Y4h/BAnz%20AT%2010.11.2025%20B7.pdf"
+    },
+    "BAnz AT 30.10.2026 B5": {
+      "about": "notice of the health ministry, average extra contribution 2027", "published": "2026-10-30",
+      "url": "https://www.bundesanzeiger.de/pub/publication/tPXJ5AsM19q8OdbYtDH/content/tPXJ5AsM19q8OdbYtDH/BAnz%20AT%2030.10.2026%20B5.pdf"
+    },
+    "BAnz AT 07.12.2023 B1": {
+      "about": "notice of the labour ministry, Minijob limit 2024 and 2025", "published": "2023-12-07",
+      "url": "https://bundesanzeiger.de/pub/publication/PmjQpsETXHxRXIbrk8c/content/PmjQpsETXHxRXIbrk8c/BAnz%20AT%2007.12.2023%20B1.pdf?inline="
+    },
+    "BAnz AT 20.11.2025 B1": {
+      "about": "notice of the labour ministry, Minijob limit 2026 and 2027", "published": "2025-11-20",
+      "url": "https://www.bundesanzeiger.de/pub/publication/VaPRG6wPGXte9CM3jI4/content/VaPRG6wPGXte9CM3jI4/BAnz%20AT%2020.11.2025%20B1.pdf"
+    }
+  }
+}

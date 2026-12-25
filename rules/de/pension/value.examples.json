@@ -1,0 +1,421 @@
+{
+  "about": [
+    "Every pension value set since 2005 (western states, all of Germany from 2024) and two eastern cases: official inputs, rounding steps, results.",
+    "pages: PDF pages as tools/source.mjs counts them. Papers up to 2018 set some formulas that only show in the picture of the page.",
+    "inputs: as in types.ts. What a paper does not print is left out. netSharePension is 1 minus the printed rates.",
+    "Until 2019 the law used one state of the data for pay before last, so beforeLast and beforeLastThen are the same.",
+    "setByLaw: inputs that a law set anew, so they are not the results of the year before.",
+    "rule: our name for what decided. printed: what the paper itself gives, nothing calculated by us.",
+    "halvedRise: half of the rise by the formula (hälftiger Anpassungsfaktor). level: pension level before tax."
+  ],
+  "examples": [
+    {
+      "year": 2005, "place": "DE-W", "shows": "damping factors may not cause a cut, first year with the ageing factor",
+      "paper": "Bundesrat 242/05", "url": "https://dserver.bundestag.de/brd/2005/0242-05.pdf", "published": "2005-04-14",
+      "pages": { "pay": [15], "rate": [15], "ratio": [15], "result": [15, 16] },
+      "note": "Pay before last was not yet corrected by insured pay (page 11). Nothing was recorded for later: that came with a law of 2007.",
+      "inputs": {
+        "year": 2005, "valueBefore": 26.13, "catchUpBefore": 1,
+        "pay": { "last": 27591, "beforeLast": 27559 },
+        "rate": { "last": 0.195, "beforeLast": 0.195 }, "saving": { "last": 0.01, "beforeLast": 0.005 }, "ratio": { "last": 0.545, "beforeLast": 0.532 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": false, "guarantee": "damping factors only", "catchUp": "off" }
+      },
+      "rule": "no cut",
+      "printed": {
+        "payFactor": 1.0012, "rateFactor": 0.9938, "ageingFactor": 0.9939, "byFormula": 25.84,
+        "value": 26.13
+      }
+    },
+    {
+      "year": 2006, "place": "DE-W", "shows": "a law of its own: no change",
+      "paper": "Bundestag 16/794", "url": "https://dserver.bundestag.de/btd/16/007/1600794.pdf", "published": "2006-03-03",
+      "pages": { "result": [5, 6] },
+      "note": "The law came before the figures, so no inputs are printed.",
+      "inputs": {
+        "year": 2006, "valueBefore": 26.13, "catchUpBefore": 1,
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "damping factors only", "catchUp": "off", "fixedRise": 0 }
+      },
+      "rule": "fixed by law",
+      "printed": {
+        "value": 26.13
+      }
+    },
+    {
+      "year": 2007, "place": "DE-W", "shows": "a higher share for private saving slows the rise",
+      "paper": "Bundesrat 280/07", "url": "https://dserver.bundestag.de/brd/2007/0280-07.pdf", "published": "2007-04-27",
+      "pages": { "pay": [19], "rate": [11, 19], "ratio": [11, 18], "result": [8, 11, 13, 19] },
+      "setByLaw": ["catchUpBefore"],
+      "note": "Section 255d set the skipped cuts of 2005 and 2006 to 0.9825. Rises were not halved for them before 2011 (Bundestag 16/3794, page 14).",
+      "inputs": {
+        "year": 2007, "valueBefore": 26.13, "catchUpBefore": 0.9825,
+        "pay": { "last": 27730, "beforeLast": 27481, "beforeLastThen": 27481, "thirdLastThen": 27348, "insuredBeforeLast": 25877, "insuredThirdLast": 25732 },
+        "rate": { "last": 0.195, "beforeLast": 0.195 }, "saving": { "last": 0.02, "beforeLast": 0.015 }, "ratio": { "last": 0.5446, "beforeLast": 0.5487 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "damping factors only", "catchUp": "record only" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 27460, "payFactor": 1.0098, "rateFactor": 0.9937, "ageingFactor": 1.0019, "byFormula": 26.27,
+        "value": 26.27, "rise": 0.0054, "catchUp": 0.9825
+      }
+    },
+    {
+      "year": 2008, "place": "DE-W", "shows": "a higher contribution rate slows the rise",
+      "paper": "Bundestag 16/8744", "url": "https://dserver.bundestag.de/btd/16/087/1608744.pdf", "published": "2008-04-08",
+      "pages": { "pay": [10, 11], "rate": [6, 8], "ratio": [8, 10], "result": [6, 11, 12] },
+      "inputs": {
+        "year": 2008, "valueBefore": 26.27, "catchUpBefore": 0.9825,
+        "pay": { "last": 28166, "beforeLast": 27730, "beforeLastThen": 27730, "thirdLastThen": 27481, "insuredBeforeLast": 26068, "insuredThirdLast": 25877 },
+        "rate": { "last": 0.199, "beforeLast": 0.195 }, "saving": { "last": 0.02, "beforeLast": 0.02 }, "ratio": { "last": 0.5397, "beforeLast": 0.5446 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "damping factors only", "catchUp": "record only" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 27776, "payFactor": 1.014, "rateFactor": 0.9949, "ageingFactor": 1.0022, "byFormula": 26.56,
+        "value": 26.56, "rise": 0.011, "catchUp": 0.9825
+      }
+    },
+    {
+      "year": 2009, "place": "DE-W", "shows": "ageing factor above 1",
+      "paper": "Bundesrat 380/09", "url": "https://dserver.bundestag.de/brd/2009/0380-09.pdf", "published": "2009-04-22",
+      "pages": { "pay": [15, 16], "rate": [10, 16], "ratio": [14, 15], "result": [10, 16, 18] },
+      "inputs": {
+        "year": 2009, "valueBefore": 26.56, "catchUpBefore": 0.9825,
+        "pay": { "last": 28822, "beforeLast": 28166, "beforeLastThen": 28166, "thirdLastThen": 27730, "insuredBeforeLast": 26414, "insuredThirdLast": 26068 },
+        "rate": { "last": 0.199, "beforeLast": 0.199 }, "saving": { "last": 0.02, "beforeLast": 0.02 }, "ratio": { "last": 0.5329, "beforeLast": 0.5397 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "damping factors only", "catchUp": "record only" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 28234, "payFactor": 1.0208, "rateFactor": 1, "ageingFactor": 1.0031, "byFormula": 27.2,
+        "value": 27.2, "rise": 0.0241, "catchUp": 0.9825
+      }
+    },
+    {
+      "year": 2010, "place": "DE-W", "shows": "no cut at all although pay fell, the skipped cut is recorded",
+      "paper": "Bundesrat 236/10", "url": "https://dserver.bundestag.de/brd/2010/0236-10.pdf", "published": "2010-04-23",
+      "pages": { "pay": [13], "rate": [7, 13], "ratio": [12], "result": [9, 13, 16] },
+      "note": "Rises were not halved before 2011 (section 255g (2)); without a rise that makes no difference here.",
+      "inputs": {
+        "year": 2010, "valueBefore": 27.2, "catchUpBefore": 0.9825,
+        "pay": { "last": 28639, "beforeLast": 28822, "beforeLastThen": 28822, "thirdLastThen": 28166, "insuredBeforeLast": 26939, "insuredThirdLast": 26414 },
+        "rate": { "last": 0.199, "beforeLast": 0.199 }, "saving": { "last": 0.025, "beforeLast": 0.02 }, "ratio": { "last": 0.5438, "beforeLast": 0.5329 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "record only" }
+      },
+      "rule": "no cut",
+      "printed": {
+        "payBeforeLast": 28918, "payFactor": 0.9904, "rateFactor": 0.9936, "ageingFactor": 0.9949, "byFormula": 26.63,
+        "value": 27.2, "rise": 0, "catchUp": 0.9619
+      }
+    },
+    {
+      "year": 2010, "place": "DE-E", "shows": "no cut although pay rose: the damping factors were stronger",
+      "paper": "Bundesrat 236/10", "url": "https://dserver.bundestag.de/brd/2010/0236-10.pdf", "published": "2010-04-23",
+      "pages": { "pay": [14], "rate": [7, 14], "ratio": [12], "result": [9, 14, 15, 16] },
+      "inputs": {
+        "year": 2010, "valueBefore": 24.13, "catchUpBefore": 0.987,
+        "pay": { "last": 23070, "beforeLast": 22799, "beforeLastThen": 22799, "thirdLastThen": 22104, "insuredBeforeLast": 21188, "insuredThirdLast": 20659 },
+        "rate": { "last": 0.199, "beforeLast": 0.199 }, "saving": { "last": 0.025, "beforeLast": 0.02 }, "ratio": { "last": 0.5438, "beforeLast": 0.5329 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "record only" }
+      },
+      "rule": "no cut",
+      "printed": {
+        "payBeforeLast": 22929, "payFactor": 1.0061, "rateFactor": 0.9936, "ageingFactor": 0.9949, "byFormula": 24,
+        "value": 24.13, "rise": 0, "catchUp": 0.9817
+      }
+    },
+    {
+      "year": 2011, "place": "DE-W", "shows": "rise halved for the first time",
+      "paper": "Bundesrat 203/11", "url": "https://dserver.bundestag.de/brd/2011/0203-11.pdf", "published": "2011-04-13",
+      "pages": { "pay": [16], "rate": [9, 10, 16], "ratio": [15], "result": [16, 17, 20] },
+      "inputs": {
+        "year": 2011, "valueBefore": 27.2, "catchUpBefore": 0.9619,
+        "pay": { "last": 29294, "beforeLast": 28639, "beforeLastThen": 28639, "thirdLastThen": 28822, "insuredBeforeLast": 26980, "insuredThirdLast": 26939 },
+        "rate": { "last": 0.199, "beforeLast": 0.199 }, "saving": { "last": 0.03, "beforeLast": 0.025 }, "ratio": { "last": 0.5537, "beforeLast": 0.5438 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "halve rises" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 28414, "payFactor": 1.031, "rateFactor": 0.9936, "ageingFactor": 0.9954, "byFormula": 27.74, "halvedRise": 1.01,
+        "value": 27.47, "rise": 0.0099, "catchUp": 0.9715
+      }
+    },
+    {
+      "year": 2012, "place": "DE-W", "shows": "a large rise halved",
+      "paper": "Bundesrat 221/12", "url": "https://dserver.bundestag.de/brd/2012/0221-12.pdf", "published": "2012-04-19",
+      "pages": { "pay": [16, 17], "rate": [9, 10, 16, 17], "ratio": [15], "result": [16, 17, 21] },
+      "inputs": {
+        "year": 2012, "valueBefore": 27.47, "catchUpBefore": 0.9715,
+        "pay": { "last": 30367, "beforeLast": 29294, "beforeLastThen": 29294, "thirdLastThen": 28639, "insuredBeforeLast": 27406, "insuredThirdLast": 26980 },
+        "rate": { "last": 0.199, "beforeLast": 0.199 }, "saving": { "last": 0.035, "beforeLast": 0.03 }, "ratio": { "last": 0.5075, "beforeLast": 0.5537 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "halve rises" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 29498, "payFactor": 1.0295, "rateFactor": 0.9935, "ageingFactor": 1.0209, "byFormula": 28.68, "halvedRise": 1.022,
+        "value": 28.07, "rise": 0.0218, "catchUp": 0.9929
+      }
+    },
+    {
+      "year": 2012, "place": "DE-E", "shows": "last skipped cut made up, so more than half of the rise is paid",
+      "paper": "Bundesrat 221/12", "url": "https://dserver.bundestag.de/brd/2012/0221-12.pdf", "published": "2012-04-19",
+      "pages": { "pay": [18], "rate": [9, 10, 18], "ratio": [15], "result": [18, 19, 20, 21] },
+      "inputs": {
+        "year": 2012, "valueBefore": 24.37, "catchUpBefore": 0.9857,
+        "pay": { "last": 24070, "beforeLast": 23603, "beforeLastThen": 23603, "thirdLastThen": 23070, "insuredBeforeLast": 22051, "insuredThirdLast": 21489 },
+        "rate": { "last": 0.199, "beforeLast": 0.199 }, "saving": { "last": 0.035, "beforeLast": 0.03 }, "ratio": { "last": 0.5075, "beforeLast": 0.5537 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "halve rises" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 23533, "payFactor": 1.0228, "rateFactor": 0.9935, "ageingFactor": 1.0209, "byFormula": 25.28, "halvedRise": 1.0187,
+        "value": 24.92, "rise": 0.0226, "catchUp": 1
+      }
+    },
+    {
+      "year": 2013, "place": "DE-W", "shows": "ageing factor below 1, a small rise halved",
+      "paper": "Bundesrat 287/13", "url": "https://dserver.bundestag.de/brd/2013/0287-13.pdf", "published": "2013-04-17",
+      "pages": { "pay": [20, 21], "rate": [10, 20], "ratio": [19], "result": [20, 21, 24] },
+      "inputs": {
+        "year": 2013, "valueBefore": 28.07, "catchUpBefore": 0.9929,
+        "pay": { "last": 31330, "beforeLast": 30367, "beforeLastThen": 30367, "thirdLastThen": 29294, "insuredBeforeLast": 27949, "insuredThirdLast": 27406 },
+        "rate": { "last": 0.196, "beforeLast": 0.199 }, "saving": { "last": 0.04, "beforeLast": 0.035 }, "ratio": { "last": 0.5221, "beforeLast": 0.5075 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "halve rises" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 30868, "payFactor": 1.015, "rateFactor": 0.9974, "ageingFactor": 0.9928, "byFormula": 28.21, "halvedRise": 1.0025,
+        "value": 28.14, "rise": 0.0025, "catchUp": 0.9954
+      }
+    },
+    {
+      "year": 2014, "place": "DE-W", "shows": "last skipped cut made up, a lower contribution rate lifts the rise",
+      "paper": "Bundesrat 187/14", "url": "https://dserver.bundestag.de/brd/2014/0187-14.pdf", "published": "2014-04-30",
+      "pages": { "pay": [19, 20], "rate": [10, 20], "ratio": [18, 19], "result": [20, 21, 23] },
+      "inputs": {
+        "year": 2014, "valueBefore": 28.14, "catchUpBefore": 0.9954,
+        "pay": { "last": 32014, "beforeLast": 31330, "beforeLastThen": 31330, "thirdLastThen": 30367, "insuredBeforeLast": 28609, "insuredThirdLast": 27949 },
+        "rate": { "last": 0.189, "beforeLast": 0.196 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.5261, "beforeLast": 0.5221 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "halve rises" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 31578, "payFactor": 1.0138, "rateFactor": 1.0092, "ageingFactor": 0.9981, "byFormula": 28.74, "halvedRise": 1.0107,
+        "value": 28.61, "rise": 0.0167, "catchUp": 1
+      }
+    },
+    {
+      "year": 2015, "place": "DE-W", "shows": "plain formula, nothing left to make up",
+      "paper": "Bundesrat 206/15", "url": "https://dserver.bundestag.de/brd/2015/0206-15.pdf", "published": "2015-04-30",
+      "pages": { "pay": [18], "rate": [10, 18], "ratio": [17], "result": [18, 20] },
+      "inputs": {
+        "year": 2015, "valueBefore": 28.61, "catchUpBefore": 1,
+        "pay": { "last": 32563, "beforeLast": 32014, "beforeLastThen": 32014, "thirdLastThen": 31330, "insuredBeforeLast": 29340, "insuredThirdLast": 28609 },
+        "rate": { "last": 0.189, "beforeLast": 0.189 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.5258, "beforeLast": 0.5261 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "halve rises" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 31898, "payFactor": 1.0208, "rateFactor": 1, "ageingFactor": 1.0001, "byFormula": 29.21,
+        "value": 29.21, "rise": 0.021, "catchUp": 1
+      }
+    },
+    {
+      "year": 2016, "place": "DE-W", "shows": "plain formula, all three factors above 1",
+      "paper": "Bundesrat 199/16", "url": "https://dserver.bundestag.de/brd/2016/0199-16.pdf", "published": "2016-04-20",
+      "pages": { "pay": [18], "rate": [10, 18], "ratio": [17], "result": [18, 20] },
+      "inputs": {
+        "year": 2016, "valueBefore": 29.21, "catchUpBefore": 1,
+        "pay": { "last": 33474, "beforeLast": 32563, "beforeLastThen": 32563, "thirdLastThen": 32014, "insuredBeforeLast": 30129, "insuredThirdLast": 29340 },
+        "rate": { "last": 0.187, "beforeLast": 0.189 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.522, "beforeLast": 0.5258 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "halve rises" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 32254, "payFactor": 1.0378, "rateFactor": 1.0026, "ageingFactor": 1.0018, "byFormula": 30.45,
+        "value": 30.45, "rise": 0.0425, "catchUp": 1
+      }
+    },
+    {
+      "year": 2017, "place": "DE-W", "shows": "plain formula",
+      "paper": "Bundesrat 349/17", "url": "https://dserver.bundestag.de/brd/2017/0349-17.pdf", "published": "2017-04-27",
+      "pages": { "pay": [18], "rate": [10, 18], "ratio": [17], "result": [18, 20] },
+      "inputs": {
+        "year": 2017, "valueBefore": 30.45, "catchUpBefore": 1,
+        "pay": { "last": 34205, "beforeLast": 33474, "beforeLastThen": 33474, "thirdLastThen": 32563, "insuredBeforeLast": 30934, "insuredThirdLast": 30129 },
+        "rate": { "last": 0.187, "beforeLast": 0.187 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.525, "beforeLast": 0.522 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "halve rises" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 33515, "payFactor": 1.0206, "rateFactor": 1, "ageingFactor": 0.9986, "byFormula": 31.03,
+        "value": 31.03, "rise": 0.019, "catchUp": 1
+      }
+    },
+    {
+      "year": 2018, "place": "DE-W", "shows": "plain formula",
+      "paper": "Bundesrat 140/18", "url": "https://dserver.bundestag.de/brd/2018/0140-18.pdf", "published": "2018-04-25",
+      "pages": { "pay": [16, 17], "rate": [9, 10, 18], "ratio": [20, 21], "result": [21, 25] },
+      "note": "The formulas are set in a font the text search cannot read: look at the pictures of pages 20 and 21.",
+      "inputs": {
+        "year": 2018, "valueBefore": 31.03, "catchUpBefore": 1,
+        "pay": { "last": 35139, "beforeLast": 34205, "beforeLastThen": 34205, "thirdLastThen": 33474, "insuredBeforeLast": 31672, "insuredThirdLast": 30934 },
+        "rate": { "last": 0.187, "beforeLast": 0.187 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.5189, "beforeLast": 0.525 },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "halve rises" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 34138, "payFactor": 1.0293, "rateFactor": 1, "ageingFactor": 1.0029, "byFormula": 32.03,
+        "value": 32.03, "rise": 0.0322, "catchUp": 1
+      }
+    },
+    {
+      "year": 2019, "place": "DE-W", "shows": "first year with a floor, not needed",
+      "paper": "Bundesrat 202/19", "url": "https://dserver.bundestag.de/brd/2019/0202-19.pdf", "published": "2019-04-30",
+      "pages": { "pay": [18], "rate": [11, 19], "ratio": [22], "floor": [28, 29, 31, 33], "result": [22, 23] },
+      "setByLaw": ["netPayBefore"],
+      "note": "Net pay of 2018 was set by law. From 2019 to 2021 the papers print the level reached instead of the value for the floor.",
+      "inputs": {
+        "year": 2019, "valueBefore": 32.03, "catchUpBefore": 1,
+        "pay": { "last": 36146, "beforeLast": 35139, "beforeLastThen": 35139, "thirdLastThen": 34205, "insuredBeforeLast": 32387, "insuredThirdLast": 31672 },
+        "rate": { "last": 0.186, "beforeLast": 0.187 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.5057, "beforeLast": 0.5189 },
+        "floor": { "level": 0.48, "netPayBefore": 32064, "netShareBefore": 0.79625, "netShareNow": 0.80175, "netSharePension": 0.892, "following": false },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "off" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 35302, "payFactor": 1.0239, "rateFactor": 1.0013, "ageingFactor": 1.0064, "byFormula": 33.05,
+        "netPay": 33056.86, "level": 0.4816,
+        "value": 33.05, "rise": 0.0318
+      }
+    },
+    {
+      "year": 2020, "place": "DE-W", "shows": "two states of the data for pay before last",
+      "paper": "Bundesrat 191/20", "url": "https://dserver.bundestag.de/brd/2020/0191-20.pdf", "published": "2020-04-22",
+      "pages": { "pay": [18, 19], "rate": [19], "ratio": [22], "floor": [28, 29, 32, 33, 34], "result": [22, 23] },
+      "inputs": {
+        "year": 2020, "valueBefore": 33.05, "catchUpBefore": 1,
+        "pay": { "last": 37932, "beforeLast": 36846, "beforeLastThen": 36146, "thirdLastThen": 35139, "insuredBeforeLast": 33421, "insuredThirdLast": 32387 },
+        "rate": { "last": 0.186, "beforeLast": 0.186 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.5152, "beforeLast": 0.5188 },
+        "floor": { "level": 0.48, "netPayBefore": 33056.86, "netShareBefore": 0.80175, "netShareNow": 0.80125, "netSharePension": 0.891, "following": false },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "off" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 36729, "payFactor": 1.0328, "rateFactor": 1, "ageingFactor": 1.0017, "byFormula": 34.19,
+        "netPay": 34120.64, "level": 0.4821,
+        "value": 34.19, "rise": 0.0345
+      }
+    },
+    {
+      "year": 2021, "place": "DE-W", "shows": "no cut at all, and by law nothing is recorded for later",
+      "paper": "Bundesrat 339/21", "url": "https://dserver.bundestag.de/brd/2021/0339-21.pdf", "published": "2021-04-29",
+      "pages": { "pay": [18, 19], "rate": [19], "ratio": [22], "floor": [29, 31, 33, 34], "result": [13, 22] },
+      "note": "Section 255g held the catch-up at 1.0000 until June 2026 (Bundestag 19/4668, page 13). The law of 2022 changed that afterwards.",
+      "inputs": {
+        "year": 2021, "valueBefore": 34.19, "catchUpBefore": 1,
+        "pay": { "last": 37778, "beforeLast": 37883, "beforeLastThen": 37932, "thirdLastThen": 36846, "insuredBeforeLast": 33693, "insuredThirdLast": 33421 },
+        "rate": { "last": 0.186, "beforeLast": 0.186 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.5342, "beforeLast": 0.5152 },
+        "floor": { "level": 0.48, "netPayBefore": 34120.64, "netShareBefore": 0.80125, "netShareNow": 0.80025, "netSharePension": 0.89, "following": false },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "off" }
+      },
+      "rule": "no cut",
+      "printed": {
+        "payBeforeLast": 38685, "payFactor": 0.9766, "rateFactor": 1, "ageingFactor": 0.9908, "byFormula": 33.08,
+        "netPay": 33282.23, "level": 0.4937,
+        "value": 34.19, "rise": 0
+      }
+    },
+    {
+      "year": 2022, "place": "DE-W", "shows": "skipped cut made up in full within one rise",
+      "paper": "Bundestag 20/1680", "url": "https://dserver.bundestag.de/btd/20/016/2001680.pdf", "published": "2022-05-06",
+      "pages": { "pay": [34], "rate": [35], "ratio": [38], "floor": [39, 41, 42, 43, 50], "result": [38, 44, 45, 49] },
+      "setByLaw": ["catchUpBefore", "netPayBefore"],
+      "note": "After a revision of the statistics this law also set the catch-up (page 28) and net pay of 2021 anew (33,992.16, not 33,282.23, page 26).",
+      "inputs": {
+        "year": 2022, "valueBefore": 34.19, "catchUpBefore": 0.9883,
+        "pay": { "last": 39095, "beforeLast": 37780, "beforeLastThen": 37778, "thirdLastThen": 37883, "insuredBeforeLast": 34352, "insuredThirdLast": 33693 },
+        "rate": { "last": 0.186, "beforeLast": 0.186 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.518, "beforeLast": 0.5342 },
+        "floor": { "level": 0.48, "netPayBefore": 33992.16, "netShareBefore": 0.80025, "netShareNow": 0.80025, "netSharePension": 0.89, "following": false },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "in full" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 36953, "payFactor": 1.058, "rateFactor": 1, "ageingFactor": 1.0076, "byFormula": 36.45, "halvedRise": 1.0331,
+        "netPay": 35963.71, "byFloor": 35.92, "level": 0.4814,
+        "value": 36.02, "rise": 0.0535, "catchUp": 1
+      }
+    },
+    {
+      "year": 2023, "place": "DE-W", "shows": "formula just above the floor",
+      "paper": "Bundesrat 181/23", "url": "https://dserver.bundestag.de/brd/2023/0181-23.pdf", "published": "2023-04-26",
+      "pages": { "pay": [19], "rate": [20], "ratio": [23], "floor": [25, 27, 29, 36], "result": [23, 29, 34] },
+      "inputs": {
+        "year": 2023, "valueBefore": 36.02, "catchUpBefore": 1,
+        "pay": { "last": 40800, "beforeLast": 39042, "beforeLastThen": 39095, "thirdLastThen": 37780, "insuredBeforeLast": 35547, "insuredThirdLast": 34352 },
+        "rate": { "last": 0.186, "beforeLast": 0.186 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.52, "beforeLast": 0.518 },
+        "floor": { "level": 0.48, "netPayBefore": 35963.71, "netShareBefore": 0.80025, "netShareNow": 0.79775, "netSharePension": 0.8885, "following": false },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "in full" }
+      },
+      "rule": "formula",
+      "printed": {
+        "payBeforeLast": 39043, "payFactor": 1.045, "rateFactor": 1, "ageingFactor": 0.999, "byFormula": 37.6,
+        "netPay": 37465.57, "byFloor": 37.49, "level": 0.4815,
+        "value": 37.6, "rise": 0.0439, "catchUp": 1
+      }
+    },
+    {
+      "year": 2024, "place": "DE", "shows": "floor decides for the first time, by one cent",
+      "paper": "Bundesrat 188/24", "url": "https://dserver.bundestag.de/brd/2024/0188-24.pdf", "published": "2024-04-24",
+      "pages": { "pay": [17], "rate": [18], "ratio": [21], "floor": [23, 25, 27, 30], "result": [22, 28] },
+      "note": "One value for the whole country from here on, but still set with pay of the western states.",
+      "inputs": {
+        "year": 2024, "valueBefore": 37.6, "catchUpBefore": 1,
+        "pay": { "last": 43085, "beforeLast": 40626, "beforeLastThen": 40800, "thirdLastThen": 39042, "insuredBeforeLast": 36680, "insuredThirdLast": 35547 },
+        "rate": { "last": 0.186, "beforeLast": 0.186 }, "saving": { "last": 0.04, "beforeLast": 0.04 }, "ratio": { "last": 0.5234, "beforeLast": 0.52 },
+        "floor": { "level": 0.48, "netPayBefore": 37465.57, "netShareBefore": 0.79775, "netShareNow": 0.7955, "netSharePension": 0.8845, "following": false },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "in full" }
+      },
+      "rule": "floor",
+      "printed": {
+        "payBeforeLast": 41144, "payFactor": 1.0472, "rateFactor": 1, "ageingFactor": 0.9984, "byFormula": 39.31,
+        "netPay": 39124.09, "byFloor": 39.32, "level": 0.48,
+        "value": 39.32, "rise": 0.0457, "catchUp": 1
+      }
+    },
+    {
+      "year": 2025, "place": "DE", "shows": "following the floor",
+      "paper": "Bundesrat 190/25", "url": "https://dserver.bundestag.de/brd/2025/0190-25.pdf", "published": "2025-04-30",
+      "pages": { "pay": [18], "floor": [16, 19, 20, 21, 22, 23, 25], "result": [23] },
+      "note": "Formula suspended, so only the pay factor is printed. From here on pay of the whole country, also for the years before (section 255d (4)).",
+      "inputs": {
+        "year": 2025, "valueBefore": 39.32, "catchUpBefore": 1,
+        "pay": { "last": 46058, "beforeLast": 43727, "beforeLastThen": 42262, "thirdLastThen": 39827, "insuredBeforeLast": 37735, "insuredThirdLast": 36124 },
+        "floor": { "level": 0.48, "netPayBefore": 39124.09, "netShareBefore": 0.7955, "netShareNow": 0.7905, "netSharePension": 0.8785, "following": true },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "in full" }
+      },
+      "rule": "floor",
+      "printed": {
+        "payBeforeLast": 44419, "payFactor": 1.0369,
+        "netPay": 40312.19, "byFloor": 40.79, "level": 0.48,
+        "value": 40.79, "rise": 0.0374, "catchUp": 1
+      }
+    },
+    {
+      "year": 2026, "place": "DE", "shows": "following the floor",
+      "paper": "Bundesrat 243/26", "url": "https://dserver.bundestag.de/brd/2026/0243-26.pdf", "published": "2026-04-30",
+      "pages": { "pay": [17], "floor": [15, 18, 20, 21, 22], "result": [22] },
+      "inputs": {
+        "year": 2026, "valueBefore": 40.79, "catchUpBefore": 1,
+        "pay": { "last": 48065, "beforeLast": 45982, "beforeLastThen": 46058, "thirdLastThen": 43727, "insuredBeforeLast": 39640, "insuredThirdLast": 37735 },
+        "floor": { "level": 0.48, "netPayBefore": 40312.19, "netShareBefore": 0.7905, "netShareNow": 0.7885, "netSharePension": 0.8765, "following": true },
+        "rules": { "ageingWeight": 0.25, "insuredPayCorrection": true, "guarantee": "no cut at all", "catchUp": "in full" }
+      },
+      "rule": "floor",
+      "printed": {
+        "payBeforeLast": 46106, "payFactor": 1.0425,
+        "netPay": 41920.39, "byFloor": 42.52,
+        "value": 42.52, "rise": 0.0424, "catchUp": 1
+      }
+    }
+  ]
+}

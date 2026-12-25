@@ -1,0 +1,161 @@
+{
+  "about": "Numbers of German pension law for points.ts. Every block names its source and how it moves on. A change of law is a new entry, old entries stay.",
+  "read": "2026-12-25",
+  "averagePay": {
+    "about": "Average pay of the insured, a year (Durchschnittsentgelt). German marks until 2001, euros from 2002",
+    "moves": "with pay",
+    "source": [
+      "1960 to 2024 and 2026: SGB VI annex 1, https://www.gesetze-im-internet.de/sgb_6/anlage_1.html",
+      "2025 and 2027: Bundesrat 576/26, page 6, https://dserver.bundestag.de/brd/2026/0576-26.pdf (agreed on 20 November 2026)"
+    ],
+    "provisional": [2026, 2027],
+    "byYear": {
+      "1960": 6101, "1961": 6723, "1962": 7328, "1963": 7775, "1964": 8467, "1965": 9229, "1966": 9893, "1967": 10219, "1968": 10842, "1969": 11839,
+      "1970": 13343, "1971": 14931, "1972": 16335, "1973": 18295, "1974": 20381, "1975": 21808, "1976": 23335, "1977": 24945, "1978": 26242, "1979": 27685,
+      "1980": 29485, "1981": 30900, "1982": 32198, "1983": 33293, "1984": 34292, "1985": 35286, "1986": 36627, "1987": 37726, "1988": 38896, "1989": 40063,
+      "1990": 41946, "1991": 44421, "1992": 46820, "1993": 48178, "1994": 49142, "1995": 50665, "1996": 51678, "1997": 52143, "1998": 52925, "1999": 53507,
+      "2000": 54256, "2001": 55216, "2002": 28626, "2003": 28938, "2004": 29060, "2005": 29202, "2006": 29494, "2007": 29951, "2008": 30625, "2009": 30506,
+      "2010": 31144, "2011": 32100, "2012": 33002, "2013": 33659, "2014": 34514, "2015": 35363, "2016": 36187, "2017": 37077, "2018": 38212, "2019": 39301,
+      "2020": 39167, "2021": 40463, "2022": 42053, "2023": 44732, "2024": 47085, "2025": 49147, "2026": 51944, "2027": 53452
+    }
+  },
+  "incomeLimit": {
+    "about": "Pay above it earns no points and costs no contributions, a year (Beitragsbemessungsgrenze). Same currencies; until 2024 for the West",
+    "moves": "with pay",
+    "source": [
+      "1960 to 2026: SGB VI annex 2, https://www.gesetze-im-internet.de/sgb_6/anlage_2.html",
+      "2027: Bundesrat 576/26, page 6, https://dserver.bundestag.de/brd/2026/0576-26.pdf"
+    ],
+    "byYear": {
+      "1960": 10200, "1961": 10800, "1962": 11400, "1963": 12000, "1964": 13200, "1965": 14400, "1966": 15600, "1967": 16800, "1968": 19200, "1969": 20400,
+      "1970": 21600, "1971": 22800, "1972": 25200, "1973": 27600, "1974": 30000, "1975": 33600, "1976": 37200, "1977": 40800, "1978": 44400, "1979": 48000,
+      "1980": 50400, "1981": 52800, "1982": 56400, "1983": 60000, "1984": 62400, "1985": 64800, "1986": 67200, "1987": 68400, "1988": 72000, "1989": 73200,
+      "1990": 75600, "1991": 78000, "1992": 81600, "1993": 86400, "1994": 91200, "1995": 93600, "1996": 96000, "1997": 98400, "1998": 100800, "1999": 102000,
+      "2000": 103200, "2001": 104400, "2002": 54000, "2003": 61200, "2004": 61800, "2005": 62400, "2006": 63000, "2007": 63000, "2008": 63600, "2009": 64800,
+      "2010": 66000, "2011": 66000, "2012": 67200, "2013": 69600, "2014": 71400, "2015": 72600, "2016": 74400, "2017": 76200, "2018": 78000, "2019": 80400,
+      "2020": 82800, "2021": 85200, "2022": 84600, "2023": 87600, "2024": 90600, "2025": 96600, "2026": 101400, "2027": 106200
+    }
+  },
+  "euro": {
+    "about": "German marks for one euro. Figures from this year on are in euros",
+    "moves": "not at all",
+    "source": ["Regulation (EC) 2866/98, article 1, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31998R2866"],
+    "from": 2002,
+    "marks": 1.95583
+  },
+  "raisingChildren": {
+    "about": "Months after a birth that count as if the parent earned average pay (Kindererziehungszeit). Births before 1992 have entries of their own",
+    "moves": "by decision",
+    "source": [
+      "SGB VI §§ 56 (5) and 70 (2), https://www.gesetze-im-internet.de/sgb_6/__70.html",
+      "12, 24, 30 months: brochure 402, page 9, https://gleichstellung.thuenen.de/fileadmin/gleichstellung/Broschueren/kindererziehung_plus_fuer_die_rente.pdf",
+      "36 months from 2027, for pensions that start before 2028 as a supplement (§ 307d): Federal Law Gazette 2025 I 362, pages 3 and 5 to 7,",
+      "https://www.recht.bund.de/bgbl/1/2025/362/regelungstext.pdf?__blob=publicationFile&v=2"
+    ],
+    "pointsPerMonth": 0.0833,
+    "birthsFrom": 1992,
+    "months": 36,
+    "olderBirths": [
+      { "from": "1992-01-01", "months": 12 },
+      { "from": "2014-07-01", "months": 24 },
+      { "from": "2019-01-01", "months": 30 },
+      { "from": "2027-01-01", "months": 36 }
+    ]
+  },
+  "childUnderTen": {
+    "about": "Extra points for low pay while a child is under ten, and for two or more children under ten at the same time",
+    "moves": "by decision",
+    "source": ["SGB VI §§ 57 and 70 (3a), https://www.gesetze-im-internet.de/sgb_6/__70.html"],
+    "untilMonths": 120,
+    "fromYear": 1992,
+    "insuredMonths": 300,
+    "shareOfPay": 0.5,
+    "mostPerMonth": 0.0278,
+    "togetherAtMost": 0.0833
+  },
+  "ages": {
+    "about": "Age at which an old-age pension can start, by year of birth. The first entry also holds for everybody born earlier, the last for later",
+    "moves": "by decision",
+    "source": [
+      "regular: SGB VI §§ 35 and 235 (2), https://www.gesetze-im-internet.de/sgb_6/__235.html",
+      "after 45 years: SGB VI §§ 38 and 236b (2), https://www.gesetze-im-internet.de/sgb_6/__236b.html",
+      "earliest: SGB VI § 36, https://www.gesetze-im-internet.de/sgb_6/__36.html"
+    ],
+    "regular": {
+      "years": 65,
+      "plusMonths": {
+        "1946": 0, "1947": 1, "1948": 2, "1949": 3, "1950": 4, "1951": 5, "1952": 6, "1953": 7, "1954": 8, "1955": 9, "1956": 10, "1957": 11,
+        "1958": 12, "1959": 14, "1960": 16, "1961": 18, "1962": 20, "1963": 22, "1964": 24
+      }
+    },
+    "after45Years": {
+      "years": 63,
+      "plusMonths": {
+        "1952": 0, "1953": 2, "1954": 4, "1955": 6, "1956": 8, "1957": 10, "1958": 12, "1959": 14, "1960": 16, "1961": 18, "1962": 20, "1963": 22, "1964": 24
+      }
+    },
+    "earliest": { "years": 63 }
+  },
+  "startFactor": {
+    "about": "What each month before the regular age takes from the pension, and each month after it adds (Zugangsfaktor)",
+    "moves": "by decision",
+    "source": ["SGB VI § 77 (2), https://www.gesetze-im-internet.de/sgb_6/__77.html"],
+    "earlyPerMonth": 0.003,
+    "latePerMonth": 0.005
+  },
+  "insuredMonths": {
+    "about": "Insured months a pension needs (Wartezeit)",
+    "moves": "by decision",
+    "source": ["SGB VI §§ 50 and 51, https://www.gesetze-im-internet.de/sgb_6/__50.html"],
+    "regular": 60,
+    "earliest": 420,
+    "after45Years": 540
+  },
+  "longService": {
+    "about": "Supplement for long years on low pay (Grundrente): points a month are doubled up to a cap, which rises between 33 and 35 years",
+    "moves": "by decision",
+    "source": ["SGB VI § 76g, https://www.gesetze-im-internet.de/sgb_6/__76g.html"],
+    "fromMonths": 396,
+    "fullMonths": 420,
+    "leastPerMonth": 0.025,
+    "capFrom": 0.0334,
+    "capStep": 0.001389,
+    "capFull": 0.0667,
+    "share": 0.875,
+    "mostMonths": 420
+  },
+  "pensionerContributions": {
+    "about": "Full rates on a statutory pension. The pensioner pays half of both health rates, all of care, and the last one only without children",
+    "moves": "by decision",
+    "source": [
+      "who pays health: SGB V § 249a, https://www.gesetze-im-internet.de/sgb_5/__249a.html",
+      "who pays care: SGB XI § 59 (1) and (5), https://www.gesetze-im-internet.de/sgb_11/__59.html",
+      "health: SGB V § 241, https://www.gesetze-im-internet.de/sgb_5/__241.html",
+      "health extra and care 2024: Bundesrat 188/24, page 24, https://dserver.bundestag.de/brd/2024/0188-24.pdf",
+      "health extra and care 2025: Bundesrat 190/25, page 19, https://dserver.bundestag.de/brd/2025/0190-25.pdf",
+      "health extra and care 2026: Bundesrat 243/26, page 18, https://dserver.bundestag.de/brd/2026/0243-26.pdf",
+      "health extra 2027: health ministry, 30 October 2026,",
+      "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html",
+      "without children until 2026: SGB XI § 55 (3), https://www.gesetze-im-internet.de/sgb_11/__55.html",
+      "care and without children 2027: Bundesrat 727/26, page 37, https://dserver.bundestag.de/brd/2026/0727-26.pdf"
+    ],
+    "byYear": {
+      "2024": { "health": 0.146, "healthExtra": 0.017, "care": 0.034, "careWithoutChildren": 0.006 },
+      "2025": { "health": 0.146, "healthExtra": 0.025, "care": 0.036, "careWithoutChildren": 0.006 },
+      "2026": { "health": 0.146, "healthExtra": 0.029, "care": 0.036, "careWithoutChildren": 0.006 },
+      "2027": { "health": 0.146, "healthExtra": 0.029, "care": 0.036, "careWithoutChildren": 0.009 }
+    }
+  },
+  "typicalLives": {
+    "about": "Our choice, not law: 45 years of work up to the regular age as in the standard pension, children at about the average ages of mothers in 2024",
+    "moves": "by decision",
+    "source": [
+      "45 years: SGB VI § 154a (2), https://www.gesetze-im-internet.de/sgb_6/__154a.html",
+      "30.4 and 32.5 years at the first and second birth: Destatis, https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_20_p002.html"
+    ],
+    "birthYears": [1965, 1980, 1995, 2010],
+    "yearsOfWork": 45,
+    "agesAtBirth": [30, 32],
+    "partTime": { "fromAge": 30, "years": 10, "pay": 0.5 }
+  }
+}

@@ -1,11 +1,7 @@
-// Block: German income tax and contributions for employees. Wraps the Zenarios tax code; knows nothing about parties or files.
-// Law of 2024 is the starting point. A shared package would be cleaner than this import from the neighbouring repository.
-import { homedir } from "node:os";
-import { registerHooks } from "node:module";
-registerHooks({ resolve(name, ctx, next) { try { return next(name, ctx); } catch (e) { if (name.startsWith(".") && !/\.[cm]?[jt]s$/.test(name)) return next(`${name}.ts`, ctx); throw e; } } });
-const V = `${homedir()}/Code/tests/zenarios-web/src/lib/calc/vendor/zenarios/`;
-const { estimateGermanTax } = await import(V + "germanyTax.ts");
-const { GERMANY_PARAMS } = await import(V + "germanyParams.ts");
+// Block: German income tax and contributions for employees. Wraps rules/de/tax; knows nothing about parties or files. Law of 2024 is the starting point.
+import { householdTaxes } from "../../rules/de/tax/household.ts";
+import { taxLaw } from "../../rules/de/tax/law.ts";
+import { cornersOf, tariffFrom } from "../../rules/de/tax/tariff.ts";
 
 const euro = (min, max, about) => ({ unit: "euros a year", min, max, about }), share = (about) => ({ unit: "share", min: 0, max: 1, about });
 export const levers = {
@@ -23,26 +19,53 @@ export const levers = {
   work_expenses: euro(0, 20_000, "flat deduction for work expenses"),
   payment_per_person: euro(0, 50_000, "flat payment to everybody"),
 };
-const LAW = { basic_allowance: 11_784, second_zone_from: 17_005, second_zone_rate: 0.2397, top_rate_from: 66_760, top_rate: 0.42, extra_rate_from: 1_000_000, extra_rate: 0, highest_rate_from: 277_825, highest_rate: 0.45, solidarity_rate: 0.055, solidarity_free_tax: 18_130, work_expenses: 1_230, payment_per_person: 0 };
+const START = taxLaw(2024), CORNERS = cornersOf(START);
+const LAW = {
+  basic_allowance: CORNERS.basicAllowance, second_zone_from: CORNERS.secondZoneFrom, second_zone_rate: CORNERS.secondZoneRate,
+  top_rate_from: CORNERS.topRateFrom, top_rate: CORNERS.topRate, extra_rate_from: 1_000_000, extra_rate: 0,
+  highest_rate_from: CORNERS.highestRateFrom, highest_rate: CORNERS.highestRate,
+  solidarity_rate: START.solidarityRate, solidarity_free_tax: START.solidarityExemptionSingle, work_expenses: START.employeeLumpSum, payment_per_person: 0,
+};
 export const outcomes = { take_home_change: { unit: "euros a year", about: "change in yearly take-home income" } };
 
-function parameters(l) {
-  const e0 = l.basic_allowance, e1 = Math.max(e0, l.second_zone_from), t1 = e1 === e0 ? 0.14 : l.second_zone_rate, y = (e1 - e0) / 1e4, z = (l.top_rate_from - e1) / 1e4;
-  const zone2 = y > 0 ? [((t1 - 0.14) * 1e4) / (2 * y), 1_400] : [0, 0], c = (zone2[0] * y + zone2[1]) * y;
-  const zone3 = [((l.top_rate - t1) * 1e4) / (2 * z), t1 * 1e4, c], d = l.top_rate * l.top_rate_from - ((zone3[0] * z + zone3[1]) * z + c);
-  return { ...GERMANY_PARAMS[2025], pensionCeiling: 90_600, healthCeiling: 62_100, healthRate: 0.0815, careRate: 0.017, minijobLimitMonthly: 538,
-    basicAllowance: e0, zone2Limit: e1, zone3Limit: l.top_rate_from, zone4Limit: l.highest_rate_from, zone2, zone3, zone4: [l.top_rate, d],
-    zone5: [l.highest_rate, l.highest_rate * l.highest_rate_from - (l.top_rate * l.highest_rate_from - d)], employeeLumpSum: l.work_expenses,
-    solidarityRate: l.solidarity_rate, solidarityPhaseInRate: l.solidarity_rate ? 0.119 : 0, solidarityExemptionSingle: l.solidarity_free_tax, solidarityExemptionJoint: 2 * l.solidarity_free_tax };
+/** The law with the levers of a plan in it. Impossible brackets are refused with the reason. */
+function parameters(plan) {
+  // Without a first zone the second one starts at the entry rate.
+  const secondZoneRate = plan.second_zone_from === plan.basic_allowance ? CORNERS.entryRate : plan.second_zone_rate;
+  const tariff = tariffFrom({
+    basicAllowance: plan.basic_allowance, entryRate: CORNERS.entryRate, secondZoneFrom: plan.second_zone_from, secondZoneRate,
+    topRateFrom: plan.top_rate_from, topRate: plan.top_rate, highestRateFrom: plan.highest_rate_from, highestRate: plan.highest_rate,
+  });
+  return {
+    ...START, ...tariff, employeeLumpSum: plan.work_expenses, solidarityRate: plan.solidarity_rate,
+    solidarityExemptionSingle: plan.solidarity_free_tax, solidarityExemptionJoint: 2 * plan.solidarity_free_tax,
+  };
 }
-function net(l, { adults, pay }) {
-  const earner = { salary: pay, statutoryInsured: true, pension: 0, pensionTaxableShare: 1, otherTaxable: 0, age: 40 };
-  const r = estimateGermanTax(parameters(l), adults === 2 ? [earner, { ...earner, salary: 0 }] : [earner], { filing: adults === 2 ? "joint" : "individual", churchTax: false, region: "NW", childless: true, taxYear: 2025 });
-  return pay - r.incomeTax - r.solidarity - r.social.reduce((a, b) => a + b, 0) - adults * Math.max(0, r.taxableIncome / adults - l.extra_rate_from) * l.extra_rate + adults * l.payment_per_person;
+const employee = (salary) => ({ salary, pension: 0, pensionTaxableShare: 1, childless: true, age: 40 });
+function takeHome(plan, law, { adults, pay }) {
+  const taxes = householdTaxes(law, adults === 2 ? [employee(pay), employee(0)] : [employee(pay)]);
+  const extraTax = adults * Math.max(0, taxes.taxableIncome / adults - plan.extra_rate_from) * plan.extra_rate;
+  return taxes.takeHome - extraTax + adults * plan.payment_per_person;
 }
 /** changes: { lever: number }. Returns one row per household of the manifest. */
 export function run(changes, { households }) {
-  const plan = { ...LAW, ...changes };
-  return households.flatMap(({ adults, pay }) => pay.map((p) => ({ outcome: "take_home_change", case: `${adults === 2 ? "couple, one earner" : "single"}, ${p.toLocaleString("en")} euros`, value: net(plan, { adults, pay: p }) - net(LAW, { adults, pay: p }) })));
+  const plan = { ...LAW, ...changes }, law = parameters(plan), today = parameters(LAW);
+  return households.flatMap(({ adults, pay }) => pay.map((p) => {
+    const household = { adults, pay: p }, name = `${adults === 2 ? "couple, one earner" : "single"}, ${p.toLocaleString("en")} euros`;
+    return { outcome: "take_home_change", case: name, value: takeHome(plan, law, household) - takeHome(LAW, today, household) };
+  }));
 }
-export { net, LAW, parameters, estimateGermanTax }; // for backtests/design-checks
+
+// For backtests/design-checks, which were written for the first version of this block.
+/** Take-home income under a plan, not a number if its brackets are impossible: paired_runs.mjs asks for one such plan and prints the answer. */
+function net(plan, household) {
+  let law;
+  try { law = parameters(plan); } catch { return NaN; }
+  return takeHome(plan, law, household);
+}
+/** The names times_ten.mjs reads. */
+function estimateGermanTax(law, people) {
+  const { contributions, solidarity, incomeTax, taxableIncome } = householdTaxes(law, people.map(({ salary }) => employee(salary)));
+  return { incomeTax, solidarity, taxableIncome, social: contributions.map((paid) => Object.values(paid).reduce((a, b) => a + b, 0)) };
+}
+export { net, LAW, parameters, estimateGermanTax };

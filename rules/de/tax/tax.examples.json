@@ -1,0 +1,72 @@
+{
+  "about": [
+    "Published results that the tax rules have to meet. Test data for tax.test.ts. page: PDF page as tools/source.mjs counts it.",
+    "Both tables of the finance ministry were read by a script. The results of ZEW are printed inside pictures and were read by eye, twice."
+  ],
+  "wageTax2026": {
+    "about": "Wage tax of a year for employees insured in every branch, without children, average extra contribution 2.9%",
+    "source": "Finance ministry, Programmablaufplan Lohnsteuer 2026, Allgemeine maschinelle Jahreslohnsteuer 2026 (Prüftabelle), 12 November 2025", "page": 39,
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/Steuerarten/Lohnsteuer/Programmablaufplan/2025-11-12-PAP-2026-anlage-1.pdf?__blob=publicationFile&v=2",
+    "columns": ["gross pay", "single (class I)", "couple with one earner (class III)"],
+    "rows": [
+      [5000, 0, 0], [7500, 0, 0], [10000, 0, 0], [12500, 0, 0], [15000, 0, 0], [17500, 51, 0], [20000, 380, 0], [22500, 782, 0],
+      [25000, 1251, 0], [27500, 1742, 0], [30000, 2248, 0], [32500, 2767, 0], [35000, 3300, 294], [37500, 3847, 628], [40000, 4407, 1000],
+      [42500, 4982, 1406], [45000, 5570, 1850], [47500, 6172, 2324], [50000, 6788, 2810], [52500, 7417, 3302], [55000, 8060, 3802],
+      [57500, 8718, 4308], [60000, 9389, 4822], [62500, 10073, 5342], [65000, 10772, 5870], [67500, 11484, 6402], [70000, 12220, 6952],
+      [72500, 13062, 7574], [75000, 13922, 8206], [77500, 14799, 8846], [80000, 15694, 9496], [82500, 16607, 10154], [85000, 17538, 10822],
+      [87500, 18486, 11498], [90000, 19438, 12182], [92500, 20390, 12876], [95000, 21343, 13580], [97500, 22295, 14292], [100000, 23248, 15012],
+      [102500, 24243, 15774], [105000, 25293, 16590], [107500, 26343, 17416], [110000, 27393, 18252]
+    ]
+  },
+  "taxFreePensions2026": {
+    "about": "Highest pension of 2026 on which a single pensioner without other income pays no tax. The table leaves out the extra contribution of the health insurers",
+    "source": "Finance ministry, Übersicht zur Rentenbesteuerung 2026, 17 June 2026", "page": 1,
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerliche_Themengebiete/Rentenbesteuerung/2026-06-17-Rentenbesteuerung-2026.pdf?__blob=publicationFile&v=3",
+    "columns": ["year the pension started", "taxed share of a new pension", "pension a year", "taxed part of it, higher after years of rises"],
+    "rows": [
+      [2005, 0.5, 20295, 14699], [2006, 0.52, 19961, 14663], [2007, 0.54, 19677, 14632], [2008, 0.56, 19504, 14613], [2009, 0.58, 19281, 14589],
+      [2010, 0.6, 18976, 14556], [2011, 0.62, 18745, 14530], [2012, 0.64, 18580, 14512], [2013, 0.66, 18412, 14494], [2014, 0.68, 18211, 14472],
+      [2015, 0.7, 18089, 14459], [2016, 0.72, 17970, 14445], [2017, 0.74, 17774, 14424], [2018, 0.76, 17570, 14402], [2019, 0.78, 17367, 14380],
+      [2020, 0.8, 17087, 14350], [2021, 0.81, 17021, 14342], [2022, 0.82, 17036, 14344], [2023, 0.825, 17120, 14353], [2024, 0.83, 17163, 14357],
+      [2025, 0.835, 17201, 14362], [2026, 0.84, 17084, 14350]
+    ]
+  },
+  "zew2025": {
+    "about": "Change in yearly take-home income of employees without children, five programmes for the election of 2025 against the law of 2024. Die Linke and BSW are left out because the study leaves one corner of their curve open. The lowest pay level is left out because benefits decide it.",
+    "source": "ZEW Mannheim, Reformvorschläge der Parteien zur Bundestagswahl 2025, 17 January 2025: rules on pages 6 to 10, results in figures 33 (page 47) and 36 (page 50)",
+    "url": "https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf",
+    "households": [{ "name": "single", "adults": 1, "pay": [40000, 60000, 80000, 120000] }, { "name": "couple with one earner", "adults": 2, "pay": [60000, 80000, 120000, 180000] }],
+    "programmes": [
+      {
+        "name": "SPD", "page": 6, "paymentPerPerson": 136,
+        "corners": { "basicAllowance": 13230, "secondZoneFrom": 18451, "topRateFrom": 77021, "topRate": 0.45, "highestRateFrom": 210000, "highestRate": 0.47 },
+        "law": { "solidarityExemptionSingle": 21189, "solidarityExemptionJoint": 42378 },
+        "results": [[554, 650, 765, 156], [1027, 1126, 1361, 1791]]
+      },
+      {
+        "name": "CDU/CSU", "page": 7, "paymentPerPerson": 0,
+        "corners": { "basicAllowance": 11884, "secondZoneRate": 0.21, "topRateFrom": 80000, "highestRateFrom": 295328 },
+        "law": { "solidarityRate": 0 },
+        "results": [[538, 1119, 1854, 3999], [589, 1179, 2623, 5796]]
+      },
+      {
+        "name": "Grüne", "page": 8, "paymentPerPerson": 136, "extraStep": { "from": 100000, "rate": 0.015 },
+        "corners": { "basicAllowance": 12500, "topRateFrom": 73500, "topRate": 0.465, "highestRateFrom": 250000, "highestRate": 0.5 },
+        "law": { "solidarityRate": 0, "employeeLumpSum": 1500 },
+        "results": [[316, 204, -32, 79], [600, 538, 199, -74]]
+      },
+      {
+        "name": "FDP", "page": 9, "paymentPerPerson": 136,
+        "corners": { "basicAllowance": 12784, "secondZoneFrom": 12784, "secondZoneRate": 0.14, "topRateFrom": 96600, "highestRateFrom": 295328 },
+        "law": { "solidarityRate": 0 },
+        "results": [[1729, 3209, 4940, 8378], [2141, 3730, 7348, 13841]]
+      },
+      {
+        "name": "AfD", "page": 10, "paymentPerPerson": 0,
+        "corners": { "basicAllowance": 15000 },
+        "law": { "solidarityRate": 0, "employeeLumpSum": 2000 },
+        "results": [[833, 878, 928, 2710], [1423, 1448, 1503, 2894]]
+      }
+    ]
+  }
+}
