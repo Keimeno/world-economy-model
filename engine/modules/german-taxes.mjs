@@ -45,3 +45,4 @@ export function run(changes, { households }) {
   const plan = { ...LAW, ...changes };
   return households.flatMap(({ adults, pay }) => pay.map((p) => ({ outcome: "take_home_change", case: `${adults === 2 ? "couple, one earner" : "single"}, ${p.toLocaleString("en")} euros`, value: net(plan, { adults, pay: p }) - net(LAW, { adults, pay: p }) })));
 }
+export { net, LAW, parameters, estimateGermanTax }; // for backtests/design-checks

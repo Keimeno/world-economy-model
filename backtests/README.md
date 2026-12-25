@@ -80,7 +80,7 @@ Apple M5 Pro, 15 cores, made-up data of realistic size.
 | Work | Rust, 1 core | JavaScript, 1 core | Rust, 15 cores |
 | --- | --- | --- | --- |
 | One scenario through 80 countries x 50 industries | 26 ms | 289 ms | 3.4 ms |
-| The same, 10,000 variants x 10 years | | | about 6 minutes |
+| The same, 10,000 variants x 10 years | | | about 6 minutes, see below |
 | A smaller world (40 regions x 20 industries), 10,000 variants x 10 years | | | 8 seconds |
 | 1 million people, month by month for 10 years, simple behaviour | 0.23 s | 1.1 s | |
 | All 84 million people in Germany, the same | | | 1.5 s |
@@ -88,7 +88,10 @@ Apple M5 Pro, 15 cores, made-up data of realistic size.
 The full German tax and contribution rules from Zenarios, as they are, in TypeScript: 2.6 million people a second on one
 core.
 
-What it means: Rust is 11 times faster for the world model and worth it there. The household part does not need it. These
+This is the simplest version, a shock passed on in fixed proportions. With prices, demand and wages that adjust until everything fits, a solution takes about 4 times as
+long ([`design-checks/trade_solver.rs`](design-checks/trade_solver.rs), made-up data, 17 rounds on average): roughly 25 minutes instead of 6.
+
+What it means: Rust is 11 times faster for world trade and worth it there. The household part does not need it. These
 people follow very simple rules; people who trade, borrow and look for work will be much slower.
 
 ## 6. The household part already works (`german-households/`)
@@ -113,13 +116,43 @@ arithmetic on rules, not a forecast: nobody works more or less, and nothing is s
 ## 7. AI's spread, population and tuning (`ai-spread/`, `population/`, `tuning/`)
 
 - **AI:** at the end of 2023, with the figures of 2021 and 2023, every rule gives about 9% of EU firms for 2026. One year later the
-  S-curve gives 33.0%. It came 32.5%. Across 12 places the average miss was 4.5 points.
+  S-curve gives 33.0%, and another year later, with more data, only 28.5%. It came 32.5%. Across 12 places the average miss was 4.5 and 5.1 points.
 - **Population:** letting every age group grow older as in the five years before misses people aged 65 to 84 by 4% after ten
   years and 10% after twenty, the working age by 4% and 7%, children by 8% and 18% (49 countries, starting years from 1970).
 - **Tuning:** the best mix of IMF, last year and average for 2008 to 2014 was up to 3% better there. On 2015 to 2022 the same mix was
   better in one of six cases, equal in one and worse in four.
 
-What it means: spread and ageing can be calculated, beginnings and migration cannot, and turning weights brings nothing.
+What it means: the spread of a visible technology can be told to about 5 points, one to two years ahead; its beginning cannot. Ageing needs a range as well, because the rule
+is mostly too low for older people (test 9). Turning weights brings nothing.
+
+## 8. Are the inputs right? (`second-source/`)
+
+The figures behind tests 1 and 7 against the World Bank's of today (read on 25 December 2026).
+
+- **The conclusions hold.** With the World Bank as "what came", the IMF still beats the best simple rule on growth by 13% one year
+  ahead, 7% two years and 8% five years ahead (before: 13, 7 and 9%). Recessions seen the April before: 6 of 109 (before: 8 of 112).
+- **Growth figures move for years.** In 35 rich countries from 2008 to 2023, today's figure is on average 0.7 points away from the one
+  published two years after the event, and more than 1 point in 22% of the cases. Germany 2023: -0.3% then, -1.0% now. Reasons are
+  later corrections by the offices and small differences in definition. Inflation moves far less, 0.16 points.
+- **The same country is not always the same area.** Population of 48 countries is typically 0.1 to 0.2% apart, but about 40% for
+  Cyprus: Eurostat counts the part controlled by the government, the World Bank takes the UN's figure, which fits the whole island.
+  Moldova is 9% apart, Georgia 6 to 7%, Ukraine 4 to 5%. Our tests use one source per test, so no result is affected.
+- **Not fully independent.** Both sources often copy the same national office. The check finds mix-ups and old figures, not mistakes of
+  the office itself.
+
+## 9. Checks behind design decisions (`design-checks/`)
+
+Made after two outside reviews of the first plan. The decisions they led to are in [DECISIONS.md](../DECISIONS.md).
+
+| Check | Result |
+| --- | --- |
+| `linked_draws.mjs`: AI's effect on output by 2030, 80% range | 2.6 to 12.6% as the sketch does it, -1.1 to 16.5% with tails, 1.0 to 23.4% half linked, 1.5 to 32.9% fully linked. Hard limits cover only 55% of the way from low to high. Three ways to measure what matters most name the same main assumption |
+| `paired_runs.mjs`: gain of a single person on 50,000 euros under the FDP plan of 2025, pay uncertain by 10% | 2,444 euros without uncertainty, 2,078 to 2,814 with the same pay in both runs, -1,902 to 6,192 with different pay |
+| `block_order.mjs`: three blocks that change shared data in one year | books off by 4 to 5% in three of four orders; the same result in every order once they are repeated until nothing moves (about 44 rounds) |
+| `trade_solver.rs`: world trade with prices, demand and wages that adjust | about 4 times slower than the simple version of test 4 |
+| `longevity.py`: people aged 65 to 84 after 20 years, 49 countries | 9.0% off (mostly too low) with the old rule, 7.1% when survival keeps improving at half the past speed, 10.6% at full speed |
+| `times_ten.mjs`: German tax code with all money multiplied by ten | income tax the same to less than one euro; taxable income at low pay differs, because a cap of 1,900 euros is written into the code |
+| `pension_formula.py`: yearly rise of the German pension value since 2005 from average pay and contribution rate | 0.65 points off on average. With the provisional pay figure for 2025 the rise of 2026 looked 3 points wrong, with the final one 0.1 |
 
 ## Limits of these checks
 
