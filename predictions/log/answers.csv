@@ -1,0 +1,127 @@
+question,by,made,low,middle,high,how
+diesel-AT-2027-01-18,simple rule,2026-12-25,1816,1893,1979,same as now
+diesel-AT-2027-01-18,our model,2026-12-25,1816,1893,1979,"same as now, plus tax changes already in the law"
+diesel-DE-2027-01-18,simple rule,2026-12-25,1993,2078,2172,same as now
+diesel-DE-2027-01-18,our model,2026-12-25,2154,2245,2347,"same as now, plus tax changes already in the law"
+diesel-ES-2027-01-18,simple rule,2026-12-25,1541,1606,1679,same as now
+diesel-ES-2027-01-18,our model,2026-12-25,1541,1606,1679,"same as now, plus tax changes already in the law"
+diesel-FR-2027-01-18,simple rule,2026-12-25,1815,1892,1978,same as now
+diesel-FR-2027-01-18,our model,2026-12-25,1815,1892,1978,"same as now, plus tax changes already in the law"
+diesel-IT-2027-01-18,simple rule,2026-12-25,2045,2132,2228,same as now
+diesel-IT-2027-01-18,our model,2026-12-25,2045,2132,2228,"same as now, plus tax changes already in the law"
+diesel-NL-2027-01-18,simple rule,2026-12-25,1966,2049,2142,same as now
+diesel-NL-2027-01-18,our model,2026-12-25,1966,2049,2142,"same as now, plus tax changes already in the law"
+diesel-PL-2027-01-18,simple rule,2026-12-25,1454,1516,1585,same as now
+diesel-PL-2027-01-18,our model,2026-12-25,1454,1516,1585,"same as now, plus tax changes already in the law"
+diesel-AT-2027-03-22,simple rule,2026-12-25,1728,1893,2080,same as now
+diesel-AT-2027-03-22,our model,2026-12-25,1728,1893,2080,"same as now, plus tax changes already in the law"
+diesel-DE-2027-03-22,simple rule,2026-12-25,1897,2078,2284,same as now
+diesel-DE-2027-03-22,our model,2026-12-25,2050,2245,2467,"same as now, plus tax changes already in the law"
+diesel-ES-2027-03-22,simple rule,2026-12-25,1466,1606,1765,same as now
+diesel-ES-2027-03-22,our model,2026-12-25,1466,1606,1765,"same as now, plus tax changes already in the law"
+diesel-FR-2027-03-22,simple rule,2026-12-25,1727,1892,2079,same as now
+diesel-FR-2027-03-22,our model,2026-12-25,1727,1892,2079,"same as now, plus tax changes already in the law"
+diesel-IT-2027-03-22,simple rule,2026-12-25,1946,2132,2343,same as now
+diesel-IT-2027-03-22,our model,2026-12-25,1946,2132,2343,"same as now, plus tax changes already in the law"
+diesel-NL-2027-03-22,simple rule,2026-12-25,1871,2049,2252,same as now
+diesel-NL-2027-03-22,our model,2026-12-25,1871,2049,2252,"same as now, plus tax changes already in the law"
+diesel-PL-2027-03-22,simple rule,2026-12-25,1384,1516,1666,same as now
+diesel-PL-2027-03-22,our model,2026-12-25,1384,1516,1666,"same as now, plus tax changes already in the law"
+diesel-AT-2027-12-20,simple rule,2026-12-25,1583,1893,2367,same as now
+diesel-AT-2027-12-20,our model,2026-12-25,1586,1896,2366,"a quarter of the way back to the average of the last year, plus tax changes"
+diesel-DE-2027-12-20,simple rule,2026-12-25,1738,2078,2598,same as now
+diesel-DE-2027-12-20,our model,2026-12-25,1875,2242,2797,"a quarter of the way back to the average of the last year, plus tax changes"
+diesel-ES-2027-12-20,simple rule,2026-12-25,1343,1606,2008,same as now
+diesel-ES-2027-12-20,our model,2026-12-25,1361,1627,2030,"a quarter of the way back to the average of the last year, plus tax changes"
+diesel-FR-2027-12-20,simple rule,2026-12-25,1582,1892,2365,same as now
+diesel-FR-2027-12-20,our model,2026-12-25,1615,1931,2409,"a quarter of the way back to the average of the last year, plus tax changes"
+diesel-IT-2027-12-20,simple rule,2026-12-25,1782,2132,2665,same as now
+diesel-IT-2027-12-20,our model,2026-12-25,1759,2104,2625,"a quarter of the way back to the average of the last year, plus tax changes"
+diesel-NL-2027-12-20,simple rule,2026-12-25,1713,2049,2562,same as now
+diesel-NL-2027-12-20,our model,2026-12-25,1749,2092,2610,"a quarter of the way back to the average of the last year, plus tax changes"
+diesel-PL-2027-12-20,simple rule,2026-12-25,1268,1516,1896,same as now
+diesel-PL-2027-12-20,our model,2026-12-25,1297,1551,1935,"a quarter of the way back to the average of the last year, plus tax changes"
+inflation-AT-2026-12,simple rule,2026-12-25,2.51,3.03,3.57,same rate as now
+inflation-AT-2026-12,our model,2026-12-25,2.36,2.79,3.30,"usual price change of each month, 2% over a year"
+inflation-DE-2026-12,simple rule,2026-12-25,2.15,2.67,3.21,same rate as now
+inflation-DE-2026-12,our model,2026-12-25,2.23,2.66,3.17,"usual price change of each month, 2% over a year"
+inflation-ES-2026-12,simple rule,2026-12-25,3.57,4.09,4.63,same rate as now
+inflation-ES-2026-12,our model,2026-12-25,3.55,3.99,4.50,"usual price change of each month, 2% over a year"
+inflation-FR-2026-12,simple rule,2026-12-25,2.62,3.13,3.67,same rate as now
+inflation-FR-2026-12,our model,2026-12-25,2.65,3.08,3.59,"usual price change of each month, 2% over a year"
+inflation-IT-2026-12,simple rule,2026-12-25,5.07,5.58,6.12,same rate as now
+inflation-IT-2026-12,our model,2026-12-25,5.08,5.52,6.03,"usual price change of each month, 2% over a year"
+inflation-NL-2026-12,simple rule,2026-12-25,2.40,2.92,3.46,same rate as now
+inflation-NL-2026-12,our model,2026-12-25,2.35,2.78,3.29,"usual price change of each month, 2% over a year"
+inflation-PL-2026-12,simple rule,2026-12-25,3.15,3.67,4.21,same rate as now
+inflation-PL-2026-12,our model,2026-12-25,3.14,3.58,4.09,"usual price change of each month, 2% over a year"
+inflation-AT-2027-02,simple rule,2026-12-25,2.01,3.03,4.17,same rate as now
+inflation-AT-2027-02,our model,2026-12-25,2.44,3.25,4.34,"usual price change of each month, 2% over a year"
+inflation-DE-2027-02,simple rule,2026-12-25,1.65,2.67,3.81,same rate as now
+inflation-DE-2027-02,our model,2026-12-25,1.95,2.75,3.84,"usual price change of each month, 2% over a year"
+inflation-ES-2027-02,simple rule,2026-12-25,3.07,4.09,5.23,same rate as now
+inflation-ES-2027-02,our model,2026-12-25,3.30,4.11,5.20,"usual price change of each month, 2% over a year"
+inflation-FR-2027-02,simple rule,2026-12-25,2.12,3.13,4.28,same rate as now
+inflation-FR-2027-02,our model,2026-12-25,2.49,3.30,4.39,"usual price change of each month, 2% over a year"
+inflation-IT-2027-02,simple rule,2026-12-25,4.57,5.58,6.73,same rate as now
+inflation-IT-2027-02,our model,2026-12-25,4.15,4.96,6.04,"usual price change of each month, 2% over a year"
+inflation-NL-2027-02,simple rule,2026-12-25,1.90,2.92,4.06,same rate as now
+inflation-NL-2027-02,our model,2026-12-25,2.10,2.91,4.00,"usual price change of each month, 2% over a year"
+inflation-PL-2027-02,simple rule,2026-12-25,2.65,3.67,4.81,same rate as now
+inflation-PL-2027-02,our model,2026-12-25,2.40,3.21,4.30,"usual price change of each month, 2% over a year"
+inflation-AT-2027-11,simple rule,2026-12-25,0.28,3.03,5.50,same rate as now
+inflation-AT-2027-11,our model,2026-12-25,0.06,2.00,5.03,"usual price change of each month, 2% over a year"
+inflation-DE-2027-11,simple rule,2026-12-25,-0.08,2.67,5.13,same rate as now
+inflation-DE-2027-11,our model,2026-12-25,0.06,2.00,5.03,"usual price change of each month, 2% over a year"
+inflation-ES-2027-11,simple rule,2026-12-25,1.34,4.09,6.56,same rate as now
+inflation-ES-2027-11,our model,2026-12-25,0.06,2.00,5.03,"usual price change of each month, 2% over a year"
+inflation-FR-2027-11,simple rule,2026-12-25,0.39,3.13,5.60,same rate as now
+inflation-FR-2027-11,our model,2026-12-25,0.06,2.00,5.03,"usual price change of each month, 2% over a year"
+inflation-IT-2027-11,simple rule,2026-12-25,2.84,5.58,8.05,same rate as now
+inflation-IT-2027-11,our model,2026-12-25,0.06,2.00,5.03,"usual price change of each month, 2% over a year"
+inflation-NL-2027-11,simple rule,2026-12-25,0.17,2.92,5.38,same rate as now
+inflation-NL-2027-11,our model,2026-12-25,0.06,2.00,5.03,"usual price change of each month, 2% over a year"
+inflation-PL-2027-11,simple rule,2026-12-25,0.92,3.67,6.13,same rate as now
+inflation-PL-2027-11,our model,2026-12-25,0.06,2.00,5.03,"usual price change of each month, 2% over a year"
+unemployment-AT-2026-12,simple rule,2026-12-25,6.30,6.60,6.90,same rate as now
+unemployment-AT-2026-12,our model,2026-12-25,6.30,6.60,6.90,nothing beat the simple rule: same rate as now
+unemployment-DE-2026-12,simple rule,2026-12-25,3.80,4.10,4.40,same rate as now
+unemployment-DE-2026-12,our model,2026-12-25,3.80,4.10,4.40,nothing beat the simple rule: same rate as now
+unemployment-ES-2026-12,simple rule,2026-12-25,10.00,10.30,10.60,same rate as now
+unemployment-ES-2026-12,our model,2026-12-25,10.00,10.30,10.60,nothing beat the simple rule: same rate as now
+unemployment-FR-2026-12,simple rule,2026-12-25,8.00,8.30,8.60,same rate as now
+unemployment-FR-2026-12,our model,2026-12-25,8.00,8.30,8.60,nothing beat the simple rule: same rate as now
+unemployment-IT-2026-12,simple rule,2026-12-25,6.20,6.50,6.80,same rate as now
+unemployment-IT-2026-12,our model,2026-12-25,6.20,6.50,6.80,nothing beat the simple rule: same rate as now
+unemployment-NL-2027-01,simple rule,2026-12-25,3.90,4.20,4.50,same rate as now
+unemployment-NL-2027-01,our model,2026-12-25,3.90,4.20,4.50,nothing beat the simple rule: same rate as now
+unemployment-PL-2026-12,simple rule,2026-12-25,3.30,3.60,3.90,same rate as now
+unemployment-PL-2026-12,our model,2026-12-25,3.30,3.60,3.90,nothing beat the simple rule: same rate as now
+unemployment-AT-2027-02,simple rule,2026-12-25,6.00,6.60,7.10,same rate as now
+unemployment-AT-2027-02,our model,2026-12-25,6.00,6.60,7.10,nothing beat the simple rule: same rate as now
+unemployment-DE-2027-02,simple rule,2026-12-25,3.50,4.10,4.60,same rate as now
+unemployment-DE-2027-02,our model,2026-12-25,3.50,4.10,4.60,nothing beat the simple rule: same rate as now
+unemployment-ES-2027-02,simple rule,2026-12-25,9.70,10.30,10.80,same rate as now
+unemployment-ES-2027-02,our model,2026-12-25,9.70,10.30,10.80,nothing beat the simple rule: same rate as now
+unemployment-FR-2027-02,simple rule,2026-12-25,7.70,8.30,8.80,same rate as now
+unemployment-FR-2027-02,our model,2026-12-25,7.70,8.30,8.80,nothing beat the simple rule: same rate as now
+unemployment-IT-2027-02,simple rule,2026-12-25,5.90,6.50,7.00,same rate as now
+unemployment-IT-2027-02,our model,2026-12-25,5.90,6.50,7.00,nothing beat the simple rule: same rate as now
+unemployment-NL-2027-03,simple rule,2026-12-25,3.60,4.20,4.70,same rate as now
+unemployment-NL-2027-03,our model,2026-12-25,3.60,4.20,4.70,nothing beat the simple rule: same rate as now
+unemployment-PL-2027-02,simple rule,2026-12-25,3.00,3.60,4.10,same rate as now
+unemployment-PL-2027-02,our model,2026-12-25,3.00,3.60,4.10,nothing beat the simple rule: same rate as now
+unemployment-AT-2027-11,simple rule,2026-12-25,5.30,6.60,7.90,same rate as now
+unemployment-AT-2027-11,our model,2026-12-25,5.65,6.95,8.10,half of the change of the last six months goes on for six more
+unemployment-DE-2027-11,simple rule,2026-12-25,2.80,4.10,5.40,same rate as now
+unemployment-DE-2027-11,our model,2026-12-25,2.90,4.20,5.35,half of the change of the last six months goes on for six more
+unemployment-ES-2027-11,simple rule,2026-12-25,9.00,10.30,11.60,same rate as now
+unemployment-ES-2027-11,our model,2026-12-25,9.05,10.35,11.50,half of the change of the last six months goes on for six more
+unemployment-FR-2027-11,simple rule,2026-12-25,7.00,8.30,9.60,same rate as now
+unemployment-FR-2027-11,our model,2026-12-25,7.00,8.30,9.45,half of the change of the last six months goes on for six more
+unemployment-IT-2027-11,simple rule,2026-12-25,5.20,6.50,7.80,same rate as now
+unemployment-IT-2027-11,our model,2026-12-25,5.60,6.90,8.05,half of the change of the last six months goes on for six more
+unemployment-NL-2027-12,simple rule,2026-12-25,2.90,4.20,5.50,same rate as now
+unemployment-NL-2027-12,our model,2026-12-25,3.05,4.35,5.50,half of the change of the last six months goes on for six more
+unemployment-PL-2027-11,simple rule,2026-12-25,2.30,3.60,4.90,same rate as now
+unemployment-PL-2027-11,our model,2026-12-25,2.45,3.75,4.90,half of the change of the last six months goes on for six more
