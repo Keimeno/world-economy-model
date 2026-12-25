@@ -1,0 +1,48 @@
+---
+id: DE-2010-10-nuclear-plants-run-longer
+title: Germany lets its nuclear plants run twelve years longer on average
+kind: law
+areas: [energy and climate]
+decided_by: DE
+places: [DE]
+announced: 2010-09-28
+decided: 2010-10-28
+effective: 2010-12-14
+ended: 2011-08-06
+part_of:
+reacts_to: [DE-2001-12-nuclear-exit]
+clouded_by: [DE-2011-06-nuclear-exit-by-2022]
+research: [german-nuclear-exit-cost]
+status: draft
+checked: 2026-12-25
+---
+
+## What changed
+
+The 17 nuclear plants were given 1,804 terawatt hours more to produce. That is eight more years for plants that started until 1980, 14 more years for the younger ones and twelve on average. The ban on
+new plants stayed. The Bundestag voted 309 to 280 with 2 abstentions [vote].
+
+## Changes
+
+| lever | place | from | to | unit | starts | full from | ends | moves | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| nuclear_operating_years | DE | 32 | 44 | years | 2010-12-14 |  |  |  | draft, court |
+
+## Expected at the time
+
+| who | made | version | outcome | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2010-09-28 | draft | nuclear waste with little heat, over the whole time |  |  |  | 10000 | cubic metres | draft |
+
+## Sources
+
+| key | what | published | read | url |
+| --- | --- | --- | --- | --- |
+| draft | Bundestag paper 17/3051, draft law, pages 1 to 3, 5 and 10 | 2010-09-28 | part | https://dserver.bundestag.de/btd/17/030/1703051.pdf |
+| vote | Bundestag, record of session 68, page 82 | 2010-10-28 | part | https://dserver.bundestag.de/btp/17/17068.pdf |
+| court | Federal Constitutional Court, ruling 1 BvR 2821/11, pages 5, 6, 8 and 36 of our copy | 2016-12-06 | part | https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2016/12/rs20161206_1bvr282111.html |
+
+## Not covered
+
+44 years is our sum: 32 years from the law of 2002 plus the average of twelve in the draft. The draft expects the longer operation to dampen electricity prices, but gives no figure. A tax on nuclear fuel
+and payments of the power companies into an energy and climate fund were agreed at the same time; both have no lever and were not looked up.

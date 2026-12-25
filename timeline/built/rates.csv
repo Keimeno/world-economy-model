@@ -3,17 +3,37 @@ basic_allowance,DE,2025-01-01,,,11784,12096,,euros a year,by decision,2024-12-19
 basic_allowance,DE,2026-01-01,,,12096,12348,,euros a year,by decision,2024-12-19,,DE-2024-12-income-tax-relief,checked,https://dserver.bundestag.de/brd/2024/0637-24.pdf
 child_years_before_1992,DE,2014-07-01,,,1,2,,years per child,,2014-05-23,,DE-2014-05-pension-at-63,checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
 child_years_before_1992,DE,2019-01-01,,,2,2.5,,years per child,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+diesel_tax,DE,1999-04-01,,,317,347.68,680 DM,euros per 1000 litres,by decision,1999-03-03,,DE-1999-03-ecological-tax-reform,draft,https://dserver.bundestag.de/btd/14/004/1400408.pdf
+diesel_tax,DE,2000-01-01,,,347.68,378.36,740 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+diesel_tax,DE,2001-01-01,,,378.36,409.03,800 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+diesel_tax,DE,2002-01-01,,,409.03,439.70,,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+diesel_tax,DE,2003-01-01,,,439.70,470.40,,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 early_full_pension_age,DE,2012-01-01,,,none,65,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
 early_full_pension_age,DE,2014-07-01,,,65,63,,years,,2014-05-23,,DE-2014-05-pension-at-63,checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
 early_full_pension_age,DE,2016,2029,,63,65,,years,,2014-05-23,,DE-2014-05-pension-at-63,checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+electricity_tax,DE,1999-04-01,,,none,10.23,20 DM,euros per megawatt hour,by decision,1999-03-03,,DE-1999-03-ecological-tax-reform,draft,https://dserver.bundestag.de/btd/14/004/1400408.pdf
+electricity_tax,DE,2000-01-01,,,10.23,12.78,25 DM,euros per megawatt hour,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+electricity_tax,DE,2001-01-01,,,12.78,15.34,30 DM,euros per megawatt hour,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+electricity_tax,DE,2002-01-01,,,15.34,17.90,,euros per megawatt hour,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+electricity_tax,DE,2003-01-01,,,17.90,20.50,,euros per megawatt hour,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 gas_from_russia,DE,2022-06,2022-09,,1,0,,share of normal deliveries,,,,RU-2022-06-gas-stop,checked,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2023/20230106_RueckblickGasversorgung.html
 insurance_tax_rate,DE,2007-01-01,,,0.16,0.19,,share,,2006-05-19,,DE-2006-05-vat-19-percent,checked,https://dserver.bundestag.de/brd/2006/0332-06.pdf
 jobseeker_basic_payment_east,DE,2005-01-01,,,none,331,,euros a month,with pensions,2003-12-19,,DE-2003-12-hartz-iv,checked,https://dserver.bundestag.de/btd/15/015/1501516.pdf
 jobseeker_basic_payment_west,DE,2005-01-01,,,none,345,,euros a month,with pensions,2003-12-19,,DE-2003-12-hartz-iv,checked,https://dserver.bundestag.de/btd/15/015/1501516.pdf
 minimum_wage,DE,2015-01-01,2017-01-01,,none,8.50,,euros an hour,by decision,2014-07-03,,DE-2014-07-minimum-wage,checked,https://www.bundestag.de/webarchiv/textarchiv/2014/kw27_de_tarifautonomie-286268
+nuclear_exit_year,DE,2011-08-06,,,none,2022,,year,,2011-06-30,,DE-2011-06-nuclear-exit-by-2022,draft,https://dserver.bundestag.de/btd/17/060/1706070.pdf
+nuclear_exit_year,DE,2023-01-01,,2023-04-15,2022,2023,,year,,2022-11-11,,DE-2022-11-nuclear-plants-until-april-2023,draft,https://dserver.bundestag.de/btd/20/042/2004217.pdf
+nuclear_operating_years,DE,2002-04,,,none,32,,years,,2001-12-14,,DE-2001-12-nuclear-exit,draft,https://dserver.bundestag.de/btd/14/068/1406890.pdf
+nuclear_operating_years,DE,2010-12-14,,,32,44,,years,,2010-10-28,,DE-2010-10-nuclear-plants-run-longer,draft,https://dserver.bundestag.de/btd/17/030/1703051.pdf
+nuclear_operating_years,DE,2011-08-06,,,44,32,,years,,2011-06-30,,DE-2011-06-nuclear-exit-by-2022,draft,https://dserver.bundestag.de/btd/17/060/1706070.pdf
 pension_contribution_rate_cap,DE,2019-01-01,,2025-12-31,none,0.20,,share,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
 pension_level_floor,DE,2019-01-01,,2025-12-31,none,0.48,,share,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
 pension_sustainability_weight,DE,2005-07-01,,,none,0.25,,share,,2004-06-16,,DE-2004-06-pension-sustainability-factor,checked,https://dserver.bundestag.de/btd/15/021/1502149.pdf
+petrol_tax,DE,1999-04-01,,,501.07,531.74,1040 DM,euros per 1000 litres,by decision,1999-03-03,,DE-1999-03-ecological-tax-reform,draft,https://dserver.bundestag.de/btd/14/004/1400408.pdf
+petrol_tax,DE,2000-01-01,,,531.74,562.42,1100 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+petrol_tax,DE,2001-01-01,,,562.42,593.1,1160 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+petrol_tax,DE,2002-01-01,,,593.1,623.80,,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+petrol_tax,DE,2003-01-01,,,623.80,654.50,,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 rent_cap_highest,DE-BE,2020-02-23,2020-11-23,2021-03-25,none,9.80,,euros per square metre and month,not given,2020-01-30,,DE-2020-01-berlin-rent-cap,checked,https://www.noerr.com/de/insights/berliner-mietendeckel-in-kraft-getreten
 rent_freeze,DE-BE,2020-02-23,,2021-03-25,0,1,,yes or no,,2020-01-30,,DE-2020-01-berlin-rent-cap,checked,https://www.noerr.com/de/insights/berliner-mietendeckel-in-kraft-getreten
 retirement_age,DE,2012-01-01,2031,,65,67,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf

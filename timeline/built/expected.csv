@@ -1,4 +1,12 @@
 event,who,made,version,outcome,for,without,with,change,unit,status,url
+DE-1999-03-ecological-tax-reform,"governing parties, in the draft",1998-11-17,draft,revenue from the higher energy taxes,1999,,,11.3,billion DM,draft,https://dserver.bundestag.de/btd/14/000/1400040.pdf
+DE-1999-03-ecological-tax-reform,finance committee,1999-02-24,law,revenue from the higher energy taxes,1999,,,8.4,billion DM,draft,https://dserver.bundestag.de/btd/14/004/1400408.pdf
+DE-1999-03-ecological-tax-reform,"governing parties, in the draft",1998-11-17,draft,pension contribution rate,1999,20.3,19.5,-0.8,% of pay,draft,https://dserver.bundestag.de/btd/14/000/1400040.pdf
+DE-1999-11-energy-tax-steps-to-2003,finance committee,1999-11-09,law,revenue from the new steps,2000,,,5.1,billion DM,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+DE-1999-11-energy-tax-steps-to-2003,finance committee,1999-11-09,law,revenue from the new steps,2001,,,10.4,billion DM,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+DE-1999-11-energy-tax-steps-to-2003,finance committee,1999-11-09,law,revenue from the new steps,2002,,,15.7,billion DM,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+DE-1999-11-energy-tax-steps-to-2003,finance committee,1999-11-09,law,revenue from the new steps,2003,,,21.1,billion DM,draft,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+DE-2001-12-nuclear-exit,"government, answer quoted by the speaker of the CDU/CSU",2001-12-14,law,"extra CO2 emissions a year, upper end",2020,,,74,million tonnes,draft,https://dserver.bundestag.de/btp/14/14209.pdf
 DE-2003-12-hartz-iv,Hartz commission,2002-08-16,similar plan,registered unemployed,2005,,,-2000000,people,checked,https://doku.iab.de/chronik/2x/2002_08_16_20_HartzEndbericht.pdf
 DE-2003-12-hartz-iv,"governing parties, in the draft",2003-09-05,draft,net cost for the federal budget,2005,,,-1.6,billion euros,checked,https://dserver.bundestag.de/btd/15/015/1501516.pdf
 DE-2003-12-hartz-iv,"governing parties, in the draft",2003-09-05,draft,net cost for the federal budget,2007,,,-3.1,billion euros,checked,https://dserver.bundestag.de/btd/15/015/1501516.pdf
@@ -9,6 +17,14 @@ DE-2004-06-pension-sustainability-factor,"Börsch-Supan, Reil-Held and Wilke",20
 DE-2006-05-vat-19-percent,"government, in the draft",2006-03-17,draft,"budgets of federation, states and municipalities, whole package",2007,,,18.417,billion euros,checked,https://dserver.bundestag.de/btd/16/007/1600752.pdf
 DE-2006-05-vat-19-percent,"government, in the draft",2006-03-17,draft,"budgets of federation, states and municipalities, whole package",2008,,,22.062,billion euros,checked,https://dserver.bundestag.de/btd/16/007/1600752.pdf
 DE-2006-05-vat-19-percent,"government, in the draft",2006-03-17,draft,"budgets of federation, states and municipalities, whole package",2009,,,22.433,billion euros,checked,https://dserver.bundestag.de/btd/16/007/1600752.pdf
+DE-2010-10-nuclear-plants-run-longer,"governing parties, in the draft",2010-09-28,draft,"nuclear waste with little heat, over the whole time",,,,10000,cubic metres,draft,https://dserver.bundestag.de/btd/17/030/1703051.pdf
+DE-2011-06-nuclear-exit-by-2022,"Prognos, EWI and GWS, paid by the economics ministry",2011-07,law,GDP against longer operation,2015,,,-0.14,%,draft,https://www.ewi.uni-koeln.de/cms/wp-content/uploads/2015/12/EWI_2011-08-12_Energieszenarien-2011.pdf
+DE-2011-06-nuclear-exit-by-2022,"Prognos, EWI and GWS, paid by the economics ministry",2011-07,law,GDP against longer operation,2020,,,-0.16,%,draft,https://www.ewi.uni-koeln.de/cms/wp-content/uploads/2015/12/EWI_2011-08-12_Energieszenarien-2011.pdf
+DE-2011-06-nuclear-exit-by-2022,"Prognos, EWI and GWS, paid by the economics ministry",2011-07,law,GDP against longer operation,2030,,,-0.25,%,draft,https://www.ewi.uni-koeln.de/cms/wp-content/uploads/2015/12/EWI_2011-08-12_Energieszenarien-2011.pdf
+DE-2011-06-nuclear-exit-by-2022,"Prognos, EWI and GWS, paid by the economics ministry",2011-07,law,employees against longer operation,2015,,,-23.59,thousand,draft,https://www.ewi.uni-koeln.de/cms/wp-content/uploads/2015/12/EWI_2011-08-12_Energieszenarien-2011.pdf
+DE-2011-06-nuclear-exit-by-2022,"Prognos, EWI and GWS, paid by the economics ministry",2011-07,law,employees against longer operation,2030,,,-39.29,thousand,draft,https://www.ewi.uni-koeln.de/cms/wp-content/uploads/2015/12/EWI_2011-08-12_Energieszenarien-2011.pdf
+DE-2011-06-nuclear-exit-by-2022,"Prognos, EWI and GWS, paid by the economics ministry",2011-07,law,"extra cost of producing electricity, sum",until 2030,,,16.4,billion euros of 2008,draft,https://www.ewi.uni-koeln.de/cms/wp-content/uploads/2015/12/EWI_2011-08-12_Energieszenarien-2011.pdf
+DE-2011-06-nuclear-exit-by-2022,"governing parties, in the draft",2011-06-06,draft,revenue from the nuclear fuel tax,"2011 to 2016, a year",,,-1,billion euros,draft,https://dserver.bundestag.de/btd/17/060/1706070.pdf
 DE-2007-03-retirement-at-67,"governing parties, in the draft",2006-12-12,draft,pension contribution rate,2015,19.9,19.2,-0.7,% of pay,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
 DE-2007-03-retirement-at-67,"governing parties, in the draft",2006-12-12,draft,pension contribution rate,2020,20.7,20.0,-0.7,% of pay,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
 DE-2007-03-retirement-at-67,"governing parties, in the draft",2006-12-12,draft,pension contribution rate,2030,22.9,21.9,-1.0,% of pay,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
@@ -42,6 +58,9 @@ RU-2022-06-gas-stop,"three IMF studies, upper end",2022-07,event,GDP,first year,
 RU-2022-06-gas-stop,"IMK, a union-funded institute",2022,event,GDP,first year,,,-6,%,checked,https://www.brookings.edu/wp-content/uploads/2023/09/Moll-et-al_16820-BPEA-FA23_WEB.pdf
 RU-2022-06-gas-stop,"Krebs, paid for by the union federation",2022,event,GDP,first year,,,-12 to -8,%,checked,https://www.brookings.edu/wp-content/uploads/2023/09/Moll-et-al_16820-BPEA-FA23_WEB.pdf
 RU-2022-06-gas-stop,"Prognos, paid for by a business association",2022,event,GDP,first year,,,-12.7,%,checked,https://www.brookings.edu/wp-content/uploads/2023/09/Moll-et-al_16820-BPEA-FA23_WEB.pdf
+DE-2022-11-nuclear-plants-until-april-2023,"government, in the draft",2022-11-02,draft,extra electricity from the three plants,until April 2023,,,5,terawatt hours,draft,https://dserver.bundestag.de/btd/20/042/2004217.pdf
+DE-2022-11-nuclear-plants-until-april-2023,"government, in the draft",2022-11-02,draft,electricity from gas plants in Germany,until April 2023,,,-0.9,terawatt hours,draft,https://dserver.bundestag.de/btd/20/042/2004217.pdf
+DE-2022-11-nuclear-plants-until-april-2023,"government, in the draft",2022-11-02,draft,electricity from gas plants elsewhere in Europe,until April 2023,,,-1.5,terawatt hours,draft,https://dserver.bundestag.de/btd/20/042/2004217.pdf
 DE-2024-12-income-tax-relief,"government, in the draft",2024-09-09,draft,"tax revenue, all levels",full year,,,-20.920,billion euros,checked,https://dserver.bundestag.de/btd/20/127/2012778.pdf
 DE-2024-12-income-tax-relief,"government, in the draft",2024-09-09,draft,"tax revenue, all levels",2026,,,-17.265,billion euros,checked,https://dserver.bundestag.de/btd/20/127/2012778.pdf
 DE-2024-12-income-tax-relief,finance committee,2024-12-18,law,"tax revenue, all levels",full year,,,-13.725,billion euros,checked,https://dserver.bundestag.de/btd/20/143/2014309.pdf

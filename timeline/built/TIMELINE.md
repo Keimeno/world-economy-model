@@ -1,7 +1,22 @@
 <!-- Built by tools/timeline.mjs. Do not edit: change the event files and build again. -->
 # Timeline
 
-10 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
+16 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
+
+## 1999
+
+- **1999-04-01** [Germany introduces an electricity tax and raises fuel taxes to lower pension contributions](../events/DE/1999-03-ecological-tax-reform.md) (DE, draft)
+  electricity_tax none → 20 DM; petrol_tax 980 DM → 1040 DM; diesel_tax 620 DM → 680 DM. 3 expectations
+
+## 2000
+
+- **2000-01-01** [Germany fixes four more yearly rises of fuel and electricity taxes until 2003](../events/DE/1999-11-energy-tax-steps-to-2003.md) (DE, draft)
+  petrol_tax 1040 DM → 1100 DM; petrol_tax 1100 DM → 1160 DM from 2001-01-01; petrol_tax 1160 DM → 623.80 from 2002-01-01; petrol_tax 623.80 → 654.50 from 2003-01-01; diesel_tax 680 DM → 740 DM; diesel_tax 740 DM → 800 DM from 2001-01-01; diesel_tax 800 DM → 439.70 from 2002-01-01; diesel_tax 439.70 → 470.40 from 2003-01-01; electricity_tax 20 DM → 25 DM; electricity_tax 25 DM → 30 DM from 2001-01-01; electricity_tax 30 DM → 17.90 from 2002-01-01; electricity_tax 17.90 → 20.50 from 2003-01-01. 4 expectations
+
+## 2002
+
+- **2002-04** [Germany bans new nuclear plants and limits the running ones to about 32 years](../events/DE/2001-12-nuclear-exit.md) (DE, draft)
+  nuclear_operating_years none → 32. 1 expectations
 
 ## 2005
 
@@ -14,6 +29,16 @@
 
 - **2007-01-01** [Germany raises value added tax from 16% to 19% and cuts unemployment contributions](../events/DE/2006-05-vat-19-percent.md) (DE)
   vat_standard_rate 0.16 → 0.19; insurance_tax_rate 0.16 → 0.19; unemployment_contribution_rate 0.065 → 0.045. 3 expectations
+
+## 2010
+
+- **2010-12-14** [Germany lets its nuclear plants run twelve years longer on average](../events/DE/2010-10-nuclear-plants-run-longer.md) (DE, ended 2011-08-06, draft)
+  nuclear_operating_years 32 → 44. 1 expectations
+
+## 2011
+
+- **2011-08-06** [Germany closes eight nuclear plants at once and sets 2022 as the end for the rest](../events/DE/2011-06-nuclear-exit-by-2022.md) (DE, draft)
+  nuclear_exit_year none → 2022; nuclear_operating_years 44 → 32. 7 expectations
 
 ## 2012
 
@@ -44,6 +69,11 @@
 
 - **2022-06** [Russia throttles and then stops its gas deliveries to Germany](../events/RU/2022-06-gas-stop.md) (DE)
   gas_from_russia 1 → 0. 6 expectations
+
+## 2023
+
+- **2023-01-01** [Germany lets its last three nuclear plants run until mid-April 2023](../events/DE/2022-11-nuclear-plants-until-april-2023.md) (DE, ended 2023-04-15, draft)
+  nuclear_exit_year 2022 → 2023. 3 expectations
 
 ## 2025
 
