@@ -1,0 +1,55 @@
+---
+id: DE-2003-12-hartz-iv
+title: Germany merges aid for the long-term unemployed with welfare into one flat payment (Hartz IV)
+kind: law
+areas: [benefits, work]
+decided_by: DE
+places: [DE]
+announced: 2003-09-05
+decided: 2003-12-19
+effective: 2005-01-01
+ended:
+part_of:
+reacts_to: []
+clouded_by: []
+research: [germany-hartz-reforms]
+status: checked
+checked: 2026-12-25
+---
+
+## What changed
+
+Aid for the long-term unemployed followed the last pay. It ended, and people able to work moved to a flat payment that depends on need, plus rent
+and heating. Bundestag and Bundesrat agreed only after mediation, on 19 December 2003 (581 to 16 votes). The mediation changed who runs the scheme and
+moved the start from July 2004 to January 2005; the amounts stayed as in the draft.
+
+## Changes
+
+| lever | place | from | to | unit | starts | full from | ends | moves | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| jobseeker_basic_payment_west | DE | none | 345 | euros a month | 2005-01-01 |  |  | with pensions | draft, mediation |
+| jobseeker_basic_payment_east | DE | none | 331 | euros a month | 2005-01-01 |  |  | with pensions | draft, mediation |
+
+## Expected at the time
+
+| who | made | version | outcome | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Hartz commission | 2002-08-16 | similar plan | registered unemployed | 2005 |  |  | -2000000 | people | note |
+| governing parties, in the draft | 2003-09-05 | draft | net cost for the federal budget | 2005 |  |  | -1.6 | billion euros | draft |
+| governing parties, in the draft | 2003-09-05 | draft | net cost for the federal budget | 2007 |  |  | -3.1 | billion euros | draft |
+| governing parties, in the draft | 2003-09-05 | draft | net cost for cities and districts | 2005 |  |  | -2.5 | billion euros | draft |
+
+## Sources
+
+| key | what | published | read | url |
+| --- | --- | --- | --- | --- |
+| draft | Bundestag paper 15/1516, draft law, pages 4 and 14 | 2003-09-05 | part | https://dserver.bundestag.de/btd/15/015/1501516.pdf |
+| mediation | Bundestag paper 15/2259, result of the mediation, pages 3 and 9 | 2003-12-16 | part | https://dserver.bundestag.de/btd/15/022/1502259.pdf |
+| vote | Bundestag, record of session 84 | 2003-12-19 | part | https://dserver.bundestag.de/btp/15/15084.pdf |
+| law | Social Code II, official text with its history | 2005-01-01 | part | https://www.gesetze-im-internet.de/sgb_2/BJNR295500003.html |
+| note | our note on the Hartz reforms, with the commission's summary of 16 August 2002 | 2019 | note | https://doku.iab.de/chronik/2x/2002_08_16_20_HartzEndbericht.pdf |
+
+## Not covered
+
+Vote: [vote]; start date: [law]. The old aid was a share of the last pay and has no lever yet, so the loss for people who had earned well is missing here.
+The commission's two million were for all its proposals together, not for this law. The draft counts on 15% fewer recipients from 2006 through better support.

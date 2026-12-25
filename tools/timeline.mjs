@@ -1,0 +1,208 @@
+// The timeline of decisions and events. No packages needed.
+//   node tools/timeline.mjs check [DE | path/to/event.md]   checks events, places, levers and rates; prints what to fix
+//   node tools/timeline.mjs build                           writes timeline/built/ (only if the check finds no errors)
+//   node tools/timeline.mjs question <event id> [YYYY]      turns an event into an engine question, printed as JSON
+// The event files are the only source: never edit timeline/built/ by hand. Format: timeline/HOW-TO-ADD.md
+import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
+import { join, dirname, basename, relative, resolve } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { list, front, table, csv, readCsv } from "./notes.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+export const KINDS = ["law", "court", "budget", "central-bank", "treaty", "election", "war", "crisis", "disaster", "technology", "company"];
+const NO_LEVER = ["election", "war", "crisis", "disaster", "technology", "court", "company"]; // may change no legal rate
+const KEYS = ["id", "title", "kind", "areas", "decided_by", "places", "announced", "decided", "effective", "ended", "part_of", "reacts_to", "clouded_by", "research", "status", "checked"];
+const NEEDED = ["id", "title", "kind", "areas", "decided_by", "places", "effective", "status", "checked"];
+export const COLS = {
+  Changes: ["lever", "place", "from", "to", "unit", "starts", "full from", "ends", "moves", "source"],
+  "Expected at the time": ["who", "made", "version", "outcome", "for", "without", "with", "change", "unit", "source"],
+  Sources: ["key", "what", "published", "read", "url"],
+};
+export const MOVES = ["by decision", "with prices", "with pay", "with pensions", "not at all", "not given"]; // how an amount of money in a law goes on after it starts
+const VERSIONS = ["draft", "law", "similar plan", "event"], READ = ["full", "part", "note"];
+const isDate = (d) => /^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/.test(d);
+const first = (d) => d.padEnd(10, "-01-01".slice(d.length === 4 ? 0 : 3)), last = (d) => (d.length === 10 ? d : d.length === 7 ? `${d}-31` : `${d}-12-31`);
+const isNumber = (v) => /^-?\d+(\.\d+)?$/.test(v);
+/** Amounts from before the euro are written as in the law ("630 DM") and converted here, once, at the official rate. */
+export const inEuros = (v) => (/ DM$/.test(v) ? String(+(parseFloat(v) / 1.95583).toFixed(2)) : v);
+const months = (a, b) => (Number(b.slice(0, 4)) - Number(a.slice(0, 4))) * 12 + Number(b.slice(5, 7)) - Number(a.slice(5, 7));
+const read = (f) => (existsSync(f) ? readCsv(readFileSync(f, "utf8")) : []);
+const files = (d, end) => (existsSync(d) ? readdirSync(d).filter((f) => f.endsWith(end)).sort().map((f) => join(d, f)) : []);
+
+/** Reads everything and returns it with all errors (must be fixed) and warnings (worth a look). `dir` is the timeline folder. */
+export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research")) {
+  const errors = [], warnings = [], places = new Map(), levers = new Map(), events = [];
+  const say = (to, f) => (text) => to.push({ file: relative(dir, f), text });
+
+  for (const f of files(join(dir, "places"), ".csv").filter((f) => !f.endsWith("-changes.csv"))) for (const p of read(f)) {
+    if (places.has(p.code)) say(errors, f)(`place ${p.code} is listed twice`);
+    places.set(p.code, p);
+  }
+  for (const f of files(join(dir, "places"), ".csv")) for (const p of read(f)) {
+    if (p.code && p.parent && !places.has(p.parent)) say(errors, f)(`${p.code}: unknown parent "${p.parent}"`);
+    if (p.old) for (const c of [p.old, p.new]) if (!places.has(c)) say(errors, f)(`border change of ${p.date}: unknown place "${c}"`);
+  }
+  for (const f of files(dir, ".csv").filter((f) => basename(f).startsWith("levers"))) for (const l of read(f)) { // levers-<area>.csv: proposals of an agent, merged into levers.csv later
+    if (levers.has(l.lever)) say(errors, f)(`lever ${l.lever} is listed twice`);
+    if (!l.unit || !isNumber(l.min) || !isNumber(l.max)) say(errors, f)(`${l.lever}: needs unit, min and max`);
+    levers.set(l.lever, l);
+  }
+  const up = (c) => { const out = []; while (c && !out.includes(c)) { out.push(c); c = places.get(c)?.parent; } return out; };
+  const overlap = (a, b) => a.some((x) => b.some((y) => up(x).includes(y) || up(y).includes(x)));
+  const values = []; // every dated legal value, from events and from imported lists
+  const checkValue = (bad, l, raw, name) => { const v = / DM$/.test(raw) && l.unit.includes("euros") ? inEuros(raw) : raw; if (v !== "none" && !(isNumber(v) && +v >= +l.min && +v <= +l.max)) bad(`${name} "${v}" must be a number from ${l.min} to ${l.max} (${l.unit}), or "none"`); };
+  const inOrder = (bad, a, b, text) => { if (a && b && first(a) > last(b)) bad(text); };
+
+  const root = join(dir, "events");
+  for (const folder of existsSync(root) ? readdirSync(root).filter((d) => !d.startsWith(".")).sort() : []) for (const f of files(join(root, folder), ".md")) {
+    const bad = say(errors, f), odd = say(warnings, f), p = front(readFileSync(f, "utf8"));
+    if (!p) { bad("no header between --- lines"); continue; }
+    if (p.error) { bad(p.error); continue; }
+    const m = p.meta, id = `${folder}-${basename(f, ".md")}`;
+    for (const k of Object.keys(m)) if (!KEYS.includes(k)) bad(`unknown field "${k}"`);
+    for (const k of KEYS) if (!(k in m)) bad(`missing "${k}:" (leave it empty if there is nothing to say)`);
+    for (const k of NEEDED) if (k in m && !list(m[k]).length) bad(`"${k}" must not be empty`);
+    if (m.id !== id) bad(`id must be "${id}", from folder and file name`);
+    if (!KINDS.includes(m.kind)) bad(`unknown kind "${m.kind}" (use ${KINDS.join(", ")})`);
+    if (!["draft", "checked"].includes(m.status)) bad("status must be draft or checked");
+    for (const k of ["announced", "decided", "effective", "ended", "checked"]) if (m[k] && !isDate(m[k])) bad(`${k} must be YYYY, YYYY-MM or YYYY-MM-DD`);
+    inOrder(bad, m.announced, m.decided, "announced after it was decided"); inOrder(bad, m.effective, m.ended, "ended before it took effect");
+    if (m.decided && m.effective && first(m.decided) > last(m.effective)) odd("decided after it took effect: right only for a law that reaches back");
+    for (const c of [m.decided_by, ...list(m.places)].filter(Boolean)) if (!places.has(c)) bad(`unknown place "${c}"`);
+    if (m.decided_by && !up(m.decided_by).includes(folder)) bad(`lies in ${folder}/, but was decided by ${m.decided_by}`);
+    const when = String(m.decided || m.effective || "").slice(0, 7);
+    if (when && !basename(f).startsWith(when)) bad(`file name must start with ${when}, the month of the decision (or of the event)`);
+    for (const n of list(m.research)) if (!noteSet(notes).has(n)) bad(`no research note "${n}"`);
+
+    const t = {};
+    for (const [h, cols] of Object.entries(COLS)) {
+      const x = table(p.body, h);
+      if (!x) { t[h] = []; continue; }
+      if (x.head.join("|") !== cols.join("|")) { bad(`"## ${h}" needs exactly these columns: ${cols.join(" | ")}`); t[h] = []; continue; }
+      const off = x.rows.filter((r) => r.length !== cols.length).length;
+      if (off) bad(`"## ${h}" has ${off} row(s) with the wrong number of cells`);
+      t[h] = x.rows.filter((r) => r.length === cols.length).map((r) => Object.fromEntries(cols.map((c, i) => [c, r[i]])));
+    }
+    const sources = new Map(t.Sources.map((s) => [s.key, s])), used = new Set();
+    if (!sources.size) bad("no sources");
+    for (const s of t.Sources) {
+      if (!/^https?:\/\/\S+$/.test(s.url)) bad(`source ${s.key}: url must be one full link`);
+      if (!READ.includes(s.read)) bad(`source ${s.key}: read must be ${READ.join(", ")} (open the page; a search snippet is not enough)`);
+      if (s.published && !isDate(s.published)) bad(`source ${s.key}: published must be a date`);
+    }
+    const cite = (keys, at) => { const k = keys.split(/,\s*/).filter(Boolean); if (!k.length) bad(`${at}: no source`); for (const x of k) { used.add(x); if (!sources.has(x)) bad(`${at}: source "${x}" is not in the table of sources`); } };
+    if (!t.Changes.length && !NO_LEVER.includes(m.kind)) bad(`a ${m.kind} needs "## Changes"`);
+    for (const c of t.Changes) {
+      const at = `change of ${c.lever}`, l = levers.get(c.lever);
+      if (!l) { bad(`unknown lever "${c.lever}": add it to levers.csv, or use one that is there`); continue; }
+      if (c.unit !== l.unit) bad(`${at}: unit must be "${l.unit}"`);
+      checkValue(bad, l, c.from, `${at}: from`); checkValue(bad, l, c.to, `${at}: to`);
+      if (c.from === c.to) bad(`${at}: nothing changes`);
+      if (!places.has(c.place)) bad(`${at}: unknown place "${c.place}"`); else if (!overlap([c.place], list(m.places))) bad(`${at}: ${c.place} is not one of the event's places`);
+      for (const k of ["starts", "full from", "ends"]) if (c[k] ? !isDate(c[k]) : k === "starts") bad(`${at}: "${k}" must be a date`);
+      inOrder(bad, c.starts, c["full from"], `${at}: complete before it starts`); inOrder(bad, c.starts, c.ends, `${at}: ends before it starts`);
+      if (/euro|dollar|pound|money/.test(l.unit) ? !MOVES.includes(c.moves) : c.moves) bad(/euro|dollar|pound|money/.test(l.unit) ? `${at}: "moves" must say how the amount goes on (${MOVES.join(", ")})` : `${at}: "moves" is only for amounts of money`);
+      cite(c.source, at);
+      values.push({ ...c, value: inEuros(c.to), original: c.to === inEuros(c.to) ? "" : c.to, decided: m.decided, event: id, status: m.status, url: sources.get(c.source.split(/,\s*/)[0])?.url ?? "" });
+    }
+    for (const e of t["Expected at the time"]) {
+      const at = `expectation of ${e.who}`;
+      if (!isDate(e.made)) bad(`${at}: "made" must be a date`);
+      else if (first(e.made) > last(m.effective || e.made)) { // late, but still a forecast while the change is being phased in
+        const done = [m.effective, ...t.Changes.flatMap((c) => [c.starts, c["full from"]])].filter(isDate).map(last).sort().at(-1);
+        (first(e.made) > done ? bad : odd)(`${at}: made after the event ${first(e.made) > done ? "was complete, so it is no expectation" : "began"}`);
+      }
+      if (!VERSIONS.includes(e.version)) bad(`${at}: version must be ${VERSIONS.join(", ")}`);
+      for (const k of ["without", "with", "change"]) if (e[k] && !/^-?\d+(\.\d+)?( to -?\d+(\.\d+)?)?$/.test(e[k])) bad(`${at}: ${k} must be a number or "low to high"`);
+      if (!e.with && !e.change) bad(`${at}: needs a value in "with" or "change"`);
+      if ([e.without, e.with, e.change].every(isNumber) && Math.abs(e.with - e.without - e.change) > 0.051 * Math.max(1, Math.abs(e.change) / 100)) bad(`${at}: with minus without is ${(e.with - e.without).toFixed(2)}, not ${e.change}`);
+      if (!e.unit) bad(`${at}: no unit`);
+      cite(e.source, at);
+      for (const k of e.source.split(/,\s*/)) { const s = sources.get(k); if (s?.published && s.read !== "note" && first(s.published) > last(e.made)) odd(`${at}: the source is younger (${s.published}) than the expectation (${e.made})`); }
+    }
+    for (const s of sources.keys()) if (!used.has(s) && !p.body.includes(`[${s}]`)) odd(`source "${s}" is not used by any row or by [${s}] in the text`);
+    events.push({ ...m, areas: list(m.areas), places: list(m.places), reacts_to: list(m.reacts_to), clouded_by: list(m.clouded_by), research: list(m.research), path: relative(dir, f), changes: t.Changes, expected: t["Expected at the time"], sources: t.Sources, file: f });
+  }
+
+  for (const f of files(join(dir, "rates"), ".csv")) for (const [i, r] of read(f).entries()) {
+    const bad = say(errors, f), at = `row ${i + 2}`, l = levers.get(r.lever);
+    if (!l) { bad(`${at}: unknown lever "${r.lever}"`); continue; }
+    if (!places.has(r.place)) bad(`${at}: unknown place "${r.place}"`);
+    if (r.unit !== l.unit) bad(`${at}: unit must be "${l.unit}"`);
+    checkValue(bad, l, r.value, at);
+    if (!isDate(r.starts)) bad(`${at}: starts must be a date`);
+    if (r.decided && !isDate(r.decided)) bad(`${at}: decided must be a date or empty`);
+    if (!/^https?:\/\//.test(r.url ?? "")) bad(`${at}: no link to the source`);
+    values.push({ ...r, value: inEuros(r.value), original: r.value === inEuros(r.value) ? "" : r.value, "full from": "", event: "", status: "checked", list: basename(f) });
+  }
+  // Two values for the same day: the later decision replaces the earlier one, even if that one never applied. Otherwise it is an error.
+  const seen = new Map();
+  for (const v of values) {
+    const k = `${v.lever} ${v.place} ${first(v.starts)}`, o = seen.get(k), name = (x) => x.event || x.list;
+    if (!o || o.value === v.value) { seen.set(k, o ?? v); continue; }
+    if (!o.decided || !v.decided || first(o.decided) === first(v.decided)) { errors.push({ file: name(v), text: `${k}: says ${v.value}, but ${name(o)} says ${o.value}, and the dates of the decisions do not tell which one holds` }); continue; }
+    const [early, late] = first(o.decided) < first(v.decided) ? [o, v] : [v, o];
+    early.replaced = `${name(late)}, ${late.decided}`;
+    seen.set(k, late);
+  }
+  const ids = new Map(events.map((e) => [e.id, e]));
+  for (const e of events) {
+    for (const k of ["part_of", "reacts_to", "clouded_by"]) for (const x of list(e[k])) if (!ids.has(x)) say(errors, e.file)(`${k}: no event "${x}"`);
+    for (const o of events) if (o.id < e.id && Math.abs(months(first(o.effective), first(e.effective))) <= 2 && overlap(o.places, e.places) && e.changes.some((c) => o.changes.some((d) => d.lever === c.lever && d.place === c.place))) say(warnings, e.file)(`may be the same event as ${o.id}`);
+  }
+  return { errors, warnings, places, levers, events, values, overlap };
+}
+const noteIds = new Map();
+function noteSet(dir) { // ids of all research notes, read once
+  if (!noteIds.has(dir)) noteIds.set(dir, new Set(existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).flatMap((d) => files(join(dir, d.name), ".md").map((f) => basename(f, ".md"))) : []));
+  return noteIds.get(dir);
+}
+
+/** Events that hit an overlapping place from one year before to two years after: what a measured effect could be confused with. */
+export function sameTime({ events, overlap }) {
+  return events.flatMap((e) => events.filter((o) => o !== e && overlap(e.places, o.places)).map((o) => ({ event: e.id, other: o.id, months: months(first(e.effective), first(o.effective)), clouds: e.clouded_by.includes(o.id) ? "yes" : "" }))
+    .filter((x) => x.clouds || (x.months >= -12 && x.months <= 24)).sort((a, b) => a.months - b.months));
+}
+
+export function build(data, out = join(ROOT, "timeline/built")) {
+  mkdirSync(out, { recursive: true });
+  const byDate = [...data.events].sort((a, b) => first(a.effective).localeCompare(first(b.effective)) || a.id.localeCompare(b.id));
+  const put = (name, head, rows) => writeFileSync(join(out, name), csv([head, ...rows]));
+  put("events.csv", ["id", "effective", "announced", "decided", "ended", "kind", "areas", "decided_by", "places", "title", "status", "research", "path"], byDate.map((e) => [e.id, e.effective, e.announced, e.decided, e.ended, e.kind, e.areas.join("; "), e.decided_by, e.places.join("; "), e.title, e.status, e.research.join("; "), e.path]));
+  put("rates.csv", ["lever", "place", "starts", "full_from", "ends", "from", "value", "original", "unit", "moves", "decided", "replaced_before_start", "event", "status", "url"], [...data.values].sort((a, b) => `${a.lever} ${a.place} ${first(a.starts)}`.localeCompare(`${b.lever} ${b.place} ${first(b.starts)}`)).map((v) => [v.lever, v.place, v.starts, v["full from"], v.ends, inEuros(v.from ?? ""), v.value, v.original, v.unit, v.moves ?? "", v.decided, v.replaced ?? "", v.event, v.status, v.url]));
+  put("expected.csv", ["event", ...COLS["Expected at the time"].slice(0, -1), "status", "url"], byDate.flatMap((e) => e.expected.map((x) => [e.id, ...COLS["Expected at the time"].slice(0, -1).map((c) => x[c]), e.status, e.sources.find((s) => s.key === x.source.split(/,\s*/)[0])?.url])));
+  const near = sameTime(data);
+  put("same-time.csv", ["event", "other", "months", "clouds"], near.map((n) => [n.event, n.other, n.months, n.clouds]));
+  const years = [...new Set(byDate.map((e) => e.effective.slice(0, 4)))];
+  const row = (e) => `- **${e.effective}** [${e.title}](../${e.path}) (${e.places.join(", ")}${e.ended ? `, ended ${e.ended}` : ""}${e.status === "draft" ? ", draft" : ""})\n  ${e.changes.map((c) => `${c.lever} ${c.from} → ${c.to}${c.starts === e.effective ? "" : ` from ${c.starts}`}`).join("; ") || "changes no legal rate"}. ${e.expected.length} expectations`;
+  writeFileSync(join(out, "TIMELINE.md"), `<!-- Built by tools/timeline.mjs. Do not edit: change the event files and build again. -->\n# Timeline\n\n${byDate.length} events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).\n\n${years.map((y) => `## ${y}\n\n${byDate.filter((e) => e.effective.startsWith(y)).map(row).join("\n")}\n`).join("\n")}`);
+  return near.length;
+}
+
+/** The engine question "what did this law change?", with every value the event brings by the end of the given year. */
+export function question(data, id, year) {
+  const e = data.events.find((x) => x.id === id);
+  if (!e) throw new Error(`no event "${id}"`);
+  if (e.status !== "checked") throw new Error(`${id} is a draft: the engine only takes checked events`);
+  const until = `${year ?? e.effective.slice(0, 4)}-12-31`, now = new Map();
+  for (const c of [...e.changes].sort((a, b) => first(a.starts).localeCompare(first(b.starts)))) if (first(c.starts) <= until && data.levers.get(c.lever).block) now.set(c.lever, c);
+  if (!now.size) throw new Error(`no engine block handles ${[...new Set(e.changes.map((c) => c.lever))].join(", ") || "this event"} yet`);
+  const changes = [...now.values()].map((c) => ({ block: data.levers.get(c.lever).block, lever: c.lever, value: Number(inEuros(c.to)), source: `${id}: ${e.sources.find((s) => s.key === c.source.split(/,\s*/)[0]).what}` }));
+  const skipped = [...new Set(e.changes.filter((c) => !data.levers.get(c.lever).block).map((c) => c.lever))];
+  return { skipped, question: { id: `${id}-${until.slice(0, 4)}`, question: `What did this change by ${until.slice(0, 4)}: ${e.title}?`, engine: "0.1", context: { households: [{ adults: 1, pay: [40_000, 60_000, 80_000, 120_000] }, { adults: 2, pay: [60_000, 80_000, 120_000, 180_000] }] }, changes, ask: ["take_home_change"] } };
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
+  const [cmd, arg, year] = process.argv.slice(2), data = load();
+  if (cmd === "question") {
+    try { const q = question(data, arg, year); if (q.skipped.length) console.error(`left out, no block yet: ${q.skipped.join(", ")}`); console.log(JSON.stringify(q.question, null, 2)); } catch (e) { console.error(e.message); process.exit(1); }
+  } else {
+    const wanted = process.argv.slice(3), mine = (x) => !arg || cmd !== "check" || (/\.(md|csv)$/.test(arg) ? wanted.some((a) => resolve(ROOT, "timeline", x.file) === resolve(a)) : x.file.startsWith(`events/${arg}/`) || x.file.startsWith(`places/${arg}`) || x.file.includes(`${arg}-`));
+    const e = data.errors.filter(mine), w = data.warnings.filter(mine);
+    console.log(`${data.events.length} events, ${data.places.size} places, ${data.levers.size} levers, ${data.values.length} dated rates: ${e.length} errors, ${w.length} warnings`);
+    for (const x of e) console.log(`  ERROR ${x.file}: ${x.text}`);
+    for (const x of w) console.log(`  look at ${x.file}: ${x.text}`);
+    if (cmd === "build" && !data.errors.length) console.log(`written to timeline/built/, ${build(data)} pairs of events at the same time`);
+    process.exit(e.length ? 1 : 0);
+  }
+}

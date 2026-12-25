@@ -1,0 +1,11 @@
+id,effective,announced,decided,ended,kind,areas,decided_by,places,title,status,research,path
+DE-2003-12-hartz-iv,2005-01-01,2003-09-05,2003-12-19,,law,benefits; work,DE,DE,Germany merges aid for the long-term unemployed with welfare into one flat payment (Hartz IV),checked,germany-hartz-reforms,events/DE/2003-12-hartz-iv.md
+DE-2004-06-pension-sustainability-factor,2005-07-01,2003-12-09,2004-06-16,,law,pensions,DE,DE,German pensions rise more slowly when there are more pensioners per contributor,checked,,events/DE/2004-06-pension-sustainability-factor.md
+DE-2006-05-vat-19-percent,2007-01-01,2006-03-17,2006-05-19,,budget,consumption tax; social contributions,DE,DE,Germany raises value added tax from 16% to 19% and cuts unemployment contributions,checked,,events/DE/2006-05-vat-19-percent.md
+DE-2007-03-retirement-at-67,2012-01-01,2006-12-12,2007-03-09,,law,pensions; work,DE,DE,Germany raises the regular retirement age step by step from 65 to 67,checked,,events/DE/2007-03-retirement-at-67.md
+DE-2014-05-pension-at-63,2014-07-01,2014-03-25,2014-05-23,,law,pensions; family policy,DE,DE,Germany allows a full pension at 63 after 45 years and credits more child years,checked,,events/DE/2014-05-pension-at-63.md
+DE-2014-07-minimum-wage,2015-01-01,2014-05-28,2014-07-03,,law,work,DE,DE,Germany introduces its first national minimum wage,checked,germany-minimum-wage-2015,events/DE/2014-07-minimum-wage.md
+DE-2018-11-pension-level-floor,2019-01-01,2018-10-01,2018-11-08,,law,pensions,DE,DE,Germany guarantees a pension level of 48% and a contribution rate of at most 20% until 2025,checked,,events/DE/2018-11-pension-level-floor.md
+DE-2020-01-berlin-rent-cap,2020-02-23,,2020-01-30,2021-03-25,law,housing,DE-BE,DE-BE,"Berlin freezes and caps rents of older flats, until the constitutional court voids the law",checked,berlin-rent-cap-2020,events/DE/2020-01-berlin-rent-cap.md
+RU-2022-06-gas-stop,2022-06,,,,crisis,energy; trade,RU,DE,Russia throttles and then stops its gas deliveries to Germany,checked,germany-without-russian-gas-2022,events/RU/2022-06-gas-stop.md
+DE-2024-12-income-tax-relief,2025-01-01,2024-09-09,2024-12-19,,law,income tax; family policy,DE,DE,Germany raises the income tax allowance and shifts the tax curve for 2025 and 2026,checked,,events/DE/2024-12-income-tax-relief.md

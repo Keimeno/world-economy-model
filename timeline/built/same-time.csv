@@ -1,0 +1,8 @@
+event,other,months,clouds
+DE-2003-12-hartz-iv,DE-2004-06-pension-sustainability-factor,6,
+DE-2003-12-hartz-iv,DE-2006-05-vat-19-percent,24,
+DE-2004-06-pension-sustainability-factor,DE-2003-12-hartz-iv,-6,yes
+DE-2004-06-pension-sustainability-factor,DE-2006-05-vat-19-percent,18,
+DE-2014-05-pension-at-63,DE-2014-07-minimum-wage,6,yes
+DE-2014-07-minimum-wage,DE-2014-05-pension-at-63,-6,yes
+DE-2018-11-pension-level-floor,DE-2020-01-berlin-rent-cap,13,

@@ -1,0 +1,49 @@
+event,who,made,version,outcome,for,without,with,change,unit,status,url
+DE-2003-12-hartz-iv,Hartz commission,2002-08-16,similar plan,registered unemployed,2005,,,-2000000,people,checked,https://doku.iab.de/chronik/2x/2002_08_16_20_HartzEndbericht.pdf
+DE-2003-12-hartz-iv,"governing parties, in the draft",2003-09-05,draft,net cost for the federal budget,2005,,,-1.6,billion euros,checked,https://dserver.bundestag.de/btd/15/015/1501516.pdf
+DE-2003-12-hartz-iv,"governing parties, in the draft",2003-09-05,draft,net cost for the federal budget,2007,,,-3.1,billion euros,checked,https://dserver.bundestag.de/btd/15/015/1501516.pdf
+DE-2003-12-hartz-iv,"governing parties, in the draft",2003-09-05,draft,net cost for cities and districts,2005,,,-2.5,billion euros,checked,https://dserver.bundestag.de/btd/15/015/1501516.pdf
+DE-2004-06-pension-sustainability-factor,"governing parties, in the draft",2003-12-09,draft,pension contribution rate,2030,,22,,% of pay,checked,https://dserver.bundestag.de/btd/15/021/1502149.pdf
+DE-2004-06-pension-sustainability-factor,"Börsch-Supan, Reil-Held and Wilke",2004-01-27,draft,pension contribution rate,2030,24,23,,% of pay,checked,https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_gesetze_und_neuregelungen/rvnachhaltigkeitanhoehrung.pdf
+DE-2004-06-pension-sustainability-factor,"Börsch-Supan, Reil-Held and Wilke",2004-01-27,draft,pension before tax against average pay,2030,,40,,%,checked,https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_gesetze_und_neuregelungen/rvnachhaltigkeitanhoehrung.pdf
+DE-2006-05-vat-19-percent,"government, in the draft",2006-03-17,draft,"budgets of federation, states and municipalities, whole package",2007,,,18.417,billion euros,checked,https://dserver.bundestag.de/btd/16/007/1600752.pdf
+DE-2006-05-vat-19-percent,"government, in the draft",2006-03-17,draft,"budgets of federation, states and municipalities, whole package",2008,,,22.062,billion euros,checked,https://dserver.bundestag.de/btd/16/007/1600752.pdf
+DE-2006-05-vat-19-percent,"government, in the draft",2006-03-17,draft,"budgets of federation, states and municipalities, whole package",2009,,,22.433,billion euros,checked,https://dserver.bundestag.de/btd/16/007/1600752.pdf
+DE-2007-03-retirement-at-67,"governing parties, in the draft",2006-12-12,draft,pension contribution rate,2015,19.9,19.2,-0.7,% of pay,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
+DE-2007-03-retirement-at-67,"governing parties, in the draft",2006-12-12,draft,pension contribution rate,2020,20.7,20.0,-0.7,% of pay,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
+DE-2007-03-retirement-at-67,"governing parties, in the draft",2006-12-12,draft,pension contribution rate,2030,22.9,21.9,-1.0,% of pay,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
+DE-2007-03-retirement-at-67,"governing parties, in the draft",2006-12-12,draft,"pension contribution rate, higher age alone",2030,,,-0.5,% of pay,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
+DE-2007-03-retirement-at-67,"governing parties, in the draft",2006-12-12,draft,pension level before tax,2020,,46.6,,% of average pay,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
+DE-2007-03-retirement-at-67,"governing parties, in the draft",2006-12-12,draft,pension level before tax,2030,,43.5,,% of average pay,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
+DE-2014-05-pension-at-63,"government, in the draft",2014-03-25,draft,"extra spending of the pension insurance, whole package",2015,,,9.0,"billion euros, values of 2014",checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+DE-2014-05-pension-at-63,"government, in the draft",2014-03-25,draft,"extra spending of the pension insurance, whole package",2020,,,9.4,"billion euros, values of 2014",checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+DE-2014-05-pension-at-63,"government, in the draft",2014-03-25,draft,"extra spending of the pension insurance, whole package",2030,,,11.0,"billion euros, values of 2014",checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+DE-2014-05-pension-at-63,"government, in the draft",2014-03-25,draft,"extra spending, full pension at 63 alone",2020,,,1.8,"billion euros, values of 2014",checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+DE-2014-05-pension-at-63,"government, in the draft",2014-03-25,draft,"extra spending, child years alone",2020,,,6.6,"billion euros, values of 2014",checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+DE-2014-05-pension-at-63,"government, in the draft",2014-03-25,draft,pension contribution rate,2020,19.2,19.7,0.5,% of pay,checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+DE-2014-05-pension-at-63,"government, in the draft",2014-03-25,draft,pension contribution rate,2025,20.3,20.8,0.5,% of pay,checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+DE-2014-05-pension-at-63,"government, in the draft",2014-03-25,draft,pension contribution rate,2030,21.6,22.0,0.4,% of pay,checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+DE-2014-05-pension-at-63,"government, in the draft",2014-03-25,draft,pension level before tax,2030,44.4,43.7,-0.7,% of average pay,checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
+DE-2014-07-minimum-wage,"Knabe, Schöb and Thum, competitive market",2014-02,similar plan,jobs,long run,,,-910717,jobs,checked,https://www.vwl1.ovgu.de/vwl1_media/discpaper2014_4-p-1008.pdf
+DE-2014-07-minimum-wage,"Knabe, Schöb and Thum, employers with power over wages",2014-02,similar plan,jobs,long run,,,-425676,jobs,checked,https://www.vwl1.ovgu.de/vwl1_media/discpaper2014_4-p-1008.pdf
+DE-2018-11-pension-level-floor,"government, in the draft",2018-10-01,draft,pension contribution rate,2019,18.3,18.6,0.3,% of pay,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+DE-2018-11-pension-level-floor,"government, in the draft",2018-10-01,draft,pension contribution rate,2022,18.3,18.6,0.3,% of pay,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+DE-2018-11-pension-level-floor,"government, in the draft",2018-10-01,draft,pension contribution rate,2025,19.8,20.0,0.2,% of pay,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+DE-2018-11-pension-level-floor,"government, in the draft",2018-10-01,draft,pension level before tax,2022,48.3,48.0,-0.3,% of average pay,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+DE-2018-11-pension-level-floor,"government, in the draft",2018-10-01,draft,pension level before tax,2025,47.4,48.0,0.6,% of average pay,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+DE-2018-11-pension-level-floor,"government, in the draft",2018-10-01,draft,"extra spending and lost contributions, without the two guarantees",2019,,,4.1,"billion euros, values of 2018",checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+DE-2018-11-pension-level-floor,"government, in the draft",2018-10-01,draft,"extra spending and lost contributions, without the two guarantees",2025,,,5.0,"billion euros, values of 2018",checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+DE-2020-01-berlin-rent-cap,"IW institute, frozen rents that later rise as before",2019-11,draft,price of a rented flat,not given,,,-7.5 to -5,%,checked,https://www.iwkoeln.de/fileadmin/user_upload/Studien/Gutachten/PDF/2019/IW-Gutachten_2019-Mietendeckel.pdf
+DE-2020-01-berlin-rent-cap,"IW institute, flats whose rent must be cut",2019-11,draft,price of a rented flat,not given,,,-38.7,%,checked,https://www.iwkoeln.de/fileadmin/user_upload/Studien/Gutachten/PDF/2019/IW-Gutachten_2019-Mietendeckel.pdf
+DE-2020-01-berlin-rent-cap,IW institute,2019-11,draft,yearly sales of building trades,not given,,,-25,%,checked,https://www.iwkoeln.de/fileadmin/user_upload/Studien/Gutachten/PDF/2019/IW-Gutachten_2019-Mietendeckel.pdf
+RU-2022-06-gas-stop,"Bachmann, Baqaee, Bayer, Kuhn, Moll and others",2022-03,event,GDP,first year,,,-3 to -0.5,%,checked,https://www.brookings.edu/wp-content/uploads/2023/09/Moll-et-al_16820-BPEA-FA23_WEB.pdf
+RU-2022-06-gas-stop,Deutsche Bundesbank,2022-04,event,GDP,first year,,,-5.1,%,checked,https://www.brookings.edu/wp-content/uploads/2023/09/Moll-et-al_16820-BPEA-FA23_WEB.pdf
+RU-2022-06-gas-stop,"three IMF studies, upper end",2022-07,event,GDP,first year,,,-3,%,checked,https://www.brookings.edu/wp-content/uploads/2023/09/Moll-et-al_16820-BPEA-FA23_WEB.pdf
+RU-2022-06-gas-stop,"IMK, a union-funded institute",2022,event,GDP,first year,,,-6,%,checked,https://www.brookings.edu/wp-content/uploads/2023/09/Moll-et-al_16820-BPEA-FA23_WEB.pdf
+RU-2022-06-gas-stop,"Krebs, paid for by the union federation",2022,event,GDP,first year,,,-12 to -8,%,checked,https://www.brookings.edu/wp-content/uploads/2023/09/Moll-et-al_16820-BPEA-FA23_WEB.pdf
+RU-2022-06-gas-stop,"Prognos, paid for by a business association",2022,event,GDP,first year,,,-12.7,%,checked,https://www.brookings.edu/wp-content/uploads/2023/09/Moll-et-al_16820-BPEA-FA23_WEB.pdf
+DE-2024-12-income-tax-relief,"government, in the draft",2024-09-09,draft,"tax revenue, all levels",full year,,,-20.920,billion euros,checked,https://dserver.bundestag.de/btd/20/127/2012778.pdf
+DE-2024-12-income-tax-relief,"government, in the draft",2024-09-09,draft,"tax revenue, all levels",2026,,,-17.265,billion euros,checked,https://dserver.bundestag.de/btd/20/127/2012778.pdf
+DE-2024-12-income-tax-relief,finance committee,2024-12-18,law,"tax revenue, all levels",full year,,,-13.725,billion euros,checked,https://dserver.bundestag.de/btd/20/143/2014309.pdf
+DE-2024-12-income-tax-relief,finance committee,2024-12-18,law,"tax revenue, all levels",2025,,,-7.195,billion euros,checked,https://dserver.bundestag.de/btd/20/143/2014309.pdf
+DE-2024-12-income-tax-relief,finance committee,2024-12-18,law,"tax revenue, all levels",2026,,,-13.520,billion euros,checked,https://dserver.bundestag.de/btd/20/143/2014309.pdf

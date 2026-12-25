@@ -1,0 +1,99 @@
+// node --test tools/timeline.test.mjs      Plants typical mistakes and expects the check to name each one.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, cpSync, rmSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { tmpdir } from "node:os";
+import { fileURLToPath } from "node:url";
+import { load, build, question, sameTime } from "./timeline.mjs";
+import { answer, MODULES } from "../engine/run.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), ".."), REAL = join(ROOT, "timeline"), WAGE = "events/DE/2014-07-minimum-wage.md", TAX = "events/DE/2024-12-income-tax-relief.md", CAP = "events/DE/2020-01-berlin-rent-cap.md";
+const real = load();
+/** Copies the timeline, changes one file, and returns what the check says. */
+function planted(file, from, to) {
+  const dir = mkdtempSync(join(tmpdir(), "timeline-"));
+  try {
+    for (const d of ["events", "places", "rates"]) cpSync(join(REAL, d), join(dir, d), { recursive: true });
+    cpSync(join(REAL, "levers.csv"), join(dir, "levers.csv"));
+    const text = readFileSync(join(dir, file), "utf8");
+    assert.ok(text.includes(from), `the test looks for "${from}", which is no longer in ${file}`);
+    writeFileSync(join(dir, file), text.replace(from, to));
+    return load(dir, join(ROOT, "research"));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+}
+
+test("the real timeline has no errors", () => assert.deepEqual(real.errors, []));
+
+const MISTAKES = [
+  ["unknown lever", WAGE, "| minimum_wage |", "| minimum_pay |", /unknown lever/],
+  ["wrong unit", WAGE, "| 8.50 | euros an hour |", "| 8.50 | euros |", /unit must be/],
+  ["percent instead of share", "events/DE/2006-05-vat-19-percent.md", "| 0.16 | 0.19 | share | 2007-01-01 |  |  |  | law |", "| 16 | 19 | share | 2007-01-01 |  |  |  | law |", /must be a number from 0 to 1/],
+  ["unknown place", CAP, "places: [DE-BE]", "places: [DE-XX]", /unknown place/],
+  ["place outside the event", CAP, "| rent_freeze | DE-BE |", "| rent_freeze | DE-BY |", /not one of the event's places/],
+  ["wrong folder", WAGE, "decided_by: DE", "decided_by: RU", /was decided by RU/],
+  ["file name and date disagree", WAGE, "decided: 2014-07-03", "decided: 2014-08-03", /file name must start with/],
+  ["impossible date", WAGE, "effective: 2015-01-01", "effective: 2015-13-01", /must be YYYY/],
+  ["announced after the vote", WAGE, "announced: 2014-05-28", "announced: 2014-09-28", /announced after/],
+  ["ended before it began", CAP, "ended: 2021-03-25", "ended: 2019-03-25", /ended before/],
+  ["row without source", WAGE, "| by decision | bundestag |", "| by decision |  |", /no source/],
+  ["source not listed", WAGE, "| by decision | bundestag |", "| by decision | newspaper |", /not in the table of sources/],
+  ["search result as source", WAGE, "| 2014-07-03 | part |", "| 2014-07-03 | snippet |", /open the page/],
+  ["amount without a rule for later", WAGE, "| by decision |", "|  |", /"moves" must say/],
+  ["outcome sold as expectation", WAGE, "competitive market | 2014-02 |", "competitive market | 2018-02 |", /no expectation/],
+  ["difference does not fit", "events/DE/2007-03-retirement-at-67.md", "| 2030 | 22.9 | 21.9 | -1.0 |", "| 2030 | 22.9 | 21.9 | 1.0 |", /with minus without/],
+  ["forecast without version", WAGE, "| similar plan |", "|  |", /version must be/],
+  ["column missing", WAGE, "| who | made | version |", "| who | made |", /exactly these columns/],
+  ["field missing", WAGE, "reacts_to: []\n", "", /missing "reacts_to:"/],
+  ["unknown field", WAGE, "ended:", "finished:", /unknown field/],
+  ["link to an event that does not exist", WAGE, "[DE-2014-05-pension-at-63]", "[DE-2014-05-pension]", /no event/],
+  ["research note that does not exist", WAGE, "[germany-minimum-wage-2015]", "[germany-minimum-wage]", /no research note/],
+  ["law without changes", WAGE, "## Changes", "## Change", /needs "## Changes"/],
+  ["two values for one day, no dates to decide", "rates/DE-work-family-health.csv", "DE,2006-11-30,2007-01-01", "DE,,2007-01-01", /do not tell which one holds/],
+  ["lever listed twice", "levers.csv", "minimum_wage,work", "retirement_age,work", /listed twice/],
+  ["unknown parent", "places/DE.csv", "DE-BE,Berlin,region,DE,", "DE-BE,Berlin,region,XX,", /unknown parent/],
+];
+for (const [name, file, from, to, says] of MISTAKES) test(`finds: ${name}`, () => {
+  const { errors } = planted(file, from, to);
+  assert.ok(errors.some((e) => says.test(e.text)), `expected ${says}, got: ${errors.map((e) => e.text).join(" | ") || "no error"}`);
+});
+
+test("warns when the same change is entered twice", () => {
+  const dir = mkdtempSync(join(tmpdir(), "timeline-"));
+  try {
+    cpSync(REAL, dir, { recursive: true });
+    writeFileSync(join(dir, "events/DE/2014-07-wage-floor.md"), readFileSync(join(dir, WAGE), "utf8").replace("id: DE-2014-07-minimum-wage", "id: DE-2014-07-wage-floor"));
+    assert.ok(load(dir, join(ROOT, "research")).warnings.some((w) => /may be the same event/.test(w.text)));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+test("a later decision replaces a rate that never applied", () => {
+  const v = real.values.filter((x) => x.lever === "unemployment_contribution_rate" && x.starts === "2007-01-01");
+  assert.deepEqual(v.map((x) => [x.value, Boolean(x.replaced)]).sort(), [["0.042", false], ["0.045", true]]);
+});
+test("lists events at the same time, also across levels of places", () => {
+  const near = sameTime(real), has = (a, b) => near.some((n) => n.event === a && n.other === b);
+  assert.ok(has("DE-2014-05-pension-at-63", "DE-2014-07-minimum-wage"));
+  assert.ok(!has("DE-2003-12-hartz-iv", "DE-2014-07-minimum-wage"));
+  assert.ok(sameTime({ events: real.events.map((e) => (e.id === "DE-2018-11-pension-level-floor" ? { ...e, effective: "2020-01-01" } : e)), overlap: real.overlap }).some((n) => n.event === "DE-2020-01-berlin-rent-cap"));
+});
+test("levers fit the blocks of the engine: same name, unit and limits", async () => {
+  for (const name of MODULES) {
+    const block = await import(`../engine/modules/${name}.mjs`), mine = [...real.levers.values()].filter((l) => l.block === name);
+    for (const l of mine) assert.deepEqual([l.lever, l.unit, +l.min, +l.max], [l.lever, block.levers[l.lever]?.unit, block.levers[l.lever]?.min, block.levers[l.lever]?.max]);
+  }
+});
+test("an event runs in the engine: the tax law of December 2024 raises take-home pay, more in 2026 than in 2025", async () => {
+  const [a, b] = await Promise.all([2025, 2026].map(async (y) => answer(question(real, "DE-2024-12-income-tax-relief", y).question)));
+  a.forEach((x, i) => { assert.ok(x.middle > 0, x.case); assert.ok(b[i].middle > x.middle, x.case); });
+});
+test("an event without a block says so, and drafts are refused", () => {
+  assert.throws(() => question(real, "DE-2014-07-minimum-wage"), /no engine block handles minimum_wage/);
+  assert.throws(() => question(planted(TAX, "status: checked", "status: draft"), "DE-2024-12-income-tax-relief"), /is a draft/);
+});
+test("what is in built/ belongs to the event files", () => {
+  const dir = mkdtempSync(join(tmpdir(), "timeline-"));
+  try {
+    build(real, dir);
+    for (const f of ["events.csv", "rates.csv", "expected.csv", "same-time.csv", "TIMELINE.md"]) assert.equal(readFileSync(join(dir, f), "utf8"), readFileSync(join(REAL, "built", f), "utf8"), `${f} is out of date: run node tools/timeline.mjs build`);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});

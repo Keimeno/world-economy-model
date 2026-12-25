@@ -1,0 +1,92 @@
+lever,area,unit,min,max,block,about
+basic_allowance,income tax,euros a year,0,50000,german-taxes,income free of tax
+second_zone_from,income tax,euros a year,0,100000,german-taxes,where the flatter part of the German curve begins
+second_zone_rate,income tax,share,0,1,german-taxes,marginal rate at that point
+top_rate_from,income tax,euros a year,20000,500000,german-taxes,where the top rate begins
+top_rate,income tax,share,0,1,german-taxes,top rate
+highest_rate_from,income tax,euros a year,50000,2000000,german-taxes,where the highest rate begins
+highest_rate,income tax,share,0,1,german-taxes,highest rate
+solidarity_rate,income tax,share,0,1,german-taxes,solidarity surcharge on the tax
+solidarity_free_tax,income tax,euros a year,0,200000,german-taxes,"tax up to which no surcharge is due, one person"
+work_expenses,income tax,euros a year,0,20000,german-taxes,flat deduction for work expenses
+vat_standard_rate,consumption tax,share,0,1,,standard rate of value added tax
+insurance_tax_rate,consumption tax,share,0,1,,standard rate of the tax on insurance premiums
+unemployment_contribution_rate,social contributions,share,0,1,,"unemployment insurance, employer and employee together"
+pension_contribution_rate_cap,pensions,share,0,1,,highest contribution rate the law allows
+pension_level_floor,pensions,share,0,1,,"lowest pension level the law allows: standard pension after 45 average years against average pay, before tax"
+pension_sustainability_weight,pensions,share,0,1,,how much of a worse ratio of pensioners to payers lowers the yearly pension rise
+retirement_age,pensions,years,50,80,,regular retirement age
+early_full_pension_age,pensions,years,50,80,,age for a full pension after a very long working life
+child_years_before_1992,pensions,years per child,0,10,,contribution years credited per child born before 1992
+minimum_wage,work,euros an hour,0,100,,lowest legal pay for one hour
+jobseeker_basic_payment_west,benefits,euros a month,0,5000,,"means-tested basic payment, single adult, western states and Berlin"
+jobseeker_basic_payment_east,benefits,euros a month,0,5000,,"means-tested basic payment, single adult, eastern states"
+rent_freeze,housing,yes or no,0,1,,rents of existing contracts may not rise
+rent_cap_highest,housing,euros per square metre and month,0,100,,highest basic rent in the legal table
+gas_from_russia,energy,share of normal deliveries,0,1,,pipeline gas arriving from Russia against a normal year
+pension_contribution_rate,pensions,share,0,1,,"pension insurance, employer and employee together"
+pension_value_west,pensions,euros a month,0,200,,"monthly pension for one year of average pay, western states; whole country from 2023"
+pension_value_east,pensions,euros a month,0,200,,"monthly pension for one year of average pay, eastern states"
+pension_contribution_ceiling_west,pensions,euros a year,0,500000,,"pay up to which pension contributions are due, western states"
+pension_contribution_ceiling_east,pensions,euros a year,0,500000,,"pay up to which pension contributions are due, eastern states"
+pension_taxed_share_new_pensioners,pensions,share,0,1,,share of the pension that is taxed for people retiring in that year
+private_pension_subsidy,pensions,euros a year,0,10000,,"basic state subsidy for a private pension contract, one adult"
+health_contribution_rate,health and care,share,0,1,,"public health insurance, general rate, employer and employee together, without the extra rate of each fund"
+care_contribution_rate,health and care,share,0,1,,"long-term care insurance, employer and employee together, parents of one child"
+care_contribution_childless_extra,health and care,share,0,1,,extra rate for people without children
+doctor_visit_fee,health and care,euros a quarter,0,1000,,fee for the first visit to a doctor in a quarter
+sick_pay_share,work,share,0,1,,share of pay the employer goes on paying in the first weeks of illness
+minijob_limit,work,euros a month,0,5000,,pay up to which a small job is free of normal contributions
+unemployment_benefit_months_longest,benefits,months,0,60,,longest time unemployment benefit from contributions is paid to older people
+unemployment_benefit_months_under_50,benefits,months,0,60,,longest time unemployment benefit from contributions is paid to people under 50
+unemployment_benefit_share,benefits,share,0,1,,"unemployment benefit as share of last pay after tax, without children"
+short_time_work_months,work,months,0,60,,longest time short-time pay is paid
+short_time_work_share,work,share,0,1,,"short-time pay as share of the lost pay after tax, without children"
+dismissal_protection_from_staff,work,employees,0,1000,,size of firm from which protection against dismissal applies
+agency_work_months,work,months,0,240,,longest time an agency worker may stay with one firm
+weekly_hours_limit,work,hours a week,0,100,,highest normal working week the law allows
+basic_income_support_single,benefits,euros a month,0,5000,,"means-tested basic payment, single adult, whole country"
+child_benefit_first_child,family policy,euros a month,0,2000,,child benefit for the first child
+child_benefit_third_child,family policy,euros a month,0,2000,,child benefit for the third child
+child_tax_allowance,family policy,euros a year,0,50000,,"income free of tax per child, both parents together"
+parental_benefit_share,family policy,share,0,1,,parental benefit as share of last pay after tax
+parental_benefit_most,family policy,euros a month,0,10000,,highest parental benefit
+parental_benefit_months,family policy,months,0,60,,"months of parental benefit for both parents together"
+childcare_right_from_age,family policy,years,0,10,,age from which a child has a right to a place in day care
+stay_home_benefit,family policy,euros a month,0,2000,,payment to parents who do not use public day care
+student_aid_most,education,euros a month,0,5000,,highest monthly student aid
+tuition_fee,education,euros a semester,0,20000,,general fee for a first degree at a public university
+lowest_income_tax_rate,income tax,share,0,1,,rate on the first euro above the allowance
+capital_income_tax_rate,income tax,share,0,1,,flat tax on interest and dividends
+corporate_tax_rate,business tax,share,0,1,,"tax on company profits kept in the company, without local business tax"
+corporate_tax_rate_paid_out,business tax,share,0,1,,tax on company profits that are paid out to owners
+declining_write_off_rate,business tax,share,0,1,,highest yearly rate for writing off new machines on their falling value
+wealth_tax_rate,wealth taxes,share,0,1,,yearly tax on private net wealth
+inheritance_allowance_child,wealth taxes,euros,0,100000000,,inheritance free of tax for one child
+property_transfer_tax_rate,housing,share,0,1,,tax on buying land or a home
+vat_reduced_rate,consumption tax,share,0,1,,"reduced rate of value added tax, mainly food"
+vat_restaurant_rate,consumption tax,share,0,1,,value added tax on meals in restaurants
+petrol_tax,energy and climate,euros per 1000 litres,0,5000,,energy tax on petrol
+diesel_tax,energy and climate,euros per 1000 litres,0,5000,,energy tax on diesel
+electricity_tax,energy and climate,euros per megawatt hour,0,500,,tax on electricity for households
+co2_price_heat_transport,energy and climate,euros per tonne of CO2,0,1000,,national price for burning fuel in heating and transport
+renewables_surcharge,energy and climate,euros per megawatt hour,0,500,,surcharge on electricity bills that pays for renewable power
+gas_price_cap,energy and climate,euros per megawatt hour,0,1000,,gas price for households that the state guarantees for part of the use
+electricity_price_cap,energy and climate,euros per megawatt hour,0,2000,,electricity price for households that the state guarantees for part of the use
+nuclear_exit_year,energy and climate,year,1990,2100,,year in which the last nuclear plant has to stop
+coal_exit_year,energy and climate,year,1990,2100,,latest year in which coal power has to stop
+heating_renewable_share,energy and climate,share,0,1,,share of renewable energy a new heating system must reach
+structural_deficit_limit_federal,public budget,share,0,1,,largest structural deficit of the federal budget against GDP that the debt rule allows
+structural_deficit_limit_states,public budget,share,0,1,,largest structural deficit of the states together against GDP that the debt rule allows
+special_fund_size,public budget,billion euros,0,5000,,loans allowed for a special fund outside the normal budget
+bank_guarantees,banks and money,billion euros,0,5000,,state guarantees offered to banks
+car_scrap_bonus,public budget,euros per car,0,50000,,payment for scrapping an old car when buying a new one
+one_off_payment_per_person,public budget,euros,0,50000,,single payment to a large group of people
+money_exchange_rate_wages,unification,marks of the West per mark of the East,0,10,,rate at which wages and pensions were changed in the currency union
+marks_per_euro,banks and money,marks per euro,0,10,,fixed rate at which the mark became the euro
+free_movement_new_members,migration,yes or no,0,1,,workers from the EU members that joined later may take any job
+years_until_citizenship,migration,years,0,50,,normal years of legal stay before citizenship
+skilled_worker_salary_floor,migration,euros a year,0,500000,,lowest yearly salary for the EU Blue Card for graduates
+home_owner_subsidy,housing,euros a year,0,50000,,basic state subsidy for a new own home
+rent_brake_above_local,housing,share,0,1,,"how far a new rent may lie above the local comparison, in areas with a tight market"
+rent_rise_limit_three_years,housing,share,0,1,,highest rise of a running rent within three years

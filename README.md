@@ -10,6 +10,8 @@ engine so far: this folder holds the research, the first backtests, dated predic
 | [QUESTIONS.md](QUESTIONS.md) | What it should answer first: where does Germany's pension system lead? |
 | [EXPERIMENTS.md](EXPERIMENTS.md) | What we tested on the past, and what comes next |
 | [research/INDEX.md](research/INDEX.md) | What others found: one note per source, by topic and by question, plus tables for code |
+| [timeline](timeline/README.md) | What was decided, when, by how much, and what people expected; places with old and new borders |
+| [data](data/README.md) | Official figures as dated copies, fetched by script |
 | [backtests/README.md](backtests/README.md) | Our own checks with real data |
 | [predictions](predictions/README.md) | Dated predictions about AI with ranges, to be scored later |
 | [engine](engine/README.md) | First working sketch: blocks, questions as data, tests |
