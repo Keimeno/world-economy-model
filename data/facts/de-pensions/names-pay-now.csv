@@ -1,0 +1,17 @@
+figure,unit,min,max,about
+pay_per_employee,euros a year,15000,200000,"gross pay per employee, national accounts, domestic concept, in the state of the data of the document"
+pay_per_employee_quarter,euros a quarter,3000,50000,"same for one quarter, not adjusted for season; about is the first day of the quarter"
+gross_pay,million euros,500000,6000000,"gross wages and salaries (D11), domestic concept"
+gross_pay_quarter,million euros,100000,1500000,"same for one quarter, not adjusted for season; about is the first day of the quarter"
+employees,thousand persons,25000,60000,"employees, national accounts, domestic concept"
+employees_quarter,thousand persons,25000,60000,"same for one quarter, not adjusted for season; about is the first day of the quarter"
+pay_growth_domestic,share,-0.05,0.12,"growth of gross pay per employee, domestic concept, over the year before (pay_growth of the forecasts counts residents)"
+pay_growth_three_quarters,share,-0.05,0.12,"same, first three quarters over the first three quarters of the year before"
+gross_pay_growth,share,-0.08,0.15,"growth of all gross wages and salaries together, residents"
+price_index,"index, 2020 is 100",40,400,"consumer price index, average of the year (Verbraucherpreisindex)"
+price_growth,share,-0.03,0.15,"growth of consumer prices, average of the year over the year before"
+vat_revenue,million euros,100000,1200000,revenue from value added tax with import value added tax (Steuern vom Umsatz)
+health_rate_from_july,share,0.1,0.3,"general contribution rate of health insurance from 1 July, only if it changed on that day; health_rate is the rate on 1 January"
+care_rate_from_july,share,0.005,0.15,"contribution rate of care insurance from 1 July, only if it changed on that day; care_rate is the rate on 1 January"
+care_childless_rate,share,0,0.03,"supplement for the childless in care insurance on 1 January, paid by the employee alone"
+care_childless_rate_from_july,share,0,0.03,"same from 1 July, only if it changed on that day"

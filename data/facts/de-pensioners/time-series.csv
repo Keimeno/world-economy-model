@@ -1,0 +1,2301 @@
+doc,figure,place,sex,variant,year,value,unit,page
+drv-series-2019,new,DE-W,men,,1960,225124,pensions,64
+drv-series-2019,new_disability,DE-W,men,,1960,136864,pensions,64
+drv-series-2019,new_old,DE-W,men,,1960,88260,pensions,64
+drv-series-2019,new_old_regular,DE-W,men,,1960,82895,pensions,64
+drv-series-2019,new_old_unemployed,DE-W,men,,1960,5365,pensions,64
+drv-series-2019,new,DE-W,men,,1965,279798,pensions,64
+drv-series-2019,new_disability,DE-W,men,,1965,136356,pensions,64
+drv-series-2019,new_old,DE-W,men,,1965,143442,pensions,64
+drv-series-2019,new_old_regular,DE-W,men,,1965,140076,pensions,64
+drv-series-2019,new_old_unemployed,DE-W,men,,1965,3366,pensions,64
+drv-series-2019,new,DE-W,men,,1970,316231,pensions,64
+drv-series-2019,new_disability,DE-W,men,,1970,152389,pensions,64
+drv-series-2019,new_old,DE-W,men,,1970,163842,pensions,64
+drv-series-2019,new_old_regular,DE-W,men,,1970,154887,pensions,64
+drv-series-2019,new_old_unemployed,DE-W,men,,1970,8955,pensions,64
+drv-series-2019,new,DE-W,men,,1975,353866,pensions,64
+drv-series-2019,new_disability,DE-W,men,,1975,130405,pensions,64
+drv-series-2019,new_old,DE-W,men,,1975,223461,pensions,64
+drv-series-2019,new_old_regular,DE-W,men,,1975,92079,pensions,64
+drv-series-2019,new_old_35_years,DE-W,men,,1975,108736,pensions,64
+drv-series-2019,new_old_handicapped,DE-W,men,,1975,9668,pensions,64
+drv-series-2019,new_old_unemployed,DE-W,men,,1975,12978,pensions,64
+drv-series-2019,new,DE-W,men,,1980,304315,pensions,64
+drv-series-2019,new_disability,DE-W,men,,1980,150421,pensions,64
+drv-series-2019,new_old,DE-W,men,,1980,153894,pensions,64
+drv-series-2019,new_old_regular,DE-W,men,,1980,42984,pensions,64
+drv-series-2019,new_old_35_years,DE-W,men,,1980,37887,pensions,64
+drv-series-2019,new_old_handicapped,DE-W,men,,1980,47563,pensions,64
+drv-series-2019,new_old_unemployed,DE-W,men,,1980,25412,pensions,64
+drv-series-2019,new_old_miners,DE-W,men,,1980,48,pensions,64
+drv-series-2019,new,DE-W,men,,1985,325334,pensions,64
+drv-series-2019,new_disability,DE-W,men,,1985,142729,pensions,64
+drv-series-2019,new_old,DE-W,men,,1985,182605,pensions,64
+drv-series-2019,new_old_regular,DE-W,men,,1985,53291,pensions,64
+drv-series-2019,new_old_35_years,DE-W,men,,1985,50668,pensions,64
+drv-series-2019,new_old_handicapped,DE-W,men,,1985,39828,pensions,64
+drv-series-2019,new_old_unemployed,DE-W,men,,1985,38764,pensions,64
+drv-series-2019,new_old_miners,DE-W,men,,1985,54,pensions,64
+drv-series-2019,new,DE-W,men,,1990,373969,pensions,64
+drv-series-2019,new_disability,DE-W,men,,1990,134755,pensions,64
+drv-series-2019,new_old,DE-W,men,,1990,239214,pensions,64
+drv-series-2019,new_old_regular,DE-W,men,,1990,74335,pensions,64
+drv-series-2019,new_old_35_years,DE-W,men,,1990,73403,pensions,64
+drv-series-2019,new_old_handicapped,DE-W,men,,1990,40308,pensions,64
+drv-series-2019,new_old_unemployed,DE-W,men,,1990,51065,pensions,64
+drv-series-2019,new_old_miners,DE-W,men,,1990,103,pensions,64
+drv-series-2019,new,DE,men,,1993,562277,pensions,64
+drv-series-2019,new_disability,DE,men,,1993,170800,pensions,64
+drv-series-2019,new_old,DE,men,,1993,391477,pensions,64
+drv-series-2019,new_old_regular,DE,men,,1993,153404,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,1993,95098,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,1993,39058,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,1993,102203,pensions,64
+drv-series-2019,new_old_miners,DE,men,,1993,1714,pensions,64
+drv-series-2019,new,DE,men,,1995,722286,pensions,64
+drv-series-2019,new_disability,DE,men,,1995,184293,pensions,64
+drv-series-2019,new_old,DE,men,,1995,537993,pensions,64
+drv-series-2019,new_old_regular,DE,men,,1995,143802,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,1995,84777,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,1995,38960,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,1995,270024,pensions,64
+drv-series-2019,new_old_miners,DE,men,,1995,430,pensions,64
+drv-series-2019,new,DE,men,,2000,546545,pensions,64
+drv-series-2019,new_disability,DE,men,,2000,131781,pensions,64
+drv-series-2019,new_old,DE,men,,2000,414764,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2000,103801,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2000,80378,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2000,49393,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2000,180416,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2000,776,pensions,64
+drv-series-2019,new,DE,men,,2005,474758,pensions,64
+drv-series-2019,new_disability,DE,men,,2005,91356,pensions,64
+drv-series-2019,new_old,DE,men,,2005,383402,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2005,145843,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2005,65534,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2005,43917,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2005,127937,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2005,171,pensions,64
+drv-series-2019,new,DE,men,,2010,406062,pensions,64
+drv-series-2019,new_disability,DE,men,,2010,96689,pensions,64
+drv-series-2019,new_old,DE,men,,2010,309373,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2010,145930,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2010,51931,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2010,51100,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2010,60324,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2010,88,pensions,64
+drv-series-2019,new,DE,men,,2011,416044,pensions,64
+drv-series-2019,new_disability,DE,men,,2011,94593,pensions,64
+drv-series-2019,new_old,DE,men,,2011,321451,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2011,155290,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2011,64494,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2011,49245,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2011,52299,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2011,123,pensions,64
+drv-series-2019,new,DE,men,,2012,418881,pensions,64
+drv-series-2019,new_disability,DE,men,,2012,92166,pensions,64
+drv-series-2019,new_old,DE,men,,2012,326715,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2012,125886,pensions,64
+drv-series-2019,new_old_45_years,DE,men,,2012,10555,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2012,91288,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2012,46553,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2012,52367,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2012,66,pensions,64
+drv-series-2019,new,DE,men,,2013,427218,pensions,64
+drv-series-2019,new_disability,DE,men,,2013,90066,pensions,64
+drv-series-2019,new_old,DE,men,,2013,337152,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2013,125177,pensions,64
+drv-series-2019,new_old_45_years,DE,men,,2013,13756,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2013,92511,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2013,47085,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2013,58533,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2013,90,pensions,64
+drv-series-2019,new,DE,men,,2014,495519,pensions,64
+drv-series-2019,new_disability,DE,men,,2014,86640,pensions,64
+drv-series-2019,new_old,DE,men,,2014,408879,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2014,141976,pensions,64
+drv-series-2019,new_old_45_years,DE,men,,2014,109596,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2014,61926,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2014,45207,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2014,50100,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2014,74,pensions,64
+drv-series-2019,new,DE,men,,2015,510335,pensions,64
+drv-series-2019,new_disability,DE,men,,2015,87418,pensions,64
+drv-series-2019,new_old,DE,men,,2015,422917,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2015,147426,pensions,64
+drv-series-2019,new_old_45_years,DE,men,,2015,161949,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2015,64993,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2015,29588,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2015,18908,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2015,53,pensions,64
+drv-series-2019,new,DE,men,without new mothers' pensions,2014,495453,pensions,64
+drv-series-2019,new_disability,DE,men,without new mothers' pensions,2014,86640,pensions,64
+drv-series-2019,new_old,DE,men,without new mothers' pensions,2014,408813,pensions,64
+drv-series-2019,new_old_regular,DE,men,without new mothers' pensions,2014,141910,pensions,64
+drv-series-2019,new_old_45_years,DE,men,without new mothers' pensions,2014,109596,pensions,64
+drv-series-2019,new_old_35_years,DE,men,without new mothers' pensions,2014,61926,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,without new mothers' pensions,2014,45207,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,without new mothers' pensions,2014,50100,pensions,64
+drv-series-2019,new_old_miners,DE,men,without new mothers' pensions,2014,74,pensions,64
+drv-series-2019,new,DE,men,without new mothers' pensions,2015,510218,pensions,64
+drv-series-2019,new_disability,DE,men,without new mothers' pensions,2015,87418,pensions,64
+drv-series-2019,new_old,DE,men,without new mothers' pensions,2015,422800,pensions,64
+drv-series-2019,new_old_regular,DE,men,without new mothers' pensions,2015,147309,pensions,64
+drv-series-2019,new_old_45_years,DE,men,without new mothers' pensions,2015,161949,pensions,64
+drv-series-2019,new_old_35_years,DE,men,without new mothers' pensions,2015,64993,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,without new mothers' pensions,2015,29588,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,without new mothers' pensions,2015,18908,pensions,64
+drv-series-2019,new_old_miners,DE,men,without new mothers' pensions,2015,53,pensions,64
+drv-series-2019,new,DE,men,,2016,458419,pensions,64
+drv-series-2019,new_disability,DE,men,,2016,86126,pensions,64
+drv-series-2019,new_old,DE,men,,2016,372293,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2016,143078,pensions,64
+drv-series-2019,new_old_45_years,DE,men,,2016,126056,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2016,66413,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2016,28086,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2016,8595,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2016,65,pensions,64
+drv-series-2019,new,DE,men,,2017,441154,pensions,64
+drv-series-2019,new_disability,DE,men,,2017,82055,pensions,64
+drv-series-2019,new_old,DE,men,,2017,359099,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2017,144573,pensions,64
+drv-series-2019,new_old_45_years,DE,men,,2017,129485,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2017,56342,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2017,27082,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2017,1556,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2017,61,pensions,64
+drv-series-2019,new,DE,men,,2018,450026,pensions,64
+drv-series-2019,new_disability,DE,men,,2018,81543,pensions,64
+drv-series-2019,new_old,DE,men,,2018,368483,pensions,64
+drv-series-2019,new_old_regular,DE,men,,2018,150486,pensions,64
+drv-series-2019,new_old_45_years,DE,men,,2018,132589,pensions,64
+drv-series-2019,new_old_35_years,DE,men,,2018,57399,pensions,64
+drv-series-2019,new_old_handicapped,DE,men,,2018,27247,pensions,64
+drv-series-2019,new_old_unemployed,DE,men,,2018,707,pensions,64
+drv-series-2019,new_old_miners,DE,men,,2018,55,pensions,64
+drv-series-2019,new,DE-W,women,,1960,164137,pensions,65
+drv-series-2019,new_disability,DE-W,women,,1960,108401,pensions,65
+drv-series-2019,new_old,DE-W,women,,1960,55736,pensions,65
+drv-series-2019,new_old_regular,DE-W,women,,1960,30727,pensions,65
+drv-series-2019,new_old_unemployed,DE-W,women,,1960,1155,pensions,65
+drv-series-2019,new_old_women,DE-W,women,,1960,23854,pensions,65
+drv-series-2019,new,DE-W,women,,1965,201898,pensions,65
+drv-series-2019,new_disability,DE-W,women,,1965,101249,pensions,65
+drv-series-2019,new_old,DE-W,women,,1965,100649,pensions,65
+drv-series-2019,new_old_regular,DE-W,women,,1965,58721,pensions,65
+drv-series-2019,new_old_unemployed,DE-W,women,,1965,544,pensions,65
+drv-series-2019,new_old_women,DE-W,women,,1965,41384,pensions,65
+drv-series-2019,new,DE-W,women,,1970,272474,pensions,65
+drv-series-2019,new_disability,DE-W,women,,1970,123809,pensions,65
+drv-series-2019,new_old,DE-W,women,,1970,148665,pensions,65
+drv-series-2019,new_old_regular,DE-W,women,,1970,76871,pensions,65
+drv-series-2019,new_old_unemployed,DE-W,women,,1970,621,pensions,65
+drv-series-2019,new_old_women,DE-W,women,,1970,71173,pensions,65
+drv-series-2019,new,DE-W,women,,1975,321364,pensions,65
+drv-series-2019,new_disability,DE-W,women,,1975,147960,pensions,65
+drv-series-2019,new_old,DE-W,women,,1975,173404,pensions,65
+drv-series-2019,new_old_regular,DE-W,women,,1975,78372,pensions,65
+drv-series-2019,new_old_35_years,DE-W,women,,1975,5488,pensions,65
+drv-series-2019,new_old_handicapped,DE-W,women,,1975,150,pensions,65
+drv-series-2019,new_old_unemployed,DE-W,women,,1975,2341,pensions,65
+drv-series-2019,new_old_women,DE-W,women,,1975,87053,pensions,65
+drv-series-2019,new,DE-W,women,,1980,330965,pensions,65
+drv-series-2019,new_disability,DE-W,women,,1980,165433,pensions,65
+drv-series-2019,new_old,DE-W,women,,1980,165532,pensions,65
+drv-series-2019,new_old_regular,DE-W,women,,1980,50025,pensions,65
+drv-series-2019,new_old_35_years,DE-W,women,,1980,2645,pensions,65
+drv-series-2019,new_old_handicapped,DE-W,women,,1980,2442,pensions,65
+drv-series-2019,new_old_unemployed,DE-W,women,,1980,5367,pensions,65
+drv-series-2019,new_old_women,DE-W,women,,1980,105053,pensions,65
+drv-series-2019,new,DE-W,women,,1985,284286,pensions,65
+drv-series-2019,new_disability,DE-W,women,,1985,85938,pensions,65
+drv-series-2019,new_old,DE-W,women,,1985,198348,pensions,65
+drv-series-2019,new_old_regular,DE-W,women,,1985,90904,pensions,65
+drv-series-2019,new_old_35_years,DE-W,women,,1985,3754,pensions,65
+drv-series-2019,new_old_handicapped,DE-W,women,,1985,3108,pensions,65
+drv-series-2019,new_old_unemployed,DE-W,women,,1985,3015,pensions,65
+drv-series-2019,new_old_women,DE-W,women,,1985,97567,pensions,65
+drv-series-2019,new,DE-W,women,,1990,366670,pensions,65
+drv-series-2019,new_disability,DE-W,women,,1990,63198,pensions,65
+drv-series-2019,new_old,DE-W,women,,1990,303472,pensions,65
+drv-series-2019,new_old_regular,DE-W,women,,1990,182839,pensions,65
+drv-series-2019,new_old_35_years,DE-W,women,,1990,4561,pensions,65
+drv-series-2019,new_old_handicapped,DE-W,women,,1990,3045,pensions,65
+drv-series-2019,new_old_unemployed,DE-W,women,,1990,6497,pensions,65
+drv-series-2019,new_old_women,DE-W,women,,1990,106530,pensions,65
+drv-series-2019,new,DE,women,,1993,497084,pensions,65
+drv-series-2019,new_disability,DE,women,,1993,100741,pensions,65
+drv-series-2019,new_old,DE,women,,1993,396343,pensions,65
+drv-series-2019,new_old_regular,DE,women,,1993,185230,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,1993,12050,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,1993,6707,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,1993,9635,pensions,65
+drv-series-2019,new_old_women,DE,women,,1993,182721,pensions,65
+drv-series-2019,new,DE,women,,1995,572963,pensions,65
+drv-series-2019,new_disability,DE,women,,1995,109701,pensions,65
+drv-series-2019,new_old,DE,women,,1995,463262,pensions,65
+drv-series-2019,new_old_regular,DE,women,,1995,183979,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,1995,12739,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,1995,8603,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,1995,24109,pensions,65
+drv-series-2019,new_old_women,DE,women,,1995,233832,pensions,65
+drv-series-2019,new,DE,women,,2000,546058,pensions,65
+drv-series-2019,new_disability,DE,women,,2000,82301,pensions,65
+drv-series-2019,new_old,DE,women,,2000,463757,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2000,183235,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2000,12596,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2000,15769,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2000,16908,pensions,65
+drv-series-2019,new_old_women,DE,women,,2000,235249,pensions,65
+drv-series-2019,new,DE,women,,2005,462469,pensions,65
+drv-series-2019,new_disability,DE,women,,2005,72604,pensions,65
+drv-series-2019,new_old,DE,women,,2005,389865,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2005,195653,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2005,8330,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2005,21399,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2005,8054,pensions,65
+drv-series-2019,new_old_women,DE,women,,2005,156429,pensions,65
+drv-series-2019,new,DE,women,,2010,450162,pensions,65
+drv-series-2019,new_disability,DE,women,,2010,85989,pensions,65
+drv-series-2019,new_old,DE,women,,2010,364173,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2010,160080,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2010,14280,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2010,35643,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2010,8311,pensions,65
+drv-series-2019,new_old_women,DE,women,,2010,145859,pensions,65
+drv-series-2019,new,DE,women,,2011,462947,pensions,65
+drv-series-2019,new_disability,DE,women,,2011,85645,pensions,65
+drv-series-2019,new_old,DE,women,,2011,377302,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2011,168411,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2011,15642,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2011,34383,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2011,6728,pensions,65
+drv-series-2019,new_old_women,DE,women,,2011,152138,pensions,65
+drv-series-2019,new,DE,women,,2012,410569,pensions,65
+drv-series-2019,new_disability,DE,women,,2012,86517,pensions,65
+drv-series-2019,new_old,DE,women,,2012,324052,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2012,150747,pensions,65
+drv-series-2019,new_old_45_years,DE,women,,2012,1751,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2012,21765,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2012,29648,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2012,7791,pensions,65
+drv-series-2019,new_old_women,DE,women,,2012,112350,pensions,65
+drv-series-2019,new,DE,women,,2013,397723,pensions,65
+drv-series-2019,new_disability,DE,women,,2013,86616,pensions,65
+drv-series-2019,new_old,DE,women,,2013,311107,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2013,148905,pensions,65
+drv-series-2019,new_old_45_years,DE,women,,2013,2441,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2013,21512,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2013,32399,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2013,8170,pensions,65
+drv-series-2019,new_old_women,DE,women,,2013,97680,pensions,65
+drv-series-2019,new,DE,women,,2014,498896,pensions,65
+drv-series-2019,new_disability,DE,women,,2014,84144,pensions,65
+drv-series-2019,new_old,DE,women,,2014,414752,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2014,229357,pensions,65
+drv-series-2019,new_old_45_years,DE,women,,2014,41560,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2014,24160,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2014,33677,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2014,7148,pensions,65
+drv-series-2019,new_old_women,DE,women,,2014,78850,pensions,65
+drv-series-2019,new,DE,women,,2015,552514,pensions,65
+drv-series-2019,new_disability,DE,women,,2015,86910,pensions,65
+drv-series-2019,new_old,DE,women,,2015,465604,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2015,203662,pensions,65
+drv-series-2019,new_old_45_years,DE,women,,2015,112338,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2015,75872,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2015,27953,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2015,3167,pensions,65
+drv-series-2019,new_old_women,DE,women,,2015,42612,pensions,65
+drv-series-2019,new,DE,women,without new mothers' pensions,2014,434555,pensions,65
+drv-series-2019,new_disability,DE,women,without new mothers' pensions,2014,84144,pensions,65
+drv-series-2019,new_old,DE,women,without new mothers' pensions,2014,350411,pensions,65
+drv-series-2019,new_old_regular,DE,women,without new mothers' pensions,2014,165016,pensions,65
+drv-series-2019,new_old_45_years,DE,women,without new mothers' pensions,2014,41560,pensions,65
+drv-series-2019,new_old_35_years,DE,women,without new mothers' pensions,2014,24160,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,without new mothers' pensions,2014,33677,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,without new mothers' pensions,2014,7148,pensions,65
+drv-series-2019,new_old_women,DE,women,without new mothers' pensions,2014,78850,pensions,65
+drv-series-2019,new,DE,women,without new mothers' pensions,2015,513586,pensions,65
+drv-series-2019,new_disability,DE,women,without new mothers' pensions,2015,86910,pensions,65
+drv-series-2019,new_old,DE,women,without new mothers' pensions,2015,426676,pensions,65
+drv-series-2019,new_old_regular,DE,women,without new mothers' pensions,2015,164734,pensions,65
+drv-series-2019,new_old_45_years,DE,women,without new mothers' pensions,2015,112338,pensions,65
+drv-series-2019,new_old_35_years,DE,women,without new mothers' pensions,2015,75872,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,without new mothers' pensions,2015,27953,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,without new mothers' pensions,2015,3167,pensions,65
+drv-series-2019,new_old_women,DE,women,without new mothers' pensions,2015,42612,pensions,65
+drv-series-2019,new,DE,women,,2016,499295,pensions,65
+drv-series-2019,new_disability,DE,women,,2016,87870,pensions,65
+drv-series-2019,new_old,DE,women,,2016,411425,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2016,168072,pensions,65
+drv-series-2019,new_old_45_years,DE,women,,2016,99234,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2016,86803,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2016,27575,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2016,1414,pensions,65
+drv-series-2019,new_old_women,DE,women,,2016,28327,pensions,65
+drv-series-2019,new,DE,women,,2017,483303,pensions,65
+drv-series-2019,new_disability,DE,women,,2017,83583,pensions,65
+drv-series-2019,new_old,DE,women,,2017,399720,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2017,175058,pensions,65
+drv-series-2019,new_old_45_years,DE,women,,2017,107369,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2017,84778,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2017,26705,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2017,173,pensions,65
+drv-series-2019,new_old_women,DE,women,,2017,5637,pensions,65
+drv-series-2019,new,DE,women,,2018,502311,pensions,65
+drv-series-2019,new_disability,DE,women,,2018,86435,pensions,65
+drv-series-2019,new_old,DE,women,,2018,415876,pensions,65
+drv-series-2019,new_old_regular,DE,women,,2018,189122,pensions,65
+drv-series-2019,new_old_45_years,DE,women,,2018,111130,pensions,65
+drv-series-2019,new_old_35_years,DE,women,,2018,87499,pensions,65
+drv-series-2019,new_old_handicapped,DE,women,,2018,27112,pensions,65
+drv-series-2019,new_old_unemployed,DE,women,,2018,53,pensions,65
+drv-series-2019,new_old_women,DE,women,,2018,960,pensions,65
+drv-series-2019,new_amount,DE-W,men,,1960,121,euros a month,119
+drv-series-2019,new_amount_disability,DE-W,men,,1960,102,euros a month,119
+drv-series-2019,new_amount_old,DE-W,men,,1960,151,euros a month,119
+drv-series-2019,new_amount,DE-W,men,,1965,176,euros a month,119
+drv-series-2019,new_amount_disability,DE-W,men,,1965,143,euros a month,119
+drv-series-2019,new_amount_old,DE-W,men,,1965,207,euros a month,119
+drv-series-2019,new_amount,DE-W,men,,1970,262,euros a month,119
+drv-series-2019,new_amount_disability,DE-W,men,,1970,222,euros a month,119
+drv-series-2019,new_amount_old,DE-W,men,,1970,300,euros a month,119
+drv-series-2019,new_amount,DE-W,men,,1975,424,euros a month,119
+drv-series-2019,new_amount_disability,DE-W,men,,1975,331,euros a month,119
+drv-series-2019,new_amount_old,DE-W,men,,1975,478,euros a month,119
+drv-series-2019,new_amount,DE-W,men,,1980,562,euros a month,119
+drv-series-2019,new_amount_disability,DE-W,men,,1980,467,euros a month,119
+drv-series-2019,new_amount_old,DE-W,men,,1980,655,euros a month,119
+drv-series-2019,new_amount,DE-W,men,,1985,669,euros a month,119
+drv-series-2019,new_amount_disability,DE-W,men,,1985,562,euros a month,119
+drv-series-2019,new_amount_old,DE-W,men,,1985,753,euros a month,119
+drv-series-2019,new_amount,DE-W,men,,1990,793,euros a month,119
+drv-series-2019,new_amount_disability,DE-W,men,,1990,698,euros a month,119
+drv-series-2019,new_amount_old,DE-W,men,,1990,847,euros a month,119
+drv-series-2019,new_amount,DE,men,,1993,815,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,1993,742,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,1993,846,euros a month,119
+drv-series-2019,new_amount,DE,men,,1995,846,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,1995,756,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,1995,877,euros a month,119
+drv-series-2019,new_amount,DE,men,,2000,883,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2000,763,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2000,921,euros a month,119
+drv-series-2019,new_amount,DE,men,,2005,801,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2005,658,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2005,836,euros a month,119
+drv-series-2019,new_amount,DE,men,,2010,804,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2010,625,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2010,860,euros a month,119
+drv-series-2019,new_amount,DE,men,,2011,812,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2011,621,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2011,868,euros a month,119
+drv-series-2019,new_amount,DE,men,,2012,840,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2012,633,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2012,899,euros a month,119
+drv-series-2019,new_amount,DE,men,,2013,855,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2013,639,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2013,913,euros a month,119
+drv-series-2019,new_amount,DE,men,,2014,918,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2014,648,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2014,975,euros a month,119
+drv-series-2019,new_amount,DE,men,,2015,951,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2015,690,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2015,1006,euros a month,119
+drv-series-2019,new_amount,DE,men,without new mothers' pensions,2014,918,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,without new mothers' pensions,2014,648,euros a month,119
+drv-series-2019,new_amount_old,DE,men,without new mothers' pensions,2014,975,euros a month,119
+drv-series-2019,new_amount,DE,men,without new mothers' pensions,2015,952,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,without new mothers' pensions,2015,690,euros a month,119
+drv-series-2019,new_amount_old,DE,men,without new mothers' pensions,2015,1006,euros a month,119
+drv-series-2019,new_amount,DE,men,,2016,953,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2016,716,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2016,1008,euros a month,119
+drv-series-2019,new_amount,DE,men,,2017,990,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2017,736,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2017,1048,euros a month,119
+drv-series-2019,new_amount,DE,men,,2018,1023,euros a month,119
+drv-series-2019,new_amount_disability,DE,men,,2018,755,euros a month,119
+drv-series-2019,new_amount_old,DE,men,,2018,1083,euros a month,119
+drv-series-2019,new_amount,DE-W,women,,1960,53,euros a month,120
+drv-series-2019,new_amount_disability,DE-W,women,,1960,42,euros a month,120
+drv-series-2019,new_amount_old,DE-W,women,,1960,76,euros a month,120
+drv-series-2019,new_amount,DE-W,women,,1965,68,euros a month,120
+drv-series-2019,new_amount_disability,DE-W,women,,1965,48,euros a month,120
+drv-series-2019,new_amount_old,DE-W,women,,1965,89,euros a month,120
+drv-series-2019,new_amount,DE-W,women,,1970,96,euros a month,120
+drv-series-2019,new_amount_disability,DE-W,women,,1970,67,euros a month,120
+drv-series-2019,new_amount_old,DE-W,women,,1970,119,euros a month,120
+drv-series-2019,new_amount,DE-W,women,,1975,159,euros a month,120
+drv-series-2019,new_amount_disability,DE-W,women,,1975,111,euros a month,120
+drv-series-2019,new_amount_old,DE-W,women,,1975,200,euros a month,120
+drv-series-2019,new_amount,DE-W,women,,1980,251,euros a month,120
+drv-series-2019,new_amount_disability,DE-W,women,,1980,188,euros a month,120
+drv-series-2019,new_amount_old,DE-W,women,,1980,314,euros a month,120
+drv-series-2019,new_amount,DE-W,women,,1985,317,euros a month,120
+drv-series-2019,new_amount_disability,DE-W,women,,1985,297,euros a month,120
+drv-series-2019,new_amount_old,DE-W,women,,1985,326,euros a month,120
+drv-series-2019,new_amount,DE-W,women,,1990,343,euros a month,120
+drv-series-2019,new_amount_disability,DE-W,women,,1990,449,euros a month,120
+drv-series-2019,new_amount_old,DE-W,women,,1990,321,euros a month,120
+drv-series-2019,new_amount,DE,women,,1993,405,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,1993,507,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,1993,379,euros a month,120
+drv-series-2019,new_amount,DE,women,,1995,472,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,1995,553,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,1995,452,euros a month,120
+drv-series-2019,new_amount,DE,women,,2000,505,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2000,616,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2000,485,euros a month,120
+drv-series-2019,new_amount,DE,women,,2005,461,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2005,588,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2005,438,euros a month,120
+drv-series-2019,new_amount,DE,women,,2010,525,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2010,571,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2010,514,euros a month,120
+drv-series-2019,new_amount,DE,women,,2011,529,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2011,569,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2011,520,euros a month,120
+drv-series-2019,new_amount,DE,women,,2012,542,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2012,580,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2012,532,euros a month,120
+drv-series-2019,new_amount,DE,women,,2013,554,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2013,586,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2013,546,euros a month,120
+drv-series-2019,new_amount,DE,women,,2014,545,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2014,607,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2014,533,euros a month,120
+drv-series-2019,new_amount,DE,women,,2015,636,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2015,655,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2015,633,euros a month,120
+drv-series-2019,new_amount,DE,women,without new mothers' pensions,2014,607,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,without new mothers' pensions,2014,607,euros a month,120
+drv-series-2019,new_amount_old,DE,women,without new mothers' pensions,2014,607,euros a month,120
+drv-series-2019,new_amount,DE,women,without new mothers' pensions,2015,675,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,without new mothers' pensions,2015,655,euros a month,120
+drv-series-2019,new_amount_old,DE,women,without new mothers' pensions,2015,679,euros a month,120
+drv-series-2019,new_amount,DE,women,,2016,681,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2016,678,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2016,681,euros a month,120
+drv-series-2019,new_amount,DE,women,,2017,712,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2017,695,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2017,716,euros a month,120
+drv-series-2019,new_amount,DE,women,,2018,738,euros a month,120
+drv-series-2019,new_amount_disability,DE,women,,2018,716,euros a month,120
+drv-series-2019,new_amount_old,DE,women,,2018,742,euros a month,120
+drv-series-2019,new_insured_years,DE-W,men,,1960,34,years,127
+drv-series-2019,new_insured_years_disability,DE-W,men,,1960,31.7,years,127
+drv-series-2019,new_insured_years_old,DE-W,men,,1960,37.6,years,127
+drv-series-2019,new_insured_years,DE-W,men,,1965,33.5,years,127
+drv-series-2019,new_insured_years_disability,DE-W,men,,1965,31.1,years,127
+drv-series-2019,new_insured_years_old,DE-W,men,,1965,35.8,years,127
+drv-series-2019,new_insured_years,DE-W,men,,1970,35.3,years,127
+drv-series-2019,new_insured_years_disability,DE-W,men,,1970,32.8,years,127
+drv-series-2019,new_insured_years_old,DE-W,men,,1970,37.7,years,127
+drv-series-2019,new_insured_years,DE-W,men,,1975,35.5,years,127
+drv-series-2019,new_insured_years_disability,DE-W,men,,1975,29.8,years,127
+drv-series-2019,new_insured_years_old,DE-W,men,,1975,38.8,years,127
+drv-series-2019,new_insured_years,DE-W,men,,1980,35.7,years,127
+drv-series-2019,new_insured_years_disability,DE-W,men,,1980,31.2,years,127
+drv-series-2019,new_insured_years_old,DE-W,men,,1980,40,years,127
+drv-series-2019,new_insured_years,DE-W,men,,1985,36.4,years,127
+drv-series-2019,new_insured_years_disability,DE-W,men,,1985,33.6,years,127
+drv-series-2019,new_insured_years_old,DE-W,men,,1985,38.6,years,127
+drv-series-2019,new_insured_years,DE-W,men,,1990,37.3,years,127
+drv-series-2019,new_insured_years_disability,DE-W,men,,1990,35.7,years,127
+drv-series-2019,new_insured_years_old,DE-W,men,,1990,38.1,years,127
+drv-series-2019,new_insured_years,DE,men,,1993,41.2,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,1993,39.9,years,127
+drv-series-2019,new_insured_years_old,DE,men,,1993,41.8,years,127
+drv-series-2019,new_insured_years,DE,men,,1995,41.9,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,1995,39.9,years,127
+drv-series-2019,new_insured_years_old,DE,men,,1995,42.6,years,127
+drv-series-2019,new_insured_years,DE,men,,2000,40.6,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2000,39.8,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2000,40.8,years,127
+drv-series-2019,new_insured_years,DE,men,,2005,40.3,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2005,41.7,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2005,39.9,years,127
+drv-series-2019,new_insured_years,DE,men,,2010,40.7,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2010,40.6,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2010,40.7,years,127
+drv-series-2019,new_insured_years,DE,men,,2011,40.6,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2011,40.4,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2011,40.6,years,127
+drv-series-2019,new_insured_years,DE,men,,2012,40.8,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2012,40.5,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2012,40.9,years,127
+drv-series-2019,new_insured_years,DE,men,,2013,40.9,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2013,40.5,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2013,41,years,127
+drv-series-2019,new_insured_years,DE,men,,2014,41.8,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2014,40.8,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2014,42,years,127
+drv-series-2019,new_insured_years,DE,men,,2015,42.1,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2015,42,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2015,42.1,years,127
+drv-series-2019,new_insured_years,DE,men,without new mothers' pensions,2014,41.8,years,127
+drv-series-2019,new_insured_years_disability,DE,men,without new mothers' pensions,2014,40.8,years,127
+drv-series-2019,new_insured_years_old,DE,men,without new mothers' pensions,2014,42.1,years,127
+drv-series-2019,new_insured_years,DE,men,without new mothers' pensions,2015,42.1,years,127
+drv-series-2019,new_insured_years_disability,DE,men,without new mothers' pensions,2015,42,years,127
+drv-series-2019,new_insured_years_old,DE,men,without new mothers' pensions,2015,42.1,years,127
+drv-series-2019,new_insured_years,DE,men,,2016,41.5,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2016,42.3,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2016,41.3,years,127
+drv-series-2019,new_insured_years,DE,men,,2017,41.4,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2017,42.3,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2017,41.2,years,127
+drv-series-2019,new_insured_years,DE,men,,2018,41.4,years,127
+drv-series-2019,new_insured_years_disability,DE,men,,2018,42.5,years,127
+drv-series-2019,new_insured_years_old,DE,men,,2018,41.2,years,127
+drv-series-2019,new_insured_years,DE-W,women,,1960,23.7,years,128
+drv-series-2019,new_insured_years_disability,DE-W,women,,1960,19.8,years,128
+drv-series-2019,new_insured_years_old,DE-W,women,,1960,30.9,years,128
+drv-series-2019,new_insured_years,DE-W,women,,1965,23.6,years,128
+drv-series-2019,new_insured_years_disability,DE-W,women,,1965,19.3,years,128
+drv-series-2019,new_insured_years_old,DE-W,women,,1965,27.8,years,128
+drv-series-2019,new_insured_years,DE-W,women,,1970,22.9,years,128
+drv-series-2019,new_insured_years_disability,DE-W,women,,1970,18,years,128
+drv-series-2019,new_insured_years_old,DE-W,women,,1970,27,years,128
+drv-series-2019,new_insured_years,DE-W,women,,1975,22.2,years,128
+drv-series-2019,new_insured_years_disability,DE-W,women,,1975,17,years,128
+drv-series-2019,new_insured_years_old,DE-W,women,,1975,26.6,years,128
+drv-series-2019,new_insured_years,DE-W,women,,1980,24.4,years,128
+drv-series-2019,new_insured_years_disability,DE-W,women,,1980,19.4,years,128
+drv-series-2019,new_insured_years_old,DE-W,women,,1980,29.4,years,128
+drv-series-2019,new_insured_years,DE-W,women,,1985,25.1,years,128
+drv-series-2019,new_insured_years_disability,DE-W,women,,1985,24.1,years,128
+drv-series-2019,new_insured_years_old,DE-W,women,,1985,25.5,years,128
+drv-series-2019,new_insured_years,DE-W,women,,1990,23.2,years,128
+drv-series-2019,new_insured_years_disability,DE-W,women,,1990,29.6,years,128
+drv-series-2019,new_insured_years_old,DE-W,women,,1990,22,years,128
+drv-series-2019,new_insured_years,DE,women,,1993,28.2,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,1993,34.2,years,128
+drv-series-2019,new_insured_years_old,DE,women,,1993,26.7,years,128
+drv-series-2019,new_insured_years,DE,women,,1995,30,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,1995,34.7,years,128
+drv-series-2019,new_insured_years_old,DE,women,,1995,28.9,years,128
+drv-series-2019,new_insured_years,DE,women,,2000,28.8,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2000,34.5,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2000,27.7,years,128
+drv-series-2019,new_insured_years,DE,women,,2005,27.6,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2005,38.1,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2005,25.5,years,128
+drv-series-2019,new_insured_years,DE,women,,2010,32.6,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2010,37.7,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2010,31.2,years,128
+drv-series-2019,new_insured_years,DE,women,,2011,32.6,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2011,37.6,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2011,31.4,years,128
+drv-series-2019,new_insured_years,DE,women,,2012,32,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2012,37.8,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2012,30.4,years,128
+drv-series-2019,new_insured_years,DE,women,,2013,32.1,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2013,38,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2013,30.4,years,128
+drv-series-2019,new_insured_years,DE,women,,2014,30.2,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2014,38.4,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2014,28.4,years,128
+drv-series-2019,new_insured_years,DE,women,,2015,34,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2015,40,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2015,32.8,years,128
+drv-series-2019,new_insured_years,DE,women,without new mothers' pensions,2014,34.3,years,128
+drv-series-2019,new_insured_years_disability,DE,women,without new mothers' pensions,2014,37.8,years,128
+drv-series-2019,new_insured_years_old,DE,women,without new mothers' pensions,2014,32.2,years,128
+drv-series-2019,new_insured_years,DE,women,without new mothers' pensions,2015,35.9,years,128
+drv-series-2019,new_insured_years_disability,DE,women,without new mothers' pensions,2015,40,years,128
+drv-series-2019,new_insured_years_old,DE,women,without new mothers' pensions,2015,35.1,years,128
+drv-series-2019,new_insured_years,DE,women,,2016,35.4,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2016,40.4,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2016,34.3,years,128
+drv-series-2019,new_insured_years,DE,women,,2017,35.7,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2017,40.6,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2017,34.6,years,128
+drv-series-2019,new_insured_years,DE,women,,2018,36.1,years,128
+drv-series-2019,new_insured_years_disability,DE,women,,2018,40.9,years,128
+drv-series-2019,new_insured_years_old,DE,women,,2018,35,years,128
+drv-series-2019,new_points_per_year,DE-W,men,,1960,1.112,points a year,130
+drv-series-2019,new_points_per_year_disability,DE-W,men,,1960,1.046,points a year,130
+drv-series-2019,new_points_per_year_old,DE-W,men,,1960,1.214,points a year,130
+drv-series-2019,new_points_per_year,DE-W,men,,1965,1.132,points a year,130
+drv-series-2019,new_points_per_year_disability,DE-W,men,,1965,1.072,points a year,130
+drv-series-2019,new_points_per_year_old,DE-W,men,,1965,1.19,points a year,130
+drv-series-2019,new_points_per_year,DE-W,men,,1970,1.124,points a year,130
+drv-series-2019,new_points_per_year_disability,DE-W,men,,1970,1.068,points a year,130
+drv-series-2019,new_points_per_year_old,DE-W,men,,1970,1.177,points a year,130
+drv-series-2019,new_points_per_year,DE-W,men,,1975,1.125,points a year,130
+drv-series-2019,new_points_per_year_disability,DE-W,men,,1975,1.063,points a year,130
+drv-series-2019,new_points_per_year_old,DE-W,men,,1975,1.16,points a year,130
+drv-series-2019,new_points_per_year,DE-W,men,,1980,1.101,points a year,130
+drv-series-2019,new_points_per_year_disability,DE-W,men,,1980,1.045,points a year,130
+drv-series-2019,new_points_per_year_old,DE-W,men,,1980,1.156,points a year,130
+drv-series-2019,new_points_per_year,DE-W,men,,1985,1.097,points a year,130
+drv-series-2019,new_points_per_year_disability,DE-W,men,,1985,1.036,points a year,130
+drv-series-2019,new_points_per_year_old,DE-W,men,,1985,1.144,points a year,130
+drv-series-2019,new_points_per_year,DE-W,men,,1990,1.087,points a year,130
+drv-series-2019,new_points_per_year_disability,DE-W,men,,1990,1.03,points a year,130
+drv-series-2019,new_points_per_year_old,DE-W,men,,1990,1.117,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,1993,1.061,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,1993,1.025,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,1993,1.075,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,1995,1.064,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,1995,0.999,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,1995,1.086,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2000,1.042,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2000,0.964,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2000,1.068,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2005,0.993,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2005,0.881,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2005,1.024,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2010,0.958,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2010,0.795,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2010,1.015,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2011,0.993,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2011,0.881,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2011,1.024,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2012,0.94,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2012,0.775,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2012,0.992,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2013,0.933,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2013,0.767,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2013,0.982,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2014,0.94,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2014,0.759,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2014,0.981,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2015,0.955,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2015,0.769,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2015,0.995,points a year,130
+drv-series-2019,new_points_per_year,DE,men,without new mothers' pensions,2014,0.94,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,without new mothers' pensions,2014,0.759,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,without new mothers' pensions,2014,0.981,points a year,130
+drv-series-2019,new_points_per_year,DE,men,without new mothers' pensions,2015,0.955,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,without new mothers' pensions,2015,0.769,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,without new mothers' pensions,2015,0.995,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2016,0.939,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2016,0.766,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2016,0.98,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2017,0.941,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2017,0.766,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2017,0.984,points a year,130
+drv-series-2019,new_points_per_year,DE,men,,2018,0.949,points a year,130
+drv-series-2019,new_points_per_year_disability,DE,men,,2018,0.771,points a year,130
+drv-series-2019,new_points_per_year_old,DE,men,,2018,0.99,points a year,130
+drv-series-2019,new_points_per_year,DE-W,women,,1960,0.595,points a year,131
+drv-series-2019,new_points_per_year_disability,DE-W,women,,1960,0.535,points a year,131
+drv-series-2019,new_points_per_year_old,DE-W,women,,1960,0.704,points a year,131
+drv-series-2019,new_points_per_year,DE-W,women,,1965,0.612,points a year,131
+drv-series-2019,new_points_per_year_disability,DE-W,women,,1965,0.57,points a year,131
+drv-series-2019,new_points_per_year_old,DE-W,women,,1965,0.654,points a year,131
+drv-series-2019,new_points_per_year,DE-W,women,,1970,0.606,points a year,131
+drv-series-2019,new_points_per_year_disability,DE-W,women,,1970,0.582,points a year,131
+drv-series-2019,new_points_per_year_old,DE-W,women,,1970,0.626,points a year,131
+drv-series-2019,new_points_per_year,DE-W,women,,1975,0.636,points a year,131
+drv-series-2019,new_points_per_year_disability,DE-W,women,,1975,0.59,points a year,131
+drv-series-2019,new_points_per_year_old,DE-W,women,,1975,0.676,points a year,131
+drv-series-2019,new_points_per_year,DE-W,women,,1980,0.669,points a year,131
+drv-series-2019,new_points_per_year_disability,DE-W,women,,1980,0.623,points a year,131
+drv-series-2019,new_points_per_year_old,DE-W,women,,1980,0.715,points a year,131
+drv-series-2019,new_points_per_year,DE-W,women,,1985,0.702,points a year,131
+drv-series-2019,new_points_per_year_disability,DE-W,women,,1985,0.696,points a year,131
+drv-series-2019,new_points_per_year_old,DE-W,women,,1985,0.704,points a year,131
+drv-series-2019,new_points_per_year,DE-W,women,,1990,0.713,points a year,131
+drv-series-2019,new_points_per_year_disability,DE-W,women,,1990,0.731,points a year,131
+drv-series-2019,new_points_per_year_old,DE-W,women,,1990,0.709,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,1993,0.726,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,1993,0.77,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,1993,0.715,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,1995,0.755,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,1995,0.778,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,1995,0.75,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2000,0.781,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2000,0.801,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2000,0.778,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2005,0.766,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2005,0.781,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2005,0.763,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2010,0.724,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2010,0.723,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2010,0.724,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2011,0.766,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2011,0.781,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2011,0.763,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2012,0.706,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2012,0.71,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2012,0.705,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2013,0.698,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2013,0.706,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2013,0.696,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2014,0.731,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2014,0.702,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2014,0.737,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2015,0.745,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2015,0.719,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2015,0.75,points a year,131
+drv-series-2019,new_points_per_year,DE,women,without new mothers' pensions,2014,0.716,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,without new mothers' pensions,2014,0.702,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,without new mothers' pensions,2014,0.72,points a year,131
+drv-series-2019,new_points_per_year,DE,women,without new mothers' pensions,2015,0.742,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,without new mothers' pensions,2015,0.719,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,without new mothers' pensions,2015,0.747,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2016,0.739,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2016,0.722,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2016,0.743,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2017,0.743,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2017,0.721,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2017,0.748,points a year,131
+drv-series-2019,new_points_per_year,DE,women,,2018,0.748,points a year,131
+drv-series-2019,new_points_per_year_disability,DE,women,,2018,0.728,points a year,131
+drv-series-2019,new_points_per_year_old,DE,women,,2018,0.753,points a year,131
+drv-series-2019,new_start_age,DE-W,men,,1960,59.5,years,133
+drv-series-2019,new_start_age,DE-W,women,,1960,58.8,years,133
+drv-series-2019,new_start_age_disability,DE-W,men,,1960,55.8,years,133
+drv-series-2019,new_start_age_disability,DE-W,women,,1960,56.2,years,133
+drv-series-2019,new_start_age_old,DE-W,men,,1960,65.2,years,133
+drv-series-2019,new_start_age_old,DE-W,women,,1960,63.9,years,133
+drv-series-2019,new_start_age,DE-W,men,,1965,61.4,years,133
+drv-series-2019,new_start_age,DE-W,women,,1965,60.7,years,133
+drv-series-2019,new_start_age_disability,DE-W,men,,1965,57.1,years,133
+drv-series-2019,new_start_age_disability,DE-W,women,,1965,57.6,years,133
+drv-series-2019,new_start_age_old,DE-W,men,,1965,65.4,years,133
+drv-series-2019,new_start_age_old,DE-W,women,,1965,63.9,years,133
+drv-series-2019,new_start_age,DE-W,men,,1970,61.6,years,133
+drv-series-2019,new_start_age,DE-W,women,,1970,61.3,years,133
+drv-series-2019,new_start_age_disability,DE-W,men,,1970,57.7,years,133
+drv-series-2019,new_start_age_disability,DE-W,women,,1970,59,years,133
+drv-series-2019,new_start_age_old,DE-W,men,,1970,65.2,years,133
+drv-series-2019,new_start_age_old,DE-W,women,,1970,63.3,years,133
+drv-series-2019,new_start_age,DE-W,men,,1975,61.2,years,133
+drv-series-2019,new_start_age,DE-W,women,,1975,61.2,years,133
+drv-series-2019,new_start_age_disability,DE-W,men,,1975,56.3,years,133
+drv-series-2019,new_start_age_disability,DE-W,women,,1975,59.2,years,133
+drv-series-2019,new_start_age_old,DE-W,men,,1975,64.1,years,133
+drv-series-2019,new_start_age_old,DE-W,women,,1975,63,years,133
+drv-series-2019,new_start_age,DE-W,men,,1980,58.5,years,133
+drv-series-2019,new_start_age,DE-W,women,,1980,59.8,years,133
+drv-series-2019,new_start_age_disability,DE-W,men,,1980,54.4,years,133
+drv-series-2019,new_start_age_disability,DE-W,women,,1980,57.7,years,133
+drv-series-2019,new_start_age_old,DE-W,men,,1980,62.5,years,133
+drv-series-2019,new_start_age_old,DE-W,women,,1980,61.9,years,133
+drv-series-2019,new_start_age,DE-W,men,,1985,58.7,years,133
+drv-series-2019,new_start_age,DE-W,women,,1985,60.4,years,133
+drv-series-2019,new_start_age_disability,DE-W,men,,1985,53.7,years,133
+drv-series-2019,new_start_age_disability,DE-W,women,,1985,54.3,years,133
+drv-series-2019,new_start_age_old,DE-W,men,,1985,62.7,years,133
+drv-series-2019,new_start_age_old,DE-W,women,,1985,62.9,years,133
+drv-series-2019,new_start_age,DE-W,men,,1990,59.5,years,133
+drv-series-2019,new_start_age,DE-W,women,,1990,61.6,years,133
+drv-series-2019,new_start_age_disability,DE-W,men,,1990,53.8,years,133
+drv-series-2019,new_start_age_disability,DE-W,women,,1990,52.6,years,133
+drv-series-2019,new_start_age_old,DE-W,men,,1990,62.8,years,133
+drv-series-2019,new_start_age_old,DE-W,women,,1990,63.5,years,133
+drv-series-2019,new_start_age,DE,men,,1993,60.1,years,133
+drv-series-2019,new_start_age,DE,women,,1993,60.6,years,133
+drv-series-2019,new_start_age_disability,DE,men,,1993,53.3,years,133
+drv-series-2019,new_start_age_disability,DE,women,,1993,51.3,years,133
+drv-series-2019,new_start_age_old,DE,men,,1993,63.1,years,133
+drv-series-2019,new_start_age_old,DE,women,,1993,63,years,133
+drv-series-2019,new_start_age,DE,men,,1995,59.8,years,133
+drv-series-2019,new_start_age,DE,women,,1995,60.5,years,133
+drv-series-2019,new_start_age_disability,DE,men,,1995,52.7,years,133
+drv-series-2019,new_start_age_disability,DE,women,,1995,50.9,years,133
+drv-series-2019,new_start_age_old,DE,men,,1995,62.3,years,133
+drv-series-2019,new_start_age_old,DE,women,,1995,62.5,years,133
+drv-series-2019,new_start_age,DE,men,,2000,59.8,years,133
+drv-series-2019,new_start_age,DE,women,,2000,60.5,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2000,52.2,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2000,50.3,years,133
+drv-series-2019,new_start_age_old,DE,men,,2000,62.2,years,133
+drv-series-2019,new_start_age_old,DE,women,,2000,62.3,years,133
+drv-series-2019,new_start_age,DE,men,,2005,60.7,years,133
+drv-series-2019,new_start_age,DE,women,,2005,61,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2005,50.5,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2005,49.2,years,133
+drv-series-2019,new_start_age_old,DE,men,,2005,63.1,years,133
+drv-series-2019,new_start_age_old,DE,women,,2005,63.2,years,133
+drv-series-2019,new_start_age,DE,men,,2010,60.7,years,133
+drv-series-2019,new_start_age,DE,women,,2010,60.7,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2010,50.9,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2010,49.8,years,133
+drv-series-2019,new_start_age_old,DE,men,,2010,63.8,years,133
+drv-series-2019,new_start_age_old,DE,women,,2010,63.3,years,133
+drv-series-2019,new_start_age,DE,men,,2011,60.9,years,133
+drv-series-2019,new_start_age,DE,women,,2011,60.8,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2011,51.1,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2011,49.9,years,133
+drv-series-2019,new_start_age_old,DE,men,,2011,63.8,years,133
+drv-series-2019,new_start_age_old,DE,women,,2011,63.2,years,133
+drv-series-2019,new_start_age,DE,men,,2012,61.2,years,133
+drv-series-2019,new_start_age,DE,women,,2012,61,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2012,51.4,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2012,50.1,years,133
+drv-series-2019,new_start_age_old,DE,men,,2012,64,years,133
+drv-series-2019,new_start_age_old,DE,women,,2012,63.9,years,133
+drv-series-2019,new_start_age,DE,men,,2013,61.4,years,133
+drv-series-2019,new_start_age,DE,women,,2013,61.2,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2013,51.6,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2013,50.4,years,133
+drv-series-2019,new_start_age_old,DE,men,,2013,64.1,years,133
+drv-series-2019,new_start_age_old,DE,women,,2013,64.2,years,133
+drv-series-2019,new_start_age,DE,men,,2014,61.8,years,133
+drv-series-2019,new_start_age,DE,women,,2014,63.3,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2014,51.7,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2014,50.7,years,133
+drv-series-2019,new_start_age_old,DE,men,,2014,64,years,133
+drv-series-2019,new_start_age_old,DE,women,,2014,65.8,years,133
+drv-series-2019,new_start_age,DE,men,,2015,61.9,years,133
+drv-series-2019,new_start_age,DE,women,,2015,62.7,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2015,52.1,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2015,51.2,years,133
+drv-series-2019,new_start_age_old,DE,men,,2015,63.9,years,133
+drv-series-2019,new_start_age_old,DE,women,,2015,64.9,years,133
+drv-series-2019,new_start_age,DE,men,without new mothers' pensions,2014,61.8,years,133
+drv-series-2019,new_start_age,DE,women,without new mothers' pensions,2014,61.7,years,133
+drv-series-2019,new_start_age_disability,DE,men,without new mothers' pensions,2014,51.7,years,133
+drv-series-2019,new_start_age_disability,DE,women,without new mothers' pensions,2014,50.7,years,133
+drv-series-2019,new_start_age_old,DE,men,without new mothers' pensions,2014,64,years,133
+drv-series-2019,new_start_age_old,DE,women,without new mothers' pensions,2014,64.3,years,133
+drv-series-2019,new_start_age,DE,men,without new mothers' pensions,2015,61.9,years,133
+drv-series-2019,new_start_age,DE,women,without new mothers' pensions,2015,61.9,years,133
+drv-series-2019,new_start_age_disability,DE,men,without new mothers' pensions,2015,52.1,years,133
+drv-series-2019,new_start_age_disability,DE,women,without new mothers' pensions,2015,51.2,years,133
+drv-series-2019,new_start_age_old,DE,men,without new mothers' pensions,2015,63.9,years,133
+drv-series-2019,new_start_age_old,DE,women,without new mothers' pensions,2015,64.1,years,133
+drv-series-2019,new_start_age,DE,men,,2016,61.7,years,133
+drv-series-2019,new_start_age,DE,women,,2016,61.9,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2016,52.1,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2016,51.2,years,133
+drv-series-2019,new_start_age_old,DE,men,,2016,63.9,years,133
+drv-series-2019,new_start_age_old,DE,women,,2016,64.2,years,133
+drv-series-2019,new_start_age,DE,men,,2017,61.8,years,133
+drv-series-2019,new_start_age,DE,women,,2017,61.9,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2017,52.4,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2017,51.4,years,133
+drv-series-2019,new_start_age_old,DE,men,,2017,64,years,133
+drv-series-2019,new_start_age_old,DE,women,,2017,64.1,years,133
+drv-series-2019,new_start_age,DE,men,,2018,61.9,years,133
+drv-series-2019,new_start_age,DE,women,,2018,62,years,133
+drv-series-2019,new_start_age_disability,DE,men,,2018,52.7,years,133
+drv-series-2019,new_start_age_disability,DE,women,,2018,51.6,years,133
+drv-series-2019,new_start_age_old,DE,men,,2018,64,years,133
+drv-series-2019,new_start_age_old,DE,women,,2018,64.1,years,133
+drv-series-2019,new_start_to_49,DE-W,men,,1965,0.063,share,135
+drv-series-2019,new_start_50_to_54,DE-W,men,,1965,0.053,share,135
+drv-series-2019,new_start_55_to_59,DE-W,men,,1965,0.118,share,135
+drv-series-2019,new_start_60,DE-W,men,,1965,0.044,share,135
+drv-series-2019,new_start_61,DE-W,men,,1965,0.046,share,135
+drv-series-2019,new_start_62,DE-W,men,,1965,0.051,share,135
+drv-series-2019,new_start_63,DE-W,men,,1965,0.051,share,135
+drv-series-2019,new_start_64,DE-W,men,,1965,0.044,share,135
+drv-series-2019,new_start_65,DE-W,men,,1965,0.482,share,135
+drv-series-2019,new_start_from_66,DE-W,men,,1965,0.048,share,135
+drv-series-2019,new_start_to_49,DE-W,men,,1970,0.068,share,135
+drv-series-2019,new_start_50_to_54,DE-W,men,,1970,0.034,share,135
+drv-series-2019,new_start_55_to_59,DE-W,men,,1970,0.106,share,135
+drv-series-2019,new_start_60,DE-W,men,,1970,0.045,share,135
+drv-series-2019,new_start_61,DE-W,men,,1970,0.05,share,135
+drv-series-2019,new_start_62,DE-W,men,,1970,0.055,share,135
+drv-series-2019,new_start_63,DE-W,men,,1970,0.058,share,135
+drv-series-2019,new_start_64,DE-W,men,,1970,0.058,share,135
+drv-series-2019,new_start_65,DE-W,men,,1970,0.45,share,135
+drv-series-2019,new_start_from_66,DE-W,men,,1970,0.077,share,135
+drv-series-2019,new_start_to_49,DE-W,men,,1975,0.065,share,135
+drv-series-2019,new_start_50_to_54,DE-W,men,,1975,0.048,share,135
+drv-series-2019,new_start_55_to_59,DE-W,men,,1975,0.074,share,135
+drv-series-2019,new_start_60,DE-W,men,,1975,0.047,share,135
+drv-series-2019,new_start_61,DE-W,men,,1975,0.051,share,135
+drv-series-2019,new_start_62,DE-W,men,,1975,0.073,share,135
+drv-series-2019,new_start_63,DE-W,men,,1975,0.265,share,135
+drv-series-2019,new_start_64,DE-W,men,,1975,0.085,share,135
+drv-series-2019,new_start_65,DE-W,men,,1975,0.241,share,135
+drv-series-2019,new_start_from_66,DE-W,men,,1975,0.052,share,135
+drv-series-2019,new_start_to_49,DE-W,men,,1980,0.101,share,135
+drv-series-2019,new_start_50_to_54,DE-W,men,,1980,0.099,share,135
+drv-series-2019,new_start_55_to_59,DE-W,men,,1980,0.168,share,135
+drv-series-2019,new_start_60,DE-W,men,,1980,0.182,share,135
+drv-series-2019,new_start_61,DE-W,men,,1980,0.092,share,135
+drv-series-2019,new_start_62,DE-W,men,,1980,0.046,share,135
+drv-series-2019,new_start_63,DE-W,men,,1980,0.124,share,135
+drv-series-2019,new_start_64,DE-W,men,,1980,0.029,share,135
+drv-series-2019,new_start_65,DE-W,men,,1980,0.135,share,135
+drv-series-2019,new_start_from_66,DE-W,men,,1980,0.023,share,135
+drv-series-2019,new_start_to_49,DE-W,men,,1985,0.096,share,135
+drv-series-2019,new_start_50_to_54,DE-W,men,,1985,0.091,share,135
+drv-series-2019,new_start_55_to_59,DE-W,men,,1985,0.169,share,135
+drv-series-2019,new_start_60,DE-W,men,,1985,0.206,share,135
+drv-series-2019,new_start_61,DE-W,men,,1985,0.059,share,135
+drv-series-2019,new_start_62,DE-W,men,,1985,0.038,share,135
+drv-series-2019,new_start_63,DE-W,men,,1985,0.152,share,135
+drv-series-2019,new_start_64,DE-W,men,,1985,0.023,share,135
+drv-series-2019,new_start_65,DE-W,men,,1985,0.147,share,135
+drv-series-2019,new_start_from_66,DE-W,men,,1985,0.02,share,135
+drv-series-2019,new_start_to_49,DE-W,men,,1990,0.071,share,135
+drv-series-2019,new_start_50_to_54,DE-W,men,,1990,0.082,share,135
+drv-series-2019,new_start_55_to_59,DE-W,men,,1990,0.147,share,135
+drv-series-2019,new_start_60,DE-W,men,,1990,0.216,share,135
+drv-series-2019,new_start_61,DE-W,men,,1990,0.048,share,135
+drv-series-2019,new_start_62,DE-W,men,,1990,0.03,share,135
+drv-series-2019,new_start_63,DE-W,men,,1990,0.191,share,135
+drv-series-2019,new_start_64,DE-W,men,,1990,0.015,share,135
+drv-series-2019,new_start_65,DE-W,men,,1990,0.181,share,135
+drv-series-2019,new_start_from_66,DE-W,men,,1990,0.018,share,135
+drv-series-2019,new_start_to_49,DE,men,,1993,0.062,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,1993,0.075,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,1993,0.121,share,135
+drv-series-2019,new_start_60,DE,men,,1993,0.192,share,135
+drv-series-2019,new_start_61,DE,men,,1993,0.059,share,135
+drv-series-2019,new_start_62,DE,men,,1993,0.038,share,135
+drv-series-2019,new_start_63,DE,men,,1993,0.16,share,135
+drv-series-2019,new_start_64,DE,men,,1993,0.019,share,135
+drv-series-2019,new_start_65,DE,men,,1993,0.254,share,135
+drv-series-2019,new_start_from_66,DE,men,,1993,0.02,share,135
+drv-series-2019,new_start_to_49,DE,men,,1995,0.06,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,1995,0.055,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,1995,0.106,share,135
+drv-series-2019,new_start_60,DE,men,,1995,0.316,share,135
+drv-series-2019,new_start_61,DE,men,,1995,0.07,share,135
+drv-series-2019,new_start_62,DE,men,,1995,0.052,share,135
+drv-series-2019,new_start_63,DE,men,,1995,0.114,share,135
+drv-series-2019,new_start_64,DE,men,,1995,0.026,share,135
+drv-series-2019,new_start_65,DE,men,,1995,0.179,share,135
+drv-series-2019,new_start_from_66,DE,men,,1995,0.021,share,135
+drv-series-2019,new_start_to_49,DE,men,,2000,0.07,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2000,0.045,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2000,0.097,share,135
+drv-series-2019,new_start_60,DE,men,,2000,0.323,share,135
+drv-series-2019,new_start_61,DE,men,,2000,0.073,share,135
+drv-series-2019,new_start_62,DE,men,,2000,0.043,share,135
+drv-series-2019,new_start_63,DE,men,,2000,0.142,share,135
+drv-series-2019,new_start_64,DE,men,,2000,0.017,share,135
+drv-series-2019,new_start_65,DE,men,,2000,0.176,share,135
+drv-series-2019,new_start_from_66,DE,men,,2000,0.016,share,135
+drv-series-2019,new_start_to_49,DE,men,,2005,0.071,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2005,0.046,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2005,0.057,share,135
+drv-series-2019,new_start_60,DE,men,,2005,0.158,share,135
+drv-series-2019,new_start_61,DE,men,,2005,0.063,share,135
+drv-series-2019,new_start_62,DE,men,,2005,0.071,share,135
+drv-series-2019,new_start_63,DE,men,,2005,0.161,share,135
+drv-series-2019,new_start_64,DE,men,,2005,0.061,share,135
+drv-series-2019,new_start_65,DE,men,,2005,0.296,share,135
+drv-series-2019,new_start_from_66,DE,men,,2005,0.014,share,135
+drv-series-2019,new_start_to_49,DE,men,,2010,0.082,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2010,0.059,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2010,0.073,share,135
+drv-series-2019,new_start_60,DE,men,,2010,0.126,share,135
+drv-series-2019,new_start_61,DE,men,,2010,0.038,share,135
+drv-series-2019,new_start_62,DE,men,,2010,0.054,share,135
+drv-series-2019,new_start_63,DE,men,,2010,0.165,share,135
+drv-series-2019,new_start_64,DE,men,,2010,0.037,share,135
+drv-series-2019,new_start_65,DE,men,,2010,0.336,share,135
+drv-series-2019,new_start_from_66,DE,men,,2010,0.029,share,135
+drv-series-2019,new_start_to_49,DE,men,,2011,0.077,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2011,0.055,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2011,0.069,share,135
+drv-series-2019,new_start_60,DE,men,,2011,0.102,share,135
+drv-series-2019,new_start_61,DE,men,,2011,0.032,share,135
+drv-series-2019,new_start_62,DE,men,,2011,0.058,share,135
+drv-series-2019,new_start_63,DE,men,,2011,0.181,share,135
+drv-series-2019,new_start_64,DE,men,,2011,0.048,share,135
+drv-series-2019,new_start_65,DE,men,,2011,0.358,share,135
+drv-series-2019,new_start_from_66,DE,men,,2011,0.021,share,135
+drv-series-2019,new_start_to_49,DE,men,,2012,0.072,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2012,0.052,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2012,0.066,share,135
+drv-series-2019,new_start_60,DE,men,,2012,0.039,share,135
+drv-series-2019,new_start_61,DE,men,,2012,0.031,share,135
+drv-series-2019,new_start_62,DE,men,,2012,0.047,share,135
+drv-series-2019,new_start_63,DE,men,,2012,0.228,share,135
+drv-series-2019,new_start_64,DE,men,,2012,0.053,share,135
+drv-series-2019,new_start_65,DE,men,,2012,0.398,share,135
+drv-series-2019,new_start_from_66,DE,men,,2012,0.015,share,135
+drv-series-2019,new_start_to_49,DE,men,,2013,0.066,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2013,0.05,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2013,0.062,share,135
+drv-series-2019,new_start_60,DE,men,,2013,0.033,share,135
+drv-series-2019,new_start_61,DE,men,,2013,0.024,share,135
+drv-series-2019,new_start_62,DE,men,,2013,0.045,share,135
+drv-series-2019,new_start_63,DE,men,,2013,0.24,share,135
+drv-series-2019,new_start_64,DE,men,,2013,0.057,share,135
+drv-series-2019,new_start_65,DE,men,,2013,0.411,share,135
+drv-series-2019,new_start_from_66,DE,men,,2013,0.013,share,135
+drv-series-2019,new_start_to_49,DE,men,,2014,0.054,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2014,0.041,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2014,0.051,share,135
+drv-series-2019,new_start_60,DE,men,,2014,0.026,share,135
+drv-series-2019,new_start_61,DE,men,,2014,0.017,share,135
+drv-series-2019,new_start_62,DE,men,,2014,0.047,share,135
+drv-series-2019,new_start_63,DE,men,,2014,0.283,share,135
+drv-series-2019,new_start_64,DE,men,,2014,0.088,share,135
+drv-series-2019,new_start_65,DE,men,,2014,0.381,share,135
+drv-series-2019,new_start_from_66,DE,men,,2014,0.012,share,135
+drv-series-2019,new_start_to_49,DE,men,,2015,0.05,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2015,0.04,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2015,0.052,share,135
+drv-series-2019,new_start_60,DE,men,,2015,0.023,share,135
+drv-series-2019,new_start_61,DE,men,,2015,0.017,share,135
+drv-series-2019,new_start_62,DE,men,,2015,0.043,share,135
+drv-series-2019,new_start_63,DE,men,,2015,0.341,share,135
+drv-series-2019,new_start_64,DE,men,,2015,0.078,share,135
+drv-series-2019,new_start_65,DE,men,,2015,0.342,share,135
+drv-series-2019,new_start_from_66,DE,men,,2015,0.014,share,135
+drv-series-2019,new_start_to_49,DE,men,without new mothers' pensions,2014,0.054,share,135
+drv-series-2019,new_start_50_to_54,DE,men,without new mothers' pensions,2014,0.042,share,135
+drv-series-2019,new_start_55_to_59,DE,men,without new mothers' pensions,2014,0.051,share,135
+drv-series-2019,new_start_60,DE,men,without new mothers' pensions,2014,0.026,share,135
+drv-series-2019,new_start_61,DE,men,without new mothers' pensions,2014,0.017,share,135
+drv-series-2019,new_start_62,DE,men,without new mothers' pensions,2014,0.047,share,135
+drv-series-2019,new_start_63,DE,men,without new mothers' pensions,2014,0.283,share,135
+drv-series-2019,new_start_64,DE,men,without new mothers' pensions,2014,0.088,share,135
+drv-series-2019,new_start_65,DE,men,without new mothers' pensions,2014,0.381,share,135
+drv-series-2019,new_start_from_66,DE,men,without new mothers' pensions,2014,0.012,share,135
+drv-series-2019,new_start_to_49,DE,men,without new mothers' pensions,2015,0.05,share,135
+drv-series-2019,new_start_50_to_54,DE,men,without new mothers' pensions,2015,0.04,share,135
+drv-series-2019,new_start_55_to_59,DE,men,without new mothers' pensions,2015,0.052,share,135
+drv-series-2019,new_start_60,DE,men,without new mothers' pensions,2015,0.023,share,135
+drv-series-2019,new_start_61,DE,men,without new mothers' pensions,2015,0.017,share,135
+drv-series-2019,new_start_62,DE,men,without new mothers' pensions,2015,0.043,share,135
+drv-series-2019,new_start_63,DE,men,without new mothers' pensions,2015,0.341,share,135
+drv-series-2019,new_start_64,DE,men,without new mothers' pensions,2015,0.078,share,135
+drv-series-2019,new_start_65,DE,men,without new mothers' pensions,2015,0.341,share,135
+drv-series-2019,new_start_from_66,DE,men,without new mothers' pensions,2015,0.014,share,135
+drv-series-2019,new_start_to_49,DE,men,,2016,0.055,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2016,0.042,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2016,0.058,share,135
+drv-series-2019,new_start_60,DE,men,,2016,0.026,share,135
+drv-series-2019,new_start_61,DE,men,,2016,0.019,share,135
+drv-series-2019,new_start_62,DE,men,,2016,0.04,share,135
+drv-series-2019,new_start_63,DE,men,,2016,0.336,share,135
+drv-series-2019,new_start_64,DE,men,,2016,0.06,share,135
+drv-series-2019,new_start_65,DE,men,,2016,0.347,share,135
+drv-series-2019,new_start_from_66,DE,men,,2016,0.018,share,135
+drv-series-2019,new_start_to_49,DE,men,,2017,0.052,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2017,0.041,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2017,0.058,share,135
+drv-series-2019,new_start_60,DE,men,,2017,0.025,share,135
+drv-series-2019,new_start_61,DE,men,,2017,0.021,share,135
+drv-series-2019,new_start_62,DE,men,,2017,0.021,share,135
+drv-series-2019,new_start_63,DE,men,,2017,0.349,share,135
+drv-series-2019,new_start_64,DE,men,,2017,0.058,share,135
+drv-series-2019,new_start_65,DE,men,,2017,0.355,share,135
+drv-series-2019,new_start_from_66,DE,men,,2017,0.02,share,135
+drv-series-2019,new_start_to_49,DE,men,,2018,0.048,share,135
+drv-series-2019,new_start_50_to_54,DE,men,,2018,0.038,share,135
+drv-series-2019,new_start_55_to_59,DE,men,,2018,0.058,share,135
+drv-series-2019,new_start_60,DE,men,,2018,0.026,share,135
+drv-series-2019,new_start_61,DE,men,,2018,0.02,share,135
+drv-series-2019,new_start_62,DE,men,,2018,0.02,share,135
+drv-series-2019,new_start_63,DE,men,,2018,0.351,share,135
+drv-series-2019,new_start_64,DE,men,,2018,0.059,share,135
+drv-series-2019,new_start_65,DE,men,,2018,0.357,share,135
+drv-series-2019,new_start_from_66,DE,men,,2018,0.024,share,135
+drv-series-2019,new_start_to_49,DE-W,women,,1965,0.071,share,136
+drv-series-2019,new_start_50_to_54,DE-W,women,,1965,0.053,share,136
+drv-series-2019,new_start_55_to_59,DE-W,women,,1965,0.104,share,136
+drv-series-2019,new_start_60,DE-W,women,,1965,0.174,share,136
+drv-series-2019,new_start_61,DE-W,women,,1965,0.084,share,136
+drv-series-2019,new_start_62,DE-W,women,,1965,0.058,share,136
+drv-series-2019,new_start_63,DE-W,women,,1965,0.048,share,136
+drv-series-2019,new_start_64,DE-W,women,,1965,0.04,share,136
+drv-series-2019,new_start_65,DE-W,women,,1965,0.28,share,136
+drv-series-2019,new_start_from_66,DE-W,women,,1965,0.089,share,136
+drv-series-2019,new_start_to_49,DE-W,women,,1970,0.056,share,136
+drv-series-2019,new_start_50_to_54,DE-W,women,,1970,0.032,share,136
+drv-series-2019,new_start_55_to_59,DE-W,women,,1970,0.085,share,136
+drv-series-2019,new_start_60,DE-W,women,,1970,0.195,share,136
+drv-series-2019,new_start_61,DE-W,women,,1970,0.098,share,136
+drv-series-2019,new_start_62,DE-W,women,,1970,0.059,share,136
+drv-series-2019,new_start_63,DE-W,women,,1970,0.053,share,136
+drv-series-2019,new_start_64,DE-W,women,,1970,0.046,share,136
+drv-series-2019,new_start_65,DE-W,women,,1970,0.277,share,136
+drv-series-2019,new_start_from_66,DE-W,women,,1970,0.099,share,136
+drv-series-2019,new_start_to_49,DE-W,women,,1975,0.049,share,136
+drv-series-2019,new_start_50_to_54,DE-W,women,,1975,0.05,share,136
+drv-series-2019,new_start_55_to_59,DE-W,women,,1975,0.074,share,136
+drv-series-2019,new_start_60,DE-W,women,,1975,0.226,share,136
+drv-series-2019,new_start_61,DE-W,women,,1975,0.083,share,136
+drv-series-2019,new_start_62,DE-W,women,,1975,0.065,share,136
+drv-series-2019,new_start_63,DE-W,women,,1975,0.071,share,136
+drv-series-2019,new_start_64,DE-W,women,,1975,0.043,share,136
+drv-series-2019,new_start_65,DE-W,women,,1975,0.246,share,136
+drv-series-2019,new_start_from_66,DE-W,women,,1975,0.093,share,136
+drv-series-2019,new_start_to_49,DE-W,women,,1980,0.054,share,136
+drv-series-2019,new_start_50_to_54,DE-W,women,,1980,0.055,share,136
+drv-series-2019,new_start_55_to_59,DE-W,women,,1980,0.17,share,136
+drv-series-2019,new_start_60,DE-W,women,,1980,0.35,share,136
+drv-series-2019,new_start_61,DE-W,women,,1980,0.068,share,136
+drv-series-2019,new_start_62,DE-W,women,,1980,0.032,share,136
+drv-series-2019,new_start_63,DE-W,women,,1980,0.034,share,136
+drv-series-2019,new_start_64,DE-W,women,,1980,0.022,share,136
+drv-series-2019,new_start_65,DE-W,women,,1980,0.166,share,136
+drv-series-2019,new_start_from_66,DE-W,women,,1980,0.049,share,136
+drv-series-2019,new_start_to_49,DE-W,women,,1985,0.06,share,136
+drv-series-2019,new_start_50_to_54,DE-W,women,,1985,0.049,share,136
+drv-series-2019,new_start_55_to_59,DE-W,women,,1985,0.124,share,136
+drv-series-2019,new_start_60,DE-W,women,,1985,0.322,share,136
+drv-series-2019,new_start_61,DE-W,women,,1985,0.046,share,136
+drv-series-2019,new_start_62,DE-W,women,,1985,0.032,share,136
+drv-series-2019,new_start_63,DE-W,women,,1985,0.032,share,136
+drv-series-2019,new_start_64,DE-W,women,,1985,0.012,share,136
+drv-series-2019,new_start_65,DE-W,women,,1985,0.257,share,136
+drv-series-2019,new_start_from_66,DE-W,women,,1985,0.065,share,136
+drv-series-2019,new_start_to_49,DE-W,women,,1990,0.042,share,136
+drv-series-2019,new_start_50_to_54,DE-W,women,,1990,0.039,share,136
+drv-series-2019,new_start_55_to_59,DE-W,women,,1990,0.073,share,136
+drv-series-2019,new_start_60,DE-W,women,,1990,0.272,share,136
+drv-series-2019,new_start_61,DE-W,women,,1990,0.023,share,136
+drv-series-2019,new_start_62,DE-W,women,,1990,0.021,share,136
+drv-series-2019,new_start_63,DE-W,women,,1990,0.023,share,136
+drv-series-2019,new_start_64,DE-W,women,,1990,0.009,share,136
+drv-series-2019,new_start_65,DE-W,women,,1990,0.451,share,136
+drv-series-2019,new_start_from_66,DE-W,women,,1990,0.048,share,136
+drv-series-2019,new_start_to_49,DE,women,,1993,0.057,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,1993,0.061,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,1993,0.074,share,136
+drv-series-2019,new_start_60,DE,women,,1993,0.367,share,136
+drv-series-2019,new_start_61,DE,women,,1993,0.018,share,136
+drv-series-2019,new_start_62,DE,women,,1993,0.015,share,136
+drv-series-2019,new_start_63,DE,women,,1993,0.025,share,136
+drv-series-2019,new_start_64,DE,women,,1993,0.01,share,136
+drv-series-2019,new_start_65,DE,women,,1993,0.328,share,136
+drv-series-2019,new_start_from_66,DE,women,,1993,0.046,share,136
+drv-series-2019,new_start_to_49,DE,women,,1995,0.058,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,1995,0.048,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,1995,0.077,share,136
+drv-series-2019,new_start_60,DE,women,,1995,0.41,share,136
+drv-series-2019,new_start_61,DE,women,,1995,0.031,share,136
+drv-series-2019,new_start_62,DE,women,,1995,0.021,share,136
+drv-series-2019,new_start_63,DE,women,,1995,0.024,share,136
+drv-series-2019,new_start_64,DE,women,,1995,0.009,share,136
+drv-series-2019,new_start_65,DE,women,,1995,0.28,share,136
+drv-series-2019,new_start_from_66,DE,women,,1995,0.042,share,136
+drv-series-2019,new_start_to_49,DE,women,,2000,0.057,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2000,0.031,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2000,0.056,share,136
+drv-series-2019,new_start_60,DE,women,,2000,0.44,share,136
+drv-series-2019,new_start_61,DE,women,,2000,0.025,share,136
+drv-series-2019,new_start_62,DE,women,,2000,0.018,share,136
+drv-series-2019,new_start_63,DE,women,,2000,0.029,share,136
+drv-series-2019,new_start_64,DE,women,,2000,0.008,share,136
+drv-series-2019,new_start_65,DE,women,,2000,0.315,share,136
+drv-series-2019,new_start_from_66,DE,women,,2000,0.021,share,136
+drv-series-2019,new_start_to_49,DE,women,,2005,0.068,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2005,0.039,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2005,0.043,share,136
+drv-series-2019,new_start_60,DE,women,,2005,0.216,share,136
+drv-series-2019,new_start_61,DE,women,,2005,0.061,share,136
+drv-series-2019,new_start_62,DE,women,,2005,0.087,share,136
+drv-series-2019,new_start_63,DE,women,,2005,0.05,share,136
+drv-series-2019,new_start_64,DE,women,,2005,0.012,share,136
+drv-series-2019,new_start_65,DE,women,,2005,0.402,share,136
+drv-series-2019,new_start_from_66,DE,women,,2005,0.022,share,136
+drv-series-2019,new_start_to_49,DE,women,,2010,0.079,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2010,0.044,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2010,0.055,share,136
+drv-series-2019,new_start_60,DE,women,,2010,0.252,share,136
+drv-series-2019,new_start_61,DE,women,,2010,0.052,share,136
+drv-series-2019,new_start_62,DE,women,,2010,0.046,share,136
+drv-series-2019,new_start_63,DE,women,,2010,0.088,share,136
+drv-series-2019,new_start_64,DE,women,,2010,0.022,share,136
+drv-series-2019,new_start_65,DE,women,,2010,0.323,share,136
+drv-series-2019,new_start_from_66,DE,women,,2010,0.038,share,136
+drv-series-2019,new_start_to_49,DE,women,,2011,0.075,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2011,0.044,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2011,0.053,share,136
+drv-series-2019,new_start_60,DE,women,,2011,0.232,share,136
+drv-series-2019,new_start_61,DE,women,,2011,0.054,share,136
+drv-series-2019,new_start_62,DE,women,,2011,0.051,share,136
+drv-series-2019,new_start_63,DE,women,,2011,0.093,share,136
+drv-series-2019,new_start_64,DE,women,,2011,0.028,share,136
+drv-series-2019,new_start_65,DE,women,,2011,0.343,share,136
+drv-series-2019,new_start_from_66,DE,women,,2011,0.026,share,136
+drv-series-2019,new_start_to_49,DE,women,,2012,0.084,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2012,0.049,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2012,0.06,share,136
+drv-series-2019,new_start_60,DE,women,,2012,0.074,share,136
+drv-series-2019,new_start_61,DE,women,,2012,0.062,share,136
+drv-series-2019,new_start_62,DE,women,,2012,0.061,share,136
+drv-series-2019,new_start_63,DE,women,,2012,0.124,share,136
+drv-series-2019,new_start_64,DE,women,,2012,0.037,share,136
+drv-series-2019,new_start_65,DE,women,,2012,0.43,share,136
+drv-series-2019,new_start_from_66,DE,women,,2012,0.019,share,136
+drv-series-2019,new_start_to_49,DE,women,,2013,0.083,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2013,0.05,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2013,0.061,share,136
+drv-series-2019,new_start_60,DE,women,,2013,0.038,share,136
+drv-series-2019,new_start_61,DE,women,,2013,0.037,share,136
+drv-series-2019,new_start_62,DE,women,,2013,0.063,share,136
+drv-series-2019,new_start_63,DE,women,,2013,0.147,share,136
+drv-series-2019,new_start_64,DE,women,,2013,0.044,share,136
+drv-series-2019,new_start_65,DE,women,,2013,0.46,share,136
+drv-series-2019,new_start_from_66,DE,women,,2013,0.017,share,136
+drv-series-2019,new_start_to_49,DE,women,,2014,0.063,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2014,0.038,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2014,0.047,share,136
+drv-series-2019,new_start_60,DE,women,,2014,0.027,share,136
+drv-series-2019,new_start_61,DE,women,,2014,0.016,share,136
+drv-series-2019,new_start_62,DE,women,,2014,0.047,share,136
+drv-series-2019,new_start_63,DE,women,,2014,0.157,share,136
+drv-series-2019,new_start_64,DE,women,,2014,0.056,share,136
+drv-series-2019,new_start_65,DE,women,,2014,0.407,share,136
+drv-series-2019,new_start_from_66,DE,women,,2014,0.142,share,136
+drv-series-2019,new_start_to_49,DE,women,,2015,0.055,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2015,0.035,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2015,0.045,share,136
+drv-series-2019,new_start_60,DE,women,,2015,0.023,share,136
+drv-series-2019,new_start_61,DE,women,,2015,0.015,share,136
+drv-series-2019,new_start_62,DE,women,,2015,0.031,share,136
+drv-series-2019,new_start_63,DE,women,,2015,0.305,share,136
+drv-series-2019,new_start_64,DE,women,,2015,0.054,share,136
+drv-series-2019,new_start_65,DE,women,,2015,0.357,share,136
+drv-series-2019,new_start_from_66,DE,women,,2015,0.079,share,136
+drv-series-2019,new_start_to_49,DE,women,without new mothers' pensions,2014,0.072,share,136
+drv-series-2019,new_start_50_to_54,DE,women,without new mothers' pensions,2014,0.044,share,136
+drv-series-2019,new_start_55_to_59,DE,women,without new mothers' pensions,2014,0.053,share,136
+drv-series-2019,new_start_60,DE,women,without new mothers' pensions,2014,0.031,share,136
+drv-series-2019,new_start_61,DE,women,without new mothers' pensions,2014,0.018,share,136
+drv-series-2019,new_start_62,DE,women,without new mothers' pensions,2014,0.054,share,136
+drv-series-2019,new_start_63,DE,women,without new mothers' pensions,2014,0.18,share,136
+drv-series-2019,new_start_64,DE,women,without new mothers' pensions,2014,0.064,share,136
+drv-series-2019,new_start_65,DE,women,without new mothers' pensions,2014,0.462,share,136
+drv-series-2019,new_start_from_66,DE,women,without new mothers' pensions,2014,0.021,share,136
+drv-series-2019,new_start_to_49,DE,women,without new mothers' pensions,2015,0.059,share,136
+drv-series-2019,new_start_50_to_54,DE,women,without new mothers' pensions,2015,0.038,share,136
+drv-series-2019,new_start_55_to_59,DE,women,without new mothers' pensions,2015,0.048,share,136
+drv-series-2019,new_start_60,DE,women,without new mothers' pensions,2015,0.025,share,136
+drv-series-2019,new_start_61,DE,women,without new mothers' pensions,2015,0.016,share,136
+drv-series-2019,new_start_62,DE,women,without new mothers' pensions,2015,0.034,share,136
+drv-series-2019,new_start_63,DE,women,without new mothers' pensions,2015,0.328,share,136
+drv-series-2019,new_start_64,DE,women,without new mothers' pensions,2015,0.058,share,136
+drv-series-2019,new_start_65,DE,women,without new mothers' pensions,2015,0.373,share,136
+drv-series-2019,new_start_from_66,DE,women,without new mothers' pensions,2015,0.02,share,136
+drv-series-2019,new_start_to_49,DE,women,,2016,0.061,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2016,0.039,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2016,0.05,share,136
+drv-series-2019,new_start_60,DE,women,,2016,0.024,share,136
+drv-series-2019,new_start_61,DE,women,,2016,0.017,share,136
+drv-series-2019,new_start_62,DE,women,,2016,0.028,share,136
+drv-series-2019,new_start_63,DE,women,,2016,0.329,share,136
+drv-series-2019,new_start_64,DE,women,,2016,0.05,share,136
+drv-series-2019,new_start_65,DE,women,,2016,0.372,share,136
+drv-series-2019,new_start_from_66,DE,women,,2016,0.029,share,136
+drv-series-2019,new_start_to_49,DE,women,,2017,0.058,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2017,0.038,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2017,0.05,share,136
+drv-series-2019,new_start_60,DE,women,,2017,0.022,share,136
+drv-series-2019,new_start_61,DE,women,,2017,0.02,share,136
+drv-series-2019,new_start_62,DE,women,,2017,0.016,share,136
+drv-series-2019,new_start_63,DE,women,,2017,0.339,share,136
+drv-series-2019,new_start_64,DE,women,,2017,0.053,share,136
+drv-series-2019,new_start_65,DE,women,,2017,0.378,share,136
+drv-series-2019,new_start_from_66,DE,women,,2017,0.025,share,136
+drv-series-2019,new_start_to_49,DE,women,,2018,0.055,share,136
+drv-series-2019,new_start_50_to_54,DE,women,,2018,0.037,share,136
+drv-series-2019,new_start_55_to_59,DE,women,,2018,0.051,share,136
+drv-series-2019,new_start_60,DE,women,,2018,0.024,share,136
+drv-series-2019,new_start_61,DE,women,,2018,0.017,share,136
+drv-series-2019,new_start_62,DE,women,,2018,0.015,share,136
+drv-series-2019,new_start_63,DE,women,,2018,0.332,share,136
+drv-series-2019,new_start_64,DE,women,,2018,0.054,share,136
+drv-series-2019,new_start_65,DE,women,,2018,0.388,share,136
+drv-series-2019,new_start_from_66,DE,women,,2018,0.025,share,136
+drv-series-2019,new_disability_reduced_share,DE,men,,2001,0.385,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2001,4.81,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2002,0.833,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2002,12.67,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2003,0.907,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2003,23.44,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2004,0.933,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2004,32.04,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2005,0.946,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2005,33.99,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2006,0.944,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2006,34.02,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2007,0.949,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2007,34.22,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2008,0.961,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2008,34.35,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2009,0.964,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2009,34.18,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2010,0.96,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2010,34.05,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2011,0.96,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2011,33.95,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2012,0.961,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2012,33.76,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2013,0.962,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2013,33.59,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2014,0.961,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2014,33.54,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2015,0.964,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2015,33.47,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2016,0.964,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2016,33.4,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2017,0.958,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2017,33.29,months,85
+drv-series-2019,new_disability_reduced_share,DE,men,,2018,0.948,share,85
+drv-series-2019,new_disability_reduced_months,DE,men,,2018,33.1,months,85
+drv-series-2019,new_disability_reduced_share,DE,women,,2001,0.416,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2001,4.86,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2002,0.836,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2002,12.72,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2003,0.917,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2003,23.64,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2004,0.944,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2004,32.48,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2005,0.957,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2005,34.66,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2006,0.954,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2006,35.03,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2007,0.958,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2007,35.23,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2008,0.969,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2008,35.33,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2009,0.969,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2009,35.27,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2010,0.966,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2010,35.2,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2011,0.967,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2011,35.12,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2012,0.968,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2012,35,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2013,0.967,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2013,34.86,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2014,0.967,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2014,34.6,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2015,0.966,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2015,34.33,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2016,0.964,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2016,34.21,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2017,0.96,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2017,34.13,months,86
+drv-series-2019,new_disability_reduced_share,DE,women,,2018,0.954,share,86
+drv-series-2019,new_disability_reduced_months,DE,women,,2018,33.98,months,86
+drv-series-2019,new_old_reduced_share,DE,men,,1997,0.006,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,1997,6.01,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2000,0.125,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2000,24.84,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2005,0.465,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2005,35.19,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2006,0.445,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2006,33.37,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2007,0.463,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2007,32.8,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2008,0.451,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2008,32.25,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2009,0.412,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2009,32.78,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2010,0.434,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2010,30.83,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2011,0.441,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2011,28.52,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2012,0.395,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2012,23.18,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2013,0.387,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2013,22.61,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2014,0.261,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2014,23.45,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2015,0.217,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2015,24.94,months,88
+drv-series-2019,new_old_reduced_share,DE,men,without new mothers' pensions,2014,0.261,share,88
+drv-series-2019,new_old_reduced_months,DE,men,without new mothers' pensions,2014,23.45,months,88
+drv-series-2019,new_old_reduced_share,DE,men,without new mothers' pensions,2015,0.217,share,88
+drv-series-2019,new_old_reduced_months,DE,men,without new mothers' pensions,2015,24.94,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2016,0.232,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2016,25.5,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2017,0.205,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2017,24.81,months,88
+drv-series-2019,new_old_reduced_share,DE,men,,2018,0.202,share,88
+drv-series-2019,new_old_reduced_months,DE,men,,2018,25.24,months,88
+drv-series-2019,new_old_reduced_share,DE,women,,1997,0,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,1997,4.32,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2000,0.163,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2000,6.5,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2005,0.361,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2005,43.82,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2006,0.36,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2006,43,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2007,0.455,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2007,44.2,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2008,0.481,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2008,43.83,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2009,0.487,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2009,44.43,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2010,0.51,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2010,43.23,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2011,0.517,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2011,41.87,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2012,0.392,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2012,30.94,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2013,0.346,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2013,24.7,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2014,0.217,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2014,23.49,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2015,0.243,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2015,25.96,months,89
+drv-series-2019,new_old_reduced_share,DE,women,without new mothers' pensions,2014,0.256,share,89
+drv-series-2019,new_old_reduced_months,DE,women,without new mothers' pensions,2014,23.49,months,89
+drv-series-2019,new_old_reduced_share,DE,women,without new mothers' pensions,2015,0.265,share,89
+drv-series-2019,new_old_reduced_months,DE,women,without new mothers' pensions,2015,25.96,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2016,0.27,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2016,26.75,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2017,0.258,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2017,26.39,months,89
+drv-series-2019,new_old_reduced_share,DE,women,,2018,0.253,share,89
+drv-series-2019,new_old_reduced_months,DE,women,,2018,26.62,months,89
+drv-series-2019,stock,DE-W,men,,1960,2231091,pensions,181
+drv-series-2019,stock_disability,DE-W,men,,1960,677528,pensions,181
+drv-series-2019,stock_old,DE-W,men,,1960,1553563,pensions,181
+drv-series-2019,stock,DE-W,men,,1965,2487716,pensions,181
+drv-series-2019,stock_disability,DE-W,men,,1965,700464,pensions,181
+drv-series-2019,stock_old,DE-W,men,,1965,1787252,pensions,181
+drv-series-2019,stock,DE-W,men,,1970,2890575,pensions,181
+drv-series-2019,stock_disability,DE-W,men,,1970,713838,pensions,181
+drv-series-2019,stock_old,DE-W,men,,1970,2176737,pensions,181
+drv-series-2019,stock,DE-W,men,,1975,3364986,pensions,181
+drv-series-2019,stock_disability,DE-W,men,,1975,655760,pensions,181
+drv-series-2019,stock_old,DE-W,men,,1975,2709226,pensions,181
+drv-series-2019,stock,DE-W,men,,1980,3617087,pensions,181
+drv-series-2019,stock_disability,DE-W,men,,1980,694476,pensions,181
+drv-series-2019,stock_old,DE-W,men,,1980,2922611,pensions,181
+drv-series-2019,stock,DE-W,men,,1985,4352523,pensions,181
+drv-series-2019,stock_disability,DE-W,men,,1985,1004356,pensions,181
+drv-series-2019,stock_old,DE-W,men,,1985,3348167,pensions,181
+drv-series-2019,stock,DE-W,men,,1990,4667222,pensions,181
+drv-series-2019,stock_disability,DE-W,men,,1990,936538,pensions,181
+drv-series-2019,stock_old,DE-W,men,,1990,3730684,pensions,181
+drv-series-2019,stock,DE,men,,1992,5747091,pensions,181
+drv-series-2019,stock_disability,DE,men,,1992,1139499,pensions,181
+drv-series-2019,stock_old,DE,men,,1992,4607592,pensions,181
+drv-series-2019,stock,DE,men,,1995,6588835,pensions,181
+drv-series-2019,stock_disability,DE,men,,1995,1105075,pensions,181
+drv-series-2019,stock_old,DE,men,,1995,5483760,pensions,181
+drv-series-2019,stock,DE,men,,2000,7637373,pensions,181
+drv-series-2019,stock_disability,DE,men,,2000,1072700,pensions,181
+drv-series-2019,stock_old,DE,men,,2000,6564673,pensions,181
+drv-series-2019,stock,DE,men,,2005,8303723,pensions,181
+drv-series-2019,stock_disability,DE,men,,2005,891749,pensions,181
+drv-series-2019,stock_old,DE,men,,2005,7411974,pensions,181
+drv-series-2019,stock,DE,men,,2006,8375864,pensions,181
+drv-series-2019,stock_disability,DE,men,,2006,860998,pensions,181
+drv-series-2019,stock_old,DE,men,,2006,7514866,pensions,181
+drv-series-2019,stock,DE,men,,2007,8462677,pensions,181
+drv-series-2019,stock_disability,DE,men,,2007,844425,pensions,181
+drv-series-2019,stock_old,DE,men,,2007,7618252,pensions,181
+drv-series-2019,stock,DE,men,,2008,8509711,pensions,181
+drv-series-2019,stock_disability,DE,men,,2008,825907,pensions,181
+drv-series-2019,stock_old,DE,men,,2008,7683804,pensions,181
+drv-series-2019,stock,DE,men,,2009,8574740,pensions,181
+drv-series-2019,stock_disability,DE,men,,2009,821749,pensions,181
+drv-series-2019,stock_old,DE,men,,2009,7752991,pensions,181
+drv-series-2019,stock,DE,men,,2010,8609504,pensions,181
+drv-series-2019,stock_disability,DE,men,,2010,827494,pensions,181
+drv-series-2019,stock_old,DE,men,,2010,7782010,pensions,181
+drv-series-2019,stock,DE,men,,2011,8663439,pensions,181
+drv-series-2019,stock_disability,DE,men,,2011,844321,pensions,181
+drv-series-2019,stock_old,DE,men,,2011,7819118,pensions,181
+drv-series-2019,stock,DE,men,,2012,8693056,pensions,181
+drv-series-2019,stock_disability,DE,men,,2012,858000,pensions,181
+drv-series-2019,stock_old,DE,men,,2012,7835056,pensions,181
+drv-series-2019,stock,DE,men,,2013,8719821,pensions,181
+drv-series-2019,stock_disability,DE,men,,2013,867911,pensions,181
+drv-series-2019,stock_old,DE,men,,2013,7851910,pensions,181
+drv-series-2019,stock,DE,men,,2014,8821706,pensions,181
+drv-series-2019,stock_disability,DE,men,,2014,874710,pensions,181
+drv-series-2019,stock_old,DE,men,,2014,7946996,pensions,181
+drv-series-2019,stock,DE,men,,2015,8908558,pensions,181
+drv-series-2019,stock_disability,DE,men,,2015,879612,pensions,181
+drv-series-2019,stock_old,DE,men,,2015,8028946,pensions,181
+drv-series-2019,stock,DE,men,,2016,8953854,pensions,181
+drv-series-2019,stock_disability,DE,men,,2016,881478,pensions,181
+drv-series-2019,stock_old,DE,men,,2016,8072376,pensions,181
+drv-series-2019,stock,DE,men,,2017,8968307,pensions,181
+drv-series-2019,stock_disability,DE,men,,2017,879193,pensions,181
+drv-series-2019,stock_old,DE,men,,2017,8089114,pensions,181
+drv-series-2019,stock,DE,men,,2018,8979985,pensions,181
+drv-series-2019,stock_disability,DE,men,,2018,870342,pensions,181
+drv-series-2019,stock_old,DE,men,,2018,8109643,pensions,181
+drv-series-2019,stock,DE-W,women,,1960,1836153,pensions,182
+drv-series-2019,stock_disability,DE-W,women,,1960,727289,pensions,182
+drv-series-2019,stock_old,DE-W,women,,1960,1108864,pensions,182
+drv-series-2019,stock,DE-W,women,,1965,2196324,pensions,182
+drv-series-2019,stock_disability,DE-W,women,,1965,726771,pensions,182
+drv-series-2019,stock_old,DE-W,women,,1965,1469553,pensions,182
+drv-series-2019,stock,DE-W,women,,1970,2735733,pensions,182
+drv-series-2019,stock_disability,DE-W,women,,1970,782303,pensions,182
+drv-series-2019,stock_old,DE-W,women,,1970,1953430,pensions,182
+drv-series-2019,stock,DE-W,women,,1975,3537963,pensions,182
+drv-series-2019,stock_disability,DE-W,women,,1975,993673,pensions,182
+drv-series-2019,stock_old,DE-W,women,,1975,2544290,pensions,182
+drv-series-2019,stock,DE-W,women,,1980,4068495,pensions,182
+drv-series-2019,stock_disability,DE-W,women,,1980,1165767,pensions,182
+drv-series-2019,stock_old,DE-W,women,,1980,2902728,pensions,182
+drv-series-2019,stock,DE-W,women,,1985,4987252,pensions,182
+drv-series-2019,stock_disability,DE-W,women,,1985,1382849,pensions,182
+drv-series-2019,stock_old,DE-W,women,,1985,3604403,pensions,182
+drv-series-2019,stock,DE-W,women,,1990,5701653,pensions,182
+drv-series-2019,stock_disability,DE-W,women,,1990,909809,pensions,182
+drv-series-2019,stock_old,DE-W,women,,1990,4791844,pensions,182
+drv-series-2019,stock,DE,women,,1992,7947579,pensions,182
+drv-series-2019,stock_disability,DE,women,,1992,712635,pensions,182
+drv-series-2019,stock_old,DE,women,,1992,7234944,pensions,182
+drv-series-2019,stock,DE,women,,1995,8560907,pensions,182
+drv-series-2019,stock_disability,DE,women,,1995,757872,pensions,182
+drv-series-2019,stock_old,DE,women,,1995,7803035,pensions,182
+drv-series-2019,stock,DE,women,,2000,9594640,pensions,182
+drv-series-2019,stock_disability,DE,women,,2000,821333,pensions,182
+drv-series-2019,stock_old,DE,women,,2000,8773307,pensions,182
+drv-series-2019,stock,DE,women,,2005,10276762,pensions,182
+drv-series-2019,stock_disability,DE,women,,2005,758018,pensions,182
+drv-series-2019,stock_old,DE,women,,2005,9518744,pensions,182
+drv-series-2019,stock,DE,women,,2006,10343664,pensions,182
+drv-series-2019,stock_disability,DE,women,,2006,741433,pensions,182
+drv-series-2019,stock_old,DE,women,,2006,9602231,pensions,182
+drv-series-2019,stock,DE,women,,2007,10407493,pensions,182
+drv-series-2019,stock_disability,DE,women,,2007,739376,pensions,182
+drv-series-2019,stock_old,DE,women,,2007,9668117,pensions,182
+drv-series-2019,stock,DE,women,,2008,10447541,pensions,182
+drv-series-2019,stock_disability,DE,women,,2008,737900,pensions,182
+drv-series-2019,stock_old,DE,women,,2008,9709641,pensions,182
+drv-series-2019,stock,DE,women,,2009,10534833,pensions,182
+drv-series-2019,stock_disability,DE,women,,2009,746092,pensions,182
+drv-series-2019,stock_old,DE,women,,2009,9788741,pensions,182
+drv-series-2019,stock,DE,women,,2010,10598613,pensions,182
+drv-series-2019,stock_disability,DE,women,,2010,761835,pensions,182
+drv-series-2019,stock_old,DE,women,,2010,9836778,pensions,182
+drv-series-2019,stock,DE,women,,2011,10689525,pensions,182
+drv-series-2019,stock_disability,DE,women,,2011,789805,pensions,182
+drv-series-2019,stock_old,DE,women,,2011,9899720,pensions,182
+drv-series-2019,stock,DE,women,,2012,10701106,pensions,182
+drv-series-2019,stock_disability,DE,women,,2012,819538,pensions,182
+drv-series-2019,stock_old,DE,women,,2012,9881568,pensions,182
+drv-series-2019,stock,DE,women,,2013,10687270,pensions,182
+drv-series-2019,stock_disability,DE,women,,2013,851435,pensions,182
+drv-series-2019,stock_old,DE,women,,2013,9835835,pensions,182
+drv-series-2019,stock,DE,women,,2014,10785421,pensions,182
+drv-series-2019,stock_disability,DE,women,,2014,880391,pensions,182
+drv-series-2019,stock_old,DE,women,,2014,9905030,pensions,182
+drv-series-2019,stock,DE,women,,2015,10906716,pensions,182
+drv-series-2019,stock_disability,DE,women,,2015,908242,pensions,182
+drv-series-2019,stock_old,DE,women,,2015,9998474,pensions,182
+drv-series-2019,stock,DE,women,,2016,10989811,pensions,182
+drv-series-2019,stock_disability,DE,women,,2016,932056,pensions,182
+drv-series-2019,stock_old,DE,women,,2016,10057755,pensions,182
+drv-series-2019,stock,DE,women,,2017,11036857,pensions,182
+drv-series-2019,stock_disability,DE,women,,2017,945720,pensions,182
+drv-series-2019,stock_old,DE,women,,2017,10091137,pensions,182
+drv-series-2019,stock,DE,women,,2018,11091928,pensions,182
+drv-series-2019,stock_disability,DE,women,,2018,954477,pensions,182
+drv-series-2019,stock_old,DE,women,,2018,10137451,pensions,182
+drv-series-2019,stock_amount,DE-W,men,,1960,121,euros a month,193
+drv-series-2019,stock_amount_disability,DE-W,men,,1960,94,euros a month,193
+drv-series-2019,stock_amount_old,DE-W,men,,1960,133,euros a month,193
+drv-series-2019,stock_amount,DE-W,men,,1965,159,euros a month,193
+drv-series-2019,stock_amount_disability,DE-W,men,,1965,118,euros a month,193
+drv-series-2019,stock_amount_old,DE-W,men,,1965,175,euros a month,193
+drv-series-2019,stock_amount,DE-W,men,,1970,260,euros a month,193
+drv-series-2019,stock_amount_disability,DE-W,men,,1970,192,euros a month,193
+drv-series-2019,stock_amount_old,DE-W,men,,1970,282,euros a month,193
+drv-series-2019,stock_amount,DE-W,men,,1975,456,euros a month,193
+drv-series-2019,stock_amount_disability,DE-W,men,,1975,324,euros a month,193
+drv-series-2019,stock_amount_old,DE-W,men,,1975,488,euros a month,193
+drv-series-2019,stock_amount,DE-W,men,,1980,601,euros a month,193
+drv-series-2019,stock_amount_disability,DE-W,men,,1980,433,euros a month,193
+drv-series-2019,stock_amount_old,DE-W,men,,1980,641,euros a month,193
+drv-series-2019,stock_amount,DE-W,men,,1985,731,euros a month,193
+drv-series-2019,stock_amount_disability,DE-W,men,,1985,547,euros a month,193
+drv-series-2019,stock_amount_old,DE-W,men,,1985,786,euros a month,193
+drv-series-2019,stock_amount,DE-W,men,,1990,851,euros a month,193
+drv-series-2019,stock_amount_disability,DE-W,men,,1990,676,euros a month,193
+drv-series-2019,stock_amount_old,DE-W,men,,1990,895,euros a month,193
+drv-series-2019,stock_amount,DE,men,,1992,826,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,1992,690,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,1992,860,euros a month,193
+drv-series-2019,stock_amount,DE,men,,1995,908,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,1995,770,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,1995,936,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2000,956,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2000,795,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2000,982,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2005,967,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2005,763,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2005,991,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2006,960,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2006,748,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2006,984,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2007,957,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2007,736,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2007,981,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2008,959,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2008,732,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2008,984,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2009,979,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2009,733,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2009,1005,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2010,972,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2010,721,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2010,999,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2011,972,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2011,715,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2011,1000,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2012,988,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2012,720,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2012,1017,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2013,990,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2013,717,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2013,1020,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2014,1006,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2014,723,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2014,1037,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2015,1024,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2015,733,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2015,1056,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2016,1063,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2016,761,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2016,1096,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2017,1081,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2017,772,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2017,1115,euros a month,193
+drv-series-2019,stock_amount,DE,men,,2018,1114,euros a month,193
+drv-series-2019,stock_amount_disability,DE,men,,2018,795,euros a month,193
+drv-series-2019,stock_amount_old,DE,men,,2018,1148,euros a month,193
+drv-series-2019,stock_amount,DE-W,women,,1960,61,euros a month,194
+drv-series-2019,stock_amount_disability,DE-W,women,,1960,52,euros a month,194
+drv-series-2019,stock_amount_old,DE-W,women,,1960,66,euros a month,194
+drv-series-2019,stock_amount,DE-W,women,,1965,73,euros a month,194
+drv-series-2019,stock_amount_disability,DE-W,women,,1965,53,euros a month,194
+drv-series-2019,stock_amount_old,DE-W,women,,1965,83,euros a month,194
+drv-series-2019,stock_amount,DE-W,women,,1970,110,euros a month,194
+drv-series-2019,stock_amount_disability,DE-W,women,,1970,71,euros a month,194
+drv-series-2019,stock_amount_old,DE-W,women,,1970,126,euros a month,194
+drv-series-2019,stock_amount,DE-W,women,,1975,187,euros a month,194
+drv-series-2019,stock_amount_disability,DE-W,women,,1975,110,euros a month,194
+drv-series-2019,stock_amount_old,DE-W,women,,1975,217,euros a month,194
+drv-series-2019,stock_amount,DE-W,women,,1980,241,euros a month,194
+drv-series-2019,stock_amount_disability,DE-W,women,,1980,151,euros a month,194
+drv-series-2019,stock_amount_old,DE-W,women,,1980,278,euros a month,194
+drv-series-2019,stock_amount,DE-W,women,,1985,303,euros a month,194
+drv-series-2019,stock_amount_disability,DE-W,women,,1985,209,euros a month,194
+drv-series-2019,stock_amount_old,DE-W,women,,1985,339,euros a month,194
+drv-series-2019,stock_amount,DE-W,women,,1990,360,euros a month,194
+drv-series-2019,stock_amount_disability,DE-W,women,,1990,289,euros a month,194
+drv-series-2019,stock_amount_old,DE-W,women,,1990,373,euros a month,194
+drv-series-2019,stock_amount,DE,women,,1992,388,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,1992,456,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,1992,381,euros a month,194
+drv-series-2019,stock_amount,DE,women,,1995,445,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,1995,553,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,1995,434,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2000,496,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2000,618,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2000,485,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2005,519,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2005,651,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2005,509,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2006,519,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2006,651,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2006,509,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2007,521,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2007,651,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2007,511,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2008,526,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2008,658,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2008,516,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2009,543,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2009,671,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2009,533,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2010,545,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2010,667,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2010,535,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2011,550,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2011,667,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2011,541,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2012,564,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2012,678,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2012,554,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2013,572,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2013,680,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2013,562,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2014,626,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2014,715,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2014,618,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2015,642,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2015,728,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2015,634,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2016,673,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2016,758,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2016,665,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2017,692,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2017,772,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2017,684,euros a month,194
+drv-series-2019,stock_amount,DE,women,,2018,719,euros a month,194
+drv-series-2019,stock_amount_disability,DE,women,,2018,796,euros a month,194
+drv-series-2019,stock_amount_old,DE,women,,2018,711,euros a month,194
+drv-series-2019,stock_survivors,DE-W,all,,1960,3435058,pensions,186
+drv-series-2019,stock_widows,DE-W,all,,1960,2725273,pensions,186
+drv-series-2019,stock_widowers,DE-W,all,,1960,5897,pensions,186
+drv-series-2019,stock_half_orphans,DE-W,all,,1960,676075,pensions,186
+drv-series-2019,stock_orphans,DE-W,all,,1960,27813,pensions,186
+drv-series-2019,stock_survivors,DE-W,all,,1965,3523882,pensions,186
+drv-series-2019,stock_widows,DE-W,all,,1965,3051331,pensions,186
+drv-series-2019,stock_widowers,DE-W,all,,1965,6055,pensions,186
+drv-series-2019,stock_half_orphans,DE-W,all,,1965,449717,pensions,186
+drv-series-2019,stock_orphans,DE-W,all,,1965,16779,pensions,186
+drv-series-2019,stock_survivors,DE-W,all,,1970,3861794,pensions,186
+drv-series-2019,stock_widows,DE-W,all,,1970,3388412,pensions,186
+drv-series-2019,stock_widowers,DE-W,all,,1970,7433,pensions,186
+drv-series-2019,stock_half_orphans,DE-W,all,,1970,451700,pensions,186
+drv-series-2019,stock_orphans,DE-W,all,,1970,14249,pensions,186
+drv-series-2019,stock_survivors,DE-W,all,,1975,4203325,pensions,186
+drv-series-2019,stock_widows,DE-W,all,,1975,3693333,pensions,186
+drv-series-2019,stock_widowers,DE-W,all,,1975,7560,pensions,186
+drv-series-2019,stock_half_orphans,DE-W,all,,1975,487435,pensions,186
+drv-series-2019,stock_orphans,DE-W,all,,1975,14997,pensions,186
+drv-series-2019,stock_survivors,DE-W,all,,1980,4415785,pensions,186
+drv-series-2019,stock_widows,DE-W,all,,1980,3907313,pensions,186
+drv-series-2019,stock_widowers,DE-W,all,,1980,7813,pensions,186
+drv-series-2019,stock_half_orphans,DE-W,all,,1980,484860,pensions,186
+drv-series-2019,stock_orphans,DE-W,all,,1980,15787,pensions,186
+drv-series-2019,stock_child_raising,DE-W,all,,1980,12,pensions,186
+drv-series-2019,stock_survivors,DE-W,all,,1985,4675063,pensions,186
+drv-series-2019,stock_widows,DE-W,all,,1985,4196931,pensions,186
+drv-series-2019,stock_widowers,DE-W,all,,1985,9349,pensions,186
+drv-series-2019,stock_half_orphans,DE-W,all,,1985,452729,pensions,186
+drv-series-2019,stock_orphans,DE-W,all,,1985,15217,pensions,186
+drv-series-2019,stock_child_raising,DE-W,all,,1985,837,pensions,186
+drv-series-2019,stock_survivors,DE-W,all,,1990,4643758,pensions,186
+drv-series-2019,stock_widows,DE-W,all,,1990,4222335,pensions,186
+drv-series-2019,stock_widowers,DE-W,all,,1990,75887,pensions,186
+drv-series-2019,stock_half_orphans,DE-W,all,,1990,334019,pensions,186
+drv-series-2019,stock_orphans,DE-W,all,,1990,10208,pensions,186
+drv-series-2019,stock_child_raising,DE-W,all,,1990,1309,pensions,186
+drv-series-2019,stock_survivors,DE,all,,1992,5578246,pensions,186
+drv-series-2019,stock_widows,DE,all,,1992,5045310,pensions,186
+drv-series-2019,stock_widowers,DE,all,,1992,144661,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,1992,375581,pensions,186
+drv-series-2019,stock_orphans,DE,all,,1992,9952,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,1992,2742,pensions,186
+drv-series-2019,stock_survivors,DE,all,,1995,5911220,pensions,186
+drv-series-2019,stock_widows,DE,all,,1995,5244580,pensions,186
+drv-series-2019,stock_widowers,DE,all,,1995,248708,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,1995,401574,pensions,186
+drv-series-2019,stock_orphans,DE,all,,1995,9554,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,1995,6804,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2000,5912454,pensions,186
+drv-series-2019,stock_widows,DE,all,,2000,5140001,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2000,357750,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2000,395525,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2000,9367,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2000,9811,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2005,5903260,pensions,186
+drv-series-2019,stock_widows,DE,all,,2005,5021671,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2005,469907,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2005,391473,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2005,9301,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2005,10908,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2006,5884106,pensions,186
+drv-series-2019,stock_widows,DE,all,,2006,4991758,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2006,486801,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2006,385536,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2006,9225,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2006,10786,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2007,5863543,pensions,186
+drv-series-2019,stock_widows,DE,all,,2007,4962425,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2007,505071,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2007,376811,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2007,8873,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2007,10363,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2008,5846457,pensions,186
+drv-series-2019,stock_widows,DE,all,,2008,4933330,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2008,523585,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2008,370886,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2008,8642,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2008,10014,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2009,5822919,pensions,186
+drv-series-2019,stock_widows,DE,all,,2009,4901114,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2009,541750,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2009,361881,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2009,8386,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2009,9788,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2010,5804870,pensions,186
+drv-series-2019,stock_widows,DE,all,,2010,4872089,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2010,559631,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2010,355188,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2010,8201,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2010,9761,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2011,5814536,pensions,186
+drv-series-2019,stock_widows,DE,all,,2011,4861030,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2011,579130,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2011,356516,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2011,8253,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2011,9607,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2012,5786268,pensions,186
+drv-series-2019,stock_widows,DE,all,,2012,4825654,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2012,593649,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2012,349407,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2012,8061,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2012,9497,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2013,5757310,pensions,186
+drv-series-2019,stock_widows,DE,all,,2013,4793765,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2013,609645,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2013,336796,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2013,7674,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2013,9430,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2014,5725301,pensions,186
+drv-series-2019,stock_widows,DE,all,,2014,4757968,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2014,625079,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2014,325857,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2014,7181,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2014,9216,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2015,5704463,pensions,186
+drv-series-2019,stock_widows,DE,all,,2015,4721657,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2015,644732,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2015,322086,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2015,7074,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2015,8914,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2016,5702014,pensions,186
+drv-series-2019,stock_widows,DE,all,,2016,4704339,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2016,665913,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2016,316152,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2016,6979,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2016,8631,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2017,5656516,pensions,186
+drv-series-2019,stock_widows,DE,all,,2017,4661012,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2017,675652,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2017,305018,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2017,6543,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2017,8291,pensions,186
+drv-series-2019,stock_survivors,DE,all,,2018,5623309,pensions,186
+drv-series-2019,stock_widows,DE,all,,2018,4623602,pensions,186
+drv-series-2019,stock_widowers,DE,all,,2018,687771,pensions,186
+drv-series-2019,stock_half_orphans,DE,all,,2018,297633,pensions,186
+drv-series-2019,stock_orphans,DE,all,,2018,6287,pensions,186
+drv-series-2019,stock_child_raising,DE,all,,2018,8016,pensions,186
+drv-series-2019,stock_amount_survivors,DE-W,all,,1960,62,euros a month,198
+drv-series-2019,stock_amount_widows,DE-W,all,,1960,67,euros a month,198
+drv-series-2019,stock_amount_widowers,DE-W,all,,1960,65,euros a month,198
+drv-series-2019,stock_amount_survivors,DE-W,all,,1965,85,euros a month,198
+drv-series-2019,stock_amount_widows,DE-W,all,,1965,87,euros a month,198
+drv-series-2019,stock_amount_widowers,DE-W,all,,1965,79,euros a month,198
+drv-series-2019,stock_amount_survivors,DE-W,all,,1970,139,euros a month,198
+drv-series-2019,stock_amount_widows,DE-W,all,,1970,144,euros a month,198
+drv-series-2019,stock_amount_widowers,DE-W,all,,1970,114,euros a month,198
+drv-series-2019,stock_amount_survivors,DE-W,all,,1975,238,euros a month,198
+drv-series-2019,stock_amount_widows,DE-W,all,,1975,251,euros a month,198
+drv-series-2019,stock_amount_widowers,DE-W,all,,1975,185,euros a month,198
+drv-series-2019,stock_amount_survivors,DE-W,all,,1980,320,euros a month,198
+drv-series-2019,stock_amount_widows,DE-W,all,,1980,334,euros a month,198
+drv-series-2019,stock_amount_widowers,DE-W,all,,1980,234,euros a month,198
+drv-series-2019,stock_amount_survivors,DE-W,all,,1985,389,euros a month,198
+drv-series-2019,stock_amount_widows,DE-W,all,,1985,417,euros a month,198
+drv-series-2019,stock_amount_widowers,DE-W,all,,1985,286,euros a month,198
+drv-series-2019,stock_amount_survivors,DE-W,all,,1990,453,euros a month,198
+drv-series-2019,stock_amount_widows,DE-W,all,,1990,484,euros a month,198
+drv-series-2019,stock_amount_widowers,DE-W,all,,1990,155,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,1992,424,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,1992,453,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,1992,156,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,1995,465,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,1995,502,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,1995,175,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2000,489,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2000,534,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2000,206,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2005,500,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2005,552,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2005,231,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2006,498,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2006,551,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2006,233,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2007,499,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2007,551,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2007,242,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2008,501,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2008,555,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2008,244,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2009,513,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2009,569,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2009,252,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2010,512,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2010,567,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2010,253,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2011,513,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2011,570,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2011,256,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2012,523,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2012,581,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2012,262,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2013,526,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2013,585,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2013,266,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2014,535,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2014,592,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2014,295,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2015,544,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2015,603,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2015,301,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2016,565,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2016,626,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2016,317,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2017,575,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2017,637,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2017,324,euros a month,198
+drv-series-2019,stock_amount_survivors,DE,all,,2018,592,euros a month,198
+drv-series-2019,stock_amount_widows,DE,all,,2018,656,euros a month,198
+drv-series-2019,stock_amount_widowers,DE,all,,2018,335,euros a month,198
+drv-series-2019,spending,DE-W,all,,1960,7286,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1960,1304,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1960,3598,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1960,2384,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1960,2128,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1960,256,million euros,244
+drv-series-2019,spending,DE-W,all,,1961,7919,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1961,1377,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1961,3978,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1961,2564,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1961,2329,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1961,235,million euros,244
+drv-series-2019,spending,DE-W,all,,1962,8582,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1962,1443,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1962,4381,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1962,2758,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1962,2543,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1962,214,million euros,244
+drv-series-2019,spending,DE-W,all,,1963,9249,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1963,1516,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1963,4775,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1963,2959,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1963,2741,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1963,218,million euros,244
+drv-series-2019,spending,DE-W,all,,1964,10275,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1964,1605,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1964,5389,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1964,3281,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1964,3063,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1964,218,million euros,244
+drv-series-2019,spending,DE-W,all,,1965,11525,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1965,1717,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1965,6144,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1965,3664,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1965,3430,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1965,234,million euros,244
+drv-series-2019,spending,DE-W,all,,1966,12914,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1966,1830,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1966,6980,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1966,4104,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1966,3852,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1966,252,million euros,244
+drv-series-2019,spending,DE-W,all,,1967,14583,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1967,1983,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1967,7981,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1967,4619,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1967,4348,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1967,271,million euros,244
+drv-series-2019,spending,DE-W,all,,1968,16151,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1968,2131,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1968,8957,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1968,5063,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1968,4769,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1968,294,million euros,244
+drv-series-2019,spending,DE-W,all,,1969,18037,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1969,2338,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1969,10098,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1969,5601,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1969,5284,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1969,317,million euros,244
+drv-series-2019,spending,DE-W,all,,1970,19630,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1970,2479,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1970,11097,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1970,6053,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1970,5717,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1970,336,million euros,244
+drv-series-2019,spending,DE-W,all,,1971,21222,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1971,2619,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1971,12073,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1971,6530,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1971,6170,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1971,361,million euros,244
+drv-series-2019,spending,DE-W,all,,1972,24144,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1972,2950,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1972,13814,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1972,7380,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1972,6972,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1972,408,million euros,244
+drv-series-2019,spending,DE-W,all,,1973,28249,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1973,3307,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1973,16445,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1973,8497,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1973,8027,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1973,470,million euros,244
+drv-series-2019,spending,DE-W,all,,1974,32853,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1974,3515,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1974,19710,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1974,9627,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1974,9112,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1974,515,million euros,244
+drv-series-2019,spending,DE-W,all,,1975,37238,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1975,3881,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1975,22581,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1975,10776,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1975,10193,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1975,583,million euros,244
+drv-series-2019,spending,DE-W,all,,1976,42432,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1976,4381,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1976,25864,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1976,12187,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1976,11524,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1976,663,million euros,244
+drv-series-2019,spending,DE-W,all,,1977,47632,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1977,4896,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1977,29174,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1977,13562,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1977,12862,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1977,701,million euros,244
+drv-series-2019,spending,DE-W,all,,1978,50616,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1978,5274,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1978,30957,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1978,14385,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1978,13666,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1978,719,million euros,244
+drv-series-2019,spending,DE-W,all,,1979,53070,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1979,5600,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1979,32413,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1979,15057,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1979,14327,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1979,730,million euros,244
+drv-series-2019,spending,DE-W,all,,1980,55921,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1980,6033,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1980,33970,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1980,15918,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1980,15178,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1980,740,million euros,244
+drv-series-2019,spending,DE-W,all,,1981,58828,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1981,6607,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1981,35618,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1981,16603,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1981,15850,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1981,753,million euros,244
+drv-series-2019,spending,DE-W,all,,1982,62749,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1982,7376,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1982,37745,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1982,17628,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1982,16872,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1982,756,million euros,244
+drv-series-2019,spending,DE-W,all,,1983,65327,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1983,8148,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1983,39014,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1983,18165,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1983,17391,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1983,773,million euros,244
+drv-series-2019,spending,DE-W,all,,1984,69187,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1984,8995,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1984,41198,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1984,18994,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1984,18207,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1984,779,million euros,244
+drv-series-2019,spending,DE-W,all,,1985,72096,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1985,9097,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1985,43373,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1985,19626,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1985,18860,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1985,758,million euros,244
+drv-series-2019,spending,DE-W,all,,1986,74770,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1986,9005,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1986,45608,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1986,20157,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1986,19434,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1986,720,million euros,244
+drv-series-2019,spending,DE-W,all,,1987,78256,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1987,9067,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1987,48341,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1987,20849,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1987,20160,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1987,685,million euros,244
+drv-series-2019,spending,DE-W,all,,1988,81983,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1988,9267,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1988,51223,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1988,21494,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1988,20879,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1988,611,million euros,244
+drv-series-2019,spending,DE-W,all,,1989,85848,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1989,9556,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1989,54173,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1989,22118,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1989,21534,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1989,581,million euros,244
+drv-series-2019,spending,DE-W,all,,1990,89923,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1990,9858,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1990,57325,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1990,22740,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1990,22179,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1990,557,million euros,244
+drv-series-2019,spending,DE-W,all,,1991,95308,million euros,244
+drv-series-2019,spending_disability,DE-W,all,,1991,10418,million euros,244
+drv-series-2019,spending_old,DE-W,all,,1991,61271,million euros,244
+drv-series-2019,spending_survivors,DE-W,all,,1991,23620,million euros,244
+drv-series-2019,spending_widowed,DE-W,all,,1991,23076,million euros,244
+drv-series-2019,spending_orphans,DE-W,all,,1991,539,million euros,244
+drv-series-2019,spending,DE,all,,1992,121102,million euros,244
+drv-series-2019,spending_disability,DE,all,,1992,13181,million euros,244
+drv-series-2019,spending_old,DE,all,,1992,80478,million euros,244
+drv-series-2019,spending_survivors,DE,all,,1992,27443,million euros,244
+drv-series-2019,spending_widowed,DE,all,,1992,26705,million euros,244
+drv-series-2019,spending_orphans,DE,all,,1992,728,million euros,244
+drv-series-2019,spending,DE,all,,1993,130731,million euros,244
+drv-series-2019,spending_disability,DE,all,,1993,14052,million euros,244
+drv-series-2019,spending_old,DE,all,,1993,87421,million euros,244
+drv-series-2019,spending_survivors,DE,all,,1993,29258,million euros,244
+drv-series-2019,spending_widowed,DE,all,,1993,28468,million euros,244
+drv-series-2019,spending_orphans,DE,all,,1993,718,million euros,244
+drv-series-2019,spending,DE,all,,1994,141644,million euros,244
+drv-series-2019,spending_disability,DE,all,,1994,15032,million euros,244
+drv-series-2019,spending_old,DE,all,,1994,95405,million euros,244
+drv-series-2019,spending_survivors,DE,all,,1994,31207,million euros,244
+drv-series-2019,spending_widowed,DE,all,,1994,30367,million euros,244
+drv-series-2019,spending_orphans,DE,all,,1994,725,million euros,244
+drv-series-2019,spending,DE,all,,1995,151004,million euros,244
+drv-series-2019,spending_disability,DE,all,,1995,15592,million euros,244
+drv-series-2019,spending_old,DE,all,,1995,103198,million euros,244
+drv-series-2019,spending_survivors,DE,all,,1995,32214,million euros,244
+drv-series-2019,spending_widowed,DE,all,,1995,31352,million euros,244
+drv-series-2019,spending_orphans,DE,all,,1995,736,million euros,244
+drv-series-2019,spending,DE,all,,1996,157005,million euros,244
+drv-series-2019,spending_disability,DE,all,,1996,16108,million euros,244
+drv-series-2019,spending_old,DE,all,,1996,108115,million euros,244
+drv-series-2019,spending_survivors,DE,all,,1996,32782,million euros,244
+drv-series-2019,spending_widowed,DE,all,,1996,31903,million euros,244
+drv-series-2019,spending_orphans,DE,all,,1996,736,million euros,244
+drv-series-2019,spending,DE,all,,1997,162397,million euros,244
+drv-series-2019,spending_disability,DE,all,,1997,16418,million euros,244
+drv-series-2019,spending_old,DE,all,,1997,112904,million euros,244
+drv-series-2019,spending_survivors,DE,all,,1997,33075,million euros,244
+drv-series-2019,spending_widowed,DE,all,,1997,32195,million euros,244
+drv-series-2019,spending_orphans,DE,all,,1997,726,million euros,244
+drv-series-2019,spending,DE,all,,1998,168001,million euros,244
+drv-series-2019,spending_disability,DE,all,,1998,16705,million euros,244
+drv-series-2019,spending_old,DE,all,,1998,117954,million euros,244
+drv-series-2019,spending_survivors,DE,all,,1998,33342,million euros,244
+drv-series-2019,spending_widowed,DE,all,,1998,32452,million euros,244
+drv-series-2019,spending_orphans,DE,all,,1998,730,million euros,244
+drv-series-2019,spending,DE,all,,1999,171775,million euros,244
+drv-series-2019,spending_disability,DE,all,,1999,16406,million euros,244
+drv-series-2019,spending_old,DE,all,,1999,122225,million euros,244
+drv-series-2019,spending_survivors,DE,all,,1999,33144,million euros,244
+drv-series-2019,spending_widowed,DE,all,,1999,32278,million euros,244
+drv-series-2019,spending_orphans,DE,all,,1999,720,million euros,244
+drv-series-2019,spending,DE,all,,2000,177751,million euros,244
+drv-series-2019,spending_disability,DE,all,,2000,16522,million euros,244
+drv-series-2019,spending_old,DE,all,,2000,127845,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2000,33384,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2000,32500,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2000,722,million euros,244
+drv-series-2019,spending,DE,all,,2001,183343,million euros,244
+drv-series-2019,spending_disability,DE,all,,2001,16418,million euros,244
+drv-series-2019,spending_old,DE,all,,2001,133209,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2001,33715,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2001,32829,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2001,719,million euros,244
+drv-series-2019,spending,DE,all,,2002,189747,million euros,244
+drv-series-2019,spending_disability,DE,all,,2002,16236,million euros,244
+drv-series-2019,spending_old,DE,all,,2002,139048,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2002,34463,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2002,33558,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2002,722,million euros,244
+drv-series-2019,spending,DE,all,,2003,194864,million euros,244
+drv-series-2019,spending_disability,DE,all,,2003,15908,million euros,244
+drv-series-2019,spending_old,DE,all,,2003,144100,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2003,34856,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2003,33934,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2003,726,million euros,244
+drv-series-2019,spending,DE,all,,2004,197450,million euros,244
+drv-series-2019,spending_disability,DE,all,,2004,15216,million euros,244
+drv-series-2019,spending_old,DE,all,,2004,147371,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2004,34864,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2004,33948,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2004,735,million euros,244
+drv-series-2019,spending,DE,all,,2005,198812,million euros,244
+drv-series-2019,spending_disability,DE,all,,2005,14590,million euros,244
+drv-series-2019,spending_old,DE,all,,2005,149565,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2005,34657,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2005,33754,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2005,802,million euros,244
+drv-series-2019,spending,DE,all,,2006,199423,million euros,244
+drv-series-2019,spending_disability,DE,all,,2006,13994,million euros,244
+drv-series-2019,spending_old,DE,all,,2006,151019,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2006,34410,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2006,33529,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2006,781,million euros,244
+drv-series-2019,spending,DE,all,,2007,200658,million euros,244
+drv-series-2019,spending_disability,DE,all,,2007,13683,million euros,244
+drv-series-2019,spending_old,DE,all,,2007,152682,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2007,34293,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2007,33441,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2007,756,million euros,244
+drv-series-2019,spending,DE,all,,2008,203162,million euros,244
+drv-series-2019,spending_disability,DE,all,,2008,13567,million euros,244
+drv-series-2019,spending_old,DE,all,,2008,155185,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2008,34410,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2008,33573,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2008,744,million euros,244
+drv-series-2019,spending,DE,all,,2009,207642,million euros,244
+drv-series-2019,spending_disability,DE,all,,2009,13606,million euros,244
+drv-series-2019,spending_old,DE,all,,2009,159285,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2009,34752,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2009,33930,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2009,731,million euros,244
+drv-series-2019,spending,DE,all,,2010,211042,million euros,244
+drv-series-2019,spending_disability,DE,all,,2010,13829,million euros,244
+drv-series-2019,spending_old,DE,all,,2010,162201,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2010,35012,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2010,34199,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2010,721,million euros,244
+drv-series-2019,spending,DE,all,,2011,212200,million euros,244
+drv-series-2019,spending_disability,DE,all,,2011,14069,million euros,244
+drv-series-2019,spending_old,DE,all,,2011,163168,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2011,34962,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2011,34155,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2011,716,million euros,244
+drv-series-2019,spending,DE,all,,2012,215999,million euros,244
+drv-series-2019,spending_disability,DE,all,,2012,14558,million euros,244
+drv-series-2019,spending_old,DE,all,,2012,166155,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2012,35287,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2012,34487,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2012,709,million euros,244
+drv-series-2019,spending,DE,all,,2013,219084,million euros,244
+drv-series-2019,spending_disability,DE,all,,2013,15021,million euros,244
+drv-series-2019,spending_old,DE,all,,2013,168474,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2013,35589,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2013,34806,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2013,693,million euros,244
+drv-series-2019,spending,DE,all,,2014,225752,million euros,244
+drv-series-2019,spending_disability,DE,all,,2014,15453,million euros,244
+drv-series-2019,spending_old,DE,all,,2014,175076,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2014,35224,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2014,34471,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2014,664,million euros,244
+drv-series-2019,spending,DE,all,,2015,236187,million euros,244
+drv-series-2019,spending_disability,DE,all,,2015,16279,million euros,244
+drv-series-2019,spending_old,DE,all,,2015,183631,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2015,36277,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2015,35502,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2015,686,million euros,244
+drv-series-2019,spending,DE,all,,2016,245671,million euros,244
+drv-series-2019,spending_disability,DE,all,,2016,17052,million euros,244
+drv-series-2019,spending_old,DE,all,,2016,191196,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2016,37424,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2016,36641,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2016,694,million euros,244
+drv-series-2019,spending,DE,all,,2017,254925,million euros,244
+drv-series-2019,spending_disability,DE,all,,2017,17717,million euros,244
+drv-series-2019,spending_old,DE,all,,2017,198830,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2017,38378,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2017,37548,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2017,741,million euros,244
+drv-series-2019,spending,DE,all,,2018,263008,million euros,244
+drv-series-2019,spending_disability,DE,all,,2018,18194,million euros,244
+drv-series-2019,spending_old,DE,all,,2018,205679,million euros,244
+drv-series-2019,spending_survivors,DE,all,,2018,39134,million euros,244
+drv-series-2019,spending_widowed,DE,all,,2018,38302,million euros,244
+drv-series-2019,spending_orphans,DE,all,,2018,743,million euros,244

@@ -1,0 +1,649 @@
+doc,figure,place,variant,about,value,unit,page,note
+eurostat-pay-2026-12,gross_pay,DE,actual,1991,677914.5,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,1991,35310,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,1991,19198.9,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,gross_pay,DE,actual,1992,746759.7,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,1992,34754,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,1992,21487,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,1992,0.11918,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,1993,800455.8,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,1993,34197,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,1993,23407.2,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,1993,0.08936,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,1994,819817.1,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,1994,34135,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,1994,24016.9,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,1994,0.02605,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,1995,870708,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,1995,34249,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,1995,25422.9,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,1995,0.05854,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,1996,863269.3,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,1996,34206,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,1996,25237.4,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,1996,-0.0073,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,1997,838059,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,1997,34130,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,1997,24554.9,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,1997,-0.02704,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,1998,853336.9,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,1998,34537,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,1998,24707.9,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,1998,0.00623,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,1999,884665,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,1999,35134,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,1999,25179.7,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,1999,0.0191,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2000,916951,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2000,35963,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2000,25497.1,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2000,0.0126,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2001,934601,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2001,35837,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2001,26079.2,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2001,0.02283,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2002,942572,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2002,35612,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2002,26467.8,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2002,0.0149,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2003,944549,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2003,35112,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2003,26901,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2003,0.01637,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2004,951450,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2004,35110,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2004,27099.1,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2004,0.00736,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2005,950170,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2005,34941,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2005,27193.6,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2005,0.00348,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2006,966269,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2006,35172,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2006,27472.7,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2006,0.01026,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2007,998288,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2007,35812,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2007,27875.8,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2007,0.01467,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2008,1039662,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2008,36372,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2008,28584.1,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2008,0.02541,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2009,1042015,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2009,36410,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2009,28618.9,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2009,0.00122,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2010,1073934,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2010,36581,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2010,29357.7,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2010,0.02581,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2011,1124676,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2011,37039,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2011,30364.6,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2011,0.0343,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2012,1172810,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2012,37538,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2012,31243.3,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2012,0.02894,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2013,1211142,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2013,37877,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2013,31975.7,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2013,0.02344,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2014,1262027,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2014,38290,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2014,32959.7,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2014,0.03077,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2015,1314637,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2015,38723,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2015,33949.8,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2015,0.03004,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2016,1369635,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2016,39326,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2016,34827.7,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2016,0.02586,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2017,1431463,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2017,39997,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2017,35789.3,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2017,0.02761,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2018,1503162,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2018,40649,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2018,36979.1,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2018,0.03324,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2019,1569114,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2019,41145,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2019,38136.2,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2019,0.03129,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2020,1557420,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2020,40927,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2020,38053.6,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2020,-0.00217,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2021,1615830,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2021,41097,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2021,39317.5,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2021,0.03321,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2022,1713235,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2022,41742,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2022,41043.4,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2022,0.0439,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2023,1840506,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2023,42098,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2023,43719.6,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2023,0.0652,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2024,1941537,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2024,42220,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2024,45986.2,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2024,0.05184,share,1,worked out from pay_per_employee
+eurostat-pay-2026-12,gross_pay,DE,actual,2025,2026500,million euros,1,
+eurostat-employees-2026-12,employees,DE,actual,2025,42214,thousand persons,1,
+eurostat-pay-2026-12,pay_per_employee,DE,actual,2025,48005.4,euros a year,1,worked out: gross pay divided by employees
+eurostat-pay-2026-12,pay_growth_domestic,DE,actual,2025,0.04391,share,1,worked out from pay_per_employee
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2005-01-01,222573,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2005-01-01,34563,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2005-01-01,6439.6,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2005-04-01,229307,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2005-04-01,34784,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2005-04-01,6592.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2005-07-01,235444,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2005-07-01,35092,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2005-07-01,6709.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2005-10-01,262846,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2005-10-01,35323,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2005-10-01,7441.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2006-01-01,223647,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2006-01-01,34520,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2006-01-01,6478.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2006-04-01,233486,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2006-04-01,35015,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2006-04-01,6668.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2006-07-01,240785,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2006-07-01,35447,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2006-07-01,6792.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2006-10-01,268351,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2006-10-01,35707,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2006-10-01,7515.4,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2007-01-01,231498,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2007-01-01,35252,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2007-01-01,6566.9,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2007-04-01,241837,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2007-04-01,35672,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2007-04-01,6779.5,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2007-07-01,247438,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2007-07-01,36026,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2007-07-01,6868.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2007-10-01,277515,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2007-10-01,36298,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2007-10-01,7645.5,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2008-01-01,241762,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2008-01-01,35915,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2008-01-01,6731.5,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2008-04-01,252339,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2008-04-01,36246,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2008-04-01,6961.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2008-07-01,257744,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2008-07-01,36561,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2008-07-01,7049.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2008-10-01,287817,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2008-10-01,36765,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2008-10-01,7828.6,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2009-01-01,244682,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2009-01-01,36170,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2009-01-01,6764.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2009-04-01,252247,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2009-04-01,36346,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2009-04-01,6940.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2009-07-01,258028,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2009-07-01,36495,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2009-07-01,7070.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2009-10-01,287058,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2009-10-01,36629,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2009-10-01,7836.9,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2010-01-01,249461,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2010-01-01,36049,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2010-01-01,6920.1,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2010-04-01,260806,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2010-04-01,36491,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2010-04-01,7147.1,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2010-07-01,266273,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2010-07-01,36788,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2010-07-01,7238,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2010-10-01,297394,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2010-10-01,36997,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2010-10-01,8038.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2011-01-01,261352,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2011-01-01,36505,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2011-01-01,7159.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2011-04-01,274663,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2011-04-01,36942,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2011-04-01,7435,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2011-07-01,278280,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2011-07-01,37237,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2011-07-01,7473.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2011-10-01,310381,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2011-10-01,37471,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2011-10-01,8283.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2012-01-01,272370,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2012-01-01,37039,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2012-01-01,7353.6,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2012-04-01,286979,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2012-04-01,37453,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2012-04-01,7662.4,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2012-07-01,290077,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2012-07-01,37722,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2012-07-01,7689.9,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2012-10-01,323384,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2012-10-01,37938,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2012-10-01,8524,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2013-01-01,281685,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2013-01-01,37432,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2013-01-01,7525.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2013-04-01,295696,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2013-04-01,37784,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2013-04-01,7826,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2013-07-01,299718,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2013-07-01,38044,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2013-07-01,7878.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2013-10-01,334043,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2013-10-01,38246,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2013-10-01,8734.1,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2014-01-01,294061,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2014-01-01,37838,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2014-01-01,7771.6,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2014-04-01,308371,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2014-04-01,38249,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2014-04-01,8062.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2014-07-01,311856,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2014-07-01,38461,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2014-07-01,8108.4,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2014-10-01,347739,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2014-10-01,38612,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2014-10-01,9006,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2015-01-01,304541,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2015-01-01,38171,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2015-01-01,7978.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2015-04-01,321636,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2015-04-01,38640,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2015-04-01,8323.9,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2015-07-01,325203,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2015-07-01,38918,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2015-07-01,8356.1,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2015-10-01,363257,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2015-10-01,39164,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2015-10-01,9275.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2016-01-01,318991,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2016-01-01,38770,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2016-01-01,8227.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2016-04-01,333759,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2016-04-01,39232,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2016-04-01,8507.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2016-07-01,338293,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2016-07-01,39505,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2016-07-01,8563.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2016-10-01,378592,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2016-10-01,39798,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2016-10-01,9512.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2017-01-01,333196,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2017-01-01,39446,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2017-01-01,8446.9,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2017-04-01,348843,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2017-04-01,39900,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2017-04-01,8742.9,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2017-07-01,353864,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2017-07-01,40187,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2017-07-01,8805.4,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2017-10-01,395560,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2017-10-01,40455,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2017-10-01,9777.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2018-01-01,349840,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2018-01-01,40162,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2018-01-01,8710.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2018-04-01,366316,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2018-04-01,40568,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2018-04-01,9029.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2018-07-01,372803,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2018-07-01,40808,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2018-07-01,9135.5,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2018-10-01,414203,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2018-10-01,41059,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2018-10-01,10088,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2019-01-01,366222,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2019-01-01,40738,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2019-01-01,8989.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2019-04-01,383220,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2019-04-01,41091,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2019-04-01,9326.1,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2019-07-01,390505,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2019-07-01,41261,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2019-07-01,9464.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2019-10-01,429167,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2019-10-01,41491,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2019-10-01,10343.6,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2020-01-01,377106,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2020-01-01,41091,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2020-01-01,9177.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2020-04-01,366329,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2020-04-01,40726,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2020-04-01,8995,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2020-07-01,385014,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2020-07-01,40830,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2020-07-01,9429.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2020-10-01,428971,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2020-10-01,41059,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2020-10-01,10447.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2021-01-01,372098,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2021-01-01,40611,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2021-01-01,9162.5,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2021-04-01,388088,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2021-04-01,40927,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2021-04-01,9482.4,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2021-07-01,404989,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2021-07-01,41269,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2021-07-01,9813.4,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2021-10-01,450655,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2021-10-01,41581,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2021-10-01,10838,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2022-01-01,401068,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2022-01-01,41348,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2022-01-01,9699.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2022-04-01,411909,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2022-04-01,41667,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2022-04-01,9885.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2022-07-01,423365,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2022-07-01,41843,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2022-07-01,10117.9,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2022-10-01,476893,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2022-10-01,42110,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2022-10-01,11324.9,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2023-01-01,430687,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2023-01-01,41798,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2023-01-01,10304,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2023-04-01,444130,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2023-04-01,42069,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2023-04-01,10557.2,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2023-07-01,455355,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2023-07-01,42168,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2023-07-01,10798.6,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2023-10-01,510334,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2023-10-01,42358,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2023-10-01,12048.1,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2024-01-01,457847,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2024-01-01,41963,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2024-01-01,10910.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2024-04-01,469197,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2024-04-01,42209,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2024-04-01,11116,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2024-07-01,480845,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2024-07-01,42262,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2024-07-01,11377.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2024-10-01,533648,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2024-10-01,42445,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2024-10-01,12572.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2025-01-01,477655,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2025-01-01,42023,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2025-01-01,11366.5,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2025-04-01,490337,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2025-04-01,42228,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2025-04-01,11611.7,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2025-07-01,503648,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2025-07-01,42237,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2025-07-01,11924.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2025-10-01,554860,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2025-10-01,42366,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2025-10-01,13096.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2026-01-01,496195,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2026-01-01,41895,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2026-01-01,11843.8,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2026-04-01,509565,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2026-04-01,42075,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2026-04-01,12110.9,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,gross_pay_quarter,DE,actual,2026-07-01,522394,million euros,1,
+eurostat-employees-quarters-2026-12,employees_quarter,DE,actual,2026-07-01,42070,thousand persons,1,
+eurostat-pay-quarters-2026-12,pay_per_employee_quarter,DE,actual,2026-07-01,12417.3,euros a quarter,1,worked out: gross pay divided by employees
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2006,0.01016,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2007,0.01374,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2008,0.02611,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2009,0.00148,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2010,0.02561,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2011,0.03577,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2012,0.02892,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2013,0.02304,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2014,0.03068,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2015,0.02995,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2016,0.02593,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2017,0.02755,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2018,0.03388,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2019,0.03362,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2020,-0.00651,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2021,0.0312,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2022,0.04365,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2023,0.06585,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2024,0.05509,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2025,0.04484,share,1,worked out: pay of three quarters divided by average employees of these quarters
+eurostat-pay-quarters-2026-12,pay_growth_three_quarters,DE,actual,2026,0.04209,share,1,worked out: pay of three quarters divided by average employees of these quarters
+drv-zeitreihen-2019,health_rate,DE,actual,1996,0.1348,share,255,average over all funds on 1 January
+drv-zeitreihen-2019,health_rate,DE,actual,1997,0.1358,share,255,average over all funds on 1 January
+drv-zeitreihen-2019,health_rate,DE,actual,1998,0.1362,share,255,average over all funds on 1 January
+drv-zeitreihen-2019,health_rate,DE,actual,1999,0.136,share,255,average over all funds on 1 January
+drv-zeitreihen-2019,health_rate,DE,actual,2000,0.1357,share,255,average over all funds on 1 January
+drv-zeitreihen-2019,health_rate,DE,actual,2001,0.1358,share,255,average over all funds on 1 January
+drv-zeitreihen-2019,health_rate,DE,actual,2002,0.1398,share,255,average over all funds on 1 January
+drv-zeitreihen-2019,health_rate,DE,actual,2003,0.1431,share,255,average over all funds on 1 January
+drv-zeitreihen-2019,health_rate,DE,actual,2004,0.1422,share,255,average over all funds on 1 January
+drv-zeitreihen-2019,health_rate,DE,actual,2006,0.1421,share,255,average over all funds on 1 January; 0.9 points of it are paid by the employee alone
+drv-zeitreihen-2019,health_rate,DE,actual,2007,0.148,share,255,average over all funds on 1 January; 0.9 points of it are paid by the employee alone
+drv-zeitreihen-2019,health_rate,DE,actual,2008,0.1486,share,255,average over all funds on 1 January; 0.9 points of it are paid by the employee alone
+drv-zeitreihen-2019,care_rate,DE,actual,1996,0.01,share,255,
+drv-zeitreihen-2019,unemployment_insurance_rate,DE,actual,1996,0.065,share,255,
+drv-zeitreihen-2019,care_rate,DE,actual,1997,0.017,share,255,
+drv-zeitreihen-2019,unemployment_insurance_rate,DE,actual,1997,0.065,share,255,
+drv-zeitreihen-2019,care_rate,DE,actual,1998,0.017,share,255,
+drv-zeitreihen-2019,unemployment_insurance_rate,DE,actual,1998,0.065,share,255,
+drv-zeitreihen-2019,care_rate,DE,actual,1999,0.017,share,255,
+drv-zeitreihen-2019,unemployment_insurance_rate,DE,actual,1999,0.065,share,255,
+drv-zeitreihen-2019,care_rate,DE,actual,2000,0.017,share,255,
+drv-zeitreihen-2019,unemployment_insurance_rate,DE,actual,2000,0.065,share,255,
+drv-zeitreihen-2019,care_rate,DE,actual,2001,0.017,share,255,
+drv-zeitreihen-2019,unemployment_insurance_rate,DE,actual,2001,0.065,share,255,
+drv-zeitreihen-2019,care_rate,DE,actual,2002,0.017,share,255,
+drv-zeitreihen-2019,unemployment_insurance_rate,DE,actual,2002,0.065,share,255,
+drv-zeitreihen-2019,care_rate,DE,actual,2003,0.017,share,255,
+drv-zeitreihen-2019,unemployment_insurance_rate,DE,actual,2003,0.065,share,255,
+drv-zeitreihen-2019,care_rate,DE,actual,2004,0.017,share,255,
+drv-zeitreihen-2019,unemployment_insurance_rate,DE,actual,2004,0.065,share,255,
+drv-zeitreihen-2019,care_rate_from_july,DE,actual,1996,0.017,share,255,
+drv-zeitreihen-2019,care_rate_from_july,DE,actual,2008,0.0195,share,255,
+drv-zeitreihen-2019,health_rate_from_july,DE,actual,2009,0.149,share,255,0.9 points of it are paid by the employee alone
+contributions-2005,care_rate,DE,actual,2005,0.017,share,1,
+contributions-2005,unemployment_insurance_rate,DE,actual,2005,0.065,share,1,
+contributions-2006,care_rate,DE,actual,2006,0.017,share,1,
+contributions-2006,unemployment_insurance_rate,DE,actual,2006,0.065,share,1,
+contributions-2006,health_rate,DE,actual,2005,0.142,share,1,"average over all funds on 1 March 2005; the table of the pension insurance prints 13.73% for 1 January 2005, left out as it fits neither this nor 2006"
+contributions-2007,care_rate,DE,actual,2007,0.017,share,1,
+contributions-2007,unemployment_insurance_rate,DE,actual,2007,0.042,share,1,
+contributions-2008,care_rate,DE,actual,2008,0.017,share,1,
+contributions-2008,unemployment_insurance_rate,DE,actual,2008,0.033,share,1,
+contributions-2009,care_rate,DE,actual,2009,0.0195,share,1,
+contributions-2009,unemployment_insurance_rate,DE,actual,2009,0.028,share,1,
+contributions-2009,health_rate,DE,actual,2009,0.155,share,1,0.9 points of it are paid by the employee alone
+contributions-2010,care_rate,DE,actual,2010,0.0195,share,1,
+contributions-2010,unemployment_insurance_rate,DE,actual,2010,0.028,share,1,
+contributions-2010,health_rate,DE,actual,2010,0.149,share,1,0.9 points of it are paid by the employee alone
+contributions-2011,care_rate,DE,actual,2011,0.0195,share,1,
+contributions-2011,unemployment_insurance_rate,DE,actual,2011,0.03,share,1,
+contributions-2011,health_rate,DE,actual,2011,0.155,share,1,0.9 points of it are paid by the employee alone
+contributions-2012,care_rate,DE,actual,2012,0.0195,share,1,
+contributions-2012,unemployment_insurance_rate,DE,actual,2012,0.03,share,1,
+contributions-2012,health_rate,DE,actual,2012,0.155,share,1,0.9 points of it are paid by the employee alone
+contributions-2013,care_rate,DE,actual,2013,0.0205,share,1,
+contributions-2013,unemployment_insurance_rate,DE,actual,2013,0.03,share,1,
+contributions-2013,health_rate,DE,actual,2013,0.155,share,1,0.9 points of it are paid by the employee alone
+contributions-2014,care_rate,DE,actual,2014,0.0205,share,1,
+contributions-2014,unemployment_insurance_rate,DE,actual,2014,0.03,share,1,
+contributions-2014,health_rate,DE,actual,2014,0.155,share,1,0.9 points of it are paid by the employee alone
+contributions-2015,care_rate,DE,actual,2015,0.0235,share,1,
+contributions-2015,unemployment_insurance_rate,DE,actual,2015,0.03,share,1,
+contributions-2015,health_rate,DE,actual,2015,0.146,share,1,
+contributions-2015,health_extra_rate,DE,actual,2015,0.009,share,1,
+contributions-2016,care_rate,DE,actual,2016,0.0235,share,1,
+contributions-2016,unemployment_insurance_rate,DE,actual,2016,0.03,share,1,
+contributions-2016,health_rate,DE,actual,2016,0.146,share,1,
+contributions-2016,health_extra_rate,DE,actual,2016,0.011,share,1,
+contributions-2017,care_rate,DE,actual,2017,0.0255,share,1,
+contributions-2017,unemployment_insurance_rate,DE,actual,2017,0.03,share,1,
+contributions-2017,health_rate,DE,actual,2017,0.146,share,1,
+contributions-2017,health_extra_rate,DE,actual,2017,0.011,share,1,
+contributions-2018,care_rate,DE,actual,2018,0.0255,share,1,
+contributions-2018,unemployment_insurance_rate,DE,actual,2018,0.03,share,1,
+contributions-2018,health_rate,DE,actual,2018,0.146,share,1,
+contributions-2018,health_extra_rate,DE,actual,2018,0.01,share,1,
+contributions-2019,care_rate,DE,actual,2019,0.0305,share,1,
+contributions-2019,unemployment_insurance_rate,DE,actual,2019,0.025,share,1,
+contributions-2019,health_rate,DE,actual,2019,0.146,share,1,
+contributions-2019,health_extra_rate,DE,actual,2019,0.009,share,1,
+contributions-2020,care_rate,DE,actual,2020,0.0305,share,1,
+contributions-2020,unemployment_insurance_rate,DE,actual,2020,0.024,share,1,
+contributions-2020,health_rate,DE,actual,2020,0.146,share,1,
+contributions-2020,health_extra_rate,DE,actual,2020,0.011,share,1,
+contributions-2021,care_rate,DE,actual,2021,0.0305,share,1,
+contributions-2021,unemployment_insurance_rate,DE,actual,2021,0.024,share,1,
+contributions-2021,health_rate,DE,actual,2021,0.146,share,1,
+contributions-2021,health_extra_rate,DE,actual,2021,0.013,share,1,
+contributions-2022,care_rate,DE,actual,2022,0.0305,share,1,
+contributions-2022,unemployment_insurance_rate,DE,actual,2022,0.024,share,1,
+contributions-2022,health_rate,DE,actual,2022,0.146,share,1,
+contributions-2022,health_extra_rate,DE,actual,2022,0.013,share,1,
+contributions-2023,care_rate,DE,actual,2023,0.0305,share,1,
+contributions-2023,unemployment_insurance_rate,DE,actual,2023,0.026,share,1,
+contributions-2023,health_rate,DE,actual,2023,0.146,share,1,
+contributions-2023,health_extra_rate,DE,actual,2023,0.016,share,1,
+contributions-2024,care_rate,DE,actual,2024,0.034,share,1,
+contributions-2024,unemployment_insurance_rate,DE,actual,2024,0.026,share,1,
+contributions-2024,health_rate,DE,actual,2024,0.146,share,1,
+contributions-2024,health_extra_rate,DE,actual,2024,0.017,share,1,
+contributions-2025,care_rate,DE,actual,2025,0.036,share,1,
+contributions-2025,unemployment_insurance_rate,DE,actual,2025,0.026,share,1,
+contributions-2025,health_rate,DE,actual,2025,0.146,share,1,
+contributions-2025,health_extra_rate,DE,actual,2025,0.025,share,1,
+contributions-2026,care_rate,DE,actual,2026,0.036,share,1,
+contributions-2026,unemployment_insurance_rate,DE,actual,2026,0.026,share,1,
+contributions-2026,health_rate,DE,actual,2026,0.146,share,1,
+contributions-2026,health_extra_rate,DE,actual,2026,0.029,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2005,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2006,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2007,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2008,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2009,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2010,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2011,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2012,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2013,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2014,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2015,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2016,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2017,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2018,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2019,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2020,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2021,0.0025,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2022,0.0035,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2023,0.0035,share,1,until 30 June 2023
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2024,0.006,share,1,
+sozialpolitik-ii8-2025,care_childless_rate,DE,actual,2025,0.006,share,1,
+rvb-2026,care_rate_from_july,DE,actual,2023,0.034,share,52,
+rvb-2026,care_childless_rate_from_july,DE,actual,2023,0.006,share,52,
+rvb-2026,care_childless_rate,DE,actual,2026,0.006,share,52,"in force since 1 July 2023, 0.9 points from 2027"
+health-extra-2027,health_extra_rate,DE,actual,2027,0.029,share,2,
+care-law-2027,care_rate,DE,actual,2027,0.036,share,37,"article 1 no. 47: section 55 SGB XI now says 3.6, set by a regulation before"
+care-law-2027,care_childless_rate,DE,actual,2027,0.009,share,37,article 1 no. 47
+sgb-5-241-2026-12,health_rate,DE,actual,2027,0.146,share,1,no change for 2027 found
+sgb-3-341-2026-12,unemployment_insurance_rate,DE,actual,2027,0.026,share,1,no change for 2027 found
+sgb-3-341-2026-12,social_contribution_employee,DE,actual,2027,0.2115,share,1,"worked out: half of pension 18.6% (labour ministry, new rules for 2027), health 14.6% and 2.9%, care 3.6%, unemployment 2.6%; the regulation of 2027 will print it"
+destatis-prices-2022,price_growth,DE,actual,1992,0.05,share,5,
+destatis-prices-2022,price_growth,DE,actual,1993,0.045,share,5,
+destatis-prices-2022,price_growth,DE,actual,1994,0.026,share,5,
+destatis-prices-2022,price_growth,DE,actual,1995,0.018,share,5,
+destatis-prices-2022,price_growth,DE,actual,1996,0.013,share,5,
+destatis-prices-2022,price_growth,DE,actual,1997,0.02,share,5,
+destatis-prices-2022,price_growth,DE,actual,1998,0.009,share,5,
+destatis-prices-2022,price_growth,DE,actual,1999,0.006,share,5,
+destatis-prices-2022,price_growth,DE,actual,2000,0.014,share,5,
+destatis-prices-2022,price_growth,DE,actual,2001,0.02,share,5,
+destatis-prices-2022,price_growth,DE,actual,2002,0.013,share,5,
+destatis-prices-2022,price_growth,DE,actual,2003,0.011,share,5,
+destatis-prices-2022,price_growth,DE,actual,2004,0.017,share,5,
+destatis-prices-2022,price_growth,DE,actual,2005,0.015,share,5,
+destatis-prices-2022,price_growth,DE,actual,2006,0.016,share,5,
+destatis-prices-2022,price_growth,DE,actual,2007,0.023,share,5,
+destatis-prices-2022,price_growth,DE,actual,2008,0.026,share,5,
+destatis-prices-2022,price_growth,DE,actual,2009,0.003,share,5,
+destatis-prices-2022,price_growth,DE,actual,2010,0.011,share,5,
+destatis-prices-2022,price_growth,DE,actual,2011,0.021,share,5,
+destatis-prices-2022,price_growth,DE,actual,2012,0.02,share,5,
+destatis-prices-2022,price_growth,DE,actual,2013,0.014,share,5,
+destatis-prices-2022,price_growth,DE,actual,2014,0.01,share,5,
+destatis-prices-2022,price_growth,DE,actual,2015,0.005,share,5,
+destatis-prices-2022,price_growth,DE,actual,2016,0.005,share,5,
+destatis-prices-2022,price_growth,DE,actual,2017,0.015,share,5,
+destatis-prices-2022,price_growth,DE,actual,2018,0.018,share,5,
+destatis-prices-2022,price_growth,DE,actual,2019,0.014,share,5,
+destatis-prices-2022,price_growth,DE,actual,2020,0.005,share,5,
+destatis-prices-2026-12,price_index,DE,actual,2021,103.1,"index, 2020 is 100",3,
+destatis-prices-2026-12,price_growth,DE,actual,2021,0.031,share,3,worked out from price_index
+destatis-prices-2026-12,price_index,DE,actual,2022,110.2,"index, 2020 is 100",3,
+destatis-prices-2026-12,price_growth,DE,actual,2022,0.069,share,3,worked out from price_index
+destatis-prices-2026-12,price_index,DE,actual,2023,116.7,"index, 2020 is 100",3,
+destatis-prices-2026-12,price_growth,DE,actual,2023,0.059,share,3,worked out from price_index
+destatis-prices-2026-12,price_index,DE,actual,2024,119.3,"index, 2020 is 100",3,
+destatis-prices-2026-12,price_growth,DE,actual,2024,0.022,share,3,worked out from price_index
+destatis-prices-2026-12,price_index,DE,actual,2025,121.9,"index, 2020 is 100",3,
+destatis-prices-2026-12,price_growth,DE,actual,2025,0.022,share,3,worked out from price_index
+bmf-taxes-2026-06,vat_revenue,DE,actual,2000,140871.3,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2001,138935.1,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2002,138195.1,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2003,136995.9,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2004,137365.9,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2005,139712.5,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2006,146688.3,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2007,169635.9,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2008,175989,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2009,176991.3,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2010,180041.6,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2011,190032.9,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2012,194634.9,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2013,196843.2,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2014,203110.4,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2015,209920.6,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2016,217089.6,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2017,226355,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2018,234800.5,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2019,243255.5,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2020,219483.9,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2021,250800.2,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2022,284850.1,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2023,291393.9,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2024,302143.3,million euros,1,"sheet 1, row 10"
+bmf-taxes-2026-06,vat_revenue,DE,actual,2025,310205.8,million euros,1,"sheet 1, row 10"
+tax-estimate-2026-10,vat_revenue,DE,tax-estimate,2026,320100,million euros,3,
+tax-estimate-2026-10,vat_revenue,DE,tax-estimate,2027,333800,million euros,3,
+tax-estimate-2026-10,vat_revenue,DE,tax-estimate,2028,344700,million euros,3,
+tax-estimate-2026-10,vat_revenue,DE,tax-estimate,2029,353950,million euros,3,
+tax-estimate-2026-10,vat_revenue,DE,tax-estimate,2030,364350,million euros,3,
+tax-estimate-2026-10,vat_revenue,DE,tax-estimate,2031,375150,million euros,3,
+autumn-projection-2026,pay_growth,DE,government,2026,0.04,share,1,
+autumn-projection-2026,pay_growth,DE,government,2027,0.034,share,1,
+autumn-projection-2026,pay_growth,DE,government,2028,0.031,share,1,
+autumn-projection-2026,employees_growth,DE,government,2026,-0.004,share,1,
+autumn-projection-2026,employees_growth,DE,government,2027,-0.002,share,1,
+autumn-projection-2026,employees_growth,DE,government,2028,-0.001,share,1,
+autumn-projection-2026,gross_pay_growth,DE,government,2026,0.036,share,1,
+autumn-projection-2026,gross_pay_growth,DE,government,2027,0.031,share,1,
+autumn-projection-2026,gross_pay_growth,DE,government,2028,0.03,share,1,
+autumn-projection-2026,price_growth,DE,government,2026,0.027,share,1,
+autumn-projection-2026,price_growth,DE,government,2027,0.03,share,1,
+autumn-projection-2026,price_growth,DE,government,2028,0.022,share,1,
+tax-estimate-press-2026-10,gross_pay_growth,DE,government,2026,0.036,share,3,
+tax-estimate-press-2026-10,gross_pay_growth,DE,government,2027,0.031,share,3,
+tax-estimate-press-2026-10,gross_pay_growth,DE,government,2028,0.03,share,3,
+tax-estimate-press-2026-10,gross_pay_growth,DE,government,2029,0.029,share,3,
+tax-estimate-press-2026-10,gross_pay_growth,DE,government,2030,0.029,share,3,
+tax-estimate-press-2026-10,gross_pay_growth,DE,government,2031,0.029,share,3,

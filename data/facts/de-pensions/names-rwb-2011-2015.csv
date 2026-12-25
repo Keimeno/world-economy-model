@@ -1,0 +1,4 @@
+figure,unit,min,max,about
+adjustment_factor_full_catch_up,factor,0.9,1.15,"adjustment factor times the old catch-up factor: all cuts still open made up at once, section 68a (3) sentence 4"
+catch_up_factor_unlimited,factor,0.8,1.1,"old catch-up factor times the half adjustment factor, before the limit of 1, section 68a (3) sentence 4"
+catch_up_step,factor,0.95,1.1,"value by formula divided by the new value: moves the eastern catch-up factor in a year in which the East gets the western rise, section 255a (4) sentence 4"

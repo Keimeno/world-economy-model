@@ -1,0 +1,10 @@
+figure,unit,min,max,about
+income_federal_additional_raised,million euros,7000,200000,"additional subsidy and raised amount together, section 213 (3) and (4)"
+income_interest_refunds_other,million euros,0,30000,"income from assets, refund from the miners, other refunds and other income together (table B 2.5)"
+income_capital_fund,million euros,0,50000,"payout of the planned capital fund (Generationenkapital), only in the report of 2024"
+spending_to_miners_all,million euros,1000,90000,refund to the miners' insurance and Wanderungsausgleich together (table B 2.6)
+spending_klg_refunds_other,million euros,0,10000,"payments to mothers born before 1921, contributions paid back and other spending together (table B 2.6)"
+floor_gap,share,0,0.2,"gap between the pension value and the value without the floor, average of the year; basis of the federal refund (table B 3.6)"
+contribution_rate_without_bills,share,0.1,0.4,"contribution rate with the law in force only, without bills that the cabinet had passed but parliament had not"
+level_without_bills,share,0.35,0.65,"pension level before tax with the law in force only, without such bills"
+children_per_woman_assumed,children,0.8,2.5,assumed number of children per woman in the long run (zusammengefasste Geburtenziffer)

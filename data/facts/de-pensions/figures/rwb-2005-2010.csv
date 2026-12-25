@@ -1,0 +1,345 @@
+doc,figure,place,variant,about,value,unit,page,note
+rwb-2005,pension_value,DE-W,actual,2005-07-01,26.13,euros a month per point,6,
+rwb-2005,pension_value,DE-E,actual,2005-07-01,22.97,euros a month per point,6,
+rwb-2005,pay_last,DE-W,actual,2004,27591,euros a year,15,"rwb-2007 gives 27348 (East 21291) for 2004: later data and a new definition of pay, Bundestag paper 16/3007"
+rwb-2005,saving_share,DE,actual,2004,0.010,share,15,
+rwb-2005,contribution_rate,DE,actual,2004,0.195,share,15,
+rwb-2005,pension_value,DE-W,actual,2004-07-01,26.13,euros a month per point,15,
+rwb-2005,ageing_factor,DE,actual,2005-07-01,0.9939,factor,15,
+rwb-2005,pay_before_last_now,DE-W,actual,2003,27559,euros a year,15,not corrected by insured pay: section 255f (1) switched that off for 2005
+rwb-2005,saving_share,DE,actual,2003,0.005,share,15,
+rwb-2005,contribution_rate,DE,actual,2003,0.195,share,15,
+rwb-2005,pay_factor,DE-W,actual,2005-07-01,1.0012,factor,15,
+rwb-2005,rate_factor,DE,actual,2005-07-01,0.9938,factor,15,
+rwb-2005,pension_value_formula,DE-W,actual,2005-07-01,25.84,euros a month per point,15,"below the old value, so not used: the damping factors may not lower the value, section 255e (5)"
+rwb-2005,pay_last,DE-E,actual,2004,21499,euros a year,16,"rwb-2007 gives 27348 (East 21291) for 2004: later data and a new definition of pay, Bundestag paper 16/3007"
+rwb-2005,pension_value,DE-E,actual,2004-07-01,22.97,euros a month per point,16,
+rwb-2005,pay_before_last_now,DE-E,actual,2003,21455,euros a year,16,not corrected by insured pay: section 255f (1) switched that off for 2005
+rwb-2005,pay_factor,DE-E,actual,2005-07-01,1.0021,factor,16,
+rwb-2005,pension_value_formula,DE-E,actual,2005-07-01,22.74,euros a month per point,16,"below the old value, so not used: the damping factors may not lower the value, section 255e (5)"
+rwb-2005,pension_increase,DE-W,actual,2005-07-01,0,share,8,printed in words: the value does not change
+rwb-2005,pension_increase,DE-E,actual,2005-07-01,0,share,9,printed in words: the value does not change
+rwb-2005,pension_volume,DE-W,actual,2003,153195.186,million euros,12,
+rwb-2005,pension_volume,DE-E,actual,2003,41668.346,million euros,12,
+rwb-2005,pension_volume,DE-W,actual,2004,155254.867,million euros,12,
+rwb-2005,pension_volume,DE-E,actual,2004,42200.680,million euros,12,
+rwb-2005,standard_pension_year,DE-W,actual,2003,14037.30,euros a year,13,
+rwb-2005,standard_pension_year,DE-E,actual,2003,12330.90,euros a year,13,
+rwb-2005,standard_pension_year,DE-W,actual,2004,14110.20,euros a year,13,
+rwb-2005,standard_pension_year,DE-E,actual,2004,12403.80,euros a year,13,
+rwb-2005,equivalent_pensioners,DE-W,actual,2003,10913,thousand persons,13,
+rwb-2005,equivalent_pensioners,DE-E,actual,2003,3379,thousand persons,13,
+rwb-2005,equivalent_pensioners,DE-W,actual,2004,11003,thousand persons,13,
+rwb-2005,equivalent_pensioners,DE-E,actual,2004,3402,thousand persons,13,
+rwb-2005,equivalent_pensioners,DE,actual,2003,14292,thousand persons,13,
+rwb-2005,equivalent_pensioners,DE,actual,2004,14405,thousand persons,13,
+rwb-2005,contribution_volume,DE-W,actual,2003,127404.198,million euros,14,
+rwb-2005,contribution_volume,DE-E,actual,2003,20265.123,million euros,14,
+rwb-2005,contribution_volume,DE-W,actual,2004,127985.998,million euros,14,
+rwb-2005,contribution_volume,DE-E,actual,2004,19884.743,million euros,14,
+rwb-2005,average_contribution,DE-W,actual,2003,5642.91,euros a year,14,
+rwb-2005,average_contribution,DE-E,actual,2003,4724.85,euros a year,14,
+rwb-2005,average_contribution,DE-W,actual,2004,5738.46,euros a year,14,
+rwb-2005,average_contribution,DE-E,actual,2004,4817.28,euros a year,14,
+rwb-2005,equivalent_contributors,DE-W,actual,2003,22578,thousand persons,14,
+rwb-2005,equivalent_contributors,DE-E,actual,2003,4289,thousand persons,14,
+rwb-2005,equivalent_contributors,DE-W,actual,2004,22303,thousand persons,14,
+rwb-2005,equivalent_contributors,DE-E,actual,2004,4128,thousand persons,14,
+rwb-2005,equivalent_contributors,DE,actual,2003,26867,thousand persons,14,
+rwb-2005,equivalent_contributors,DE,actual,2004,26431,thousand persons,14,
+rwb-2005,pensioners_per_contributor,DE,actual,2003,0.5320,share,15,
+rwb-2005,pensioners_per_contributor,DE,actual,2004,0.5450,share,15,
+rwb-2005,ageing_weight,DE,actual,2005-07-01,0.25,share,11,
+rwb-2006,pension_value,DE-W,actual,2005-07-01,26.13,euros a month per point,6,
+rwb-2006,pension_value,DE-E,actual,2005-07-01,22.97,euros a month per point,6,
+rwb-2006,pension_value,DE-W,actual,2006-07-01,26.13,euros a month per point,6,
+rwb-2006,pension_value,DE-E,actual,2006-07-01,22.97,euros a month per point,6,
+rwb-2006,pension_increase,DE-W,actual,2006-07-01,0,share,5,set by law: no adjustment in 2006
+rwb-2006,pension_increase,DE-E,actual,2006-07-01,0,share,5,set by law: no adjustment in 2006
+rwb-2006-council,pay_factor,DE-W,actual,2006-07-01,1.0020,factor,260,"printed as +0.20%, data of spring 2006, people in one-euro jobs still counted; the minister named 0.2 on 6 April 2006, Bundestag protocol 16/32, page 12"
+rwb-2006-council,pay_factor,DE-E,actual,2006-07-01,0.9959,factor,260,"printed as -0.41%, data of spring 2006, people in one-euro jobs still counted; the minister named -0.4 on 6 April 2006, Bundestag protocol 16/32, page 12"
+rwb-2006-council,pension_increase_formula,DE-W,actual,2006-07-01,-0.0091,share,261,"follows from 1.0020 x 0.9937 x 0.9952; the catch-up factor set by law rests on 0.65% instead, see rwb-2006-report"
+rwb-2006-report,pension_increase_formula,DE-W,actual,2005-07-01,-0.0111,share,35,cut skipped in 2005
+rwb-2006-report,pension_increase_formula,DE-E,actual,2005-07-01,-0.0100,share,35,cut skipped in 2005
+rwb-2006-report,pension_increase_formula,DE-W,actual,2006-07-01,-0.0065,share,35,"cut skipped in 2006; less than in rwb-2006-council, probably because one-euro jobs were taken out of the pay data in December 2006 (Bundestag paper 16/3007); inputs not printed"
+rwb-2006-report,pension_increase_formula,DE-E,actual,2006-07-01,-0.0030,share,35,"cut skipped in 2006; less than in rwb-2006-council, probably because one-euro jobs were taken out of the pay data in December 2006 (Bundestag paper 16/3007); inputs not printed"
+rwb-2006-report,ageing_factor,DE,actual,2006-07-01,0.9952,factor,35,first row of table B 15; the factor that would have applied in 2006
+rwb-2006-catch-up,catch_up_factor,DE-W,actual,2006-07-01,0.9825,factor,14,printed as the state of 30 June 2007: cuts skipped in 2005 and 2006
+rwb-2006-catch-up,catch_up_factor,DE-E,actual,2006-07-01,0.9870,factor,14,printed as the state of 30 June 2007: cuts skipped in 2005 and 2006
+rwb-2007,pension_value,DE-W,actual,2007-07-01,26.27,euros a month per point,8,
+rwb-2007,catch_up_factor,DE-W,actual,2007-07-01,0.9825,factor,8,"printed as the state of 30 June 2008; unchanged, skipped cuts are made up only from 2011"
+rwb-2007,pension_value,DE-E,actual,2007-07-01,23.09,euros a month per point,8,"at least the western rise: 22.97 x 1.0054, section 255a (2)"
+rwb-2007,catch_up_factor,DE-E,actual,2007-07-01,0.9870,factor,8,"printed as the state of 30 June 2008; unchanged, skipped cuts are made up only from 2011"
+rwb-2007,pay_before_last_adjusted,DE-W,actual,2005,27460,euros a year,19,"typed from the picture, the formula is scrambled in the text"
+rwb-2007,pay_before_last_adjusted,DE-E,actual,2005,21662,euros a year,20,"typed from the picture, the formula is scrambled in the text"
+rwb-2007,saving_share,DE,actual,2006,0.020,share,19,"typed from the picture, the formula is scrambled in the text"
+rwb-2007,saving_share,DE,actual,2005,0.015,share,19,"typed from the picture, the formula is scrambled in the text"
+rwb-2007,rate_factor,DE,actual,2007-07-01,0.9937,factor,19,"typed from the picture, the formula is scrambled in the text"
+rwb-2007,pay_factor,DE-W,actual,2007-07-01,1.0098,factor,19,"typed from the picture, the formula is scrambled in the text"
+rwb-2007,pay_factor,DE-E,actual,2007-07-01,1.0049,factor,21,"typed from the picture, the formula is scrambled in the text"
+rwb-2007,pension_value_formula,DE-W,actual,2007-07-01,26.27,euros a month per point,19,"typed from the picture, the formula is scrambled in the text"
+rwb-2007,catch_up_factor,DE-W,actual,2006-07-01,0.9825,factor,22,
+rwb-2007,catch_up_factor,DE-E,actual,2006-07-01,0.9870,factor,22,
+rwb-2007,rise_cost_first_year,DE-W,actual,2007,470,million euros,23,
+rwb-2007,rise_cost_full_year,DE-W,actual,2008,940,million euros,23,
+rwb-2007,rise_cost_first_year,DE-E,actual,2007,120,million euros,24,
+rwb-2007,rise_cost_full_year,DE-E,actual,2008,240,million euros,24,
+rwb-2007,pension_value,DE-W,actual,2006-07-01,26.13,euros a month per point,11,
+rwb-2007,pension_increase,DE-W,actual,2007-07-01,0.0054,share,11,
+rwb-2007,pension_value,DE-E,actual,2006-07-01,22.97,euros a month per point,12,
+rwb-2007,pension_value_formula,DE-E,actual,2007-07-01,22.98,euros a month per point,12,"not used: the East rises at least like the West, section 255a (2)"
+rwb-2007,pension_increase_formula,DE-E,actual,2007-07-01,0.0004,share,12,
+rwb-2007,pension_increase,DE-E,actual,2007-07-01,0.0054,share,12,"the western rise, handed on"
+rwb-2007,contribution_rate,DE,actual,2006,0.195,share,11,
+rwb-2007,contribution_rate,DE,actual,2005,0.195,share,11,
+rwb-2007,pay_last,DE-W,actual,2006,27730,euros a year,19,
+rwb-2007,pay_before_last_then,DE-W,actual,2005,27481,euros a year,19,
+rwb-2007,pay_third_last_then,DE-W,actual,2004,27348,euros a year,19,
+rwb-2007,pay_before_last_now,DE-W,actual,2005,27481,euros a year,19,"same number as BE* t-2: for 2007 the data of early 2007 counted for all years, section 255f"
+rwb-2007,insured_pay_before_last,DE-W,actual,2005,25877,euros a year,19,
+rwb-2007,insured_pay_third_last,DE-W,actual,2004,25732,euros a year,19,
+rwb-2007,pay_last,DE-E,actual,2006,21769,euros a year,20,
+rwb-2007,pay_before_last_then,DE-E,actual,2005,21575,euros a year,20,
+rwb-2007,pay_third_last_then,DE-E,actual,2004,21291,euros a year,20,
+rwb-2007,pay_before_last_now,DE-E,actual,2005,21575,euros a year,20,"same number as BE* t-2: for 2007 the data of early 2007 counted for all years, section 255f"
+rwb-2007,insured_pay_before_last,DE-E,actual,2005,20385,euros a year,20,
+rwb-2007,insured_pay_third_last,DE-E,actual,2004,20198,euros a year,20,
+rwb-2007,pension_volume,DE-W,actual,2005,156424.610,million euros,15,
+rwb-2007,pension_volume,DE-E,actual,2005,42393.232,million euros,15,
+rwb-2007,pension_volume,DE-W,actual,2006,157044.871,million euros,15,
+rwb-2007,pension_volume,DE-E,actual,2006,42560.615,million euros,16,
+rwb-2007,standard_pension_year,DE-W,actual,2005,14110.20,euros a year,16,
+rwb-2007,standard_pension_year,DE-E,actual,2005,12403.80,euros a year,16,
+rwb-2007,standard_pension_year,DE-W,actual,2006,14110.20,euros a year,16,
+rwb-2007,standard_pension_year,DE-E,actual,2006,12403.80,euros a year,16,
+rwb-2007,equivalent_pensioners,DE-W,actual,2005,11086,thousand persons,16,
+rwb-2007,equivalent_pensioners,DE-E,actual,2005,3418,thousand persons,16,
+rwb-2007,equivalent_pensioners,DE-W,actual,2006,11130,thousand persons,16,
+rwb-2007,equivalent_pensioners,DE-E,actual,2006,3431,thousand persons,16,
+rwb-2007,equivalent_pensioners,DE,actual,2005,14504,thousand persons,16,
+rwb-2007,equivalent_pensioners,DE,actual,2006,14561,thousand persons,16,
+rwb-2007,contribution_volume,DE-W,actual,2005,127428.683,million euros,17,
+rwb-2007,contribution_volume,DE-E,actual,2005,19524.504,million euros,17,
+rwb-2007,contribution_volume,DE-W,actual,2006,129542.054,million euros,17,"already multiplied by 0.9375, section 255g: contributions of 2006 were due earlier than before, which brought extra receipts"
+rwb-2007,contribution_volume,DE-E,actual,2006,19500.947,million euros,17,"already multiplied by 0.9375, section 255g: contributions of 2006 were due earlier than before, which brought extra receipts"
+rwb-2007,average_contribution,DE-W,actual,2005,5694.39,euros a year,17,
+rwb-2007,average_contribution,DE-E,actual,2005,4814.75,euros a year,17,
+rwb-2007,average_contribution,DE-W,actual,2006,5714.28,euros a year,17,
+rwb-2007,average_contribution,DE-E,actual,2006,4797.39,euros a year,17,
+rwb-2007,equivalent_contributors,DE-W,actual,2005,22378,thousand persons,17,
+rwb-2007,equivalent_contributors,DE-E,actual,2005,4055,thousand persons,17,
+rwb-2007,equivalent_contributors,DE-W,actual,2006,22670,thousand persons,17,
+rwb-2007,equivalent_contributors,DE-E,actual,2006,4065,thousand persons,17,
+rwb-2007,equivalent_contributors,DE,actual,2005,26433,thousand persons,17,
+rwb-2007,equivalent_contributors,DE,actual,2006,26735,thousand persons,17,
+rwb-2007,pensioners_per_contributor,DE,actual,2005,0.5487,share,18,
+rwb-2007,pensioners_per_contributor,DE,actual,2006,0.5446,share,18,
+rwb-2007,ageing_weight,DE,actual,2007-07-01,0.25,share,14,
+rwb-2007,ageing_factor,DE,actual,2007-07-01,1.0019,factor,11,
+rwb-2008,pension_value,DE-W,actual,2008-07-01,26.56,euros a month per point,6,
+rwb-2008,catch_up_factor,DE-W,actual,2008-07-01,0.9825,factor,6,"printed as the state of 30 June 2009; unchanged, skipped cuts are made up only from 2011"
+rwb-2008,pension_value,DE-E,actual,2008-07-01,23.34,euros a month per point,6,"at least the western rise: 23.09 x 1.0110, section 255a (2)"
+rwb-2008,catch_up_factor,DE-E,actual,2008-07-01,0.9870,factor,6,"printed as the state of 30 June 2009; unchanged, skipped cuts are made up only from 2011"
+rwb-2008,pensioners_per_contributor,DE,actual,2006,0.5446,share,10,"typed from the picture, the formula is scrambled in the text"
+rwb-2008,pensioners_per_contributor,DE,actual,2007,0.5397,share,10,"typed from the picture, the formula is scrambled in the text"
+rwb-2008,pay_before_last_adjusted,DE-W,actual,2006,27776,euros a year,11,"typed from the picture, the formula is scrambled in the text"
+rwb-2008,pay_before_last_adjusted,DE-E,actual,2006,21986,euros a year,11,"typed from the picture, the formula is scrambled in the text"
+rwb-2008,pay_factor,DE-W,actual,2008-07-01,1.0140,factor,11,"typed from the picture, the formula is scrambled in the text"
+rwb-2008,pay_factor,DE-E,actual,2008-07-01,1.0054,factor,11,"typed from the picture, the formula is scrambled in the text"
+rwb-2008,pension_value_formula,DE-W,actual,2008-07-01,26.56,euros a month per point,11,"typed from the picture, the formula is scrambled in the text"
+rwb-2008,catch_up_factor,DE-W,actual,2007-07-01,0.9825,factor,12,
+rwb-2008,catch_up_factor,DE-E,actual,2007-07-01,0.9870,factor,12,
+rwb-2008,rise_cost_first_year,DE,actual,2008,1221,million euros,16,
+rwb-2008,rise_cost_full_year,DE,actual,2009,2441,million euros,16,
+rwb-2008,saving_share,DE,actual,2006,0.020,share,8,
+rwb-2008,saving_share,DE,actual,2007,0.020,share,8,"postponed by this law; before it 2.5%, BGBl. I 2004 p. 1798"
+rwb-2008,saving_share,DE,actual,2002,0.005,share,6,
+rwb-2008,saving_share,DE,actual,2003,0.005,share,6,
+rwb-2008,saving_share,DE,actual,2004,0.010,share,6,
+rwb-2008,saving_share,DE,actual,2005,0.015,share,6,
+rwb-2008,saving_share,DE,actual,2008,0.020,share,6,"postponed by this law; before it 3.0%, BGBl. I 2004 p. 1798"
+rwb-2008,saving_share,DE,actual,2009,0.025,share,6,"postponed by this law; before it 3.5%, BGBl. I 2004 p. 1798"
+rwb-2008,saving_share,DE,actual,2010,0.030,share,6,"postponed by this law; before it 4.0%, BGBl. I 2004 p. 1798"
+rwb-2008,saving_share,DE,actual,2011,0.035,share,6,"postponed by this law; before it 4.0%, BGBl. I 2004 p. 1798"
+rwb-2008,saving_share,DE,actual,2012,0.040,share,6,
+rwb-2008,rate_factor,DE,actual,2008-07-01,0.9949,factor,8,
+rwb-2008,pension_value,DE-W,old-law,2008-07-01,26.39,euros a month per point,4,"without this law, with a saving share of 2.5% for 2007"
+rwb-2008,pension_increase,DE-W,old-law,2008-07-01,0.0046,share,1,"without this law, with a saving share of 2.5% for 2007"
+rwb-2008,pension_value,DE-W,actual,2007-07-01,26.27,euros a month per point,8,
+rwb-2008,pension_increase,DE-W,actual,2008-07-01,0.011,share,8,
+rwb-2008,pension_value,DE-E,actual,2007-07-01,23.09,euros a month per point,9,
+rwb-2008,pension_value_formula,DE-E,actual,2008-07-01,23.15,euros a month per point,9,"not used: the East rises at least like the West, section 255a (2)"
+rwb-2008,pension_increase_formula,DE-E,actual,2008-07-01,0.0026,share,9,
+rwb-2008,pension_increase,DE-E,actual,2008-07-01,0.011,share,9,"the western rise, handed on"
+rwb-2008,contribution_rate,DE,actual,2007,0.199,share,8,
+rwb-2008,contribution_rate,DE,actual,2006,0.195,share,8,
+rwb-2008,pay_last,DE-W,actual,2007,28166,euros a year,11,
+rwb-2008,pay_before_last_then,DE-W,actual,2006,27730,euros a year,10,"also the base of the comparison: the law took the figure of the last regulation, there is no BE** t-2, section 68 (7)"
+rwb-2008,pay_third_last_then,DE-W,actual,2005,27481,euros a year,10,
+rwb-2008,insured_pay_before_last,DE-W,actual,2006,26068,euros a year,10,
+rwb-2008,insured_pay_third_last,DE-W,actual,2005,25877,euros a year,10,
+rwb-2008,pay_last,DE-E,actual,2007,22104,euros a year,11,
+rwb-2008,pay_before_last_then,DE-E,actual,2006,21769,euros a year,11,"also the base of the comparison: the law took the figure of the last regulation, there is no BE** t-2, section 68 (7)"
+rwb-2008,pay_third_last_then,DE-E,actual,2005,21575,euros a year,11,
+rwb-2008,insured_pay_before_last,DE-E,actual,2006,20365,euros a year,11,
+rwb-2008,insured_pay_third_last,DE-E,actual,2005,20385,euros a year,11,
+rwb-2008,pension_volume,DE-W,actual,2006,157044.871,million euros,9,
+rwb-2008,pension_volume,DE-E,actual,2006,42560.615,million euros,9,
+rwb-2008,pension_volume,DE-W,actual,2007,158348.856,million euros,9,
+rwb-2008,pension_volume,DE-E,actual,2007,42277.356,million euros,9,
+rwb-2008,standard_pension_year,DE-W,actual,2006,14110.20,euros a year,9,
+rwb-2008,standard_pension_year,DE-E,actual,2006,12403.80,euros a year,9,
+rwb-2008,standard_pension_year,DE-W,actual,2007,14148.00,euros a year,9,
+rwb-2008,standard_pension_year,DE-E,actual,2007,12436.20,euros a year,9,
+rwb-2008,equivalent_pensioners,DE-W,actual,2006,11130,thousand persons,10,
+rwb-2008,equivalent_pensioners,DE-E,actual,2006,3431,thousand persons,10,
+rwb-2008,equivalent_pensioners,DE-W,actual,2007,11192,thousand persons,10,
+rwb-2008,equivalent_pensioners,DE-E,actual,2007,3400,thousand persons,10,
+rwb-2008,equivalent_pensioners,DE,actual,2006,14561,thousand persons,10,
+rwb-2008,equivalent_pensioners,DE,actual,2007,14592,thousand persons,10,
+rwb-2008,contribution_volume,DE-W,actual,2006,129542.054,million euros,10,"taken from rwb-2007, already multiplied by 0.9375, section 255g: contributions of 2006 were due earlier than before, which brought extra receipts"
+rwb-2008,contribution_volume,DE-E,actual,2006,19500.947,million euros,10,"taken from rwb-2007, already multiplied by 0.9375, section 255g: contributions of 2006 were due earlier than before, which brought extra receipts"
+rwb-2008,contribution_volume,DE-W,actual,2007,135083.106,million euros,10,
+rwb-2008,contribution_volume,DE-E,actual,2007,20283.185,million euros,10,
+rwb-2008,average_contribution,DE-W,actual,2006,5714.28,euros a year,10,
+rwb-2008,average_contribution,DE-E,actual,2006,4797.39,euros a year,10,
+rwb-2008,average_contribution,DE-W,actual,2007,5868.11,euros a year,10,
+rwb-2008,average_contribution,DE-E,actual,2007,5049.23,euros a year,10,
+rwb-2008,equivalent_contributors,DE-W,actual,2006,22670,thousand persons,10,
+rwb-2008,equivalent_contributors,DE-E,actual,2006,4065,thousand persons,10,
+rwb-2008,equivalent_contributors,DE-W,actual,2007,23020,thousand persons,10,
+rwb-2008,equivalent_contributors,DE-E,actual,2007,4017,thousand persons,10,
+rwb-2008,equivalent_contributors,DE,actual,2006,26735,thousand persons,10,
+rwb-2008,equivalent_contributors,DE,actual,2007,27037,thousand persons,10,
+rwb-2008,ageing_weight,DE,actual,2008-07-01,0.25,share,9,
+rwb-2008,ageing_factor,DE,actual,2008-07-01,1.0022,factor,8,
+rwb-2009,pension_value,DE-W,actual,2009-07-01,27.20,euros a month per point,7,
+rwb-2009,catch_up_factor,DE-W,actual,2009-07-01,0.9825,factor,8,"printed as the state of 30 June 2010; unchanged, skipped cuts are made up only from 2011"
+rwb-2009,pension_value,DE-E,actual,2009-07-01,24.13,euros a month per point,7,
+rwb-2009,catch_up_factor,DE-E,actual,2009-07-01,0.9870,factor,8,"printed as the state of 30 June 2010; unchanged, skipped cuts are made up only from 2011"
+rwb-2009,pensioners_per_contributor,DE,actual,2007,0.5397,share,14,"typed from the picture, the formula is scrambled in the text"
+rwb-2009,pensioners_per_contributor,DE,actual,2008,0.5329,share,14,"typed from the picture, the formula is scrambled in the text"
+rwb-2009,pay_before_last_adjusted,DE-W,actual,2007,28234,euros a year,15,"typed from the picture, the formula is scrambled in the text"
+rwb-2009,pay_before_last_adjusted,DE-E,actual,2007,22125,euros a year,16,"typed from the picture, the formula is scrambled in the text"
+rwb-2009,pay_factor,DE-W,actual,2009-07-01,1.0208,factor,16,"typed from the picture, the formula is scrambled in the text"
+rwb-2009,pay_factor,DE-E,actual,2009-07-01,1.0305,factor,17,"typed from the picture, the formula is scrambled in the text"
+rwb-2009,rate_factor,DE,actual,2009-07-01,1.0000,factor,16,"typed from the picture, the formula is scrambled in the text"
+rwb-2009,pension_value_formula,DE-W,actual,2009-07-01,27.20,euros a month per point,16,"typed from the picture, the formula is scrambled in the text"
+rwb-2009,catch_up_factor,DE-W,actual,2008-07-01,0.9825,factor,18,
+rwb-2009,catch_up_factor,DE-E,actual,2008-07-01,0.9870,factor,18,
+rwb-2009,rise_cost_first_year,DE,actual,2009,2947,million euros,19,
+rwb-2009,rise_cost_full_year,DE,actual,2010,5895,million euros,19,
+rwb-2009,saving_share,DE,actual,2007,0.020,share,10,
+rwb-2009,saving_share,DE,actual,2008,0.020,share,10,
+rwb-2009,pension_value,DE-W,actual,2008-07-01,26.56,euros a month per point,10,
+rwb-2009,pension_increase,DE-W,actual,2009-07-01,0.0241,share,10,
+rwb-2009,pension_value,DE-E,actual,2008-07-01,23.34,euros a month per point,10,
+rwb-2009,pension_increase,DE-E,actual,2009-07-01,0.0338,share,10,
+rwb-2009,pension_value_formula,DE-E,actual,2009-07-01,24.13,euros a month per point,17,
+rwb-2009,contribution_rate,DE,actual,2008,0.199,share,10,
+rwb-2009,contribution_rate,DE,actual,2007,0.199,share,10,
+rwb-2009,pay_last,DE-W,actual,2008,28822,euros a year,15,
+rwb-2009,pay_before_last_then,DE-W,actual,2007,28166,euros a year,15,"also the base of the comparison: the law took the figure of the last regulation, there is no BE** t-2, section 68 (7)"
+rwb-2009,pay_third_last_then,DE-W,actual,2006,27730,euros a year,15,
+rwb-2009,insured_pay_before_last,DE-W,actual,2007,26414,euros a year,15,
+rwb-2009,insured_pay_third_last,DE-W,actual,2006,26068,euros a year,15,
+rwb-2009,pay_last,DE-E,actual,2008,22799,euros a year,17,
+rwb-2009,pay_before_last_then,DE-E,actual,2007,22104,euros a year,16,"also the base of the comparison: the law took the figure of the last regulation, there is no BE** t-2, section 68 (7)"
+rwb-2009,pay_third_last_then,DE-E,actual,2006,21769,euros a year,16,
+rwb-2009,insured_pay_before_last,DE-E,actual,2007,20659,euros a year,16,
+rwb-2009,insured_pay_third_last,DE-E,actual,2006,20365,euros a year,16,
+rwb-2009,pension_volume,DE-W,actual,2007,158348.856,million euros,13,
+rwb-2009,pension_volume,DE-E,actual,2007,42277.356,million euros,13,
+rwb-2009,pension_volume,DE-W,actual,2008,160534.927,million euros,13,
+rwb-2009,pension_volume,DE-E,actual,2008,42588.755,million euros,13,
+rwb-2009,standard_pension_year,DE-W,actual,2007,14148.00,euros a year,13,
+rwb-2009,standard_pension_year,DE-E,actual,2007,12436.20,euros a year,13,
+rwb-2009,standard_pension_year,DE-W,actual,2008,14264.10,euros a year,13,
+rwb-2009,standard_pension_year,DE-E,actual,2008,12536.10,euros a year,13,
+rwb-2009,equivalent_pensioners,DE-W,actual,2007,11192,thousand persons,13,
+rwb-2009,equivalent_pensioners,DE-E,actual,2007,3400,thousand persons,13,
+rwb-2009,equivalent_pensioners,DE-W,actual,2008,11254,thousand persons,13,
+rwb-2009,equivalent_pensioners,DE-E,actual,2008,3397,thousand persons,13,
+rwb-2009,equivalent_pensioners,DE,actual,2007,14592,thousand persons,13,
+rwb-2009,equivalent_pensioners,DE,actual,2008,14651,thousand persons,13,
+rwb-2009,contribution_volume,DE-W,actual,2007,135083.106,million euros,14,
+rwb-2009,contribution_volume,DE-E,actual,2007,20283.185,million euros,14,
+rwb-2009,contribution_volume,DE-W,actual,2008,139500.398,million euros,14,
+rwb-2009,contribution_volume,DE-E,actual,2008,21222.646,million euros,14,
+rwb-2009,average_contribution,DE-W,actual,2007,5868.11,euros a year,14,
+rwb-2009,average_contribution,DE-E,actual,2007,5049.23,euros a year,14,
+rwb-2009,average_contribution,DE-W,actual,2008,5986.72,euros a year,14,
+rwb-2009,average_contribution,DE-E,actual,2008,5061.96,euros a year,14,
+rwb-2009,equivalent_contributors,DE-W,actual,2007,23020,thousand persons,14,
+rwb-2009,equivalent_contributors,DE-E,actual,2007,4017,thousand persons,14,
+rwb-2009,equivalent_contributors,DE-W,actual,2008,23302,thousand persons,14,
+rwb-2009,equivalent_contributors,DE-E,actual,2008,4193,thousand persons,14,
+rwb-2009,equivalent_contributors,DE,actual,2007,27037,thousand persons,14,
+rwb-2009,equivalent_contributors,DE,actual,2008,27495,thousand persons,14,
+rwb-2009,ageing_weight,DE,actual,2009-07-01,0.25,share,12,
+rwb-2009,ageing_factor,DE,actual,2009-07-01,1.0031,factor,9,
+rwb-2010,pension_value,DE-W,actual,2010-07-01,27.20,euros a month per point,5,
+rwb-2010,catch_up_factor,DE-W,actual,2010-07-01,0.9619,factor,2,old factor times the adjustment factor
+rwb-2010,pension_value,DE-E,actual,2010-07-01,24.13,euros a month per point,5,
+rwb-2010,catch_up_factor,DE-E,actual,2010-07-01,0.9817,factor,2,old factor times the adjustment factor
+rwb-2010,pay_before_last_adjusted,DE-W,actual,2008,28918,euros a year,13,"typed from the picture, the formula is scrambled in the text"
+rwb-2010,pay_before_last_adjusted,DE-E,actual,2008,22929,euros a year,14,"typed from the picture, the formula is scrambled in the text"
+rwb-2010,saving_share,DE,actual,2009,0.025,share,13,"typed from the picture, the formula is scrambled in the text"
+rwb-2010,saving_share,DE,actual,2008,0.020,share,13,"typed from the picture, the formula is scrambled in the text"
+rwb-2010,rate_factor,DE,actual,2010-07-01,0.9936,factor,13,"typed from the picture, the formula is scrambled in the text"
+rwb-2010,pay_factor,DE-W,actual,2010-07-01,0.9904,factor,13,"typed from the picture, the formula is scrambled in the text"
+rwb-2010,pay_factor,DE-E,actual,2010-07-01,1.0061,factor,14,"typed from the picture, the formula is scrambled in the text"
+rwb-2010,adjustment_factor,DE-W,actual,2010-07-01,0.9790,factor,16,"printed as Ausgleichsfaktor; typed from the picture, the formula is scrambled in the text"
+rwb-2010,adjustment_factor,DE-E,actual,2010-07-01,0.9946,factor,16,"printed as Ausgleichsfaktor; typed from the picture, the formula is scrambled in the text"
+rwb-2010,catch_up_factor,DE-W,actual,2009-07-01,0.9825,factor,9,
+rwb-2010,catch_up_factor,DE-E,actual,2009-07-01,0.9870,factor,9,
+rwb-2010,pension_value_formula,DE-W,actual,2010-07-01,26.63,euros a month per point,8,"below the old value, so not used: no cut at all, not even from falling pay, section 68a (1) since 2009"
+rwb-2010,pension_value,DE-W,actual,2009-07-01,27.20,euros a month per point,8,
+rwb-2010,pension_increase,DE-W,actual,2010-07-01,0,share,8,printed in words: the value does not change
+rwb-2010,pension_value_formula,DE-E,actual,2010-07-01,24.00,euros a month per point,8,"below the old value, so not used: no cut at all, not even from falling pay, section 68a (1) since 2009"
+rwb-2010,pension_value,DE-E,actual,2009-07-01,24.13,euros a month per point,8,
+rwb-2010,pension_increase,DE-E,actual,2010-07-01,0,share,8,printed in words: the value does not change
+rwb-2010,contribution_rate,DE,actual,2009,0.199,share,7,
+rwb-2010,contribution_rate,DE,actual,2008,0.199,share,7,
+rwb-2010,pay_last,DE-W,actual,2009,28639,euros a year,13,
+rwb-2010,pay_before_last_then,DE-W,actual,2008,28822,euros a year,13,"also the base of the comparison: the law took the figure of the last regulation, there is no BE** t-2, section 68 (7)"
+rwb-2010,pay_third_last_then,DE-W,actual,2007,28166,euros a year,13,
+rwb-2010,insured_pay_before_last,DE-W,actual,2008,26939,euros a year,13,
+rwb-2010,insured_pay_third_last,DE-W,actual,2007,26414,euros a year,13,
+rwb-2010,pay_last,DE-E,actual,2009,23070,euros a year,14,
+rwb-2010,pay_before_last_then,DE-E,actual,2008,22799,euros a year,14,"also the base of the comparison: the law took the figure of the last regulation, there is no BE** t-2, section 68 (7)"
+rwb-2010,pay_third_last_then,DE-E,actual,2007,22104,euros a year,14,
+rwb-2010,insured_pay_before_last,DE-E,actual,2008,21188,euros a year,14,
+rwb-2010,insured_pay_third_last,DE-E,actual,2007,20659,euros a year,14,
+rwb-2010,pension_volume,DE-W,actual,2008,160534.927,million euros,10,
+rwb-2010,pension_volume,DE-E,actual,2008,42588.755,million euros,10,
+rwb-2010,pension_volume,DE-W,actual,2009,164130.072,million euros,10,
+rwb-2010,pension_volume,DE-E,actual,2009,43482.889,million euros,11,
+rwb-2010,standard_pension_year,DE-W,actual,2008,14264.10,euros a year,11,
+rwb-2010,standard_pension_year,DE-E,actual,2008,12536.10,euros a year,11,
+rwb-2010,standard_pension_year,DE-W,actual,2009,14515.20,euros a year,11,
+rwb-2010,standard_pension_year,DE-E,actual,2009,12816.90,euros a year,11,
+rwb-2010,equivalent_pensioners,DE-W,actual,2008,11254,thousand persons,11,
+rwb-2010,equivalent_pensioners,DE-E,actual,2008,3397,thousand persons,11,
+rwb-2010,equivalent_pensioners,DE-W,actual,2009,11307,thousand persons,11,
+rwb-2010,equivalent_pensioners,DE-E,actual,2009,3393,thousand persons,11,
+rwb-2010,equivalent_pensioners,DE,actual,2008,14651,thousand persons,11,
+rwb-2010,equivalent_pensioners,DE,actual,2009,14700,thousand persons,11,
+rwb-2010,contribution_volume,DE-W,actual,2008,139500.398,million euros,11,
+rwb-2010,contribution_volume,DE-E,actual,2008,21222.646,million euros,11,
+rwb-2010,contribution_volume,DE-W,actual,2009,140391.208,million euros,11,
+rwb-2010,contribution_volume,DE-E,actual,2009,21668.736,million euros,11,
+rwb-2010,average_contribution,DE-W,actual,2008,5986.72,euros a year,11,
+rwb-2010,average_contribution,DE-E,actual,2008,5061.96,euros a year,11,
+rwb-2010,average_contribution,DE-W,actual,2009,6144.92,euros a year,12,
+rwb-2010,average_contribution,DE-E,actual,2009,5177.78,euros a year,12,
+rwb-2010,equivalent_contributors,DE-W,actual,2008,23302,thousand persons,12,
+rwb-2010,equivalent_contributors,DE-E,actual,2008,4193,thousand persons,12,
+rwb-2010,equivalent_contributors,DE-W,actual,2009,22847,thousand persons,12,
+rwb-2010,equivalent_contributors,DE-E,actual,2009,4185,thousand persons,12,
+rwb-2010,equivalent_contributors,DE,actual,2008,27495,thousand persons,12,
+rwb-2010,equivalent_contributors,DE,actual,2009,27032,thousand persons,12,
+rwb-2010,pensioners_per_contributor,DE,actual,2008,0.5329,share,12,
+rwb-2010,pensioners_per_contributor,DE,actual,2009,0.5438,share,12,
+rwb-2010,ageing_weight,DE,actual,2010-07-01,0.25,share,10,
+rwb-2010,ageing_factor,DE,actual,2010-07-01,0.9949,factor,7,

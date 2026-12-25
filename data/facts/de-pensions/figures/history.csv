@@ -1,0 +1,402 @@
+doc,figure,place,variant,about,value,unit,page,note
+rvb-2003,income_contributions,DE,actual,2000,162165,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_contributions,DE,actual,2001,163580,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_contributions,DE,actual,2002,164425,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_federal,DE,actual,2000,42419,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_federal,DE,actual,2001,46007,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_federal,DE,actual,2002,49265,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_other_refunds,DE,actual,2000,622,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_other_refunds,DE,actual,2001,791,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_other_refunds,DE,actual,2002,816,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_from_miners,DE,actual,2000,398,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_from_miners,DE,actual,2001,401,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_from_miners,DE,actual,2002,400,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_interest,DE,actual,2000,599,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_interest,DE,actual,2001,703,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_interest,DE,actual,2002,438,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_branch_transfer,DE,actual,2000,7364,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_branch_transfer,DE,actual,2001,7904,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_branch_transfer,DE,actual,2002,7952,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_other,DE,actual,2000,141,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_other,DE,actual,2001,749,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_other,DE,actual,2002,160,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_total,DE,actual,2000,213708,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_total,DE,actual,2001,220136,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,income_total,DE,actual,2002,223456,million euros,43,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_pensions,DE,actual,2000,177759,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_pensions,DE,actual,2001,183344,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_pensions,DE,actual,2002,189750,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_to_miners,DE,actual,2000,4332,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_to_miners,DE,actual,2001,4344,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_to_miners,DE,actual,2002,4502,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_rehab,DE,actual,2000,4331,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_rehab,DE,actual,2001,4541,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_rehab,DE,actual,2002,4728,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_health,DE,actual,2000,11829,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_health,DE,actual,2001,12198,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_health,DE,actual,2002,12847,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_care,DE,actual,2000,1456,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_care,DE,actual,2001,1500,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_care,DE,actual,2002,1554,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_klg,DE,actual,2000,1055,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_klg,DE,actual,2001,1006,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_klg,DE,actual,2002,911,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_refunds,DE,actual,2000,193,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_refunds,DE,actual,2001,219,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_refunds,DE,actual,2002,114,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_miners_balance,DE,actual,2000,1429,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_miners_balance,DE,actual,2001,1521,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_miners_balance,DE,actual,2002,1591,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_admin,DE,actual,2000,3340,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_admin,DE,actual,2001,3461,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_admin,DE,actual,2002,3519,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_branch_transfer,DE,actual,2000,7364,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_branch_transfer,DE,actual,2001,7904,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_branch_transfer,DE,actual,2002,7952,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_other,DE,actual,2000,43,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_other,DE,actual,2001,55,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_other,DE,actual,2002,102,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_total,DE,actual,2000,213128,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_total,DE,actual,2001,220091,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,spending_total,DE,actual,2002,227570,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,balance,DE,actual,2000,580,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,balance,DE,actual,2001,45,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,balance,DE,actual,2002,-4114,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,assets_total,DE,actual,2000,30399,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,assets_total,DE,actual,2001,30438,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,assets_total,DE,actual,2002,26301,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,reserve,DE,actual,2000,14196,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,reserve,DE,actual,2001,13781,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,reserve,DE,actual,2002,9716,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,assets_admin,DE,actual,2000,4888,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,assets_admin,DE,actual,2001,4917,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,assets_admin,DE,actual,2002,4878,million euros,45,sum of the insurances of workers and of employees (Übersicht A 13)
+rvb-2003,pension_value,DE-W,actual,2000-07-01,24.84,euros a month per point,126,"printed 48.58 DM, divided by 1.95583"
+rvb-2003,pension_value,DE-W,actual,2001-07-01,25.31,euros a month per point,126,"printed 49.51 DM, divided by 1.95583"
+rvb-2003,pension_value,DE-W,actual,2002-07-01,25.86,euros a month per point,126,
+bas-reserve-2026,reserve,DE,actual,2000,14195,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2000,0.99,months,1,
+bas-reserve-2026,reserve,DE,actual,2001,13781,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2001,0.93,months,1,
+bas-reserve-2026,reserve,DE,actual,2002,9715,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2002,0.63,months,1,
+bas-reserve-2026,reserve,DE,actual,2003,7477,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2003,0.48,months,1,
+bas-reserve-2026,reserve,DE,actual,2004,5023,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2004,0.32,months,1,
+bas-reserve-2026,reserve,DE,actual,2005,1711,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2005,0.11,months,1,
+bas-reserve-2026,reserve,DE,actual,2006,9718,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2006,0.61,months,1,
+bas-reserve-2026,reserve,DE,actual,2007,11499,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2007,0.72,months,1,
+bas-reserve-2026,reserve,DE,actual,2008,15694,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2008,0.97,months,1,
+bas-reserve-2026,reserve,DE,actual,2009,16160,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2009,0.97,months,1,
+bas-reserve-2026,reserve,DE,actual,2010,18604,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2010,1.11,months,1,
+bas-reserve-2026,reserve,DE,actual,2011,24073,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2011,1.42,months,1,
+bas-reserve-2026,reserve,DE,actual,2012,29468,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2012,1.70,months,1,
+bas-reserve-2026,reserve,DE,actual,2013,31963,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2013,1.80,months,1,
+bas-reserve-2026,reserve,DE,actual,2014,35027,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2014,1.91,months,1,
+bas-reserve-2026,reserve,DE,actual,2015,34036,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2015,1.77,months,1,
+bas-reserve-2026,reserve,DE,actual,2016,32376,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2016,1.62,months,1,
+bas-reserve-2026,reserve,DE,actual,2017,33433,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2017,1.62,months,1,
+bas-reserve-2026,reserve,DE,actual,2018,38219,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2018,1.79,months,1,
+bas-reserve-2026,reserve,DE,actual,2019,40495,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2019,1.79,months,1,
+bas-reserve-2026,reserve,DE,actual,2020,37112,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2020,1.57,months,1,
+bas-reserve-2026,reserve,DE,actual,2021,39011,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2021,1.62,months,1,
+bas-reserve-2026,reserve,DE,actual,2022,42767,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2022,1.71,months,1,
+bas-reserve-2026,reserve,DE,actual,2023,45026,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2023,1.70,months,1,
+bas-reserve-2026,reserve,DE,actual,2024,44409,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2024,1.57,months,1,
+bas-reserve-2026,reserve,DE,actual,2025,41358,million euros,1,
+bas-reserve-2026,reserve_months,DE,actual,2025,1.38,months,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2000,33341,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2000,9078,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2000,42419,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2001,33829,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2001,12177,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2001,46006,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2002,34786,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2002,14479,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2002,49265,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2003,36589,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2003,17280,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2003,53869,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2004,37101,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2004,17264,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2004,54365,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2005,37488,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2005,17324,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2005,54812,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2006,37446,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2006,17463,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2006,54909,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2007,38079,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2007,17864,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2007,55943,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2008,38241,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2008,18190,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2008,56431,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2009,38653,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2009,18680,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2009,57333,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2010,39885,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2010,19095,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2010,58980,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2011,39641,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2011,19241,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2011,58882,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2012,39895,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2012,20123,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2012,60018,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2013,38863,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2013,20990,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2013,59853,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2014,39813,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2014,21522,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2014,61335,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2015,40229,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2015,22203,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2015,62432,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2016,41362,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2016,23107,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2016,64469,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2017,43791,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2017,24001,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2017,67792,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2018,44590,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2018,24915,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2018,69505,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2019,46218,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2019,26087,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2019,72305,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2020,48154,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2020,27148,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2020,75302,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2021,51395,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2021,27473,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2021,78868,million euros,1,"a further column (section 287c) prints 5, which the printed total does not contain"
+bas-subsidies-2026,income_federal_general,DE,actual,2022,51894,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2022,29131,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2022,81025,million euros,1,"a further column (section 287c) prints 5, which the printed total does not contain"
+bas-subsidies-2026,income_federal_general,DE,actual,2023,54221,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2023,30037,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2023,84258,million euros,1,"a further column (section 287c) prints 5, which the printed total does not contain"
+bas-subsidies-2026,income_federal_general,DE,actual,2024,56938,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2024,30835,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2024,87773,million euros,1,
+bas-subsidies-2026,income_federal_general,DE,actual,2025,61082,million euros,1,
+bas-subsidies-2026,income_federal_additional_raised,DE,actual,2025,32104,million euros,1,
+bas-subsidies-2026,income_federal,DE,actual,2025,93186,million euros,1,
+bas-rates-2022,contribution_rate,DE,actual,2000,0.193,share,1,
+bas-rates-2022,contribution_rate,DE,actual,2001,0.191,share,1,
+bas-rates-2022,contribution_rate,DE,actual,2002,0.191,share,1,in force since 1 January 2001
+bas-rates-2022,contribution_rate,DE,actual,2003,0.195,share,1,
+bas-rates-2022,contribution_rate,DE,actual,2004,0.195,share,1,in force since 1 January 2003
+bas-rates-2022,contribution_rate,DE,actual,2005,0.195,share,1,in force since 1 January 2003
+bas-rates-2022,contribution_rate,DE,actual,2006,0.195,share,1,in force since 1 January 2003
+bas-rates-2022,contribution_rate,DE,actual,2007,0.199,share,1,
+bas-rates-2022,contribution_rate,DE,actual,2008,0.199,share,1,in force since 1 January 2007
+bas-rates-2022,contribution_rate,DE,actual,2009,0.199,share,1,in force since 1 January 2007
+bas-rates-2022,contribution_rate,DE,actual,2010,0.199,share,1,in force since 1 January 2007
+bas-rates-2022,contribution_rate,DE,actual,2011,0.199,share,1,in force since 1 January 2007
+bas-rates-2022,contribution_rate,DE,actual,2012,0.196,share,1,
+bas-rates-2022,contribution_rate,DE,actual,2013,0.189,share,1,
+bas-rates-2022,contribution_rate,DE,actual,2014,0.189,share,1,in force since 1 January 2013
+bas-rates-2022,contribution_rate,DE,actual,2015,0.187,share,1,
+bas-rates-2022,contribution_rate,DE,actual,2016,0.187,share,1,in force since 1 January 2015
+bas-rates-2022,contribution_rate,DE,actual,2017,0.187,share,1,in force since 1 January 2015
+bas-rates-2022,contribution_rate,DE,actual,2018,0.186,share,1,
+bas-rates-2022,contribution_rate,DE,actual,2019,0.186,share,1,in force since 1 January 2018
+bas-rates-2022,contribution_rate,DE,actual,2020,0.186,share,1,in force since 1 January 2018
+bas-rates-2022,contribution_rate,DE,actual,2021,0.186,share,1,in force since 1 January 2018
+bas-rates-2022,contribution_rate,DE,actual,2022,0.186,share,1,in force since 1 January 2018
+bas-contributions-2022,income_contributions,DE,actual,2022,275037.8,million euros,1,"all contributions, monthly figures added up in January, before the accounts were closed"
+bas-contributions-2022,income_compulsory,DE,actual,2021,232683.1,million euros,1,"Pflichtbeiträge i.e.S., monthly figures added up in January, before the accounts were closed"
+bas-contributions-2022,income_compulsory,DE,actual,2022,245386.4,million euros,1,"Pflichtbeiträge i.e.S., monthly figures added up in January, before the accounts were closed"
+bas-contributions-2022,income_unemployed,DE,actual,2022,3974.1,million euros,1,"Beiträge der BA, monthly figures added up in January, before the accounts were closed"
+bas-contributions-2023,income_contributions,DE,actual,2023,289039.1,million euros,1,"all contributions, monthly figures added up in January, before the accounts were closed"
+bas-contributions-2023,income_compulsory,DE,actual,2023,258144.5,million euros,1,"Pflichtbeiträge i.e.S., monthly figures added up in January, before the accounts were closed"
+bas-contributions-2023,income_unemployed,DE,actual,2023,4485.8,million euros,1,"Beiträge der BA, monthly figures added up in January, before the accounts were closed"
+bas-contributions-2024,income_contributions,DE,actual,2024,304806.9,million euros,1,"all contributions, monthly figures added up in January, before the accounts were closed"
+bas-contributions-2024,income_compulsory,DE,actual,2024,271614.9,million euros,1,"Pflichtbeiträge i.e.S., monthly figures added up in January, before the accounts were closed"
+bas-contributions-2024,income_unemployed,DE,actual,2024,4983.2,million euros,1,"Beiträge der BA, monthly figures added up in January, before the accounts were closed"
+bas-contributions-2025,income_contributions,DE,actual,2025,320973.9,million euros,1,"all contributions, monthly figures added up in January, before the accounts were closed"
+bas-contributions-2025,income_compulsory,DE,actual,2025,285045.5,million euros,1,"Pflichtbeiträge i.e.S., monthly figures added up in January, before the accounts were closed"
+bas-contributions-2025,income_unemployed,DE,actual,2025,5824.3,million euros,1,"Beiträge der BA, monthly figures added up in January, before the accounts were closed"
+btd-21-8020,average_pay,DE,actual,2000,27741,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2000,13373,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2000,23341,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2000,12356,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2000,0.529,share,6,
+btd-21-8020,average_pay,DE,actual,2001,28231,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2001,13541,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2001,23785,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2001,12512,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2001,0.526,share,6,
+btd-21-8020,average_pay,DE,actual,2002,28626,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2002,13817,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2002,24083,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2002,12746,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2002,0.529,share,6,
+btd-21-8020,average_pay,DE,actual,2003,28938,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2003,14037,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2003,24244,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2003,12925,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2003,0.533,share,6,
+btd-21-8020,average_pay,DE,actual,2004,29060,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2004,14110,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2004,24341,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2004,12891,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2004,0.53,share,6,
+btd-21-8020,average_pay,DE,actual,2005,29202,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2005,14110,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2005,24389,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2005,12821,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2005,0.526,share,6,
+btd-21-8020,average_pay,DE,actual,2006,29494,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2006,14110,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2006,24501,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2006,12796,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2006,0.522,share,6,
+btd-21-8020,average_pay,DE,actual,2007,29951,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2007,14148,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2007,24907,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2007,12781,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2007,0.513,share,6,
+btd-21-8020,average_pay,DE,actual,2008,30625,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2008,14264,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2008,25425,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2008,12840,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2008,0.505,share,6,
+btd-21-8020,average_pay,DE,actual,2009,30506,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2009,14515,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2009,25101,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2009,13055,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2009,0.52,share,6,
+btd-21-8020,average_pay,DE,actual,2010,31144,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2010,14688,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2010,25632,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2010,13232,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2010,0.516,share,6,
+btd-21-8020,average_pay,DE,actual,2011,32100,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2011,14761,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2011,26441,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2011,13253,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2011,0.501,share,6,
+btd-21-8020,average_pay,DE,actual,2012,33002,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2012,14996,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2012,27249,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2012,13465,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2012,0.494,share,6,
+btd-21-8020,average_pay,DE,actual,2013,33659,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2013,15177,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2013,27847,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2013,13612,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2013,0.489,share,6,
+btd-21-8020,average_pay,DE,actual,2014,34514,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2014,15323,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2014,28553,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2014,13743,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2014,0.481,share,6,
+btd-21-8020,average_pay,DE,actual,2015,35363,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2015,15611,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2015,29253,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2015,13955,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2015,0.477,share,6,
+btd-21-8020,average_pay,DE,actual,2016,36187,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2016,16108,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2016,29880,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2016,14367,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2016,0.481,share,6,
+btd-21-8020,average_pay,DE,actual,2017,37077,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2017,16600,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2017,30611,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2017,14772,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2017,0.483,share,6,
+btd-21-8020,average_pay,DE,actual,2018,38212,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2018,17026,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2018,32064,euros a year,6,new basis
+btd-21-8020,net_standard_pension,DE,actual,2018,15420,euros a year,6,new basis
+btd-21-8020,net_average_pay_before_break,DE,actual,2018,31548,euros a year,6,
+btd-21-8020,net_standard_pension_before_break,DE,actual,2018,15168,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2018,0.481,share,6,old and new basis give the same
+btd-21-8020,average_pay,DE,actual,2019,39301,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2019,17572,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2019,33057,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2019,15920,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2019,0.482,share,6,
+btd-21-8020,average_pay,DE,actual,2020,39167,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2020,18155,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2020,34121,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2020,16450,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2020,0.482,share,6,
+btd-21-8020,average_pay,DE,actual,2021,40463,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2021,18463,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2021,33992,euros a year,6,new basis
+btd-21-8020,net_standard_pension,DE,actual,2021,16432,euros a year,6,
+btd-21-8020,net_average_pay_before_break,DE,actual,2021,33282,euros a year,6,
+btd-21-8020,level_before_tax_new_basis,DE,actual,2021,0.483,share,6,
+btd-21-8020,level_before_tax,DE,actual,2021,0.494,share,6,"basis before the break, as in the pension reports"
+btd-21-8020,average_pay,DE,actual,2022,42053,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2022,18957,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2022,35964,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2022,17311,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2022,0.481,share,6,
+btd-21-8020,average_pay,DE,actual,2023,44732,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2023,19877,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2023,37466,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2023,18040,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2023,0.482,share,6,
+btd-21-8020,average_pay,DE,actual,2024,47085,euros a year,6,
+btd-21-8020,gross_standard_pension,DE,actual,2024,20768,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2024,39124,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2024,18780,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2024,0.48,share,6,
+btd-21-8020,average_pay,DE,actual,2025,50493,euros a year,6,provisional
+btd-21-8020,gross_standard_pension,DE,actual,2025,21632,euros a year,6,
+btd-21-8020,net_average_pay,DE,actual,2025,40312,euros a year,6,
+btd-21-8020,net_standard_pension,DE,actual,2025,19350,euros a year,6,
+btd-21-8020,level_before_tax,DE,actual,2025,0.48,share,6,
+own-spending-calculated,month_own_spending,DE,actual,2000,14284,million euros,1,"calculated: accounts of rvb-2003; gives a reserve of 0.994 months, printed 0.99"
+own-spending-calculated,month_own_spending,DE,actual,2001,14764,million euros,1,"calculated: accounts of rvb-2003; gives a reserve of 0.933 months, printed 0.93"
+own-spending-calculated,month_own_spending,DE,actual,2002,15302,million euros,1,"calculated: accounts of rvb-2005; gives a reserve of 0.635 months, printed 0.63"
+own-spending-calculated,month_own_spending,DE,actual,2003,15671,million euros,1,"calculated: accounts of rvb-2006; gives a reserve of 0.477 months, printed 0.48"
+own-spending-calculated,month_own_spending,DE,actual,2004,15786,million euros,1,"calculated: accounts of rvb-2007; gives a reserve of 0.318 months, printed 0.32"
+own-spending-calculated,month_own_spending,DE,actual,2005,15795,million euros,1,"calculated: accounts of rvb-2008; gives a reserve of 0.108 months, printed 0.11"
+own-spending-calculated,month_own_spending,DE,actual,2006,15819,million euros,1,"calculated: accounts of rvb-2009; gives a reserve of 0.614 months, printed 0.61"
+own-spending-calculated,month_own_spending,DE,actual,2007,15920,million euros,1,"calculated: accounts of rvb-2010; gives a reserve of 0.722 months, printed 0.72"
+own-spending-calculated,month_own_spending,DE,actual,2008,16201,million euros,1,"calculated: accounts of rvb-2011; gives a reserve of 0.969 months, printed 0.97"
+own-spending-calculated,month_own_spending,DE,actual,2009,16622,million euros,1,"calculated: accounts of rvb-2012; gives a reserve of 0.972 months, printed 0.97"
+own-spending-calculated,month_own_spending,DE,actual,2010,16812,million euros,1,"calculated: accounts of rvb-2013; gives a reserve of 1.107 months, printed 1.11"
+own-spending-calculated,month_own_spending,DE,actual,2011,17007,million euros,1,"calculated: accounts of rvb-2014; gives a reserve of 1.415 months, printed 1.42"
+own-spending-calculated,month_own_spending,DE,actual,2012,17362,million euros,1,"calculated: accounts of rvb-2015; gives a reserve of 1.697 months, printed 1.70"
+own-spending-calculated,month_own_spending,DE,actual,2013,17746,million euros,1,"calculated: accounts of rvb-2016; gives a reserve of 1.801 months, printed 1.80"
+own-spending-calculated,month_own_spending,DE,actual,2014,18299,million euros,1,"calculated: accounts of rvb-2017; gives a reserve of 1.914 months, printed 1.91"
+own-spending-calculated,month_own_spending,DE,actual,2015,19234,million euros,1,"calculated: accounts of rvb-2018; gives a reserve of 1.770 months, printed 1.77"
+own-spending-calculated,month_own_spending,DE,actual,2016,20029,million euros,1,"calculated: accounts of rvb-2019; gives a reserve of 1.616 months, printed 1.62"
+own-spending-calculated,month_own_spending,DE,actual,2017,20688,million euros,1,"calculated: accounts of rvb-2020; gives a reserve of 1.616 months, printed 1.62"
+own-spending-calculated,month_own_spending,DE,actual,2018,21372,million euros,1,"calculated: accounts of rvb-2021; gives a reserve of 1.788 months, printed 1.79"
+own-spending-calculated,month_own_spending,DE,actual,2019,22647,million euros,1,"calculated: accounts of rvb-2022; gives a reserve of 1.788 months, printed 1.79"
+own-spending-calculated,month_own_spending,DE,actual,2020,23611,million euros,1,"calculated: accounts of rvb-2023; gives a reserve of 1.572 months, printed 1.57"
+own-spending-calculated,month_own_spending,DE,actual,2021,24035,million euros,1,"calculated: accounts of rvb-2024; gives a reserve of 1.623 months, printed 1.62"
+own-spending-calculated,month_own_spending,DE,actual,2022,25069,million euros,1,"calculated: accounts of rvb-2025; gives a reserve of 1.706 months, printed 1.71"
+own-spending-calculated,month_own_spending,DE,actual,2023,26564,million euros,1,"calculated: accounts of rvb-2026; gives a reserve of 1.695 months, printed 1.70"
+own-spending-calculated,month_own_spending,DE,actual,2024,28254,million euros,1,"calculated: accounts of rvb-2026; gives a reserve of 1.572 months, printed 1.57"
+own-spending-calculated,month_own_spending,DE,actual,2025,29898,million euros,1,"calculated: accounts of rvb-2026; gives a reserve of 1.383 months, printed 1.38"

@@ -1,0 +1,8 @@
+figure,unit,min,max,about
+income_federal_special,million euros,0,20000,"special federal payments from 2022 to 2025, kept to hold the contribution rate at 20% (Sonderzahlungen des Bundes)"
+income_federal_rate_guarantee,million euros,0,50000,"extra federal money that holds the contribution rate at 20% (Beitragssatzgarantie)"
+contribution_rate_without_limit,share,0.1,0.4,contribution rate that would be needed without the legal limit of 20% up to 2025
+health_subsidy_rate,share,0.05,0.12,"what the pension insurance adds for health insurance, as a share of the pension (KVdR-Zuschuss)"
+population_under_20,thousand persons,8000,25000,people under 20 on 31 December (population projection used by the report)
+population_20_to_64,thousand persons,30000,65000,people from 20 to 64 on 31 December (population projection used by the report)
+population_65_plus,thousand persons,10000,40000,people of 65 and older on 31 December (population projection used by the report)

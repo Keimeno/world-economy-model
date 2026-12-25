@@ -1,0 +1,4 @@
+figure,unit,min,max,about
+pay_growth_average,share,-0.05,0.12,"average yearly growth of pay over the years after the medium term, up to the year in `about`"
+employees_level_region,thousand persons,3000,45000,employees in West or East Germany in the long-run assumption
+income_federal_region,million euros,5000,500000,"general and additional federal subsidies together, part booked in West or East Germany"

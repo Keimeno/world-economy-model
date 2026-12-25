@@ -1,0 +1,11 @@
+figure,unit,min,max,about
+employees_growth_step,share,0,0.02,how far the low and the high variant of yearly growth of employees are from the middle one
+income_federal_general_region,million euros,3000,400000,"general subsidy, section 213 (2), part for West or East Germany"
+contributors_growth,share,-0.08,0.08,"growth of the number of insured people who pay contributions (beitragspflichtige Versichertenzahl), without the effect of one-euro jobs"
+federal_share_of_spending,share,0.1,0.5,"general and additional federal subsidies together, divided by all spending"
+income_branch_transfer,million euros,0,20000,"transfer between the insurances of workers and of salaried employees, section 218, until 2005; stands in income and in spending"
+spending_branch_transfer,million euros,0,20000,the same transfer on the side of spending
+assets_total,million euros,0,400000,all assets at the end of the year (Vermögen am Jahresende)
+assets_admin,million euros,0,50000,part of the assets used for administration (Verwaltungsvermögen)
+net_standard_pension_month,euros a month,500,3000,"monthly pension with 45 points on 1 July after the pensioner's own contributions to health and care insurance, before tax (verfügbare Eckrente)"
+skipped_cut_made_up,share,0,0.02,part of a yearly rise that the report's model withholds to make up for cuts that were skipped before

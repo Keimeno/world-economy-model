@@ -18,10 +18,10 @@ ageing_factor,factor,0.9,1.1,ageing factor (Nachhaltigkeitsfaktor)
 contribution_rate,share,0.1,0.4,contribution rate of the general pension insurance
 saving_share,share,0,0.04,share for private saving in the formula (Altersvorsorgeanteil)
 pensioners_per_contributor,share,0.3,1.2,Rentnerquotient
-equivalent_pensioners,thousand persons,5000,30000,Äquivalenzrentner
-equivalent_contributors,thousand persons,10000,45000,Äquivalenzbeitragszahler
-pension_volume,million euros,100000,1500000,total pensions used for the ratio
-contribution_volume,million euros,80000,1500000,total contributions used for the ratio
+equivalent_pensioners,thousand persons,2500,30000,Äquivalenzrentner
+equivalent_contributors,thousand persons,3000,45000,Äquivalenzbeitragszahler
+pension_volume,million euros,30000,1500000,total pensions used for the ratio
+contribution_volume,million euros,15000,1500000,total contributions used for the ratio
 standard_pension_year,euros a year,10000,60000,yearly pension with 45 points used for the ratio
 average_pay,euros a year,20000,200000,"average pay of the insured (Durchschnittsentgelt, Anlage 1)"
 net_average_pay,euros a year,15000,200000,verfügbares Durchschnittsentgelt
@@ -70,3 +70,4 @@ life_expectancy_65_men,years,14,28,assumed further life expectancy at 65 at the 
 life_expectancy_65_women,years,17,31,same for women
 net_migration_assumed,persons,-200000,1000000,assumed yearly net migration in the long run
 employees_level,thousand persons,25000,50000,employees in the long-run assumption
+reserve_change,million euros,-80000,80000,change of the reserve against the end of the year before (Änderung gegenüber Vorjahr)

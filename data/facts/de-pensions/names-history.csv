@@ -1,0 +1,5 @@
+figure,unit,min,max,about
+net_average_pay_before_break,euros a year,15000,200000,net_average_pay on the basis used until the break in the same year (2018: old definition; 2021: before the figure was set anew for the regulation of 2022)
+net_standard_pension_before_break,euros a year,8000,100000,net_standard_pension by the old definition in the year of the break (2018)
+level_before_tax_new_basis,share,0.35,0.65,level_before_tax of 2021 with the net average pay that was set anew for the regulation of 2022
+gross_standard_pension,euros a year,8000,100000,"yearly pension with 45 points before contributions, average of the calendar year (Standardrente)"
