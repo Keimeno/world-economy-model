@@ -1,0 +1,17 @@
+{
+  "title": "Current account, all countries",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=25000&date=1960:2030",
+  "page": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS",
+  "reader": "worldbank-json",
+  "place_codes": "iso",
+  "measures": [
+    {
+      "name": "current_account",
+      "unit": "% of GDP",
+      "about": "current account"
+    }
+  ],
+  "licence": "World Bank, CC BY 4.0",
+  "credit": "World Bank, World Development Indicators, BN.CAB.XOKA.GD.ZS",
+  "revised": "The World Bank keeps dated editions of the whole collection since 2005"
+}

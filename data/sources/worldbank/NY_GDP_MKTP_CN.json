@@ -1,0 +1,17 @@
+{
+  "title": "Gdp own currency, all countries",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CN?format=json&per_page=25000&date=1960:2030",
+  "page": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CN",
+  "reader": "worldbank-json",
+  "place_codes": "iso",
+  "measures": [
+    {
+      "name": "gdp_own_currency",
+      "unit": "own currency, prices of the year",
+      "about": "gross domestic product; the World Bank counts back in today's currency"
+    }
+  ],
+  "licence": "World Bank, CC BY 4.0",
+  "credit": "World Bank, World Development Indicators, NY.GDP.MKTP.CN",
+  "revised": "The World Bank keeps dated editions of the whole collection since 2005"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Farm share, all countries",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?format=json&per_page=25000&date=1960:2030",
+  "page": "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS",
+  "reader": "worldbank-json",
+  "place_codes": "iso",
+  "measures": [
+    {
+      "name": "farm_share",
+      "unit": "% of GDP",
+      "about": "farming, forestry and fishing"
+    }
+  ],
+  "licence": "World Bank, CC BY 4.0",
+  "credit": "World Bank, World Development Indicators, NV.AGR.TOTL.ZS",
+  "revised": "The World Bank keeps dated editions of the whole collection since 2005"
+}

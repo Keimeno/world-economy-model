@@ -16,6 +16,22 @@ node tools/data.mjs check      # do births, deaths and migration add up, do dist
 node tools/data.mjs show DE-16054 population
 ```
 
+## What is in it for the world
+
+About 4.9 million figures from 52 tables, read into one database in 13 seconds.
+
+| Source | What | Where |
+| --- | --- | --- |
+| World Bank, 30 tables | people, births, deaths, migration, output, prices, jobs, trade, debt, taxes, inequality, poverty, internet, military | 217 countries, 1960 to 2025 |
+| Eurostat, 15 tables | the tables listed for Germany below | 36 countries, districts from 2000 |
+| OECD, 4 tables | output and people | regions of 20 countries outside Eurostat, from 2000 |
+| US Census Bureau and Bureau of Economic Analysis, 3 tables | people, births, deaths, migration, output | 3,144 counties, from 2001 and 2010 |
+
+`node tools/data.mjs check` compares parts with the whole for every country. In 99.9% of the cases people by age in the districts sum to the country.
+
+- **Different days:** `population` is counted on 1 January, `population_midyear` in the middle of the year. Never mix them.
+- **Connecticut** has new counties since 2022; the figures under the new codes are left out. Regions that changed since 2021 (Netherlands, Portugal, Latvia) lack some older years.
+
 ## What is in it for Germany
 
 | Table | Finest place | Years | Measures | Eurostat |

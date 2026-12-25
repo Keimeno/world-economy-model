@@ -1,0 +1,17 @@
+{
+  "title": "Life expectancy, all countries",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&per_page=25000&date=1960:2030",
+  "page": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+  "reader": "worldbank-json",
+  "place_codes": "iso",
+  "measures": [
+    {
+      "name": "life_expectancy",
+      "unit": "years",
+      "about": "at birth, both sexes, at the death rates of the year"
+    }
+  ],
+  "licence": "World Bank, CC BY 4.0",
+  "credit": "World Bank, World Development Indicators, SP.DYN.LE00.IN",
+  "revised": "The World Bank keeps dated editions of the whole collection since 2005"
+}

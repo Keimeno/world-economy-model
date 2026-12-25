@@ -1,0 +1,25 @@
+{
+  "title": "Economic output by region outside Eurostat, 2013 to today",
+  "url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GDP,2.4/A....GDP._T.V.XDC?startPeriod=2013&endPeriod=2030&format=csvfile",
+  "page": "https://data-explorer.oecd.org/?fs[0]=Topic%2C1%7CRegional%2C%20rural%20and%20urban%20development",
+  "reader": "oecd-csv",
+  "place_codes": "oecd",
+  "skip_places": "eurostat",
+  "skip_reason": "for European countries the Eurostat tables hold the same figures with more detail",
+  "measures": [
+    {
+      "name": "gdp_region",
+      "unit": "million, own currency, prices of the year",
+      "about": "gross domestic product",
+      "where": {
+        "MEASURE": "GDP",
+        "UNIT_MEASURE": "XDC",
+        "PRICES": "V"
+      },
+      "adds": true
+    }
+  ],
+  "licence": "OECD, CC BY 4.0",
+  "credit": "OECD, Regional economy, DF_GDP",
+  "revised": "no old versions known"
+}

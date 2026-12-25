@@ -1,0 +1,17 @@
+{
+  "title": "Population midyear, all countries",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=25000&date=1960:2030",
+  "page": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+  "reader": "worldbank-json",
+  "place_codes": "iso",
+  "measures": [
+    {
+      "name": "population_midyear",
+      "unit": "people",
+      "about": "people living in the country, middle of the year"
+    }
+  ],
+  "licence": "World Bank, CC BY 4.0",
+  "credit": "World Bank, World Development Indicators, SP.POP.TOTL",
+  "revised": "The World Bank keeps dated editions of the whole collection since 2005"
+}

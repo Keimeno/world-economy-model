@@ -1,0 +1,45 @@
+{
+  "title": "People, births, deaths and migration by US county, 2021 to 2025",
+  "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+  "page": "https://www.census.gov/programs-surveys/popest.html",
+  "reader": "us-census-csv",
+  "encoding": "latin1",
+  "place_codes": "fips",
+  "years": [
+    2021,
+    2025
+  ],
+  "measures": [
+    {
+      "name": "population_midyear",
+      "unit": "people",
+      "about": "people on 1 July",
+      "columns": "POPESTIMATE",
+      "adds": true
+    },
+    {
+      "name": "births_july",
+      "unit": "people",
+      "about": "births from July of the year before to June",
+      "columns": "BIRTHS",
+      "adds": true
+    },
+    {
+      "name": "deaths_july",
+      "unit": "people",
+      "about": "deaths from July of the year before to June",
+      "columns": "DEATHS",
+      "adds": true
+    },
+    {
+      "name": "net_migration_july",
+      "unit": "people",
+      "about": "people moving in minus moving out, from July of the year before to June",
+      "columns": "NETMIG",
+      "adds": true
+    }
+  ],
+  "licence": "US Census Bureau, public domain",
+  "credit": "US Census Bureau, Population Estimates Program",
+  "revised": "each yearly edition replaces all years since the last census; old editions stay on the site"
+}

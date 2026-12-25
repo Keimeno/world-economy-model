@@ -1,0 +1,24 @@
+{
+  "title": "People by region outside Eurostat, 2000 to 2012",
+  "url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GDP,2.4/A....POP._T._Z.PS?startPeriod=2000&endPeriod=2012&format=csvfile",
+  "page": "https://data-explorer.oecd.org/?fs[0]=Topic%2C1%7CRegional%2C%20rural%20and%20urban%20development",
+  "reader": "oecd-csv",
+  "place_codes": "oecd",
+  "skip_places": "eurostat",
+  "skip_reason": "for European countries the Eurostat tables hold the same figures with more detail",
+  "measures": [
+    {
+      "name": "population_region",
+      "unit": "people",
+      "about": "people of the region; the day differs by country",
+      "where": {
+        "MEASURE": "POP",
+        "UNIT_MEASURE": "PS"
+      },
+      "adds": true
+    }
+  ],
+  "licence": "OECD, CC BY 4.0",
+  "credit": "OECD, Regional economy, DF_GDP",
+  "revised": "no old versions known"
+}

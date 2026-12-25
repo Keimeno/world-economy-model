@@ -1,0 +1,17 @@
+{
+  "title": "Internet users, all countries",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=25000&date=1960:2030",
+  "page": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+  "reader": "worldbank-json",
+  "place_codes": "iso",
+  "measures": [
+    {
+      "name": "internet_users",
+      "unit": "% of people",
+      "about": "internet users"
+    }
+  ],
+  "licence": "World Bank, CC BY 4.0",
+  "credit": "World Bank, World Development Indicators, IT.NET.USER.ZS",
+  "revised": "The World Bank keeps dated editions of the whole collection since 2005"
+}

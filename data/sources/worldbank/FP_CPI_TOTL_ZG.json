@@ -1,0 +1,17 @@
+{
+  "title": "Inflation, all countries",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json&per_page=25000&date=1960:2030",
+  "page": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
+  "reader": "worldbank-json",
+  "place_codes": "iso",
+  "measures": [
+    {
+      "name": "inflation",
+      "unit": "% against the year before",
+      "about": "consumer prices, yearly average"
+    }
+  ],
+  "licence": "World Bank, CC BY 4.0",
+  "credit": "World Bank, World Development Indicators, FP.CPI.TOTL.ZG",
+  "revised": "The World Bank keeps dated editions of the whole collection since 2005"
+}

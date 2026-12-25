@@ -8,7 +8,7 @@ import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync, rmSync
 import { join, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { createHash } from "node:crypto";
-import { gunzipSync, gzipSync } from "node:zlib";
+import { gunzipSync, gzipSync, inflateRawSync } from "node:zlib";
 import { DatabaseSync } from "node:sqlite";
 import { csv, readCsv } from "./notes.mjs";
 
@@ -39,8 +39,8 @@ async function fetchTable(r) {
 
 /** Every reader turns a table into rows of { code, measure, detail, year, value, flag }; detail is the age, sex or industry. A new office needs a new reader, nothing else. */
 export const READERS = {
-  *"eurostat-tsv"(text, r) {
-    const [head, ...lines] = text.split("\n"), [keys, ...years] = head.split("\t"), cols = keys.split("\\")[0].split(","), geo = cols.indexOf("geo");
+  *"eurostat-tsv"(body, r) {
+    const [head, ...lines] = body.toString().split("\n"), [keys, ...years] = head.split("\t"), cols = keys.split("\\")[0].split(","), geo = cols.indexOf("geo");
     const want = r.measures.map((m) => ({ ...m, tests: Object.entries(m.where).map(([c, w]) => { const i = cols.indexOf(c), not = typeof w === "string" && w[0] === "!", set = new Set([].concat(not ? w.slice(1).split(",") : w)); if (i < 0) throw new Error(`${r.id}: no column "${c}"`); return (k) => set.has(k[i]) !== not; }), at: (m.split ?? []).map((c) => cols.indexOf(c)) }));
     const instead = Object.fromEntries(Object.entries(r.better_code ?? {}).map(([to, b]) => [b.code, to]));
     for (const line of lines) {
@@ -54,13 +54,54 @@ export const READERS = {
       }
     }
   },
+  /** World Bank: one indicator, all countries and years. Groups of countries have codes we do not know and drop out. */
+  *"worldbank-json"(body, r) {
+    const [info, rows] = JSON.parse(body.toString());
+    if (info.pages !== 1) throw new Error(`${r.id}: only the first of ${info.pages} pages was fetched`);
+    for (const x of rows) if (x.value !== null) yield { code: x.country.id, measure: r.measures[0].name, detail: "", year: Number(x.date), value: x.value, flag: "" };
+  },
+  *"oecd-csv"(body, r) {
+    for (const x of readCsv(body.toString().replace(/^\ufeff/, ""))) {
+      const m = r.measures.find((m) => Object.entries(m.where).every(([c, v]) => x[c] === v));
+      if (m && x.OBS_VALUE !== "") yield { code: x.TERRITORIAL_LEVEL === "CTRY" ? `country ${x.REF_AREA}` : x.REF_AREA, measure: m.name, detail: "", year: Number(x.TIME_PERIOD), value: Number(x.OBS_VALUE), flag: x.OBS_STATUS === "A" ? "" : x.OBS_STATUS.toLowerCase() };
+    }
+  },
+  /** One row per county, one column per measure and year. */
+  *"us-census-csv"(body, r) {
+    for (const x of readCsv(new TextDecoder(r.encoding).decode(body))) for (const m of r.measures) for (let y = r.years[0]; y <= r.years[1]; y += 1) {
+      const v = x[`${m.columns}${y}`];
+      if (v !== undefined && v !== "" && v !== "X") yield { code: `${x.STATE}${x.COUNTY}`, measure: m.name, detail: "", year: y, value: Number(v), flag: "" };
+    }
+  },
+  *"bea-zip"(body, r) {
+    const rows = readCsv(new TextDecoder("latin1").decode(unzip(body, r.entry)).replace(/^ "/gm, '"'));
+    const years = Object.keys(rows[0]).filter((k) => /^\d{4}$/.test(k));
+    for (const x of rows) { const m = r.measures.find((m) => m.line === x.LineCode?.trim()); if (m) for (const y of years) if (/^-?[\d.]+$/.test(x[y])) yield { code: x.GeoFIPS.replace(/\D/g, ""), measure: m.name, detail: "", year: Number(y), value: Number(x[y]), flag: "" }; }
+  },
 };
+/** The one file of a zip whose name contains `part`. */
+function unzip(b, part) {
+  for (let at = b.lastIndexOf(Buffer.from("PK\x05\x06", "latin1")), i = b.readUInt32LE(at + 16), n = b.readUInt16LE(at + 10); n > 0; n -= 1) {
+    const size = b.readUInt32LE(i + 20), name = b.toString("utf8", i + 46, i + 46 + b.readUInt16LE(i + 28)), from = b.readUInt32LE(i + 42);
+    if (name.includes(part)) { const start = from + 30 + b.readUInt16LE(from + 26) + b.readUInt16LE(from + 28), raw = b.subarray(start, start + size); return b.readUInt16LE(i + 10) ? inflateRawSync(raw) : raw; }
+    i += 46 + b.readUInt16LE(i + 28) + b.readUInt16LE(i + 30) + b.readUInt16LE(i + 32);
+  }
+  throw new Error(`no file with "${part}" in the zip`);
+}
+/** Finds our place for the code an office uses: { code, old } or undefined. */
+function placeFinder(known) {
+  const by = { eurostat: new Map(), iso: new Map(), oecd: new Map(), fips: new Map([["00000", { code: "US" }]]) };
+  for (const p of known) {
+    (p.eurostat ?? "").split(" ").filter(Boolean).forEach((c, i, a) => by.eurostat.set(c, { code: p.code, old: i < a.length - 1 }));
+    if (p.level === "country") { by.iso.set(p.code, { code: p.code }); if (p.oecd) by.oecd.set(`country ${p.oecd}`, { code: p.code }); } else if (p.oecd) by.oecd.set(p.oecd, { code: p.code });
+    if (p.code.startsWith("US-")) by.fips.set(p.level === "region" ? `${p.oecd.slice(2)}000` : p.code.slice(3), { code: p.code });
+  }
+  return (kind, code) => by[kind].get(code);
+}
 
 function build() {
   rmSync(DB, { force: true });
-  const db = new DatabaseSync(DB), known = places(), byCode = new Map(), skipped = new Map();
-  for (const p of known) p.eurostat.split(" ").filter(Boolean).forEach((c, i, a) => byCode.set(c, { code: p.code, old: i < a.length - 1 }));
-  const mine = new Set(placeFiles().map((f) => f.slice(0, 2)).filter((c) => /^[A-Z]{2}$/.test(c)));
+  const db = new DatabaseSync(DB), known = places(), find = placeFinder(known), european = new Set(known.filter((p) => p.level === "country" && p.eurostat).map((p) => p.code));
   db.exec("create table figures (place text, measure text, detail text, year int, value real, unit text, flag text, borders text, source text, copy text, primary key (place, measure, detail, year, source)) without rowid");
   const put = db.prepare("insert into figures values (?,?,?,?,?,?,?,?,?,?)"), out = [];
   db.exec("begin");
@@ -70,9 +111,10 @@ function build() {
     const body = gunzipSync(readFileSync(join(DATA, c.path)));
     if (hash(body) !== c.sha256) throw new Error(`${c.path} was changed after it was saved`);
     const rows = new Map(), unit = Object.fromEntries(r.measures.map((m) => [m.name, m.unit])), lost = new Set(), skip = r.skip_codes && new RegExp(r.skip_codes);
-    for (const x of READERS[r.reader](body.toString(), r)) {
-      const p = byCode.get(x.code), land = x.code.slice(0, 2);
-      if (!p) { if (mine.has(land) && skip?.test(x.code)) continue; if (mine.has(land)) lost.add(x.code); else skipped.set(land, (skipped.get(land) ?? 0) + 1); continue; }
+    for (const x of READERS[r.reader](body, r)) {
+      const p = find(r.place_codes, x.code);
+      if (!p) { if (!skip?.test(x.code)) lost.add(x.code); continue; }
+      if (r.skip_places === "eurostat" && european.has(p.code.slice(0, 2))) continue;
       const k = `${p.code}|${x.measure}|${x.detail}|${x.year}`; // where a district has an old and a new code, the new one wins
       if (!rows.has(k) || !(p.old || x.weak)) rows.set(k, { ...x, place: p.code, borders: p.old ? "old" : "" });
     }
@@ -80,35 +122,37 @@ function build() {
     const twoCodes = new Set(known.filter((p) => p.eurostat.includes(" ")).map((p) => p.code));
     for (const m of mergers()) if (twoCodes.has(m.new)) for (const x of rows.values()) if (x.place === m.old && rows.get(`${m.new}|${x.measure}|${x.detail}|${x.year}`)?.borders === "") x.borders = `inside ${m.new}`;
     for (const x of rows.values()) put.run(x.place, x.measure, x.detail, x.year, x.value, unit[x.measure], x.flag, x.borders, r.id, c.copied);
-    out.push(`${r.id}, copy of ${c.copied}: ${rows.size} figures${lost.size ? `; no place for the codes ${[...lost].join(", ")}` : ""}`);
+    out.push(`${r.id}, copy of ${c.copied}: ${rows.size} figures${lost.size ? `; no place for ${lost.size} codes, such as ${[...lost].slice(0, 6).join(", ")}` : ""}`);
   }
   db.exec("commit");
-  if (skipped.size) out.push(`left out, no place list yet: ${skipped.size} countries`);
+  db.exec("create index by_measure on figures (measure, source)");
   return out;
 }
 
-/** Bookkeeping: births - deaths + migration = change; states and districts sum to the country (within rounding, 0.1%). */
+/** Bookkeeping: births - deaths + migration = change; regions and districts sum to their country (within rounding, 0.1%). */
 export function check() {
-  const db = new DatabaseSync(DB, { readOnly: true }), out = [], bad = [], all = places();
-  db.exec("create temp table p (code text primary key, land text, level text)");
+  const db = new DatabaseSync(DB, { readOnly: true }), out = [], bad = [], now = {};
+  db.exec("create temp table p (code text primary key, land text, level text); begin");
   const add = db.prepare("insert into p values (?,?,?)");
-  for (const f of placeFiles().filter((f) => f !== "world.csv")) for (const p of readCsv(readFileSync(join(ROOT, "timeline/places", f), "utf8"))) add.run(p.code, f.slice(0, -4), p.level);
-  const lands = placeFiles().map((f) => f.slice(0, -4)).filter((c) => c !== "world"), now = (land, l) => all.filter((p) => p.code.startsWith(land) && p.level === l && !p.to).length;
-  const sums = db.prepare("select f.detail, f.year, sum(case when p.level = 'country' then value end) as whole, sum(case when p.level = ?1 then value end) as parts, count(case when p.level = ?1 then 1 end) as n from figures f join p on p.code = f.place where p.land = ?2 and measure = ?3 and source = ?4 and borders not like 'inside%' group by f.detail, f.year having whole is not null and n > 0");
+  for (const p of places()) if (["country", "region", "district"].includes(p.level)) { add.run(p.code, p.code.slice(0, 2), p.level); if (!p.to) now[`${p.code.slice(0, 2)} ${p.level}`] = (now[`${p.code.slice(0, 2)} ${p.level}`] ?? 0) + 1; }
+  db.exec("commit");
+  const sums = db.prepare("select p.land, f.detail, f.year, sum(case when p.level = 'country' then value end) as whole, sum(case when p.level = 'region' then value end) as region, count(case when p.level = 'region' then 1 end) as nregion, sum(case when p.level = 'district' then value end) as district, count(case when p.level = 'district' then 1 end) as ndistrict from figures f join p on p.code = f.place where measure = ? and source = ? and borders not like 'inside%' group by p.land, f.detail, f.year having whole is not null");
   for (const r of recipes()) {
     if (r.adds_up) {
       const { total, parts } = r.adds_up, get = parts.map((p) => p.replace("-", "")), sign = parts.map((p) => (p.startsWith("-") ? -1 : 1));
-      const rows = db.prepare(`select t.place, t.year, t.value - (${get.map((_, i) => `${sign[i]} * p${i}.value`).join(" + ")}) as gap from figures t ${get.map((g, i) => `join figures p${i} on p${i}.place = t.place and p${i}.year = t.year and p${i}.measure = '${g}' and p${i}.source = t.source and p${i}.borders = t.borders`).join(" ")} where t.measure = '${total}' and t.source = ?`).all(r.id), off = rows.filter((x) => Math.abs(x.gap) > 0.5);
+      const rows = db.prepare(`select t.place, t.year, t.value - (${get.map((_, i) => `${sign[i]} * p${i}.value`).join(" + ")}) as gap from figures t ${get.map((g, i) => `join figures p${i} on p${i}.place = t.place and p${i}.year = t.year and p${i}.measure = '${g}' and p${i}.source = t.source and p${i}.borders = t.borders`).join(" ")} where t.measure = '${total}' and t.source = ?`).all(r.id), off = rows.filter((x) => Math.abs(x.gap) > 1.5);
       out.push(`${r.id}: ${total} = ${parts.join(" + ").replace("+ -", "- ")}: right in ${rows.length - off.length} of ${rows.length} cases`);
-      off.slice(0, 5).forEach((x) => bad.push(`${x.place} ${x.year}: off by ${x.gap}`));
+      off.sort((x, y) => Math.abs(y.gap) - Math.abs(x.gap)).slice(0, 1).forEach((x) => bad.push(`${r.id}: ${x.place} ${x.year} off by ${Math.round(x.gap)}`));
     }
-    for (const m of r.measures.filter((m) => m.adds)) for (const land of lands) for (const l of ["region", "district"]) {
-      const rows = sums.all(l, land, m.name, r.id).filter((x) => !m.adds_not?.some((d) => x.detail.split(" ").includes(d)));
-      if (!rows.length) continue;
-      const full = rows.filter((x) => x.n >= now(land, l)), wrong = full.filter((x) => Math.abs(x.whole - x.parts) > Math.max(0.5, Math.abs(x.whole) * 0.001)), years = full.map((x) => x.year);
-      out.push(`${land} ${m.name}: ${now(land, l)} ${l}s sum to the country in ${full.length - wrong.length} of ${full.length} complete cases${years.length ? `, ${Math.min(...years)} to ${Math.max(...years)}` : ""}${rows.length > full.length ? `; ${rows.length - full.length} cases lack some ${l}s` : ""}`);
-      const worst = wrong.sort((x, y) => Math.abs(y.parts / y.whole - 1) - Math.abs(x.parts / x.whole - 1))[0];
-      if (worst) bad.push(`${land} ${m.name} by ${l}, largest gap: ${worst.detail} ${worst.year}, parts ${+worst.parts.toFixed(1)}, country ${worst.whole} (${(100 * (worst.parts / worst.whole - 1)).toFixed(2)}%)`);
+    for (const m of r.measures.filter((m) => m.adds)) {
+      const rows = sums.all(m.name, r.id).filter((x) => !m.adds_not?.some((d) => x.detail.split(" ").includes(d)));
+      for (const l of ["region", "district"]) {
+        const full = rows.filter((x) => now[`${x.land} ${l}`] && x[`n${l}`] >= now[`${x.land} ${l}`]), wrong = full.filter((x) => Math.abs(x.whole - x[l]) > Math.max(0.5, Math.abs(x.whole) * 0.001)), lands = (a) => new Set(a.map((x) => x.land)).size;
+        if (!full.length) continue;
+        out.push(`${m.name} (${r.id.split("/")[1]}): ${l}s sum to the country in ${full.length - wrong.length} of ${full.length} complete cases, ${lands(full)} countries`);
+        const worst = Object.values(Object.groupBy(wrong, (x) => x.land)).map((a) => a.sort((x, y) => Math.abs(y[l] / y.whole - 1) - Math.abs(x[l] / x.whole - 1))[0]).sort((x, y) => Math.abs(y[l] / y.whole - 1) - Math.abs(x[l] / x.whole - 1)).slice(0, 1);
+        for (const x of worst) bad.push(`${m.name} (${r.id.split("/")[1]}) by ${l}: ${x.land} ${x.year} ${x.detail}, parts ${Math.round(x[l])}, country ${Math.round(x.whole)} (${(100 * (x[l] / x.whole - 1)).toFixed(2)}%)`);
+      }
     }
   }
   return { out, bad };

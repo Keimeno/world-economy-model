@@ -1,0 +1,27 @@
+{
+  "title": "Economic output by US county",
+  "url": "https://apps.bea.gov/regional/zip/CAGDP1.zip",
+  "page": "https://www.bea.gov/data/gdp/gdp-county-metro-and-other-areas",
+  "reader": "bea-zip",
+  "encoding": "zip",
+  "entry": "ALL_AREAS",
+  "place_codes": "fips",
+  "measures": [
+    {
+      "name": "gdp_usd_thousand",
+      "unit": "thousand US dollars, prices of the year",
+      "about": "gross domestic product",
+      "line": "3",
+      "adds": true
+    },
+    {
+      "name": "gdp_volume_usd_thousand",
+      "unit": "thousand US dollars, prices of 2017",
+      "about": "gross domestic product without inflation",
+      "line": "1"
+    }
+  ],
+  "licence": "US Bureau of Economic Analysis, public domain",
+  "credit": "US Bureau of Economic Analysis, CAGDP1",
+  "revised": "every December; earlier estimates stay on the site for research"
+}
