@@ -1,20 +1,16 @@
-// The official figures in the form the block takes. Reads files, so only tests and the table of results use it.
-import { readdirSync, readFileSync } from "node:fs";
-import { readHistory, type PlaceFile } from "../people/history.ts";
-import type { People } from "../people/types.ts";
-import { relativePay, type RelativePay } from "./contributors.ts";
-import { bySex, GROUPS, workHistory, type Employees, type NearPension, type WorkHistory } from "./history.ts";
-import { onOneBase } from "./one-base.ts";
+// Germany's contributors: the official figures in the form the block work takes, and how far the block was off when put back to 2005 to 2014.
+import { readdirSync } from "node:fs";
+import type { People } from "../../blocks/people/types.ts";
+import { relativePay, type RelativePay } from "../../blocks/work/contributors.ts";
+import { bySex, GROUPS, workHistory, type Employees, type NearPension, type WorkHistory } from "../../blocks/work/history.ts";
+import { onOneBase } from "../../blocks/work/one-base.ts";
+import type { Settings } from "../../blocks/work/rates.ts";
+import { AHEAD, counted as weighted, replay, STARTS, type Case, type LawKnown } from "../../blocks/work/replay.ts";
+import { lawKnownOn } from "../../rules/de/pension/law.ts";
+import { FACTS, readPeople, table } from "./facts.ts";
 
-const FACTS = new URL("../../data/facts/", import.meta.url);
-const read = (path: string): string => readFileSync(new URL(path, FACTS), "utf8");
-type Row = Readonly<Record<string, string>>;
-/** The columns used here stand before any quoted text. */
-const table = (path: string): Row[] => {
-  const [head, ...lines] = read(path).trim().split("\n").map((line) => line.split(","));
-  return lines.map((cells) => Object.fromEntries(head!.map((name, i) => [name, cells[i] ?? ""])));
-};
-const label = (from: number): string => (from === 65 ? "65+" : `${from}-${from + 4}`);
+/** An age group as the files write it. */
+export const label = (from: number): string => (from === 65 ? "65+" : `${from}-${from + 4}`);
 
 const counted = new Map(table("de-work/counted.csv").map((r) => [[r.doc, r.place, r.figure, r.date!.slice(0, 4), r.sex, r.age].join(), Number(r.value)]));
 export function count(doc: string, figure: string, year: number, sex: string, age: string, place = "DE"): number {
@@ -23,15 +19,14 @@ export function count(doc: string, figure: string, year: number, sex: string, ag
   return value;
 }
 
-const placeOf = (code: string) => readHistory(JSON.parse(read(`people/${code}.json`)) as PlaceFile);
-export const germanHistory = placeOf("DE");
-/** Germany's people of 1999 to 2025 on 1 January, counted as after the census of 2022. */
+export const germanHistory = readPeople();
+/** Germany's people of 1999 to 2026 on 1 January, counted as after the census of 2022. */
 export const people: People = onOneBase(germanHistory, 1999, 1987);
 
 const fitted = new Map(table("de-work/employees.csv").map((r) => [[r.date!.slice(0, 4), r.sex, r.age].join(), Number(r.employees)]));
 export const YEARS = Array.from({ length: 27 }, (_, i) => 1999 + i);
 export const employees: Employees = new Map(YEARS.map((year) => [year, bySex((sex) => GROUPS.map((from) => fitted.get([year, sex, label(from)].join())!))]));
-const near: NearPension = new Map(YEARS.filter((y) => y >= 2000 && y <= 2017)
+export const near: NearPension = new Map(YEARS.filter((y) => y >= 2000 && y <= 2017)
   .map((year) => [year, bySex((sex) => ["63", "64", "65"].map((age) => count("btd-19-876", "employees", year, sex, age)))]));
 export const history: WorkHistory = workHistory(people, employees, near);
 
@@ -67,17 +62,32 @@ function readOfficial(): Map<number, Official> {
   return out;
 }
 
-/** Employees of 34 other countries up to 2014, with their people. The survey has no usable count from 65 on, so there it is 0. */
-export function abroad(): { readonly people: People; readonly employees: Employees; readonly history: WorkHistory }[] {
-  const rows = Map.groupBy(table("de-work/abroad.csv"), (r) => r.place!);
-  return [...rows].map(([code, lines]) => {
-    const known = placeOf(code).people, from = Math.min(...known.keys()), years = [...known.keys()].filter((y) => y >= 1983 && y <= 2014).sort((a, b) => a - b);
-    const cell = new Map(lines.map((r) => [`${r.sex}|${r.age}`, r]));
-    const seen: Employees = new Map(years.map((year) => [year,
-      bySex((sex) => GROUPS.map((g) => 1000 * Number(cell.get(`${sex}|${label(g)}`)?.[year] ?? 0)))] as const)
-      .filter(([, row]) => [...row.men, ...row.women].filter((n) => n > 0).length === 20));
-    const all = Array.from({ length: 2015 - from }, (_, i) => known.get(from + i));
-    const kept: People = { place: code, from, men: all.map((r) => r?.men as Float64Array), women: all.map((r) => r?.women as Float64Array) };
-    return { people: kept, employees: seen, history: workHistory(kept, seen) };
-  });
+/** The only pay levels from before the first start. */
+const pay2003 = payOf(2003);
+/** Employees weighted by pay, as counted. */
+export const paidEmployees = (year: number): number => weighted(employees, pay2003, year);
+/** The retirement age in the law known at the end of a year. */
+export const germanLaw: LawKnown = (year) => lawKnownOn(`${year}-12-31`).retirementAge;
+
+export const germanCases = (settings?: Settings, law = germanLaw): Case[] =>
+  AHEAD.flatMap((ahead) => STARTS.map((start) => replay({ people, history, pay: pay2003 }, paidEmployees, law, start, ahead, settings)));
+
+/** The gap to the official index, 2005 to 2017, in the insurance's own figures. */
+export function gap(): { readonly heads: number; readonly pay: number; readonly others: number; readonly official: number } {
+  const of = (year: number) => {
+    const parts = ["DE-W", "DE-E"].map((place) => {
+      const [people, pay] = ["insured_employees_in_year",
+        "insured_pay_in_year"].map((figure) => count("drv-series-2019", figure, year, "both", "all", place)) as [number, number];
+      return { people, sum: people * pay };
+    });
+    const people = parts[0]!.people + parts[1]!.people, sum = parts[0]!.sum + parts[1]!.sum;
+    return { people, pay: sum / people / count("btd-21-8020", "average_pay", year, "both", "all"), all: (official.get(year)!.insuredPay * 1e6) / sum };
+  };
+  const then = of(2005), now = of(2017);
+  return {
+    heads: now.people / then.people - 1,
+    pay: now.pay / then.pay - 1,
+    others: now.all / then.all - 1,
+    official: official.get(2017)!.corrected / official.get(2005)!.corrected - 1,
+  };
 }

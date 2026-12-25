@@ -1,9 +1,9 @@
 // Learns the profile (who gets how many points) from the figures known at the end of a year. From 2012 on there are tables of all pensions by single age.
 // Before that only yearly totals are at hand, so points per person are the same at all ages, apart from the growth from one birth year to the next.
-import { bySex, OLDEST, sum, type Ages, type BySex } from "../people/history.ts";
-import type { People } from "../people/types.ts";
-import type { Facts, Kind, Sex, StockRow } from "./facts.ts";
-import { reached, startAges, startedShare, yearAverage, type AgesInLaw, type Profile, type Starts } from "./points.ts";
+import { bySex, OLDEST, sum, type Ages, type BySex } from "../../blocks/people/history.ts";
+import type { People } from "../../blocks/people/types.ts";
+import { reached, startAges, startedShare, yearAverage, type Profile, type StartRules, type Starts } from "../../blocks/pensioners/points.ts";
+import type { Facts, Kind, Sex, StockRow } from "./pensioner-tables.ts";
 
 export const SETTINGS = {
   /** Growth and trends are learned from this many years, or from the nearest longer stretch in the series. */
@@ -15,19 +15,17 @@ export const SETTINGS = {
 };
 export type Settings = typeof SETTINGS;
 
-type Ageing = Pick<AgesInLaw, "retirementAge" | "longInsuredAge">;
-
 /** By the year in which they turn 68 everybody has reached the regular age. */
 const FULL = 68;
 const DISABLED = { from: 50, to: 64 }, OLD = 65;
 
 /** `past`: the people of at least the last eleven years, up to 1 January after `knownUntil` (that one may be a forecast). */
-export function learn(facts: Facts, past: People, knownUntil: number, law: Ageing, settings: Settings = SETTINGS): Profile {
+export function learn(facts: Facts, past: People, knownUntil: number, law: StartRules, settings: Settings = SETTINGS): Profile {
   const table = Math.max(...facts.stock.map((row) => row.year).filter((year) => year <= knownUntil));
   return Number.isFinite(table) ? fromTable(facts, past, table, knownUntil, law, settings) : fromTotals(facts, past, knownUntil, law, settings);
 }
 
-function fromTable(facts: Facts, past: People, year: number, knownUntil: number, law: Ageing, settings: Settings): Profile {
+function fromTable(facts: Facts, past: People, year: number, knownUntil: number, law: StartRules, settings: Settings): Profile {
   const rows = facts.stock.filter((row) => row.year === year), persons = yearAverage(past, year);
   const perPerson = (kind: Kind) => bySex((sex) => pointsByAge(facts, rows, kind, sex).map((points, age) => points / Math.max(1, persons[sex][age]!)));
   const disability = perPerson("disability"), widowed = perPerson("widowed"), oldNow = perPerson("old");
@@ -46,14 +44,14 @@ function fromTable(facts: Facts, past: People, year: number, knownUntil: number,
 }
 
 /** Disability pensions after 64 are cut short by the regular age. What they would be without it is the rate at 63 and 64. */
-function withLateAges(disability: BySex<Ages>, year: number, law: Ageing): BySex<Ages> {
+function withLateAges(disability: BySex<Ages>, year: number, law: StartRules): BySex<Ages> {
   return bySex((sex) => disability[sex].map((rate, age) => {
     if (age > 67) return 0;
     return age < OLD || reached(age, law.retirementAge(year - age)) === 0 ? rate : (disability[sex][63]! + disability[sex][64]!) / 2;
   }));
 }
 
-function fromTotals(facts: Facts, past: People, year: number, law: Ageing, settings: Settings): Profile {
+function fromTotals(facts: Facts, past: People, year: number, law: StartRules, settings: Settings): Profile {
   const persons = yearAverage(past, year), now = totals(facts, year)!, before = earlier(facts, year, settings.years);
   const then = yearAverage(past, before.year);
   const flat = (from: number, to: number, points: number, people: Ages) =>

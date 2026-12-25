@@ -103,7 +103,7 @@ All figures are **revised since**, not as known then: employees, people (put on 
 half a year later. With that of the year before, the misses are 1.2, 3.3, 5.7 and 10.5%. The two numbers of the rule would have been chosen the same with outcomes known at each start (8 instead of 10 years in 2005). Pay hardly matters: with the levels of 2024 instead of 2003 the index of 2025 is 134.0 instead of 132.7.
 
 ```
-node blocks/work/results.ts            # all tables above
-node --test blocks/work/work.test.ts   # two marked "todo" fail on purpose: the range and the one-sided misses
+node replays/work/results.ts                                      # all tables above
+node --test cases/de/work.test.ts replays/work/abroad.test.ts     # two marked "todo" are known faults: the range and the one-sided misses
 node data/facts/de-work/extract/counted.mjs && node data/facts/de-work/extract/employees.mjs && node data/facts/de-work/extract/abroad.mjs
 ```

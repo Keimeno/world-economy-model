@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { average, intervalScore } from "../../packages/runner/index.ts";
-import type { PlaceFile } from "./history.ts";
-import { SETTINGS, type Settings } from "./learn.ts";
+import type { PlaceFile } from "../../blocks/people/history.ts";
+import { SETTINGS, type Settings } from "../../blocks/people/learn.ts";
 import { AHEAD, casesOf, CHOSEN_UP_TO, GROUPS, STARTS, type Case } from "./replay.ts";
 
 const folder = new URL("../../data/facts/people/", import.meta.url);
@@ -40,4 +40,8 @@ test(`on starts up to ${CHOSEN_UP_TO} no step away from the settings does better
       }
     }
   }
+});
+
+test("migration: letting all past years count the same does clearly worse, so recent years go on counting most", () => {
+  assert.ok(scores({ ...SETTINGS, moveMemory: 1 }).middle / scores(SETTINGS).middle > 1.05);
 });

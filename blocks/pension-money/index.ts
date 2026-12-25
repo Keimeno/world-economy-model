@@ -6,34 +6,22 @@ import type * as value from "../../rules/de/pension/value.ts";
 
 export type Rules = Pick<typeof value, "pensionValue" | "netAveragePay" | "pensionLevel"> & Omit<typeof finance, "rateForReserve">;
 
-/** What the loop needs to know of the law beyond PensionLaw. Everything may be left out. */
-export type LoopLaw = PensionLaw & {
-  /** Section 287h: when the rate first rises above `above`, federal money follows the rate that a reserve of `lowestMonths` would have needed. */
-  readonly firstRise?: { readonly above: number; readonly lowestMonths: number };
-  /** The part of federalSpecial that raises the general subsidy for good. The rest holds for its year only. */
-  readonly federalSpecialStays?: (year: number) => number;
-  /** The part of that rest that belongs to the general subsidy and so to the month of own spending. What remains belongs to the raised amount. */
-  readonly federalSpecialGeneral?: (year: number) => number;
-  /** Section 287 (3): money in the reserve, million euros, that does not count when the rate of the year is set. */
-  readonly reserveNotCounted?: (year: number) => number;
-  /** Section 213 (2) until 2025: the general subsidy follows a notional rate. */
-  readonly notionalRate?: (year: number) => boolean;
-  /** Section 68 (4) until 2022: the ageing factor counts contributors with the preliminary average pay. */
-  readonly preliminaryPay?: (year: number) => boolean;
-  /** Section 287b: factor for the age structure in the limit for rehabilitation. */
-  readonly rehabFactor?: (year: number) => number;
-  /** Whether employers and the pension insurance pay half of the additional health rate, as since 2019. */
-  readonly healthExtraShared?: (year: number) => boolean;
-};
-
 export type LoopVolumes = Volumes & {
   /** Share of all pensions that the federal budget refunds as mothers' pensions (section 291c). `points` contains them. */
   readonly refunded?: readonly number[];
   /** Points paid out by the miners' insurance for periods in the general one. Left out: they move like all points. */
   readonly pointsAtMiners?: readonly number[];
+  /**
+   * A second area with its own pension value and average pay (eastern Germany): what its catching up adds to all pensions and to all insured pay, as an
+   * index. `points` and `contributors` contain it; the ratio of the formula counts heads and does not. `perFirstArea`: all pensions per euro of pensions
+   * in the first area, which also depends on how many people live where. Left out: no second area.
+   */
+  readonly secondArea?: { readonly [item in AreaItem]: readonly number[] };
   /** How much of the limit for rehabilitation is spent, 1 in the first year. Left out: always the same share. */
   readonly rehabUse?: readonly number[];
 };
+
+type AreaItem = "pensions" | "contributions" | "perFirstArea";
 
 /** Has to begin the year before the accounts. */
 export type LoopPath = PayPath & {
@@ -58,10 +46,15 @@ export type History = {
   readonly following: boolean;
   /** Net average pay of this year. */
   readonly netPay: number;
+  /**
+   * Before 2019 the level took off what employees pay on average, saving included. That is less than the full rates, as nobody pays on income above the
+   * limit: the share of the full rates that average pay loses in the first year. Left out: all of them, as the law has it since.
+   */
+  readonly paidOfRates?: number;
   /** Gross pay per employee of last year and the year before, as used in this year's regulation. */
   readonly pay: { readonly last: number; readonly beforeLast: number };
-  /** Growth of pay per employee two years back. Only where the law counts with the preliminary average pay. */
-  readonly payGrowthBefore?: number;
+  /** Growth of the average pay of the insured (Anlage 1) in years for which it is already set. Left out: as all pay. */
+  readonly averagePayGrowth?: ByYear;
   readonly rateBefore: number;
   readonly ratio: { readonly before: number; readonly now: number };
   /** Growth in the years before the volumes begin: employees one year back, children under three two years back, both up to now. */
@@ -76,7 +69,7 @@ export type LoopInput = {
   readonly history: History;
   readonly volumes: LoopVolumes;
   readonly path: LoopPath;
-  readonly law: LoopLaw;
+  readonly law: PensionLaw;
   readonly rules: Rules;
   readonly to: number;
 };
@@ -107,7 +100,7 @@ type Rates = { readonly rate: number; readonly federalRate: number };
 export function run(input: LoopInput): YearRow[] {
   const years = [firstYear(input)];
   while (last(years).year < input.to) years.push(nextYear(input, years));
-  return years.map((year) => toRow(input, year));
+  return years.map((year, i) => toRow(input, year, years[i - 1]?.value ?? input.history.value.before));
 }
 
 const last = (years: readonly Year[]): Year => years.at(-1)!;
@@ -159,15 +152,19 @@ function nextYear(input: LoopInput, years: readonly Year[]): Year {
 function ratioOf(input: LoopInput, before: Year, now: Accounts): number {
   const { volumes } = input;
   const ownPoints = (year: number) => at(volumes.points, volumes.from, year, "points") * (1 - refundedShare(volumes, year));
-  const paidPerRate = ({ income, rate }: Accounts) => (income.compulsory + income.unemployed) / rate;
+  // Section 68 (4) counts people at work and the unemployed, so what a law moves without them is left out.
+  const lost = input.law.contributionsLost(now.year);
+  const paidPerRate = ({ year, income, rate }: Accounts) =>
+    (income.compulsory + income.unemployed - input.law.contributionsOnce(year) - (year === now.year ? lost : 0)) / rate;
   const contributorsGrowth = paidPerRate(now) / paidPerRate(before.accounts) / (1 + averagePayGrowth(input, now.year));
-  return (before.ratio * ownPoints(now.year)) / ownPoints(before.year) / contributorsGrowth;
+  const catchingUp = areaGrowth(volumes, "pensions", now.year) / areaGrowth(volumes, "contributions", now.year);
+  return (before.ratio * ownPoints(now.year)) / ownPoints(before.year) / contributorsGrowth / catchingUp;
 }
 
 /** Average pay of the insured (Anlage 1) follows the national accounts, not insured pay. */
 function averagePayGrowth({ history, path, law, rules }: LoopInput, year: number): number {
-  const payGrowth = (y: number) => (y < path.from && history.payGrowthBefore !== undefined ? history.payGrowthBefore : at(path.pay, path.from, y, "pay"));
-  return law.preliminaryPay?.(year) ? rules.preliminaryPayGrowth(payGrowth(year - 2), payGrowth(year - 3)) : payGrowth(year);
+  const payGrowth = (y: number) => history.averagePayGrowth?.[y] ?? at(path.pay, path.from, y, "pay");
+  return law.preliminaryPay(year) ? rules.preliminaryPayGrowth(payGrowth(year - 2), payGrowth(year - 3)) : payGrowth(year);
 }
 
 /**
@@ -184,9 +181,9 @@ function nextRate(input: LoopInput, years: readonly Year[]): Rates {
   const needed = (valued: Valued): Rates => {
     const end = (rate: number, federalRate: number) => {
       const { reserve, monthOwnSpending } = accountsOf(input, years, valued, { rate, federalRate }).accounts;
-      return { reserve: reserve - (law.reserveNotCounted?.(year) ?? 0), monthOwnSpending };
+      return { reserve: reserve - law.reserveNotCounted(year), monthOwnSpending };
     };
-    const { firstRise } = law;
+    const firstRise = law.firstRise(year);
     const months = law.reserveMonths(year);
     const rate = rules.contributionRate((r) => end(r, r), before.accounts.rate, months, law.rateLimits(year));
     const isFirstRise = firstRise && rate > firstRise.above && years.every(({ accounts }) => accounts.rate <= firstRise.above);
@@ -214,10 +211,11 @@ function valueOf(input: LoopInput, years: readonly Year[], rate: number): Valued
   const byLaw = law.setByLaw(year);
   const level = law.floorLevel(year);
   const now = netShares(law, path, year, rate);
+  const leftOfPay = (share: number) => (law.levelByFormula(year) ? share : 1 - (history.paidOfRates ?? 1) * (1 - share));
   const net = {
     netPayBefore: byLaw.netPayBefore ?? before.netPay,
-    netShareBefore: netShares(law, path, year - 1, before.accounts.rate).pay,
-    netShareNow: now.pay,
+    netShareBefore: leftOfPay(netShares(law, path, year - 1, before.accounts.rate).pay),
+    netShareNow: leftOfPay(now.pay),
   };
   const common: ValueInputs = {
     year,
@@ -229,9 +227,10 @@ function valueOf(input: LoopInput, years: readonly Year[], rate: number): Valued
     catchUpBefore: byLaw.catchUpBefore ?? before.catchUp,
     rules: law.valueRules(year),
   };
+  const levelPay = (payFactor: number) => (law.levelByFormula(year) ? payFactor : 1 + at(path.pay, path.from, year, "pay"));
   if (level === undefined) {
     const result = rules.pensionValue(common);
-    return { ...result, following: false, compared: before.compared, netPay: rules.netAveragePay(net, result.payFactor) };
+    return { ...result, following: false, compared: before.compared, netPay: rules.netAveragePay(net, levelPay(result.payFactor)) };
   }
   const result = rules.pensionValue({ ...common, floor: { level, ...net, netSharePension: now.pension, following: before.following } });
   const refunds = law.federalRefundsFloor(year);
@@ -242,7 +241,7 @@ function valueOf(input: LoopInput, years: readonly Year[], rate: number): Valued
     // Section 255i came with the rule "in full" of section 255h. Before 2022 the formula went on after a year in which the floor had decided.
     following: common.rules.catchUp === "in full" && (before.following || result.rule === "floor"),
     compared: { value: result.value, without },
-    netPay: result.netPay ?? rules.netAveragePay(net, result.payFactor),
+    netPay: result.netPay ?? rules.netAveragePay(net, levelPay(result.payFactor)),
   };
 }
 
@@ -265,18 +264,17 @@ function payFigures({ accounts, history, path }: LoopInput, year: number): Value
 }
 
 /** What contributions leave of average pay and of the standard pension. */
-function netShares(law: LoopLaw, path: LoopPath, year: number, rate: number): { pay: number; pension: number } {
+function netShares(law: PensionLaw, path: LoopPath, year: number, rate: number): { pay: number; pension: number } {
   const of = (name: "health" | "healthExtra" | "care" | "unemployment") => at(path[name], path.from, year, name);
-  const health = of("health") / 2 + (sharesExtra(law, year) ? of("healthExtra") / 2 : of("healthExtra"));
+  const health = of("health") / 2 + (law.healthExtraShared(year) ? of("healthExtra") / 2 : of("healthExtra"));
   return { pay: 1 - health - (rate + of("care") + of("unemployment")) / 2, pension: 1 - health - of("care") };
 }
 
-function toRow({ law, path, rules }: LoopInput, { year, accounts, value, rise, rule, netPay }: Year): YearRow {
-  const level = rules.pensionLevel(value, netShares(law, path, year, accounts.rate).pension, netPay);
+function toRow({ law, path, rules }: LoopInput, { year, accounts, value, rise, rule, netPay }: Year, valueBefore: number): YearRow {
+  const compared = law.levelByFormula(year) ? value : (valueBefore + value) / 2;
+  const level = rules.pensionLevel(compared, netShares(law, path, year, accounts.rate).pension, netPay);
   return { year, accounts, value, rise, level, reserveMonths: accounts.reserve / accounts.monthOwnSpending, rule };
 }
-
-const sharesExtra = (law: LoopLaw, year: number): boolean => law.healthExtraShared?.(year) ?? true;
 
 /** The year in money, at any rate and with the value already known. `guarantee` raises the additional subsidy of this year only (section 287 (2)). */
 function accountsOf(input: LoopInput, years: readonly Year[], valued: Valued, rates: Rates, guarantee = 0): { accounts: Accounts; carried: Year["carried"] } {
@@ -311,13 +309,13 @@ function interestOn(reserveBefore: number, surplus: number, path: LoopPath, year
 
 type Contributions = Pick<Accounts["income"], "compulsory" | "unemployed" | "children" | "otherContributions">;
 
-function contributionsOf({ history, volumes, path, rules }: LoopInput, before: Year, { rate, federalRate }: Rates): Contributions {
+function contributionsOf({ history, volumes, path, law, rules }: LoopInput, before: Year, { rate, federalRate }: Rates): Contributions {
   const year = before.year + 1;
   const { income, rate: rateBefore } = before.accounts;
   const payGrowth = at(path.insuredPay, path.from, year, "insured pay");
   const change = ((1 + payGrowth) * (1 + growth(volumes.contributors, volumes.from, year, "contributors")) * rate) / rateBefore;
   return {
-    compulsory: income.compulsory * change,
+    compulsory: (income.compulsory - law.contributionsOnce(year - 1)) * change + law.contributionsLost(year) + law.contributionsOnce(year),
     otherContributions: income.otherContributions * change,
     unemployed: rules.unemployedContributions({
       before: income.unemployed,
@@ -352,15 +350,18 @@ function subsidiesOf(
     payGrowthTwoYearsBefore,
     employeesGrowthTwoYearsBefore: history.employeesGrowth[year - 2] ?? growth(volumes.contributors, volumes.from, year - 2, "contributors"),
   });
-  const notional = law.notionalRate?.(year) ?? false;
-  const all = ({ compulsory, unemployed, children, otherContributions }: Contributions) => compulsory + unemployed + children + otherContributions;
-  const subsidyRate = (rate: number, subsidies: number, paid: Contributions) => (notional ? rules.notionalRate(rate, subsidies, all(paid)) : rate);
+  const notional = law.notionalRate(year);
+  // What came in for one year only says nothing about the rate that would be needed.
+  const lasting = ({ compulsory, unemployed, children, otherContributions }: Contributions, y: number) =>
+    compulsory + unemployed + children + otherContributions - law.contributionsOnce(y);
+  const subsidyRate = (rate: number, subsidies: number, paid: number) => (notional ? rules.notionalRate(rate, subsidies, paid) : rate);
   const general = rules.generalSubsidy({
     before: before.carried.general,
     payGrowthTwoYearsBefore,
-    rateBefore: subsidyRate(before.federalRate, before.carried.additional + before.carried.raised, before.accounts.income),
-    rate: subsidyRate(federalRate, additional + raised, contributions),
-    addedByLaw: law.federalSpecialStays?.(year) ?? 0,
+    rateBefore: subsidyRate(before.federalRate, before.carried.additional + before.carried.raised, lasting(before.accounts.income, year - 1)),
+    rate: subsidyRate(federalRate, additional + raised, lasting(contributions, year)),
+    secondAreaGrowth: law.eastSubsidyFollowsPensions(year) ? areaGrowth(volumes, "perFirstArea", year) : 1,
+    addedByLaw: law.federalSpecialStays(year),
   });
   const once = onlyThisYear(law, year);
   return {
@@ -400,13 +401,13 @@ function spendingOf(input: LoopInput, years: readonly Year[], { value }: Valued,
 
   function healthOf(y: number): number {
     // Not until 2018: pensioners paid the additional rate alone then.
-    const extra = (of: number) => (sharesExtra(law, y) ? at(path.healthExtra, path.from, of, "additional health rate") : 0);
+    const extra = (of: number) => (law.healthExtraShared(y) ? at(path.healthExtra, path.from, of, "additional health rate") : 0);
     return rules.healthShare(at(path.health, path.from, y, "health rate"), extra(y - 1), extra(y));
   }
 }
 
 const rehabLimitOf = ({ law, path, rules }: LoopInput, before: Year): number =>
-  rules.rehabLimit(before.rehab.limit, at(path.pay, path.from, before.year + 1, "pay"), law.rehabFactor?.(before.year + 1) ?? 1);
+  rules.rehabLimit(before.rehab.limit, at(path.pay, path.from, before.year + 1, "pay"), law.rehabFactor(before.year + 1));
 
 /** Refused at once: a number that is none, a negative item, or a reserve that does not follow from income and spending. */
 function checkBooks(before: Accounts, now: Accounts, fromOtherAssets: number): void {
@@ -421,15 +422,19 @@ function checkBooks(before: Accounts, now: Accounts, fromOtherAssets: number): v
 const sum = (items: Readonly<Record<string, number>>): number => Object.values(items).reduce((total, item) => total + item, 0);
 
 /** Federal amounts that hold for one year and are not carried on. */
-function onlyThisYear(law: LoopLaw, year: number): { general: number; raised: number } {
-  const general = law.federalSpecialGeneral?.(year) ?? 0;
-  return { general, raised: law.federalSpecial(year) - (law.federalSpecialStays?.(year) ?? 0) - general };
+function onlyThisYear(law: PensionLaw, year: number): { general: number; raised: number } {
+  const general = law.federalSpecialGeneral(year);
+  return { general, raised: law.federalSpecial(year) - law.federalSpecialStays(year) - general };
 }
 
 const otherAssets = (path: LoopPath, year: number): number =>
   path.fromOtherAssets ? at(path.fromOtherAssets, path.from, year, "gain from other assets") : 0;
 
 const refundedShare = ({ refunded, from }: LoopVolumes, year: number): number => (refunded ? at(refunded, from, year, "refunded pensions") : 0);
+
+/** How much faster both areas together grow than the first alone. */
+const areaGrowth = ({ secondArea, from }: LoopVolumes, item: AreaItem, year: number): number =>
+  secondArea ? 1 + growth(secondArea[item], from, year, `second area, ${item}`) : 1;
 
 const growth = (values: readonly number[], from: number, year: number, name: string): number =>
   at(values, from, year, name) / at(values, from, year - 1, name) - 1;

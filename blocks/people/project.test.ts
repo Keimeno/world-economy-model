@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { bySex, OLDEST, sum, type Ages } from "./history.ts";
-import { deathRates, project, type Path } from "./project.ts";
+import { deathRates, lifeExpectancy, project, type Path } from "./project.ts";
 import type { People } from "./types.ts";
 
 const ages = (n: (age: number) => number): Ages => Float64Array.from({ length: OLDEST + 1 }, (_, age) => n(age));
@@ -55,4 +55,16 @@ test("it goes on from the last year it is given", () => {
   const twice = project(project(start, still, 2002), still, 2004);
   assert.equal(twice.from, 2002);
   assert.deepEqual(twice.men.at(-1), project(start, still, 2004).men.at(-1));
+});
+
+test("a path may differ from year to year", () => {
+  const moves = (year: number): Path => ({ ...still, migration: bySex(() => ages((age) => (age === 30 ? year - 2000 : 0))) });
+  const { men } = project(start, moves, 2003);
+  assert.equal(sum(men[3]!), sum(start.men[0]!) + 0 + 1 + 2);
+});
+
+test("life expectancy: with the same death rate at every age it is one over that rate, at any age", () => {
+  const rates = ages(() => 0.02);
+  near(lifeExpectancy(rates), 50);
+  near(lifeExpectancy(rates, 65), 50);
 });

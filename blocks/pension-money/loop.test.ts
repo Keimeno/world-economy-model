@@ -1,21 +1,14 @@
-// Does the loop say what the government's own calculation says, if both start from the same accounts, pay and volumes? First small cases with a law made up for
-// the purpose, then six pension reports from 2019 to 2026. Volumes come from the report's tables, so what is tested is the rate, the value, the level, the
-// federal money and how they work on each other, not how many people pay or draw a pension.
+// Small cases with a law made up for the purpose. Whether the loop says what the government's own calculation says is tested in cases/.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { fileURLToPath } from "node:url";
-import { open } from "../../packages/records/index.ts";
 import * as finance from "../../rules/de/pension/finance.ts";
-import { lawKnownOn } from "../../rules/de/pension/law.ts";
-import type { ValueInputs, YearRow } from "../../rules/de/pension/types.ts";
+import type { PensionLaw, YearRow } from "../../rules/de/pension/types.ts";
 import * as value from "../../rules/de/pension/value.ts";
-import { type LoopInput, type LoopLaw, run } from "./index.ts";
-import { lawExtras, reportCase, type ReportCase } from "./report-case.test-helper.ts";
+import { type LoopInput, run } from "./index.ts";
 
 const rules = { ...value, ...finance };
-const ledger = open(fileURLToPath(new URL("../../data/facts/de-pensions", import.meta.url)));
 
-const plainLaw: LoopLaw = {
+const plainLaw: PensionLaw = {
   knownOn: "2026-01-01",
   valueRules: () => ({ ageingWeight: 0.25, insuredPayCorrection: true, guarantee: "no cut at all", catchUp: "halve rises" }),
   saving: () => 0.04,
@@ -25,9 +18,23 @@ const plainLaw: LoopLaw = {
   rateLimits: () => ({}),
   rateFixed: () => undefined,
   federalSpecial: () => 0,
+  federalSpecialStays: () => 0,
+  federalSpecialGeneral: () => 0,
+  notionalRate: () => false,
+  firstRise: () => undefined,
+  reserveNotCounted: () => 0,
+  preliminaryPay: () => false,
+  healthExtraShared: () => true,
+  rehabFactor: () => 1,
+  rehabLimit: () => undefined,
   federalRefundsFloor: () => false,
+  levelByFormula: () => true,
+  eastSubsidyFollowsPensions: () => false,
+  contributionsOnce: () => 0,
+  contributionsLost: () => 0,
   retirementAge: () => 804,
   longInsuredAge: () => 780,
+  earliestAge: () => 756,
   extraVolume: () => 0,
 };
 
@@ -109,7 +116,7 @@ test("a guaranteed level: the budget pays its cost, first by averages of the yea
   const start = standstill();
   const points = start.volumes.points.map((_, i) => 1.03 ** i);
   const pay = start.path.pay.map(() => 0.03);
-  const law: LoopLaw = {
+  const law: PensionLaw = {
     ...plainLaw,
     valueRules: (year) => ({ ...plainLaw.valueRules(year), catchUp: year <= 2033 ? "in full" : "halve rises" }),
     floorLevel: (year) => (year <= 2033 ? 0.48 : undefined),
@@ -147,7 +154,7 @@ test("payment to the miners' insurance for lost contributors: follows average pa
 
 test("the value without the guaranteed level follows section 68 alone: it falls where section 68a keeps the real one", () => {
   const start = standstill();
-  const law: LoopLaw = {
+  const law: PensionLaw = {
     ...plainLaw,
     valueRules: (year) => ({ ...plainLaw.valueRules(year), catchUp: "in full" }),
     floorLevel: () => 0.4,
@@ -164,7 +171,7 @@ test("the value without the guaranteed level follows section 68 alone: it falls 
 
 test("the value stays with the guaranteed level even after a year in which it only did not fall (section 255i)", () => {
   const start = standstill();
-  const law: LoopLaw = { ...plainLaw, valueRules: (year) => ({ ...plainLaw.valueRules(year), catchUp: "in full" }), floorLevel: () => 0.48 };
+  const law: PensionLaw = { ...plainLaw, valueRules: (year) => ({ ...plainLaw.valueRules(year), catchUp: "in full" }), floorLevel: () => 0.48 };
   const pay = start.path.pay.map((_, i) => ({ 2031: -0.02, 2032: 0.01 })[2029 + i] ?? 0);
   const rows = run({ ...start, history: { ...start.history, following: true }, path: { ...start.path, pay, insuredPay: pay }, law, to: 2033 });
   assert.deepEqual(rows.slice(2).map(({ value, rule }) => [value, rule]), [[40, "no cut"], [40, "no cut"]]);
@@ -174,7 +181,7 @@ test("a law may set net pay and the cuts to make up anew for one year", () => {
   const start = standstill();
   const pay = yearly(2029, 0, 2030, 0.03);
   const valueWith = (byLaw: { catchUpBefore?: number; netPayBefore?: number }, floor?: number) => {
-    const law: LoopLaw = { ...plainLaw, setByLaw: (year) => (year === 2031 ? byLaw : {}), floorLevel: () => floor };
+    const law: PensionLaw = { ...plainLaw, setByLaw: (year) => (year === 2031 ? byLaw : {}), floorLevel: () => floor };
     return run({ ...start, path: { ...start.path, pay, insuredPay: pay }, law, to: 2031 })[1]!.value;
   };
   assert.equal(valueWith({}), 41.2);
@@ -207,7 +214,7 @@ test("a highest rate: the budget fills the reserve up to its lowest level and ca
 
 test("the lower rate for federal money counts once, and only for a rise above the limit (section 287h)", () => {
   const start = standstill();
-  const law: LoopLaw = { ...plainLaw, reserveMonths: () => ({ lowest: 0.3, highest: 1.5 }), firstRise: { above: 0.186, lowestMonths: 0.2 } };
+  const law: PensionLaw = { ...plainLaw, reserveMonths: () => ({ lowest: 0.3, highest: 1.5 }), firstRise: () => ({ above: 0.186, lowestMonths: 0.2 }) };
   const poor = { ...start.accounts, reserve: 5000 };
   const childrenPerRate = (rate: number) => {
     const accounts = { ...poor, rate };
@@ -234,73 +241,37 @@ test("a cut of the general subsidy comes off the general one, for its year only"
   assert.deepEqual(rows.map(({ accounts }) => accounts.income.federalRaised), [16_000, 16_000, 16_000]);
 });
 
-/** The law of the day with the bills the report counts, and what PensionLaw does not carry. */
-const lawOf = ({ published }: ReportCase): LoopLaw => ({ ...lawKnownOn(published, { withBills: true }), ...lawExtras(published) });
-const federalOf = ({ accounts: { income } }: YearRow) => income.federalGeneral + income.federalAdditional + income.federalRaised;
-
-for (const year of [2019, 2021, 2022, 2023, 2025, 2026]) {
-  test(`the report of ${year}: rate, level, value and federal money of every year`, () => {
-    const input = reportCase(ledger, year);
-    const rows = run({ ...input, law: lawOf(input), rules });
-    assert.equal(input.expected.length, 14);
-    for (const expected of input.expected) {
-      const row = rows.find((r) => r.year === expected.year)!;
-      within(row.accounts.rate, expected.rate!, 0.002, `rate ${row.year}`);
-      within(row.level, expected.level!, 0.003, `level ${row.year}`);
-      within(row.value / expected.value!, 1, 0.004, `value ${row.year}`);
-      within(federalOf(row) / expected.federal!, 1, 0.015, `federal money ${row.year}`);
-    }
-  });
-}
-
-// The helper works volumes out of money and never looks at the ageing factor, which the reports print. Until 2021 it swings with the preliminary average pay.
-test("the ageing factor of every year as the reports print it", () => {
-  for (const [year, allowed] of [[2019, 0.002], [2020, 0.002], [2021, 0.002], [2022, 0.0006], [2023, 0.0006], [2025, 0.0006], [2026, 0.0006]] as const) {
-    const input = reportCase(ledger, year);
-    const factors = new Map<number, number>();
-    const pensionValue = (inputs: ValueInputs) => {
-      const result = value.pensionValue(inputs);
-      factors.set(inputs.year, result.ageingFactor);
-      return result;
-    };
-    run({ ...input, law: lawOf(input), rules: { ...rules, pensionValue } });
-    const printed = ledger.from(`rvb-${year}`).filter((f) => f.figure === "ageing_factor" && f.year > year);
-    assert.equal(printed.length, 14);
-    for (const f of printed) within(factors.get(f.year)!, f.value, allowed, `ageing factor ${f.year} in the report of ${year}`);
-  }
+test("contributions of one year only do not stay, and the ratio of the formula does not count them", () => {
+  const plain = run(standstill());
+  const once = run(standstill({ law: { ...plainLaw, contributionsOnce: (year) => (year === 2032 ? 9_500 : 0) } }));
+  const extra = (year: number) => once[year - 2030]!.accounts.income.compulsory - plain[year - 2030]!.accounts.income.compulsory;
+  assert.deepEqual([2031, 2032, 2033].map((year) => Math.round(extra(year))), [0, 9_500, 0]);
+  assert.deepEqual(once.map((row) => row.value), plain.map((row) => row.value));
 });
 
-test("the report of 2026: what the guaranteed level costs", () => {
-  const input = reportCase(ledger, 2026);
-  const rows = run({ ...input, law: lawOf(input), rules });
-  const printed = ledger.from("rvb-2026").filter((f) => f.figure === "income_floor_refund" && f.year > 2026);
-  assert.equal(printed.length, 14);
-  for (const { year, value: amount } of printed) {
-    const refund = rows.find((r) => r.year === year)!.accounts.income.floorRefund;
-    // One cent of the pension value moves the refund by 100 million, and from 2029 on we are up to four cents off.
-    within(refund / amount, 1, year <= 2028 ? 0.002 : 0.02, `refund ${year}`);
-  }
+test("contributions that a law takes away stay away, and nobody is counted as out of work for it", () => {
+  const lost = run(standstill({ law: { ...plainLaw, contributionsLost: (year) => (year === 2032 ? -2_000 : 0) } }));
+  assert.deepEqual([2031, 2032, 2036].map((year) => Math.round(lost[year - 2030]!.accounts.income.compulsory)), [300_000, 298_000, 298_000]);
+  assert.ok(lost.every((row) => row.value === 40));
 });
 
-// Volumes were worked out from the middle calculation. These two were not used for anything, so they show whether the loop reacts to pay as the report does.
-for (const [report, variant, change] of [[2025, "pay-low", -0.01], [2025, "pay-high", 0.01], [2026, "pay-low", -0.01], [2026, "pay-high", 0.01]] as const) {
-  test(`the report of ${report} with other pay (${variant}), volumes unchanged`, () => {
-    const input = reportCase(ledger, report);
-    const shifted = (growth: readonly number[]) => growth.map((g, i) => (input.path.from + i > report ? g + change : g));
-    const { pay, insuredPay, valueAddedTax } = input.path;
-    const path = { ...input.path, pay: shifted(pay), insuredPay: shifted(insuredPay), valueAddedTax: shifted(valueAddedTax) };
-    const rows = run({ ...input, path, law: lawOf(input), rules });
-    const figures = ledger.from(`rvb-${report}`).filter((f) => f.variant === `${variant}/work-middle`);
-    for (const row of rows.slice(1)) {
-      const printed = (figure: string) => figures.find((f) => f.figure === figure && f.year === row.year)!.value;
-      within(row.accounts.rate, printed("contribution_rate"), 0.002, `rate ${row.year}`);
-      within(row.level, printed("level_before_tax"), 0.003, `level ${row.year}`);
-      within(row.value / printed("pension_value"), 1, 0.005, `value ${row.year}`);
-    }
-  });
-}
+test("a second area that catches up: more pensions, more of the general subsidy where the law says so, the same ratio", () => {
+  const start = standstill();
+  const index = start.volumes.points.map((_, i) => 1.005 ** i);
+  const volumes = { ...start.volumes, points: index, contributors: index, secondArea: { pensions: index, contributions: index, perFirstArea: index } };
+  const [plain, follows] = [false, true].map((yes) => run({ ...start, volumes, law: { ...plainLaw, eastSubsidyFollowsPensions: () => yes } }));
+  assert.ok(plain!.every((row) => row.value === 40));
+  assert.equal(plain![1]!.accounts.income.federalGeneral, 60_000);
+  assert.ok(Math.abs(follows![1]!.accounts.income.federalGeneral - 60_300) < 1e-6);
+});
 
-/** Rates and levels are printed in tenths of a point: the last bit of a binary number is not a miss. */
-function within(is: number, should: number, tolerance: number, what: string): void {
-  assert.ok(Math.abs(is - should) <= tolerance + 1e-9, `${what}: ${is.toFixed(4)} instead of ${should.toFixed(4)}`);
-}
+test("the level before 2019: value of the whole year, all pay, and only the part of the rates that employees pay in fact", () => {
+  const start = standstill();
+  // Pay rises by 3% in 2031, the value a year later; insured pay stands still, so the formula of 2033 sees more than all pay.
+  const path = { ...start.path, pay: start.path.pay.map((_, i) => (i === 2 ? 0.03 : 0)) };
+  const law = { ...plainLaw, levelByFormula: () => false };
+  const rows = run({ ...start, path, law, history: { ...start.history, paidOfRates: 0.8 } });
+  const [first, second, third] = rows as [YearRow, YearRow, YearRow];
+  assert.ok(Math.abs(first.level / second.level - 1.03) < 0.0002);
+  assert.ok(Math.abs(third.level / second.level - (1 + third.value / second.value) / 2) < 0.0002);
+});

@@ -4,14 +4,14 @@ import { globSync, readFileSync } from "node:fs";
 import { join, posix } from "node:path";
 import ts from "typescript";
 
-const LAYERS = ["packages", "rules", "blocks"];
+const LAYERS = ["packages", "rules", "blocks", "cases"];
 /** These bring everything together and may use all of the project, but nothing from outside. They may still be empty. */
 const TOP = ["paths", "replays", "views"];
 const LONGEST_LINE = 160;
 /** Each rule looks at one piece of code and gives the reason if it is broken there. */
 const RULES = [
   { layers: [...LAYERS, ...TOP], breach: wrongImport },
-  { layers: ["rules", "blocks"], breach: outsideWorld },
+  { layers: ["rules", "blocks", "cases"], breach: outsideWorld },
   { layers: ["rules", "blocks"], breach: amount },
   { layers: ["packages", "blocks"], breach: country },
 ];
@@ -47,7 +47,7 @@ export function problemsIn(file, text) {
 /** Lists of planted mistakes belong to the tests. No other code may import either of them, so nothing can hide there. */
 const isTest = (file) => /\.test\.|\/mistakes\.ts$/.test(file);
 const layerOf = (file) => file.split("/")[0];
-/** What belongs together: blocks/people, packages/money, rules/de/pension. */
+/** What belongs together: blocks/people, packages/money, cases/de, rules/de/pension. */
 const ownFolder = (file) => posix.dirname(file).split("/").slice(0, layerOf(file) === "rules" ? 3 : 2).join("/");
 
 const ownCountry = (file) => file.split("/").slice(0, 2).join("/");
@@ -58,11 +58,15 @@ function wrongImport(node, file) {
   return `may not import ${link.to}${mayImport(file, { ...link, onlyTypes: true }) ? ', only its types with "import type"' : ""}`;
 }
 
-/** Blocks get the rules and the results of other blocks handed to them. So of these they may name the types and nothing else. */
+/**
+ * Blocks get the rules and the results of other blocks handed to them. So of these they may name the types and nothing else. A case puts the parts together for
+ * one country: it reads files and uses blocks and the law of its own country. Paths are handed to it.
+ */
 function mayImport(file, { to, onlyTypes }) {
   const from = (...folders) => folders.some((folder) => to.startsWith(`${folder}/`));
   if (isTest(to)) return false; // tests are not checked
   if (TOP.includes(layerOf(file))) return from(...LAYERS, ...TOP, "data") || to.startsWith("node:");
+  if (layerOf(file) === "cases") return from("packages", "blocks", `rules/${file.split("/")[1]}`, ownFolder(file)) || to === "node:fs";
   if (layerOf(file) === "packages") return from("packages") || to.startsWith("node:");
   if (to.endsWith(".json")) return from(ownFolder(file));
   if (from("packages/money", ownFolder(file))) return true;

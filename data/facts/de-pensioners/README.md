@@ -1,6 +1,6 @@
 # Pensions in payment and new pensions, Germany
 
-Used by `blocks/pensioners/`. All read on 2026-12-25. Tables are read by the scripts in `extract/` and checked by their printed sums. `raw/` holds the ministry's Excel files and stays out of the repository
+Used by `cases/de/pensioners.ts`. All read on 2026-12-25. Tables are read by the scripts in `extract/` and checked by their printed sums. `raw/` holds the ministry's Excel files and stays out of the repository
 (`.gitignore`); the scripts fetch them again. PDFs are kept by `tools/source.mjs`.
 
 | File | What | Source | Pages | Made by |

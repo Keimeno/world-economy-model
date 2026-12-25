@@ -1,13 +1,15 @@
-// Puts the forecast back to past years, next to what came and to a simple rule. replay.test.ts scores it and keeps the tables in README.md true.
+// Germany's pensioners: the figures, the law and the people that the block pensioners needs, as they were known at the end of any year.
+import { bySex, OLDEST, peopleIn, type History } from "../../blocks/people/history.ts";
+import { pastDeathRates } from "../../blocks/people/learn.ts";
+import { survivors } from "../../blocks/people/project.ts";
+import { projectWithRanges } from "../../blocks/people/ranges.ts";
+import type { People } from "../../blocks/people/types.ts";
+import type { AgesInLaw, Profile, StartRules } from "../../blocks/pensioners/points.ts";
+import { earliestAge } from "../../rules/de/pension/early-ages.ts";
 import { agesFor } from "../../rules/de/pension/points.ts";
-import { bySex, OLDEST, peopleIn, sum, type History } from "../people/history.ts";
-import { pastDeathRates } from "../people/learn.ts";
-import { projectWithRanges } from "../people/ranges.ts";
-import { survivors } from "../people/project.ts";
-import type { People } from "../people/types.ts";
-import type { Facts } from "./facts.ts";
-import { learn, SETTINGS, type Settings } from "./learn.ts";
-import { points, yearAverage, type AgesInLaw, type Position, type Profile } from "./points.ts";
+import { cells, openLedger, readPeople, text } from "./facts.ts";
+import { readFacts, type Facts } from "./pensioner-tables.ts";
+import { learn, SETTINGS, type Settings } from "./profile.ts";
 
 /** Cost of one part of a law in a year, as the bill put it. */
 export type Cost = { readonly law: string; readonly published: string; readonly part: string; readonly year: number; readonly cost: number };
@@ -21,6 +23,30 @@ export type World = {
   /** Pensions and the health subsidy on them, million euros. */
   readonly spending: ReadonlyMap<number, number>;
 };
+
+const TODAY = "2026-12-25";
+
+/** Everything from data/facts/ as it stands today. What a forecast may use of it is decided by the functions below. */
+export function loadWorld(): World {
+  const ledger = openLedger();
+  const figure = (name: string, about: string | number, place = "DE") => ledger.known(name, about, { place, world: TODAY })?.value;
+  const years = Array.from({ length: 23 }, (_, i) => 2003 + i);
+
+  // After 2023 the regulations print no equivalent pensioners. They are worked out the same way: all pensions divided by a pension with 45 points.
+  const value = (year: number) => figure("pension_value", `${year}-07-01`) ?? figure("pension_value", `${year}-07-01`, "DE-W")!;
+  const worked = (year: number) => figure("spending_pensions", year)! / (45 * 6 * (value(year - 1) + value(year))) * 1000;
+  const official = new Map(years.map((year) => [year, figure("equivalent_pensioners", year) ?? worked(year)]));
+  const spending = new Map(years.map((year) => [year, figure("spending_pensions", year)! + figure("spending_health", year)!]));
+
+  const later = [2020, 2021, 2022, 2023, 2024, 2025].flatMap((year) => ["DE-W", "DE-E"].map((place) =>
+    `${year}-07-01,${place},${figure("pension_value", `${year}-07-01`, place) ?? value(year)}`));
+  const values = `${text("de-pensioners/pension-values.csv").trim()}\n${later.join("\n")}`;
+  const eastShare = figure("equivalent_pensioners", 2003, "DE-E")! / figure("equivalent_pensioners", 2003)!;
+  const facts = readFacts({ stock: text("de-pensioners/stock-by-age.csv"), series: text("de-pensioners/time-series.csv"), values }, eastShare);
+  const costs = cells(text("de-pensioners/laws.csv")).map(([law, published, part, year, cost]): Cost => (
+    { law: law!, published: published!, part: part!, year: Number(year), cost: Number(cost) }));
+  return { facts, history: readPeople(), costs, official, spending };
+}
 
 /** What the laws add to the volume against the year before, as known at the end of `knownIn`. Costs between the years a bill names lie on a line. */
 export function extraVolume(world: World, year: number, knownIn: number): number {
@@ -36,12 +62,12 @@ export function extraVolume(world: World, year: number, knownIn: number): number
   return (1 + all(year)) / (1 + all(year - 1)) - 1;
 }
 
-type Ageing = Pick<AgesInLaw, "retirementAge" | "longInsuredAge">;
-
 /** Retirement ages as the law stood at the end of a year: 65 for everybody until the law of 20 April 2007, 65 after 45 years until that of 23 June 2014. */
-export function agesAt(knownIn: number): Ageing {
+export function agesAt(knownIn: number): StartRules {
+  const retirementAge = (born: number) => (knownIn < 2007 ? 65 * 12 : agesFor(born).regular);
   return {
-    retirementAge: (born) => (knownIn < 2007 ? 65 * 12 : agesFor(born).regular),
+    retirementAge,
+    earliestAge: (sex, born) => earliestAge(sex, born, retirementAge),
     longInsuredAge: (born) => (knownIn < 2014 ? 65 * 12 : agesFor(born).after45Years),
   };
 }
@@ -57,6 +83,7 @@ export function lawAt(world: World, knownIn: number, extraKnownIn = knownIn): Ag
   const shown = knownIn > FIRST_SHOWN, ages = agesAt(knownIn), costs = shown ? world.costs.filter((c) => c.part !== SHOWN) : world.costs;
   return {
     retirementAge: ages.retirementAge,
+    earliestAge: ages.earliestAge,
     longInsuredAge: shown ? ages.longInsuredAge : () => 65 * 12,
     extraVolume: (year) => extraVolume({ ...world, costs }, year, extraKnownIn),
   };
@@ -97,44 +124,4 @@ function join(first: People, later: People): People {
 export function profileAt(world: World, year: number, settings: Settings = SETTINGS): Profile {
   const ahead = projectWithRanges(world.history, year, year + 1).middle;
   return learn(world.facts, join(peopleIn(world.history, 1992, year), ahead), year, agesAt(year - 1), settings);
-}
-
-export type Case = {
-  readonly start: number;
-  readonly ahead: number;
-  /** Growth of the volume from the start, 1 = none. */
-  readonly came: number;
-  readonly own: number;
-  /** Points per person aged 65 and older stay as they are, same people. */
-  readonly simple: number;
-  readonly at: (position: Position) => number;
-};
-
-export type View = { readonly people: "forecast" | "real"; readonly laws: "known then" | "all" };
-
-/**
- * All cases of one starting year, seen from its end: laws and people of that year are known, spending and pensions only of the year before. With
- * `laws: "all"` the retirement ages of 2007 and the extra volume of later laws are handed in, the latter to the simple rule too.
- */
-export function casesOf(world: World, start: number, ahead: readonly number[], view: View, settings: Settings = SETTINGS): Case[] {
-  const to = start + Math.max(...ahead) + 1, { history, official } = world;
-  const people = view.people === "real" ? realPeople(history, start, to) : projectWithRanges(history, start, to).middle;
-  const law = view.laws === "all" ? lawAt(world, Math.max(start, 2007), Infinity) : lawAt(world, start), profile = profileAt(world, start - 1, settings);
-  const run = (position: Position) => points(people, profile, law, start, position), middle = run({});
-  const simple = simpleRule(people, law);
-  return ahead.filter((h) => official.has(start + h)).map((h) => ({
-    start, ahead: h, own: middle[h]!, simple: simple[h]!,
-    came: official.get(start + h)! / official.get(start)!,
-    at: (position: Position) => run(position)[h]!,
-  }));
-}
-
-export function simpleRule(people: People, law: AgesInLaw): number[] {
-  let byLaw = 1;
-  const old = Array.from({ length: people.men.length - 1 }, (_, i) => {
-    const persons = yearAverage(people, people.from + i);
-    if (i > 0) byLaw *= 1 + law.extraVolume(people.from + i);
-    return byLaw * (sum(persons.men, 65) + sum(persons.women, 65));
-  });
-  return old.map((n) => n / old[0]!);
 }

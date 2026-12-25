@@ -1,12 +1,13 @@
-// Puts the forecast back to past dates, next to what came and to a simple rule. replay.test.ts scores it and keeps the tables in README.md true.
-import { OLDEST, readHistory, sum, type History, type PlaceFile } from "./history.ts";
-import { SETTINGS, type Settings } from "./learn.ts";
-import { projectWithRanges, type Range } from "./ranges.ts";
+// Puts the forecast back to past dates, next to what came and to a simple rule. replay.test.ts scores it and keeps the tables in blocks/people/README.md true.
+import { OLDEST, readHistory, sum, type History, type PlaceFile } from "../../blocks/people/history.ts";
+import { SETTINGS, type Settings } from "../../blocks/people/learn.ts";
+import { projectWithRanges, type Range } from "../../blocks/people/ranges.ts";
 
 export const GROUPS = ["under 20", "20 to 64", "65 to 84", "85 and older"];
 const FROM = [0, 20, 65, 85, OLDEST + 1];
 export const AHEAD = [5, 10, 15, 20];
-export const STARTS = [1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020];
+/** None from 2015 on: those years are locked until the one final test (replays/de-pensions/README.md). */
+export const STARTS = [1980, 1985, 1990, 1995, 2000, 2005, 2010];
 /** Settings were chosen on starts up to this one. */
 export const CHOSEN_UP_TO = 2000;
 

@@ -73,13 +73,11 @@ test("with the migration that the Federal Statistical Office assumes, there are 
   const { middle } = learn(germany, 2025), { migration } = middle, net = sum(migration.men) + sum(migration.women);
   /** Aged 20 to 66 at the end of `last`, in millions, if net migration goes from `first` in 2025 to `later` in 2030 and stays there. */
   const working = (first: number, later: number, last: number) => {
-    let now = peopleIn(germany, 2025);
-    for (let year = 2025; year <= last; year += 1) {
+    const { men, women } = project(peopleIn(germany, 2025), (year) => {
       const share = (first + (later - first) * Math.min(1, (year - 2025) / 5)) / net;
-      const next = project(now, { ...middle, migration: bySex((sex) => migration[sex].map((n) => n * share)) }, year + 1);
-      now = { ...next, from: year + 1, men: next.men.slice(1), women: next.women.slice(1) };
-    }
-    return (sum(now.men[0]!, 20, 67) + sum(now.women[0]!, 20, 67)) / 1e6;
+      return { ...middle, migration: bySex((sex) => migration[sex].map((n) => n * share)) };
+    }, last + 1);
+    return (sum(men.at(-1)!, 20, 67) + sum(women.at(-1)!, 20, 67)) / 1e6;
   };
   // 16th coordinated projection, statement of 11 December 2025, pages 10 and 17: variants 3, 1 and 2.
   for (const [first, later, last, official] of [[300_000, 350_000, 2040, 48.0], [150_000, 150_000, 2040, 45.4], [225_000, 250_000, 2045, 46.5]] as const) {

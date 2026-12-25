@@ -1,15 +1,14 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { peopleIn } from "../people/history.ts";
-import type { People } from "../people/types.ts";
-import { contributors } from "./contributors.ts";
-import { bySex, GROUPS, workHistory, type WorkHistory } from "./history.ts";
-import { rates, SETTINGS } from "./rates.ts";
-import { AHEAD, between, bias, counted, held, miss, STARTS } from "./replay.ts";
-import { abroadCases, choice, gap, germanCases, germanLaw, TREND_KEPT, TREND_YEARS } from "./results.ts";
-import { count, employees, germanHistory, history, official, payOf, people, YEARS } from "./test-data.ts";
+import { peopleIn } from "../../blocks/people/history.ts";
+import type { People } from "../../blocks/people/types.ts";
+import { contributors } from "../../blocks/work/contributors.ts";
+import { bySex, GROUPS, workHistory, type WorkHistory } from "../../blocks/work/history.ts";
+import { rates } from "../../blocks/work/rates.ts";
+import { AHEAD, between, bias, counted, held, miss, STARTS } from "../../blocks/work/replay.ts";
+import { count, employees, gap, germanCases, germanHistory, germanLaw, history, official, paidEmployees as own, payOf, people, YEARS } from "./work.ts";
 
-const pay = payOf(2003), own = (year: number) => counted(employees, pay, year), at65 = () => 65 * 12;
+const pay = payOf(2003), at65 = () => 65 * 12;
 const near = (actual: number, expected: number, off: number, what: string) => assert.ok(Math.abs(actual - expected) <= off,
   `${what}: ${actual} instead of ${expected}`);
 const sum = (list: readonly number[]) => list.reduce((a, b) => a + b, 0);
@@ -36,7 +35,7 @@ test("a census moves the count of people, not the share who work", () => {
   assert.deepEqual([...germanHistory.breaks], [2011, 2023]);
   for (const census of germanHistory.breaks) assert.ok(outOfLine(history, census) < 0.01, `${census}: ${outOfLine(history, census)}`);
   assert.ok(outOfLine(workHistory(peopleIn(germanHistory, 1999, 2025), employees), 2011) > 0.025, "without the correction 2011 stands out");
-  assert.deepEqual(people.men.at(-1), germanHistory.people.get(2025)!.men, "after the last census nothing is changed");
+  assert.deepEqual(people.men.at(-1), germanHistory.people.get(2026)!.men, "after the last census nothing is changed");
 });
 
 test("the index follows the official contributors, and the gap has known parts", () => {
@@ -97,20 +96,6 @@ test("the index does not depend on the size of the country or on the currency", 
   const dearer = bySex((sex) => pay[sex].map((x) => 10 * x));
   contributors(twice, r, dearer).forEach((x, i) => near(x, index[i]!, 1e-12, `${i}`));
   assert.equal(GROUPS.length, employees.get(2020)!.men.length);
-});
-
-test("the rule was the best of nine in other countries, without Germany and without years after 2014", () => {
-  const tried = TREND_YEARS.flatMap((trendYears) =>
-    TREND_KEPT.map((trendKept) => ({ trendYears, trendKept, off: choice(abroadCases({ trendYears, trendKept })) })));
-  const best = tried.reduce((a, b) => (b.off < a.off ? b : a));
-  assert.deepEqual({ trendYears: best.trendYears, trendKept: best.trendKept }, SETTINGS);
-  const cases = abroadCases(SETTINGS);
-  assert.ok(cases.every((c) => c.start + c.ahead <= 2014));
-  for (const ahead of AHEAD) {
-    const some = cases.filter((c) => c.ahead === ahead);
-    assert.ok(miss(some, "rule") < miss(some, "stays"), `${ahead} years ahead`);
-    assert.ok(held(some) > 0.7 && held(some) < 0.9, `80% ranges held in ${held(some)}`);
-  }
 });
 
 const german = germanCases();

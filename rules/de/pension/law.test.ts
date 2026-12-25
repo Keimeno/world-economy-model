@@ -15,8 +15,9 @@ const nameOf = (e: LawEntry): string => `${e.what} ${e.part ?? ""} from ${e.from
 
 /** Day of each pension report. */
 const REPORTS: Readonly<Record<number, string>> = {
-  2005: "2006-03-09", 2006: "2006-12-05", 2012: "2012-11-29", 2013: "2013-11-20", 2017: "2017-11-30", 2018: "2018-12-03", 2020: "2020-12-01", 2023: "2023-11-30", 2024: "2024-12-02",
-  2025: "2025-11-28", 2026: "2026-12-03",
+  2005: "2006-03-09", 2006: "2006-12-05", 2007: "2007-11-22", 2008: "2008-11-21", 2009: "2009-11-20", 2010: "2010-11-29", 2011: "2011-11-16", 2012: "2012-11-29",
+  2013: "2013-11-20", 2014: "2014-11-20", 2015: "2015-11-30", 2017: "2017-11-30", 2018: "2018-12-03", 2019: "2019-12-03", 2020: "2020-12-01", 2021: "2021-12-01",
+  2023: "2023-11-30", 2024: "2024-12-02", 2025: "2025-11-28", 2026: "2026-12-03",
 };
 const inReport = (year: number) => lawKnownOn(REPORTS[year]!, { withBills: true });
 const inForceAtReport = (year: number) => lawKnownOn(REPORTS[year]!);
@@ -39,9 +40,26 @@ const ALLOWED: Readonly<Record<string, (v: LawEntry["value"]) => boolean>> = {
   rateFixed: between(0.18, 0.2),
   federalSpecial: between(-5_000, 10_000),
   federalRefundsFloor: (v) => typeof v === "boolean",
+  firstRiseAbove: between(0.186, 0.186),
+  firstRiseLowest: between(0.2, 0.2),
+  notionalRate: (v) => typeof v === "boolean",
+  preliminaryPay: (v) => typeof v === "boolean",
+  healthExtraShared: (v) => typeof v === "boolean",
+  reserveNotCounted: between(0, 2_000),
+  rehabFactor: between(0.98, 1.02),
+  rehabLimit: between(8_000, 10_000),
+  rehabOver: between(0, 500),
   retirementAge: between(65 * 12, 67 * 12),
   longInsuredAge: between(63 * 12, 65 * 12),
   extraVolume: between(-0.02, 0.02),
+  levelByFormula: (v) => typeof v === "boolean",
+  eastSubsidyFollowsPensions: (v) => typeof v === "boolean",
+  contributionsOnce: between(9_000, 11_000),
+  contributionsLost: between(-2_500, 0),
+  heldBack: between(0, 0.005),
+  averagePay: between(28_000, 40_000),
+  careRate: between(0.017, 0.0305),
+  unemploymentRate: between(0.025, 0.065),
 };
 const ADDS_UP = ["federalSpecial", "extraVolume"];
 
@@ -210,6 +228,53 @@ test("report 2026 (21/9300): the law of 2025 and 4.2 billion less in 2027", () =
   assert.deepEqual(law.reserveMonths(2028), { lowest: 0.3, highest: 1.5 }); // page 28
   assert.deepEqual([law.rateLimits(2028), law.rateFixed(2027)], [{}, undefined]);
   assert.deepEqual([law.retirementAge(1961), law.longInsuredAge(1961)], [798, 774]); // 66 years and 6 months, 64 years and 6 months
+});
+
+test("federal money and the reserve: which rate counts, what is left out, and when the bills of 2024 and 2025 change that", () => {
+  const rise = { above: 0.186, lowestMonths: 0.2 };
+  assert.deepEqual([2023, 2024, 2025].map((report) => inReport(report).firstRise(2028)), [undefined, rise, rise]); // § 287h
+  assert.equal(inForceAtReport(2025).firstRise(2028), undefined);
+  assert.equal(lawKnownOn("2025-03-25", { withBills: true }).firstRise(2028), undefined);
+  assert.deepEqual([2025, 2026].map(inReport(2023).notionalRate), [true, true]); // § 213 (2)
+  assert.deepEqual([2025, 2026].map(inReport(2026).notionalRate), [true, false]);
+  assert.deepEqual(years(2021, 2026).map(inReport(2020).reserveNotCounted), [0, 500, 1000, 1500, 2000, 0]); // § 287 (3)
+  assert.equal(inReport(2023).reserveNotCounted(2025), 0);
+  // § 213 (2a) comes off the general subsidy, the 409 and 1,200 million off the raised amount, and what is part of a new starting amount off neither.
+  assert.deepEqual([2013, 2014, 2017].map(inReport(2013).federalSpecialGeneral), [-1340, -1590, -340]);
+  assert.deepEqual([2024, 2025, 2026].map(inReport(2025).federalSpecialGeneral), [-340, 0, 0]);
+  assert.deepEqual([2024, 2025, 2026].map((y) => onlyIn(inReport(2025), y)), [-1200 - 340 - 409, -1200, -1200]);
+});
+
+test("contributions that came early or fell away, and the subsidy for the East", () => {
+  assert.deepEqual([2005, 2006, 2007].map(inReport(2005).contributionsOnce), [0, 9_500, 0]); // page 33
+  assert.equal(inReport(2006).contributionsOnce(2006), 10_500); // page 33
+  assert.deepEqual([2006, 2007, 2008].map(inReport(2005).contributionsLost), [0, -2_200, 0]); // page 9
+  assert.deepEqual([2010, 2011, 2012].map(inReport(2010).contributionsLost), [0, -1_850, 0]); // page 77
+  assert.deepEqual([2025, 2026].map(inReport(2017).eastSubsidyFollowsPensions), [true, false]); // § 287e
+  assert.equal(inReport(2015).eastSubsidyFollowsPensions(2026), true);
+});
+
+test("the pension level: what it compares, and the other contribution rates", () => {
+  assert.deepEqual([2018, 2019].map(inReport(2018).levelByFormula), [false, true]); // § 154 (3a)
+  assert.equal(inReport(2017).levelByFormula(2031), false);
+  assert.deepEqual([2007, 2008, 2009].map(inReport(2007).careRate), [0.017, 0.01825, 0.0195]); // page 29
+  assert.deepEqual([2006, 2007].map(inReport(2005).unemploymentRate), [0.065, 0.045]);
+  assert.deepEqual([2007, 2008].map(inReport(2007).unemploymentRate), [0.042, 0.033]); // page 29
+  assert.deepEqual([2010, 2011].map(inReport(2009).unemploymentRate), [0.028, 0.03]); // page 26
+  assert.deepEqual([2018, 2019, 2023].map(inReport(2018).unemploymentRate), [0.03, 0.025, 0.026]);
+  // Average pay of 2007 comes by a decree of December 2008, whose income limit for 2009 the report of November prints.
+  assert.deepEqual([2006, 2007, 2008].map(inReport(2008).averagePay), [29_494, 29_951, undefined]);
+  assert.equal(inForceAtReport(2008).averagePay(2007), undefined);
+});
+
+test("average pay for counting contributors, the additional health rate, and rehabilitation", () => {
+  assert.deepEqual([inReport(2020).preliminaryPay(2025), inReport(2023).preliminaryPay(2025)], [true, false]); // § 68 (4)
+  assert.deepEqual([2018, 2019].map(inReport(2018).healthExtraShared), [false, true]); // § 249a SGB V
+  assert.equal(inForceAtReport(2018).healthExtraShared(2019), false);
+  assert.deepEqual([2013, 2014, 2031, 2050, 2051].map(inReport(2026).rehabFactor), [1, 1.0192, 0.9863, 0.9978, 1]); // § 287b
+  assert.equal(inReport(2013).rehabFactor(2014), 1);
+  assert.deepEqual(inReport(2026).rehabLimit(2026), { limit: 8700, overBefore: 58 }); // pages 27 and 51
+  assert.deepEqual([inReport(2026).rehabLimit(2027), inReport(2025).rehabLimit(2026)], [undefined, undefined]);
 });
 
 // Whole tables from the gazettes and the bills.

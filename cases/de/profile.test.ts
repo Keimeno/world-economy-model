@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { bySex, peopleIn, type Ages, type BySex } from "../people/history.ts";
-import { fitStarts, learn } from "./learn.ts";
-import { startAges, startedShare, yearAverage } from "./points.ts";
-import { agesAt, casesOf, extraVolume, lawAt, type World } from "./replay.ts";
-import { loadWorld } from "./testing.ts";
+import { bySex, peopleIn, type Ages, type BySex } from "../../blocks/people/history.ts";
+import { startAges, startedShare, yearAverage } from "../../blocks/pensioners/points.ts";
+import { agesAt, extraVolume, lawAt, loadWorld, type World } from "./pensioners.ts";
+import { casesOf } from "./pensioners-replay.ts";
+import { fitStarts, learn } from "./profile.ts";
 
 const world = loadWorld();
 

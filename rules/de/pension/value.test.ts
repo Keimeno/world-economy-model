@@ -46,6 +46,14 @@ for (const example of examples) {
   });
 }
 
+test("a part of the rise is held back, as in the model of the report of 2005", () => {
+  const inputs = official(2005);
+  const flat = { ...inputs, valueBefore: 100, pay: { ...inputs.pay, last: 103, beforeLast: 100 }, rate: { last: 0.2, beforeLast: 0.2 },
+    saving: { last: 0.04, beforeLast: 0.04 }, ratio: { last: 0.5, beforeLast: 0.5 } };
+  assert.equal(pensionValue(flat).value, 103);
+  assert.equal(pensionValue({ ...flat, rules: { ...flat.rules, heldBack: 0.004 } }).value, 102.59);
+});
+
 test("fed with its own results it walks from 2005 to 2026 without losing a cent", () => {
   let last = pensionValue(complete(national[0]!));
   for (const example of national.slice(1)) {

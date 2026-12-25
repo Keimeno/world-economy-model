@@ -2,12 +2,12 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { projectWithRanges } from "../people/ranges.ts";
-import { points } from "./points.ts";
-import { casesOf, extraVolume, lawAt, profileAt, realPeople, type Case, type View } from "./replay.ts";
-import { loadWorld } from "./testing.ts";
+import { projectWithRanges } from "../../blocks/people/ranges.ts";
+import { points } from "../../blocks/pensioners/points.ts";
+import { extraVolume, lawAt, loadWorld, profileAt, realPeople } from "./pensioners.ts";
+import { casesOf, type Case, type View } from "./pensioners-replay.ts";
 
-const world = loadWorld(), readme = readFileSync(new URL("README.md", import.meta.url), "utf8");
+const world = loadWorld(), readme = readFileSync(new URL("../../blocks/pensioners/README.md", import.meta.url), "utf8");
 /** Starting years from 2015 on are locked (BUILD.md) and not scored here. */
 const STARTS = Array.from({ length: 10 }, (_, i) => 2005 + i), AHEAD = [1, 3, 5, 10];
 const VIEWS: readonly { readonly name: string; readonly view: View }[] = [

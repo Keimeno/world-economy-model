@@ -13,6 +13,7 @@ planted on purpose ([trial](prototypes/standards-trial/README.md)), and against 
 | `packages/runner` | checks a question, runs it with and without the change, makes ranges, scores replays | money, records, blocks |
 | `rules/<country>/` | the law of one country: its own code, its numbers as dated data | money |
 | `blocks/` | people, work and pay, pension money, households | money, the rules it is handed |
+| `cases/<country>/` | puts the parts together for one country: reads its figures, names it | records, money, runner, blocks, the law of that country, files |
 | `paths/` | yearly paths of pay, jobs, prices, interest, migration: official, low, high, or from an experiment | data, no code |
 | `experiments/` | one folder per experiment on the economy and the world; writes paths | effects, data, its own code |
 | `effects/` | short checked list of effect sizes: range, situation, link to the notes | data, no code |

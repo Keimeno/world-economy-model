@@ -9,7 +9,7 @@ import { lostLines } from "./check.mjs";
 import { problemsIn } from "./check-structure.mjs";
 
 const TOOLS = import.meta.dirname, ROOT = join(TOOLS, "..");
-const BLOCK = "blocks/work/run.ts", RULE = "rules/de/pension/value.ts", PACKAGE = "packages/runner/index.ts";
+const BLOCK = "blocks/work/run.ts", RULE = "rules/de/pension/value.ts", PACKAGE = "packages/runner/index.ts", CASE = "cases/de/report.ts";
 
 const REFUSED = [
   ["a block reads a file", BLOCK, `import { readFileSync } from "node:fs";`, /may not import node:fs$/],
@@ -40,6 +40,18 @@ const REFUSED = [
   ["a package uses a block", PACKAGE, `import { forecast } from "../../blocks/people/forecast.ts";`, /may not import blocks\//],
   ["a package uses a path", PACKAGE, `import { pay } from "../../paths/de/pay.ts";`, /may not import paths\//],
   ["a package is tied to one file with figures", PACKAGE, `import prices from "../../data/prices.json" with { type: "json" };`, /may not import data\/prices\.json$/],
+
+  ["a block uses a case", BLOCK, `import { reportCase } from "../../cases/de/report.ts";`, /may not import cases\/de\/report\.ts$/],
+  ["a block knows the types of a case", BLOCK, `import type { ReportCase } from "../../cases/de/report.ts";`, /may not import cases\/de\/report\.ts$/],
+  ["a package uses a case", PACKAGE, `import { reportCase } from "../../cases/de/report.ts";`, /may not import cases\//],
+  ["a law uses a case", RULE, `import { reportCase } from "../../../cases/de/report.ts";`, /may not import cases\//],
+  ["a case uses the law of another country", CASE, `import { pension } from "../../rules/se/pension/value.ts";`, /may not import rules\/se\/pension\/value\.ts$/],
+  ["a case uses the case of another country", CASE, `import { pensioners } from "../se/pensioners.ts";`, /may not import cases\/se\/pensioners\.ts$/],
+  ["a case fetches a path itself", CASE, `import { pay } from "../../paths/de/pay.ts";`, /may not import paths\//],
+  ["a case uses a replay", CASE, `import { score } from "../../replays/people/replay.ts";`, /may not import replays\//],
+  ["a case starts programs", CASE, `import { execFile } from "node:child_process";`, /may not import node:child_process$/],
+  ["a case takes code from a test", CASE, `import { within } from "./report.test.ts";`, /may not import cases\/de\/report\.test\.ts$/],
+  ["a case reads the clock", CASE, `export const today = new Date().toISOString();`, /uses Date,/],
 
   ["the clock", BLOCK, `export const year = new Date().getFullYear();`, /uses Date,/],
   ["the clock as a type", RULE, `export const lawKnownOn = (day: Date): string => String(day);`, /uses Date,/],
@@ -93,6 +105,10 @@ const ACCEPTED = [
   ["a package that reads files", PACKAGE, `import { readFileSync } from "node:fs";\nimport { open } from "../records/index.ts";`],
   ["a replay that brings everything together", "replays/de-pensions/run.ts",
     `import { readFileSync } from "node:fs";\nimport { run } from "../../blocks/work/run.ts";\nimport { pay } from "../../paths/de/pay.ts";`],
+  ["a case that puts the parts of its country together", CASE,
+    `import { readFileSync } from "node:fs";\nimport { run } from "../../blocks/work/run.ts";\nimport { open } from "../../packages/records/index.ts";
+import { pensionValue } from "../../rules/de/pension/value.ts";\nimport { people } from "./people.ts";\nexport const place = "DE", million = 1e6;`],
+  ["a replay that runs a case", "replays/de-pensions/run.ts", `import { reportCase } from "../../cases/de/report.ts";`],
   ["a line of just the right length", BLOCK, `export const share = 0.5; // ${"x".repeat(131)}`],
   ["Math without dice", BLOCK, `export const share = (x: number): number => Math.min(1, Math.max(0, x));`],
   ["fields that are called like the clock or the computer", BLOCK, `export const plan = ({ process: first }: { process: string }) => ({ Date: first, performance: 1 }).performance;`],
@@ -128,6 +144,7 @@ const HEALTHY = {
   "packages/money/index.ts": "export const add = (a: number, b: number): number => a + b;\n",
   [RECORDS]: "export const check = (folder: string): readonly string[] => (folder ? [] : [folder]);\n",
   [RULE]: "export const rise = (before: number, now: number): number => now / before - 1;\n",
+  [CASE]: "export const place = \"DE\";\n",
   [BLOCK]: "export const half = (x: number): number => x / 2;\n",
   [TEST]: oneTest("if (half(4) !== 2) throw new Error();").replace("\n", `\nimport { half } from "./run.ts";\n`),
 };
@@ -179,7 +196,8 @@ const BROKEN = [
   ["a test that fails", { [TEST]: oneTest(`throw new Error("three\\n is not two");`) }, "tests", /run\.test\.ts:2 "half": three is not two/],
   ["a test file that breaks off", { [TEST]: `import "./gone.ts";\n` }, "tests", /run\.test\.ts: Error \[ERR_MODULE_NOT_FOUND\].*gone\.ts/],
   ["a test file without a test", { [TEST]: "export const nothing = 0;\n" }, "tests", /run\.test\.ts: holds no test/],
-  ["a test that is skipped", { [TEST]: oneTest("", "{ skip: true }") }, "tests", /"half": skipped or still to do/],
+  ["a test that is skipped", { [TEST]: oneTest("", "{ skip: true }") }, "tests", /"half": skipped, so it proves nothing/],
+  ["a test that is skipped and still to do", { [TEST]: oneTest("", `{ skip: true, todo: "later" }`) }, "tests", /"half": skipped, so it proves nothing/],
   ["no tests at all", { [TEST]: null }, "tests", /cannot run: not a single test has run/],
   ["a figure that was changed", { [FIGURES]: HEALTHY[FIGURES].replace("0.188", "0.189") }, "add-only", /law\.csv has lost or changed a published line: rate,2027,0\.188/],
   ["a file with figures that is gone", { [FIGURES]: null }, "add-only", /law\.csv is published and has to stay/],
@@ -212,6 +230,16 @@ describe("the whole check", { concurrency: true }, () => {
   it("accepts new lines, new files and other words around the figures", async () => {
     const more = { [FIGURES]: `${HEALTHY[FIGURES]}rate,2028,0.199\n`, "data/facts/pensions/figures/new.csv": "figure,about,value\n", "data/facts/pensions/README.md": "Changed.\n" };
     assert.equal((await check(copy(more))).exit, 0);
+  });
+  it("lists a test marked todo as a known fault, and says so when it is none any more", async () => {
+    const marked = (body) => copy({ [TEST]: oneTest(body, `{ todo: "always too low" }`) });
+    const fails = await check(marked("throw new Error();")), passes = await check(marked(""));
+    assert.deepEqual([fails.exit, passes.exit], [0, 0], fails.out + passes.out);
+    assert.match(fails.out, /ok +tests .*0 passed in 1 files, known faults: 1\n +known fault: blocks\/work\/run\.test\.ts:2 "half": always too low/);
+    assert.match(passes.out, /known fault: .*"half": passes, so the mark "todo" can go/);
+  });
+  it("lets the register of names change", async () => {
+    assert.deepEqual(failedParts((await check(copy({ [NAMES]: "figure,unit\nrate,percent\n" }))).out), []);
   });
   it("leaves out the tests of other tools", async () => {
     const { exit, out } = await check(copy({ "tools/other.test.mjs": oneTest("throw new Error();") }));

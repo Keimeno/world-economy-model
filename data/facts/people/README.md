@@ -10,6 +10,7 @@ One file per place, from Eurostat, read on 25 December 2026 with `fetch.py`. 49 
 | `births`, `totals` | live births; people, deaths and net migration of all ages | `demo_gind` |
 | `immigration`, `emigration` | Germany only, registered moves from 1995 on, by the age reached in the year | `migr_imm8`, `migr_emi2` |
 | `breaks` | first years of a new way of counting, as marked by Eurostat | `demo_pjan` |
+| `reports` | Germany only: years that Eurostat does not have by age yet, taken from the statistical office's own report | see below |
 | `tables`, `read`, `mark` | edition of each table, day of reading, `revised since` | |
 
 A row starts at age 0. **Its last number is the open group**, so its length says where that begins: 101 numbers end with "100 and older", 86 with "85 and older".
@@ -19,10 +20,28 @@ All figures are today's. Eurostat overwrites old ones, so a replay does not see 
 ## Germany
 
 - `DE` at Eurostat is only the West before 1991. The file takes `DE_TOT`, today's area, before 1991 and `DE` from then on.
-- People from 1960, deaths from 1960, both to the end of 2024. The open group begins at 99 up to 1998 and in 2000, at 95 in 1999, 2001 to 2004 and 2006 to 2010, at 90 in 2005, at 100 from 2011 on.
+- People from 1960 to 1 January 2026, deaths by age from 1960 to 2025, births and totals to 2025, registered moves by age to 2024.
+- **The newest year by age is not at Eurostat yet.** It comes from two reports of the Federal Statistical Office (Destatis), read on 25 December 2026:
+  [people on 31 December 2025](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/_inhalt.html), table 12411-04, and
+  [deaths of 2025](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Sterbefaelle-Lebenserwartung/_inhalt.html), table 12613-02 (the files' addresses are in `DE.json` under `reports`). Checked: the
+  first report has the same people at every age as Eurostat for 1 January 2023, 2024 and 2025, and both agree with Eurostat's totals for 2025: 83,467,117 people, 1,006,588 deaths, 654,241 births and
+  242,324 more arrivals than departures. That last number is what births and deaths do not explain; registered moves alone gave 235,000. From 2025 on small numbers of deaths are changed a little for
+  privacy, so the ages of women add up to 3 fewer than the total. `history.ts` spreads them.
+- The open group begins at 99 up to 1998 and in 2000, at 95 in 1999, 2001 to 2004 and 2006 to 2010, at 90 in 2005, at 100 from 2011 on.
 - **Breaks in 2011 and 2023**, each the first year after a census. Compared with the year before, deaths and registered moves, 1 January 2011 has about 2.3% fewer people at 20 to 64, 1.2% at 65 to 84
   and 4% at 85 and older; 2023 has 1.5%, 0.9% and 1.1% fewer.
 - Not marked: at the turn of 1987 to 1988 a quarter of those aged 95 and older disappear.
+
+## The office's own forecast
+
+`office-2025.csv` has the results of the 16th coordinated population projection for Germany, variants 1 (low migration), 2 (moderate) and 3 (high), from the
+[report of 11 December 2025](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/Publikationen/Downloads-Vorausberechnung/statistischer-bericht-bvb-deutschland-2070-5124202249005.html),
+read on 25 December 2026 with `fetch-office.py`: people on **31 December** by age group, and births, deaths and net migration of the year by sex. 2024 is the count it starts from. Used by `cases/de/people.ts`.
+
+`office-2025.assumptions.csv` has what it assumes, read by hand from the same report, the
+[statement of the same day](https://www.destatis.de/DE/Presse/Pressekonferenzen/2025/bevvorausberechnung/statement-bevvorausberechnung.pdf?__blob=publicationFile&v=2) and the
+[article on assumptions and results](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/annahmen_ergebnisse_16te_kBv.html). Births per woman of 2025 and 2026 are not printed; we worked them out
+from its births.
 
 ## Gaps
 

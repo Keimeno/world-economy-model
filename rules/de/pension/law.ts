@@ -1,5 +1,6 @@
 // Which German pension law was known on a day. The laws are dated entries in law-value.json (what sets the pension value) and law-money.json (rates, reserve,
 // federal money, ages). Of all entries for a year that were known by then, the latest law counts.
+import { earliestAge } from "./early-ages.ts";
 import moneyEntries from "./law-money.json" with { type: "json" };
 import valueEntries from "./law-value.json" with { type: "json" };
 import type { PensionLaw, ValueRules } from "./types.ts";
@@ -16,6 +17,8 @@ export type LawEntry = {
   readonly value: LawValue;
   /** The amount, or the cut, is also part of the subsidy of all later years. */
   readonly stays?: boolean;
+  /** An amount of its year only that belongs to the general subsidy. Without this and without `stays` it belongs to the raised amount. */
+  readonly general?: boolean;
   /** Day of the gazette; null for a bill that never got there. */
   readonly known_since: string | null;
   /** Date of the first pension report that counted with it, if that came before the gazette. */
@@ -29,13 +32,13 @@ export type LawEntry = {
 };
 
 export type KnownPensionLaw = PensionLaw & {
-  /**
-   * The share of federalSpecial that stays: it is added to the general subsidy and grows with it from the next year on. The rest is paid (or taken off) in that
-   * year only and must not be carried on.
-   */
-  readonly federalSpecialStays: (year: number) => number;
   /** Eastern pension value as a share of the western one on 1 July, at least; undefined while only eastern pay decided. */
   readonly valueEastShare: (year: number) => number | undefined;
+  /** Final average pay of the insured (Anlage 1), set by decree in the autumn of the year after. */
+  readonly averagePay: (year: number) => number | undefined;
+  /** Contribution rates of the other branches, which only the pension level needs. */
+  readonly careRate: (year: number) => number | undefined;
+  readonly unemploymentRate: (year: number) => number | undefined;
 };
 
 type Options = {
@@ -62,6 +65,16 @@ export function lawKnownOn(date: string, options: Options = {}): KnownPensionLaw
     return [...parts.values()].map((rivals) => latestOf(rivals)!.entry);
   };
 
+  const retirementAge = (birthYear: number): number => always("retirementAge", birthYear);
+  const firstRise = (year: number) => {
+    const [above, lowestMonths] = [amount("firstRiseAbove", year), amount("firstRiseLowest", year)];
+    return above === undefined || lowestMonths === undefined ? undefined : { above, lowestMonths };
+  };
+  const rehabLimit = (year: number) => {
+    const limit = amount("rehabLimit", year);
+    return limit === undefined ? undefined : { limit, overBefore: amount("rehabOver", year - 1) ?? 0 };
+  };
+
   return {
     knownOn: date,
     valueRules: (year) => ({
@@ -70,6 +83,7 @@ export function lawKnownOn(date: string, options: Options = {}): KnownPensionLaw
       guarantee: always<ValueRules["guarantee"]>("guarantee", year),
       catchUp: always<ValueRules["catchUp"]>("catchUp", year),
       ...ifSet("fixedRise", amount("fixedRise", year)),
+      ...ifSet("heldBack", amount("heldBack", year)),
     }),
     saving: (year) => always("saving", year),
     setByLaw: (year) => ({ ...ifSet("catchUpBefore", amount("catchUpBefore", year)), ...ifSet("netPayBefore", amount("netPayBefore", year)) }),
@@ -79,11 +93,27 @@ export function lawKnownOn(date: string, options: Options = {}): KnownPensionLaw
     rateFixed: (year) => amount("rateFixed", year),
     federalSpecial: (year) => total(inForce("federalSpecial", year)),
     federalSpecialStays: (year) => total(inForce("federalSpecial", year).filter((entry) => entry.stays)),
+    federalSpecialGeneral: (year) => total(inForce("federalSpecial", year).filter((entry) => entry.general)),
+    notionalRate: (year) => latest("notionalRate", year) === true,
+    firstRise,
+    reserveNotCounted: (year) => amount("reserveNotCounted", year) ?? 0,
+    preliminaryPay: (year) => latest("preliminaryPay", year) === true,
+    healthExtraShared: (year) => latest("healthExtraShared", year) === true,
+    rehabFactor: (year) => amount("rehabFactor", year) ?? 1,
+    rehabLimit,
     federalRefundsFloor: (year) => latest("federalRefundsFloor", year) === true,
-    retirementAge: (birthYear) => always("retirementAge", birthYear),
+    levelByFormula: (year) => latest("levelByFormula", year) === true,
+    eastSubsidyFollowsPensions: (year) => latest("eastSubsidyFollowsPensions", year) === true,
+    contributionsOnce: (year) => amount("contributionsOnce", year) ?? 0,
+    contributionsLost: (year) => amount("contributionsLost", year) ?? 0,
+    retirementAge,
     longInsuredAge: (birthYear) => always("longInsuredAge", birthYear),
+    earliestAge: (sex, birthYear) => earliestAge(sex, birthYear, retirementAge),
     extraVolume: (year) => total(inForce("extraVolume", year)),
     valueEastShare: (year) => amount("valueEastShare", year),
+    averagePay: (year) => amount("averagePay", year),
+    careRate: (year) => amount("careRate", year),
+    unemploymentRate: (year) => amount("unemploymentRate", year),
   };
 }
 

@@ -2,12 +2,12 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { bySex, OLDEST } from "../people/history.ts";
 import type { People } from "../people/types.ts";
-import { points, reached, startAges, startedShare, yearAverage, type AgesInLaw, type Profile } from "./points.ts";
+import { points, reached, startedShare, yearAverage, type AgesInLaw, type Profile } from "./points.ts";
 
 const row = (value: (age: number) => number) => Float64Array.from({ length: OLDEST + 1 }, (_, age) => value(age));
 const none = bySex(() => row(() => 0));
 const law = (regular: number, extra: Readonly<Record<number, number>> = {}): AgesInLaw => (
-  { retirementAge: () => regular * 12, longInsuredAge: () => 63 * 12, extraVolume: (year) => extra[year] ?? 0 });
+  { earliestAge: () => 63 * 12, retirementAge: () => regular * 12, longInsuredAge: () => 63 * 12, extraVolume: (year) => extra[year] ?? 0 });
 /** The same number of people at every age, year after year. */
 const steady = (rows: number): People => {
   const same = Array.from({ length: rows }, () => row(() => 100));
@@ -58,18 +58,6 @@ test("the four kinds of start add up, and a later start means less", () => {
   near(shares.at(-1)!, 1);
   shares.slice(1).forEach((s, i) => assert.ok(s >= shares[i]!));
   assert.ok(startedShare(starts, 65, ages, 6) < startedShare(starts, 65, ages));
-});
-
-test("early pensions at 60 end with the birth year 1951", () => {
-  const ages = (sex: "men" | "women", born: number) => startAges(sex, born, law(67)).earliest / 12;
-  assert.deepEqual([ages("women", 1940), ages("women", 1951), ages("women", 1952), ages("men", 1945), ages("men", 1949)], [60, 60, 63, 60, 63]);
-});
-
-test("until the law of 2007, people born from 1950 on could expect a pension at 62", () => {
-  const ages = (sex: "men" | "women", born: number) => startAges(sex, born, law(65)).earliest;
-  // Appendix 21 as in Bundestag paper 13/8011, page 28: from 62 years and 11 months for January 1948 down to 62 for November 1949.
-  assert.deepEqual([ages("men", 1948), ages("men", 1949), ages("men", 1950), ages("men", 1960)], [750.5, 746.5, 744, 744]);
-  assert.deepEqual([ages("women", 1951), ages("women", 1952)], [720, 744]);
 });
 
 test("the average of the year follows one birth year", () => {

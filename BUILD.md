@@ -48,8 +48,9 @@ Shared types are in `rules/de/pension/types.ts` (owned by the lead; propose chan
 | work | `blocks/work/` | contributors by sex and age, from people and rates |
 | pensioners | `blocks/pensioners/` | volume of pensions in points, from people, retirement ages and points per person |
 | loop | `blocks/pension-money/` | the yearly loop: accounts, rate, value, level, reserve |
+| case | `cases/de/` | puts law, blocks and figures together for Germany; the only code besides the law and the replays that names it |
 | pay | `paths/de/` | paths of pay, prices and contribution rates: official by report, and our own rule |
-| replays | `replays/de-pensions/` | put the calculator back to each report's date and score it |
+| replays | `replays/de-pensions/` | put the calculator back to each report's date and score it; `replays/people/` and `replays/work/` do so for the blocks in all countries |
 
 ## The yearly loop
 

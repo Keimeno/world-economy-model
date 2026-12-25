@@ -17,7 +17,7 @@ const roundUpToCent = (x: number): number => Math.ceil(x * 100 - TINY) / 100;
 export function pensionValue(inputs: ValueInputs): ValueResult {
   const { valueBefore, floor } = inputs;
   const factors = { payFactor: payFactor(inputs), rateFactor: rateFactor(inputs), ageingFactor: ageingFactor(inputs) };
-  const byFormula = round(valueBefore * factors.payFactor * factors.rateFactor * factors.ageingFactor, 2);
+  const byFormula = round(valueBefore * factors.payFactor * factors.rateFactor * factors.ageingFactor * (1 - (inputs.rules.heldBack ?? 0)), 2);
   const forFloor = floor && valueForFloor(floor, factors.payFactor);
   const decided = decide(inputs, byFormula, lowestAllowed(inputs, factors.payFactor), forFloor?.byFloor ?? 0);
   return { ...decided, rise: round(decided.value / valueBefore - 1, 4), ...factors, byFormula, ...forFloor };

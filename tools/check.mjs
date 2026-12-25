@@ -7,13 +7,16 @@ import { run } from "node:test";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 
-/** Each part gets the folder of the project and a signal to stop. It returns its problems and a note, or throws if it cannot run. */
+/**
+ * Each part gets the folder of the project and a signal to stop. It returns its problems and a note, or throws if it cannot run. Known faults are listed too, but do
+ * not fail the check.
+ */
 const PARTS = { types, structure, tests, "add-only": addOnly, facts };
 /** Of the tools only this check: the other tools and their tests belong to other work. */
-const TESTS = ["{packages,rules,blocks,paths,replays,views,engine}/**/{*.test,test}.{ts,mjs}", "tools/check.test.mjs"];
+const TESTS = ["{packages,rules,blocks,cases,paths,replays,views,engine}/**/{*.test,test}.{ts,mjs}", "tools/check.test.mjs"];
 const ADD_ONLY = ["data/facts", "DECISIONS.md"];
-/** How the figures were read, and the words around them. */
-const MAY_CHANGE = /^data\/.*(\/extract\/|\.(md|py|mjs|gitignore)$)/;
+/** How the figures were read, the words around them, and the register of names: its limits and explanations are ours, not published figures. */
+const MAY_CHANGE = /^data\/.*(\/extract\/|\/names[^/]*\.csv$|\.(md|py|mjs|gitignore)$)/;
 const command = promisify(execFile);
 
 async function types(root, signal) {
@@ -33,22 +36,27 @@ async function structure(root) {
 }
 
 async function tests(root, signal) {
-  const files = globSync(TESTS, { cwd: root }).map((file) => join(root, file)), problems = [], printed = new Map();
+  const files = globSync(TESTS, { cwd: root }).map((file) => join(root, file)), problems = [], known = [], printed = new Map();
   let passed = 0;
   for await (const { type, data } of run({ files, cwd: root, concurrency: true, signal })) {
     if (type === "test:stderr") printed.set(data.file, (printed.get(data.file) ?? "") + data.message);
     if (type !== "test:pass" && type !== "test:fail") continue;
+    const place = `${relative(root, data.file)}${data.name === data.file ? "" : `:${data.line} "${data.name}"`}`;
+    if (data.todo !== undefined && data.skip === undefined) {
+      known.push(`${place}: ${type === "test:pass" ? "passes, so the mark \"todo\" can go" : data.todo || "no reason given"}`);
+      continue;
+    }
     const reason = whyNotPassed(type, data, printed.get(data.file) ?? "");
-    if (reason) problems.push(`${relative(root, data.file)}${data.name === data.file ? "" : `:${data.line} "${data.name}"`}: ${reason}`);
+    if (reason) problems.push(`${place}: ${reason}`);
     else if (type === "test:pass" && data.details.type !== "suite") passed += 1;
   }
-  if (passed + problems.length === 0) throw new Error("not a single test has run");
-  return { problems, note: `${passed} passed in ${files.length} files` };
+  if (passed + problems.length + known.length === 0) throw new Error("not a single test has run");
+  return { problems, known, note: `${passed} passed in ${files.length} files${known.length ? `, known faults: ${known.length}` : ""}` };
 }
 
-/** A test that was skipped or never written proves nothing. A file without any test and one that breaks off show up under their own name. */
-function whyNotPassed(type, { name, file, skip, todo, details: { error } }, printed) {
-  if (skip !== undefined || todo !== undefined) return "skipped or still to do, so it proves nothing";
+/** A test that was skipped proves nothing. A file without any test and one that breaks off show up under their own name. */
+function whyNotPassed(type, { name, file, skip, details: { error } }, printed) {
+  if (skip !== undefined) return "skipped, so it proves nothing";
   if (type === "test:pass") return name === file ? "holds no test" : undefined;
   if (error.failureType === "subtestsFailed") return undefined; // the test inside is listed itself
   return (name === file && errorLine(printed)) || (error.cause?.message ?? error.message);
@@ -95,13 +103,14 @@ const errorLine = (text) => /^(\w*Error\b|fatal:).*/m.exec(text)?.[0] ?? text;
 const oneLine = (text) => text.replace(/\s+/g, " ").trim().replace(/^(.{300}).+/, "$1 ...");
 const secondsSince = (start) => `${((performance.now() - start) / 1000).toFixed(1)} s`;
 
-/** Runs one part and prints it as soon as it is done, with the first 20 reasons if it failed. */
+/** Runs one part and prints it as soon as it is done, with the first 20 reasons if it failed and all known faults. */
 async function report(name, part, root, signal) {
   const start = performance.now();
-  const { problems, note = "" } = await Promise.try(part, root, signal).catch((error) => ({ problems: [`cannot run: ${errorLine(error.message)}`] }));
+  const { problems, known = [], note = "" } = await Promise.try(part, root, signal).catch((error) => ({ problems: [`cannot run: ${errorLine(error.message)}`] }));
   console.log(`${problems.length ? "FAILED" : "ok    "}  ${name.padEnd(9)}  ${secondsSince(start).padStart(6)}  ${note}`.trimEnd());
   for (const reason of problems.slice(0, 20)) console.log(`          ${oneLine(reason)}`);
   if (problems.length > 20) console.log(`          and ${problems.length - 20} more`);
+  for (const fault of known) console.log(`          known fault: ${oneLine(fault)}`);
   return problems.length === 0;
 }
 

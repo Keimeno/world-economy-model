@@ -27,10 +27,14 @@ export type Path = {
   readonly migration: BySex<Ages>;
 };
 
+/** A path whose births or migration are not the same every year. */
+export type PathByYear = (year: number) => Path;
+
 /** From the last year of `start` to 1 January of `to`. The result begins with that last year. */
-export function project(start: People, path: Path, to: number): People {
+export function project(start: People, future: Path | PathByYear, to: number): People {
   const from = start.from + start.men.length - 1, men = [start.men.at(-1)!], women = [start.women.at(-1)!];
   for (let year = from; year < to; year += 1) {
+    const path = typeof future === "function" ? future(year) : future;
     const now = { men: men.at(-1)!, women: women.at(-1)! }, rates = deathRates(path, year);
     const next = bySex((sex) => survivors(now[sex], rates[sex]).map((n, age) => Math.max(0, n + path.migration[sex][age]!)));
     const births = birthsPerWoman(path, year) * mothers(now.women, next.women);
@@ -65,4 +69,15 @@ export function survivors(people: Ages, rates: Ages): Ages {
   for (let age = 1; age <= OLDEST; age += 1) next[age] = people[age - 1]! * Math.exp(-(rates[age - 1]! + rates[age]!) / 2);
   next[OLDEST]! += people[OLDEST]! * Math.exp(-rates[OLDEST]!);
   return next;
+}
+
+/** Years still to live on average at this age, if the death rates of today stayed as they are. */
+export function lifeExpectancy(rates: Ages, from = 0): number {
+  let alive = 1, years = 0;
+  for (let age = from; age < OLDEST; age += 1) {
+    const after = alive * Math.exp(-rates[age]!);
+    years += (alive - after) / rates[age]!;
+    alive = after;
+  }
+  return years + alive / rates[OLDEST]!;
 }

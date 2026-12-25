@@ -1,8 +1,11 @@
 // The volume of all pensions in points, year by year, from people, a profile of who gets how much, and the retirement ages of the law.
 import type { PensionLaw } from "../../rules/de/pension/types.ts";
-import { bySex, OLDEST, type Ages, type BySex } from "../people/history.ts";
+import type { Ages, BySex } from "../people/history.ts";
 import type { People } from "../people/types.ts";
-import early from "./early-ages.json" with { type: "json" };
+
+/** As in the block people: the last age means 100 and older. */
+const OLDEST = 100;
+const bySex = <T>(make: (sex: "men" | "women") => T): BySex<T> => ({ men: make("men"), women: make("women") });
 
 /** How the points of one birth year start: shares of the whole, together 1. */
 export type Starts = {
@@ -35,7 +38,9 @@ export type Profile = {
   readonly trend: { readonly disability: BySex<number>; readonly widowed: BySex<number> };
 };
 
-export type AgesInLaw = Pick<PensionLaw, "retirementAge" | "longInsuredAge" | "extraVolume">;
+export type AgesInLaw = Pick<PensionLaw, "earliestAge" | "retirementAge" | "longInsuredAge" | "extraVolume">;
+/** Without the volume that laws add. */
+export type StartRules = Omit<AgesInLaw, "extraVolume">;
 
 /**
  * Where start ages and points per person lie in their ranges: 0 = middle, -1 = low, 1 = high (the 10% and 90% points). High means more points: earlier
@@ -102,13 +107,9 @@ function oldAgePoints({ from, byBirthYear, growth }: Profile["old"]["men"], born
 /** Ages in months at which the four kinds of start are possible. */
 export type StartAges = { readonly earliest: number; readonly after45Years: number; readonly regular: number };
 
-export function startAges(sex: "men" | "women", born: number, law: Pick<AgesInLaw, "retirementAge" | "longInsuredAge">): StartAges {
-  // The law that raised the regular age for those born in 1964 to 67 also kept the earliest age at 63 instead of lowering it to 62.
-  const before2007 = law.retirementAge(1964) === 65 * 12;
-  const months: Readonly<Record<string, number>> = { ...early[sex].months, ...(before2007 ? early.until2007[sex] : {}) };
-  const years = Object.keys(months).map(Number);
-  const earliest = months[Math.min(Math.max(born, years[0]!), years.at(-1)!)]!, regular = law.retirementAge(born);
-  return { earliest, after45Years: Math.min(law.longInsuredAge(born), regular), regular };
+export function startAges(sex: "men" | "women", born: number, law: StartRules): StartAges {
+  const regular = law.retirementAge(born);
+  return { earliest: law.earliestAge(sex, born), after45Years: Math.min(law.longInsuredAge(born), regular), regular };
 }
 
 /** Share of a birth year that is past an age (in months) in the middle of the year in which it turns `age`: birthdays are spread over the year. */

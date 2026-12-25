@@ -44,7 +44,7 @@ export function rateForReserve(yearEndAt: (rate: number) => YearEnd, months: num
 }
 
 /** To one decimal of a percentage. The allowance keeps 19.8% from turning into 19.9% through the computer's own rounding. */
-const roundUp = (rate: number) => Math.ceil(rate * 1000 - 1e-6) / 1000;
+const roundUp = (rate: number) => Math.ceil(rate * 10 ** 3 - 1e-6) / 10 ** 3;
 
 /**
  * Section 287h, for every year until the rate has first risen above 18.6%: the general subsidy and the contributions for children do not follow the new
@@ -68,16 +68,19 @@ export function guaranteeSubsidy(end: YearEnd, lowestMonths: number): number {
 /**
  * Section 213 (2). `before` is last year's amount without cuts that hold for single years; those come off afterwards and are not carried on.
  * The rates are the real ones since 2026, until 2025 the notional ones. `addedByLaw` is a rise in euros that is carried on: the law had one every year from
- * 2019 to 2025, as an amount for the West, and the East followed in proportion.
+ * 2019 to 2025, as an amount for the West, and the East followed in proportion. `secondAreaGrowth`: the East's subsidy is as large a share of its pensions as
+ * in the West (section 287e), so the sum grows by what eastern pensions add to all pensions.
  */
 export function generalSubsidy(year: {
   before: number;
   payGrowthTwoYearsBefore: number;
   rateBefore: number;
   rate: number;
+  secondAreaGrowth?: number;
   addedByLaw?: number;
 }): number {
-  return (year.before * (1 + year.payGrowthTwoYearsBefore) * year.rate) / year.rateBefore + (year.addedByLaw ?? 0);
+  const grown = (year.before * (1 + year.payGrowthTwoYearsBefore) * year.rate) / year.rateBefore;
+  return grown * (year.secondAreaGrowth ?? 1) + (year.addedByLaw ?? 0);
 }
 
 /**

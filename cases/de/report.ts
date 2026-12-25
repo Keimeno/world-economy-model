@@ -1,10 +1,15 @@
-// Turns a pension report (Rentenversicherungsbericht) into a case for the loop: its first year as the start, its assumptions on pay as the path, its tables as
-// volumes. What the loop then says about rate, value, level and federal money can be held against the report's own forecast.
+// Turns a pension report (Rentenversicherungsbericht) into the input of the loop: its first year as the start, its assumptions on pay as the path, its
+// tables as volumes. What the loop then says about rate, value, level and federal money can be held against the report's own forecast.
 // Everything comes from documents published by the day of the report. Where a report does not print an assumption, the notes in the case say what stands in.
+import type { History, LoopPath, LoopVolumes, Rules } from "../../blocks/pension-money/index.ts";
 import type { Figure, Ledger } from "../../packages/records/index.ts";
-import { lawEntries } from "../../rules/de/pension/law.ts";
+import * as finance from "../../rules/de/pension/finance.ts";
+import { type KnownPensionLaw, lawKnownOn } from "../../rules/de/pension/law.ts";
 import type { Accounts, PensionLaw } from "../../rules/de/pension/types.ts";
-import type { History, LoopLaw, LoopPath, LoopVolumes } from "./index.ts";
+import * as value from "../../rules/de/pension/value.ts";
+
+/** The functions of the law that the loop works with. */
+export const rules: Rules = { ...value, ...finance };
 
 export type Expected = { readonly year: number; readonly rate?: number; readonly level?: number; readonly value?: number; readonly federal?: number };
 
@@ -14,6 +19,8 @@ export type ReportCase = {
   readonly history: History;
   readonly volumes: LoopVolumes;
   readonly path: LoopPath;
+  /** Known on the day of the report, with the bills it counts. */
+  readonly law: PensionLaw;
   readonly to: number;
   /** The report's own middle forecast. Federal money: all subsidies, without contributions for children and refunds. */
   readonly expected: readonly Expected[];
@@ -25,50 +32,44 @@ const LAST_REPORT = 2026;
 const MIDDLE = "pay-middle/work-middle";
 /** West first: until 2024 the formula ran on western figures, and points in the East were paid at a value that followed. */
 const PLACES = ["DE", "DE-W"];
-const AGEING_WEIGHT = 0.25;
 /** Only the growth of pay matters where its level is not known; large, as the formula rounds pay to whole euros. */
 const SCALE = 10 ** 6;
 const CONTRIBUTIONS = ["income_compulsory", "income_unemployed", "income_children", "income_other_contributions"];
-
-/** Limits for rehabilitation as the text of a report gives them, million euros (section 220). For all other years rehabUse stands in. */
-const REHAB: Readonly<Record<number, NonNullable<History["rehab"]>>> = {
-  // Bundestag 21/9300, pages 27 and 51: 58 above the limit in 2025; about 9,000 against a limit of about 8,700 in 2026.
-  2026: { limit: 8700, overBefore: 58, over: 320 },
-};
 
 type Look = (figure: string, year: number, place?: string) => number | undefined;
 
 export function reportCase(ledger: Ledger, year: number): ReportCase {
   const figures = ledger.from(`rvb-${year}`);
   const published = figures[0]!.published;
+  const law = lawKnownOn(published, { withBills: true });
   const report = lookIn(figures, [MIDDLE, "actual"]);
   const regulation = lookIn(ledger.from(`rwb-${year}`), ["actual"]);
   // The regulation of the next year repeats the contribution rates of this one, which everybody knew by then. Nothing else is taken from it.
   const ratesOf: Look = year < LAST_REPORT ? lookIn(ledger.from(`rwb-${year + 1}`), ["actual"]) : () => undefined;
   const earlier: Look = year > FIRST_REPORT ? lookIn(ledger.from(`rvb-${year - 1}`), [MIDDLE, "actual"]) : () => undefined;
-  const twoEarlier: Look = year > FIRST_REPORT + 1 ? lookIn(ledger.from(`rvb-${year - 2}`), [MIDDLE, "actual"]) : () => undefined;
   const withRates: Look = (figure, y) => regulation(figure, y) ?? (figure.endsWith("_rate") && y <= year ? ratesOf(figure, y) : undefined);
   const to = Math.max(...figures.filter((f) => f.figure === "contribution_rate" && f.variant === MIDDLE).map((f) => f.year));
   const notes: string[] = [];
   const later = range(year + 1, to);
 
-  const path = pathOf({ report, regulation: withRates, earlier, year, to, notes });
+  const path = pathOf({ law, report, regulation: withRates, earlier, year, to, notes });
   const accounts = accountsOf(report, year);
-  const volumes = volumesOf({ published, report, regulation, path, accounts, year, to, notes });
+  const volumes = volumesOf({ law, report, regulation, path, accounts, year, to, notes });
   const expected = later.map((y) => {
     const federal = report("income_federal", y);
-    // The fund of the Rentenpaket II counts here too: the law module has it among the special federal amounts.
-    const special = specialPayment(report, y) + (report("income_capital_fund", y) ?? 0);
-    return given({
+    const special = specialPayment(report, y);
+    return {
       year: y,
-      rate: report("contribution_rate", y),
-      level: report("level_before_tax", y),
-      value: report("pension_value", y),
-      federal: federal === undefined ? undefined : federal + special,
-    });
+      ...given([
+        ["rate", report("contribution_rate", y)],
+        ["level", report("level_before_tax", y)],
+        ["value", report("pension_value", y)],
+        ["federal", federal === undefined ? undefined : federal + special],
+      ]),
+    };
   });
-  const history = historyOf({ published, report, regulation: withRates, earlier, twoEarlier, path, year, notes });
-  return { published, accounts, history, volumes, path, to, expected, notes };
+  const history = historyOf({ law, report, regulation: withRates, earlier, path, accounts, year, notes });
+  return { published, accounts, history, volumes, path, law, to, expected, notes };
 }
 
 /** Looks a figure up by year, in the order of the variants, for all of Germany before the West. */
@@ -85,8 +86,13 @@ function lookIn(figures: readonly Figure[], variants: readonly string[]): Look {
   };
 }
 
-/** Section 287a, 2022 to 2025: paid on top of the subsidies and printed apart from them, in the medium term only. */
+/**
+ * Federal money printed apart from the subsidies: section 287a, 2022 to 2025 (in the medium term only), and the fund of the Rentenpaket II, which the law
+ * module has among the special federal amounts.
+ */
 function specialPayment(report: Look, year: number): number {
+  const fund = report("income_capital_fund", year);
+  if (fund !== undefined) return fund;
   const printed = [year, year - 1, year - 2].map((y) => report("income_federal_special", y));
   return printed[0] ?? (year <= 2025 ? (printed[1] ?? printed[2] ?? 0) : 0);
 }
@@ -132,35 +138,45 @@ function accountsOf(report: Look, year: number): Accounts {
   };
 }
 
-type PathParts = { report: Look; regulation: Look; earlier: Look; year: number; to: number; notes: string[] };
+type PathParts = { law: KnownPensionLaw; report: Look; regulation: Look; earlier: Look; year: number; to: number; notes: string[] };
 
-function pathOf({ report, regulation, earlier, year, to, notes }: PathParts): LoopPath {
+function pathOf({ law, report, regulation, earlier, year, to, notes }: PathParts): LoopPath {
   const from = year - 1;
   const years = range(from, to);
   const before = payOf(regulation, year);
   const payLast = before && before.last / before.beforeLast - 1;
-  const pay = hold(years, (y) => report("pay_growth", y) ?? (y === from ? earlier("pay_growth", y) ?? payLast : undefined), "pay_growth");
+  // Reports up to 2012 give the growth of some later years only. Average pay, which they print for every year, moves by the same path, without the one-euro
+  // jobs as section 68 (2) wants it.
+  const averagePay = years.slice(1).every((y) => report("pay_growth", y) !== undefined) ? () => undefined : (y: number) => report("average_pay", y);
+  const paidLastYear = earlier("pay_growth", from) ?? payLast;
+  const pay = hold(years, (y) => change(averagePay, y) ?? report("pay_growth", y) ?? (y === from ? paidLastYear : undefined), "pay_growth");
   const insuredPay = years.map((y, i) => report("insured_pay_growth", y) ?? (y === from ? earlier("insured_pay_growth", y) : undefined) ?? pay[i]!);
   const contributors = (y: number) => report("equivalent_contributors", y);
   const employees = years.map((y) => report("employees_growth", y) ?? (y === from ? earlier("employees_growth", y) : change(contributors, y)) ?? 0);
 
   const subsidyRate = report("health_subsidy_rate", year) ?? must(report, "spending_health", year) / must(report, "spending_pensions", year);
+  const shared = law.healthExtraShared(year + 1);
   const health = regulation("health_rate", year) ?? 2 * subsidyRate;
   const extraNow = regulation("health_extra_rate", year) ?? 0;
-  const healthExtra = extraRates({ report, year, years, health, extraNow });
-  if (regulation("care_rate", year) === undefined) notes.push("care and unemployment rates of the first year are not in the ledger: counted as zero");
-  const unchanged = (figure: string) => years.map((y) => (y === from ? regulation(figure, y) : undefined) ?? regulation(figure, year) ?? 0);
-  notes.push("care and unemployment rates stay as in the first year; value added tax grows like the sum of all wages (the report prints neither)");
+  const healthExtra = shared ? extraRates({ report, year, years, health, extraNow }) : years.map(() => extraNow);
+  // Rates of the other branches: as in the regulation, until a law that was known brings another one.
+  const rates = (figure: string, byLaw: (year: number) => number | undefined) =>
+    years.map((y) => {
+      if (y > year && byLaw(y) !== byLaw(year)) return byLaw(y)!;
+      return (y === from ? regulation(figure, y) : undefined) ?? regulation(figure, year) ?? byLaw(y)!;
+    });
+  notes.push("value added tax grows like the sum of all wages (the report does not print it)");
   return {
     from,
     pay,
     insuredPay,
     prices: years.map(() => 0),
     valueAddedTax: years.map((_, i) => (1 + pay[i]!) * (1 + employees[i]!) - 1),
-    health: years.map(() => health),
+    // Not until 2018: members alone paid the additional rate, so the subsidy rate is half of the general one.
+    health: shared ? years.map(() => health) : generalRates(report, years, subsidyRate),
     healthExtra,
-    care: unchanged("care_rate"),
-    unemployment: unchanged("unemployment_insurance_rate"),
+    care: rates("care_rate", law.careRate),
+    unemployment: rates("unemployment_insurance_rate", law.unemploymentRate),
     interest: yields(report, years, year),
     fromOtherAssets: gains(report, years, year),
     otherIncome: hold(years, (y) => report("income_other", y) ?? (y === from ? 0 : undefined), "income_other"),
@@ -192,6 +208,12 @@ function extraRates({ report, year, years, health, extraNow }: { report: Look; y
   });
 }
 
+/** General health rate: twice the subsidy rate of each year. */
+function generalRates(report: Look, years: readonly number[], firstRate: number): number[] {
+  let current = firstRate;
+  return years.map((y) => 2 * (current = report("health_subsidy_rate", y) ?? current));
+}
+
 /** Yield that turns the average reserve into the interest printed. After the last printed year it stays. */
 function yields(report: Look, years: readonly number[], year: number): number[] {
   let current = 0;
@@ -215,9 +237,9 @@ function gains(report: Look, years: readonly number[], year: number): number[] {
   });
 }
 
-type VolumeParts = { published: string; report: Look; regulation: Look; path: LoopPath; accounts: Accounts; year: number; to: number; notes: string[] };
+type VolumeParts = { law: KnownPensionLaw; report: Look; regulation: Look; path: LoopPath; accounts: Accounts; year: number; to: number; notes: string[] };
 
-function volumesOf({ published, report, regulation, path, accounts, year, to, notes }: VolumeParts): LoopVolumes {
+function volumesOf({ law, report, regulation, path, accounts, year, to, notes }: VolumeParts): LoopVolumes {
   const at = (values: readonly number[], y: number) => values[y - path.from]!;
   const rate = (y: number) => must(report, "contribution_rate", y);
   const value = (y: number) => report("pension_value", y) ?? must(regulation, "pension_value", y);
@@ -225,20 +247,17 @@ function volumesOf({ published, report, regulation, path, accounts, year, to, no
   // Points: pensions by the average value of the year; without printed pensions, the report's count of standard pensions.
   const points = (y: number) => ratio(report("spending_pensions", y), (value(y - 1) + value(y)) / 2);
   // That count takes eastern pensions at the eastern value, so what the East catches up is added.
-  const eastValue = (y: number) => ratio(report("pension_value", y, "DE-E") ?? value(y), value(y))!;
-  const east = regulation("pension_volume", year - 1, "DE-E") ?? 0;
-  const eastShare = east / (east + (regulation("pension_volume", year - 1, "DE-W") ?? 1));
-  const eastGain = (y: number) => 1 + eastShare * ((eastValue(y) + eastValue(y - 1)) / (eastValue(y - 1) + eastValue(y - 2)) - 1);
+  const east = catchingUp({ law, report, regulation, path, year, to });
   const pensionersGrowth = (y: number) => {
     const count = ratio(report("equivalent_pensioners", y), report("equivalent_pensioners", y - 1));
-    return count === undefined ? undefined : count * eastGain(y) - 1;
+    return count === undefined ? undefined : (count * east.pensions(y)) / east.pensions(y - 1) - 1;
   };
   // The report of 2024 has no such table: there pensions move like all spending.
   const spending = (y: number) => ratio(report("spending_total", y), (value(y - 1) + value(y)) / 2);
   const pointsGrowth = (y: number) => change(points, y) ?? pensionersGrowth(y) ?? change(spending, y);
 
-  const federalRate = federalRateOf(report, path, published, year);
-  const childrenGrowth = childrenGrowthOf(report, path, published, year);
+  const federalRate = federalRateOf(report, path, law, year);
+  const childrenGrowth = childrenGrowthOf(report, path, law, year);
 
   // Unemployed: undoing sections 166 and 170, then constant as well.
   const unemployedGrowth = (y: number): number => {
@@ -254,13 +273,15 @@ function volumesOf({ published, report, regulation, path, accounts, year, to, no
     unemployed *= ((1 + unemployedGrowth(y)) * (1 + at(path.insuredPay, y)) * rate(y)) / rate(y - 1);
     others.set(y, children + unemployed);
   }
+  // What would come in for work at a rate of 100%.
   const paidForWork = (y: number) => {
     const all = sumOf(report, y, CONTRIBUTIONS) ?? report("income_contributions", y) ?? leftForContributions(report, accounts, path, y);
-    return all === undefined ? undefined : (all - others.get(y)!) / rate(y);
+    return all === undefined ? undefined : (all - others.get(y)! - law.contributionsOnce(y)) / rate(y);
   };
   const contributorsGrowth = (y: number) => {
-    const byMoney = change(paidForWork, y);
-    return byMoney === undefined ? change((x) => report("equivalent_contributors", x), y) : (1 + byMoney) / (1 + at(path.insuredPay, y)) - 1;
+    const [before, now] = [paidForWork(y - 1), paidForWork(y)];
+    if (before === undefined || now === undefined) return change((x) => report("equivalent_contributors", x), y);
+    return (now - law.contributionsLost(y) / rate(y)) / before / (1 + at(path.insuredPay, y)) - 1;
   };
   const years = range(year, to);
   if (report("spending_pensions", to) === undefined) {
@@ -275,26 +296,30 @@ function volumesOf({ published, report, regulation, path, accounts, year, to, no
     pointsAtMiners: index(years, (y) => change(pointsAtMiners, y) ?? pointsGrowth(y), "points at the miners' insurance"),
     childrenUnder3: index(years, (y) => childrenGrowth(y + 3), "children"),
     unemployed: index(years, unemployedGrowth, "unemployed"),
+    secondArea: { pensions: years.map(east.pensions), contributions: years.map(east.contributions), perFirstArea: years.map(allPerWest(report, law)) },
     // The limit itself is not in the ledger, so the printed spending is taken as a share of it that may change.
-    ...(REHAB[year] ? {} : { rehabUse: rehabUse(report, path, published, year, to) }),
+    ...(law.rehabLimit(year) ? {} : { rehabUse: rehabUse(report, path, law, year, to) }),
     refunded: years.map((y) => ratio(report("income_mothers_refund", y), report("spending_pensions", y)) ?? 0),
   };
 }
 
-type HistoryParts = Omit<PathParts, "to"> & { published: string } & { twoEarlier: Look; path: LoopPath };
+type HistoryParts = Omit<PathParts, "to"> & { accounts: Accounts; path: LoopPath };
 
-function historyOf({ published, report, regulation, earlier, twoEarlier, path, year, notes }: HistoryParts): History {
+function historyOf({ law, report, regulation, earlier, path, accounts, year, notes }: HistoryParts): History {
   const value = must(report, "pension_value", year);
   const ratioNow = report("pensioners_per_contributor", year) ?? regulation("pensioners_per_contributor", year - 1) ?? 0.5;
+  const rehab = law.rehabLimit(year);
   // Reports without that table: no change.
   const factorNext = report("ageing_factor", year + 1) ?? 1;
-  const childrenGrowth = childrenGrowthOf(report, path, published, year);
-  const payThen = (y: number) => regulation(y === year - 2 ? "pay_before_last_then" : "pay_third_last_then", y);
-  const care = regulation("care_rate", year) ?? 0;
-  const sharedExtra = year >= 2019 ? path.healthExtra[1]! / 2 : path.healthExtra[1]!;
+  const childrenGrowth = childrenGrowthOf(report, path, law, year);
+  const care = path.care[1]!;
+  // Section 154 (3) as of 2004 compares the pension of the whole year.
+  const compared = law.levelByFormula(year) ? value : (must(regulation, "pension_value", year - 1) + value) / 2;
+  const sharedExtra = law.healthExtraShared(year) ? path.healthExtra[1]! / 2 : path.healthExtra[1]!;
   const netPension = regulation("net_share_pension", year) ?? 1 - path.health[1]! / 2 - sharedExtra - care;
-  const netPay = regulation("net_average_pay", year);
-  if (netPay === undefined) notes.push("net average pay of the first year is worked back from the printed level");
+  const netPay = regulation("net_average_pay", year) ?? (compared * 540 * netPension) / must(report, "level_before_tax", year);
+  const fullRates = path.health[1]! / 2 + sharedExtra + (care + path.unemployment[1]! + must(report, "contribution_rate", year)) / 2;
+  if (regulation("net_average_pay", year) === undefined) notes.push("net average pay of the first year is worked back from the printed level");
   return {
     value: {
       before: must(regulation, "pension_value", year - 1),
@@ -303,18 +328,67 @@ function historyOf({ published, report, regulation, earlier, twoEarlier, path, y
     },
     catchUp: regulation("catch_up_factor", year) ?? report("catch_up_factor", year) ?? 1,
     following: regulation("pension_value_floor", year) === value,
-    netPay: netPay ?? (value * 540 * netPension) / must(report, "level_before_tax", year),
+    netPay,
+    ...(law.levelByFormula(year) ? {} : { paidOfRates: (1 - netPay / must(report, "average_pay", year)) / fullRates }),
     pay: payOf(regulation, year) ?? { last: SCALE * (1 + path.pay[0]!), beforeLast: SCALE },
-    payGrowthBefore: twoEarlier("pay_growth", year - 2) ?? change(payThen, year - 2) ?? 0,
+    averagePayGrowth: given([year - 2, year - 1].map((y) => [y, change(law.averagePay, y)])),
     rateBefore: report("contribution_rate", year - 1) ?? must(regulation, "contribution_rate", year - 1),
-    ratio: { now: ratioNow, before: ratioNow / (1 - (factorNext - 1) / AGEING_WEIGHT) },
-    ...(REHAB[year] ? { rehab: REHAB[year] } : {}),
+    ratio: { now: ratioNow, before: ratioNow / (1 - (factorNext - 1) / law.valueRules(year + 1).ageingWeight) },
+    ...(rehab ? { rehab: { ...rehab, over: accounts.spending.rehab - rehab.limit } } : {}),
     employeesGrowth: {
       [year - 1]: report("employees_growth", year - 1) ?? earlier("employees_growth", year - 1) ?? 0,
       [year]: report("employees_growth", year) ?? 0,
     },
     childrenGrowth: Object.fromEntries(range(year - 2, year).map((y) => [y, childrenGrowth(y + 3)])),
   };
+}
+
+/**
+ * All pensions per euro of pensions in the West. The reports split federal money between West and East as section 287e does, by spending on pensions, and print
+ * the parts until 2022. Without them the share stays. The cut of section 213 (2a) is booked in the West alone: with it put back, the split is that of the
+ * pensions in the regulations.
+ */
+function allPerWest(report: Look, law: PensionLaw): (year: number) => number {
+  return (y) => {
+    const [east, west] = [report("income_federal_region", y, "DE-E"), report("income_federal_region", y, "DE-W")];
+    return east === undefined || west === undefined ? 1 : 1 + east / (west - law.federalSpecialGeneral(y));
+  };
+}
+
+type EastParts = Pick<PathParts, "law" | "report" | "regulation" | "year" | "to"> & { path: LoopPath };
+
+/** What the East's catching up adds to all pensions and to all insured pay since the first year, as indexes. */
+function catchingUp({ law, report, regulation, path, year, to }: EastParts) {
+  const share = (figure: string) => {
+    const [east, west] = [regulation(figure, year - 1, "DE-E") ?? 0, regulation(figure, year - 1, "DE-W") ?? 1];
+    return east / (east + west);
+  };
+  const pay = eastPay(report, path, year, to);
+  const value = (y: number): number => {
+    const [east, west] = ["DE-E", undefined].map((place) => report("pension_value", y, place) ?? regulation("pension_value", y, place));
+    if (east !== undefined && west !== undefined) return east / west;
+    // After the medium term the eastern value follows eastern pay of the year before, up to the western value.
+    return y <= year ? 1 : Math.min(1, law.valueEastShare(y) === 1 ? 1 : (value(y - 1) * pay(y - 1)) / pay(y - 2));
+  };
+  const average = (y: number) => value(y) + value(y - 1);
+  return {
+    pensions: (y: number) => 1 + share("pension_volume") * (average(y) / average(year) - 1),
+    contributions: (y: number) => 1 + share("contribution_volume") * (pay(y) / pay(year) - 1),
+  };
+}
+
+/** Eastern pay against western pay, 1 in the first year. Until 2015 the reports let it reach the western level by 2030 and print the average growth. */
+function eastPay(report: Look, path: LoopPath, year: number, to: number): (year: number) => number {
+  const west = (y: number) => path.pay[y - path.from]!;
+  const average = report("pay_growth_average", to, "DE-E");
+  const later = range(year + 5, to);
+  const westAverage = later.reduce((sum, y) => sum + west(y), 0) / later.length;
+  const lead = (y: number) => {
+    const [printed, printedWest] = [report("insured_pay_growth", y, "DE-E"), report("insured_pay_growth", y, "DE-W")];
+    if (printed !== undefined && printedWest !== undefined) return printed - printedWest;
+    return average === undefined || y < year + 5 ? 0 : average - westAverage;
+  };
+  return (y) => range(year + 1, y).reduce((level, x) => (level * (1 + west(x) + lead(x))) / (1 + west(x)), 1);
 }
 
 const range = (from: number, to: number): number[] => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -331,11 +405,10 @@ function index(years: readonly number[], growthOf: (year: number) => number | un
 }
 
 /** Rehabilitation as printed, against a limit that follows pay and age structure (section 287b). It stays after the last printed year. */
-function rehabUse(report: Look, path: LoopPath, published: string, year: number, to: number): number[] {
-  const { rehabFactor } = lawExtras(published);
+function rehabUse(report: Look, path: LoopPath, law: PensionLaw, year: number, to: number): number[] {
   let [limit, use] = [must(report, "spending_rehab", year), 1];
   return range(year, to).map((y) => {
-    if (y > year) limit *= (1 + path.pay[y - path.from]!) * rehabFactor!(y);
+    if (y > year) limit *= (1 + path.pay[y - path.from]!) * law.rehabFactor(y);
     const spent = report("spending_rehab", y);
     if (spent !== undefined) use = spent / limit;
     return use;
@@ -343,10 +416,9 @@ function rehabUse(report: Look, path: LoopPath, published: string, year: number,
 }
 
 /** Section 287h: in the year of the first rise federal money follows another rate, which the printed general subsidy gives away. */
-function federalRateOf(report: Look, path: LoopPath, published: string, start: number): (year: number) => number {
+function federalRateOf(report: Look, path: LoopPath, law: PensionLaw, start: number): (year: number) => number {
   const rate = (y: number) => must(report, "contribution_rate", y);
-  const { firstRise } = lawExtras(published);
-  const riseYear = firstRise && range(start + 1, start + 4).find((y) => rate(y) > firstRise.above);
+  const riseYear = range(start + 1, start + 4).find((y) => rate(y) > (law.firstRise(y)?.above ?? Infinity));
   return (y) => {
     if (y !== riseYear) return rate(y);
     const exact = (rate(y - 1) * generalOf(report, y)) / generalOf(report, y - 1) / (1 + path.pay[y - 2 - path.from]!);
@@ -355,8 +427,8 @@ function federalRateOf(report: Look, path: LoopPath, published: string, start: n
 }
 
 /** Number of children behind the contributions of a year: undoing section 177. After the last printed year it stays. */
-function childrenGrowthOf(report: Look, path: LoopPath, published: string, start: number): (year: number) => number {
-  const rate = federalRateOf(report, path, published, start);
+function childrenGrowthOf(report: Look, path: LoopPath, law: PensionLaw, start: number): (year: number) => number {
+  const rate = federalRateOf(report, path, law, start);
   return (y) => {
     const step = ratio(report("income_children", y), report("income_children", y - 1));
     return step === undefined ? 0 : (step * rate(y - 1)) / rate(y) / (1 + path.pay[y - 2 - path.from]!) - 1;
@@ -409,40 +481,5 @@ function must(look: Look, figure: string, year: number): number {
 }
 
 /** Drops what is undefined, so that a missing figure is a missing key. */
-const given = (row: Record<string, number | undefined>): Expected =>
-  Object.fromEntries(Object.entries(row).filter(([, value]) => value !== undefined)) as Expected;
-
-/**
- * Law that the loop needs and PensionLaw does not carry, as known when a report came out. The factors of section 287b
- * (gesetze-im-internet.de/sgb_6/__287b.html) have stood since the law of 26 June 2014; until then the limit followed pay alone.
- */
-export function lawExtras(published: string): Omit<LoopLaw, keyof PensionLaw> {
-  const from2014 = [
-    1.0192, 1.0126, 1.0073, 1.0026, 0.9975, 0.9946, 0.9938, 0.9936, 0.9935, 0.9938, 0.9931, 0.9929, 0.9943, 0.9919, 0.9907, 0.9887, 0.9878, 0.9863, 0.9875,
-    0.9893, 0.9907, 0.9914, 0.9934, 0.9924, 0.9948, 0.9963, 0.9997, 1.0033, 1.0051, 1.0063, 1.0044, 1.0032, 1.0028, 1.0009, 0.9981, 0.9979, 0.9978,
-  ];
-  // The Rentenpaket II, a bill until the Bundestag of 2021 ended (20/14085, page 46), and the Rentenpaket 2025 (21/1929, pages 20 and 31).
-  const realRate = (published >= "2024-12-02" && published < "2025-03-25") || published >= "2025-11-28";
-  return {
-    // Section 287h.
-    ...(realRate ? { firstRise: { above: 0.186, lowestMonths: 0.2 } } : {}),
-    // Section 213 (2) names the real rate for 2026 on.
-    notionalRate: (year) => !realRate || year <= 2025,
-    // Section 287 (3), Bundestag 19/4668, page 13, taken back in 2022: the special payments of 2022 to 2025 (section 287a, 500 a year, their growth left out).
-    ...(published >= "2018-10-01" && published < "2022-06-30" ? { reserveNotCounted: (year) => (year >= 2022 && year <= 2025 ? 500 * (year - 2021) : 0) } : {}),
-    federalSpecialGeneral: (year) => cutOfGeneral(published, year),
-    // Rentenanpassungsgesetz 2022.
-    preliminaryPay: () => published < "2022-06-30",
-    rehabFactor: (year) => (published < "2014-06-26" ? 1 : (from2014[year - 2014] ?? 1)),
-    // GKV-Versichertenentlastungsgesetz of 11 December 2018; the report of 2018 already counted with it.
-    healthExtraShared: (year) => published >= "2018-10-01" && year >= 2019,
-  };
-}
-
-/** Section 213 (2a): of the special federal amounts, the cut that comes off the general subsidy. The law module lists its entries in the order of the laws. */
-function cutOfGeneral(published: string, year: number): number {
-  const known = lawEntries.filter(({ part, from, to, known_since: law, in_reports_since: bill, in_reports_until: end }) =>
-    part === "cut of the general subsidy, 2006" && from <= year && year <= (to ?? year) && (bill ?? law!) <= published && (!end || published < end));
-  const latest = known.at(-1);
-  return latest && !latest.stays ? (latest.value as number) : 0;
-}
+const given = (row: readonly (readonly [string | number, number | undefined])[]): Record<string, number> =>
+  Object.fromEntries(row.filter((pair): pair is readonly [string | number, number] => pair[1] !== undefined));

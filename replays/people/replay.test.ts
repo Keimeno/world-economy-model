@@ -3,11 +3,11 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { average, hit, intervalScore, rangeOf, skill } from "../../packages/runner/index.ts";
-import { readHistory, sum, type PlaceFile } from "./history.ts";
-import { projectWithRanges, type Count, type Range } from "./ranges.ts";
-import { AHEAD, casesOf, CHOSEN_UP_TO, counted, GROUPS, simpleMisses, simpleRule, type Case } from "./replay.ts";
+import { readHistory, sum, type PlaceFile } from "../../blocks/people/history.ts";
+import { projectWithRanges, type Count, type Range } from "../../blocks/people/ranges.ts";
+import { AHEAD, casesOf, CHOSEN_UP_TO, counted, GROUPS, simpleMisses, simpleRule, STARTS, type Case } from "./replay.ts";
 
-const folder = new URL("../../data/facts/people/", import.meta.url), readme = readFileSync(new URL("README.md", import.meta.url), "utf8");
+const folder = new URL("../../data/facts/people/", import.meta.url), readme = readFileSync(new URL("../../blocks/people/README.md", import.meta.url), "utf8");
 const files = readdirSync(folder).filter((name) => name.endsWith(".json")).map((name): PlaceFile => JSON.parse(readFileSync(new URL(name, folder), "utf8")));
 const germany = files.find((file) => file.place === "DE")!;
 
@@ -96,7 +96,7 @@ test("better than the simple rule from 20 on, in both periods and for every numb
 });
 
 test("Germany, 10 and 20 years ahead", () => {
-  const history = readHistory(germany), rows = [1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015].flatMap((start) => [10, 20].flatMap((ahead) => {
+  const history = readHistory(germany), rows = STARTS.flatMap((start) => [10, 20].flatMap((ahead) => {
     const came = counted(germany, start + ahead);
     if (!came) return [];
     const { range } = projectWithRanges(history, start, start + ahead);
@@ -107,12 +107,12 @@ test("Germany, 10 and 20 years ahead", () => {
   inReadme(table(["From", "For", "20 to 64", "came", "65 to 84", "came", "85 and older", "came"], rows));
 });
 
-test("Germany from 2025 on", () => {
-  const { range } = projectWithRanges(readHistory(germany), 2025, 2045);
+test("Germany from 2026 on", () => {
+  const { range } = projectWithRanges(readHistory(germany), 2026, 2046);
   const perOld: Count = (people, i) => inGroup(20, 65)(people, i) / inGroup(65)(people, i);
   inReadme(table(["1 January", "20 to 64", "65 to 84", "85 and older", "20 to 64 per person from 65 on"], AHEAD.map((ahead) => {
     const { low, middle, high } = range(perOld, ahead).apart;
     const cells = GERMAN_GROUPS.map((count) => withRange(range(count, ahead).apart));
-    return [2025 + ahead, ...cells, `${middle.toFixed(2)} (${low.toFixed(2)} to ${high.toFixed(2)})`];
+    return [2026 + ahead, ...cells, `${middle.toFixed(2)} (${low.toFixed(2)} to ${high.toFixed(2)})`];
   })));
 });

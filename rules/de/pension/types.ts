@@ -56,6 +56,8 @@ export type ValueRules = {
   readonly catchUp: "off" | "record only" | "halve rises" | "in full";
   /** Changes set by a law of their own, for example a year without a rise. */
   readonly fixedRise?: number;
+  /** Part of the rise that is held back to make up for cuts skipped before, in the model of the report of 2005 only. */
+  readonly heldBack?: number;
 };
 
 export type ValueResult = {
@@ -147,10 +149,41 @@ export type PensionLaw = {
   readonly rateFixed: (year: number) => number | undefined;
   /** Special federal amounts of the year, million euros, on top of (or taken from) section 213 (2) to (4). */
   readonly federalSpecial: (year: number) => number;
+  /** The part of it that raises the general subsidy for good and grows with it from the next year on. The rest is paid (or taken off) in that year only. */
+  readonly federalSpecialStays: (year: number) => number;
+  /** The part of that rest that belongs to the general subsidy (section 213 (2a)). What remains belongs to the raised amount. */
+  readonly federalSpecialGeneral: (year: number) => number;
+  /** Section 213 (2) until 2025: the general subsidy follows a notional rate. */
+  readonly notionalRate: (year: number) => boolean;
+  /** Section 287h: when the rate first rises above `above`, federal money follows the rate that a reserve of `lowestMonths` would have needed. */
+  readonly firstRise: (year: number) => { readonly above: number; readonly lowestMonths: number } | undefined;
+  /** Section 287 (3): money in the reserve, million euros, that does not count when the rate of the year is set. */
+  readonly reserveNotCounted: (year: number) => number;
+  /** Section 68 (4) until 2022: the contributors of the year are counted with the preliminary average pay. */
+  readonly preliminaryPay: (year: number) => boolean;
+  /** Whether employers and the pension insurance pay half of the additional health rate, as since 2019. */
+  readonly healthExtraShared: (year: number) => boolean;
+  /** Section 287b: factor for the age structure in the limit for rehabilitation, 1 where there is none. */
+  readonly rehabFactor: (year: number) => number;
+  /** Limit for rehabilitation (section 220) where a report names it, and what was spent above it the year before, million euros. */
+  readonly rehabLimit: (year: number) => { readonly limit: number; readonly overBefore: number } | undefined;
   readonly federalRefundsFloor: (year: number) => boolean;
+  /**
+   * Section 154 (3a) since 2019: net average pay moves with the pay of the pension formula, and the level compares the value of 1 July. Before (section 154
+   * (3) as of 2004) it was average pay itself, and the standard pension of the whole year.
+   */
+  readonly levelByFormula: (year: number) => boolean;
+  /** Section 287e, until 2024: the general subsidy for the East is as large a share of eastern pensions as it is in the West. */
+  readonly eastSubsidyFollowsPensions: (year: number) => boolean;
+  /** Contributions of one year only, million euros: in 2006 employers had to pay earlier in the month, so nearly thirteen months came in. */
+  readonly contributionsOnce: (year: number) => number;
+  /** What a law takes off contributions from this year on without fewer people at work, million euros (below zero), as in 2007 and 2011. */
+  readonly contributionsLost: (year: number) => number;
   /** Regular retirement age in months for a birth year. */
   readonly retirementAge: (birthYear: number) => number;
   readonly longInsuredAge: (birthYear: number) => number;
+  /** Earliest age at which many people of a birth year can take an old-age pension, in months. */
+  readonly earliestAge: (sex: "men" | "women", birthYear: number) => number;
   /** Extra pension volume by law, for example mothers' pensions, as a share of all pensions in the year it starts. */
   readonly extraVolume: (year: number) => number;
 };

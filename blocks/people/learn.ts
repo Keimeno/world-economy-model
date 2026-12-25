@@ -2,7 +2,10 @@
 import { bySex, OLDEST, sum, type Ages, type BySex, type History } from "./history.ts";
 import { mothers, survivors, type Path } from "./project.ts";
 
-/** The same for every place, chosen on forecasts that start in 1980 to 2000 only (README.md). settings.test.ts checks that no step away does better there. */
+/**
+ * The same for every place, chosen on forecasts that start in 1980 to 2000 only (README.md). replays/people/settings.test.ts checks that no step away does
+ * better there.
+ */
 export const SETTINGS = {
   /** Death rates by age are the average of this many years, moved on to the last one. */
   rateYears: 3,
@@ -13,7 +16,7 @@ export const SETTINGS = {
   usualFall: 0.03,
   /** At 90 and older death rates fall this much as fast as below 80, in between in even steps. */
   oldestFall: 0.5,
-  /** For migration a year counts this much of the year after it, so recent years count most. */
+  /** For migration a year counts this much of the year after it, so recent years count most. A plain average of up to 30 years missed 6% more. */
   moveMemory: 0.85,
   /**
    * From the middle to the 10% and 90% points: the drift of death rates and of birth rates (log change after one year, which grows with the square root of

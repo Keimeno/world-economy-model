@@ -10,17 +10,17 @@ points(people, profile, law, 2014);                              // [1, 1.02, ..
 points(people, profile, law, 2014, { startAge: 1, pointsPerPerson: -0.5 }); // another way, for draws: standard normal number / 1.28
 ```
 
-`people` needs one row more than years: each year is the average of the 1 January before and after it. `law` is `retirementAge`, `longInsuredAge` and `extraVolume` of `PensionLaw`. **`extraVolume(year)`
+`people` needs one row more than years: each year is the average of the 1 January before and after it. `law` is `earliestAge`, `retirementAge`, `longInsuredAge` and `extraVolume` of `PensionLaw`. **`extraVolume(year)`
 is read as what the laws add to the yearly average against the year before.** A law that starts in July therefore has about half of its volume in the first year and half in the second.
 
 | File | What it does |
 | --- | --- |
 | `points.ts` | `points`: volume by birth year and sex, and the ranges |
-| `learn.ts` | the profile from the figures known at the end of a year |
-| `facts.ts` | the CSV files as lookups |
-| `early-ages.json` | earliest ages for people born before 1952 (§§ 237, 237a SGB VI) |
-| `replay.ts` | past years put back, next to the simple rule |
-| `testing.ts` | reads the files, for tests only |
+| `cases/de/profile.ts` | the profile from the figures known at the end of a year |
+| `cases/de/pensioner-tables.ts` | the CSV files as lookups |
+| `rules/de/pension/early-ages.ts` and `.json` | earliest ages for people born before 1952 (§§ 237, 237a SGB VI) |
+| `cases/de/pensioners.ts` | reads the files; law, people and profile as known at the end of a year |
+| `cases/de/pensioners-replay.ts` | past years put back, next to the simple rule |
 
 ## Result
 
@@ -151,7 +151,7 @@ older people in Germany, read this as rather too high.
 
 ## Together with the law module
 
-`replay.ts` works out `extraVolume` itself from the bills in `laws.csv`; the loop will take it from `rules/de/pension/law.ts`. The regular ages of the two agree.
+`cases/de/pensioners.ts` works out `extraVolume` itself from the bills in `laws.csv`; the loop will take it from `rules/de/pension/law.ts`. The regular ages of the two agree.
 
 **The pension at 63 after 45 years must be counted once.** The table of 1 July 2014 cannot show it, because it began that day. So forecasts from 2014 and 2015 take its cost from the bill and leave the age after 45 years at 65; later ones
 take the ages and no cost. The law module always takes the ages and no cost: a forecast from 2014 with it leaves out about 0.4% of volume in 2015. Learn a profile with the law of the year before its table (`agesAt(year - 1)`).

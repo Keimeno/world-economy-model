@@ -1,4 +1,6 @@
-// The files of data/facts/de-pensioners/ as lookups. Takes their text, reads no files itself.
+// The files of data/facts/de-pensioners/ as lookups. Takes their text, pensioners.ts reads the files.
+import { cells as lines } from "./facts.ts";
+
 export type Sex = "men" | "women";
 export type Kind = "disability" | "old" | "widowed";
 type Paid = { readonly count: number; /** All of them together, a month. */ readonly euros: number };
@@ -58,5 +60,3 @@ export function readFacts(files: FactFiles, eastShare: number): Facts {
   };
   return { stock, series, near, pensionValue, stretch };
 }
-
-const lines = (text: string): string[][] => text.trim().split("\n").slice(1).map((line) => line.split(","));

@@ -8,7 +8,7 @@ const germany = readHistory(JSON.parse(readFileSync(new URL("../../data/facts/pe
 const aged = (from: number, to?: number): Count => ({ men, women }, i) => sum(men[i]!, from, to) + sum(women[i]!, from, to);
 
 test("Germany can be put back to any year since 1980", () => {
-  for (let start = 1980; start <= 2025; start += 1) {
+  for (let start = 1980; start <= 2026; start += 1) {
     const { middle, range } = projectWithRanges(germany, start, start + 20);
     assert.equal(middle.men.length, 21);
     assert.deepEqual(middle.men[0], germany.people.get(start)!.men);
