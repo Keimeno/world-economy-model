@@ -1,44 +1,211 @@
 <!-- Built by tools/timeline.mjs. Do not edit: change the event files and build again. -->
 # Timeline
 
-18 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
+135 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
+
+## 1957
+
+- **1957-01-01** [Germany ties pensions to pay and raises the contribution rate to 14%](../events/DE/1957-01-pensions-follow-pay.md) (DE, draft)
+  pensions_follow_pay 0 → 1; pension_accrual_rate none → 0.015; pension_contribution_rate 0.11 → 0.14 from 1957-03-01. 3 expectations
+
+## 1972
+
+- **1972-07-01** [Germany allows a full pension from 63 after 35 years and opens the pension insurance to everybody](../events/DE/1972-09-flexible-retirement-at-63.md) (DE, draft)
+  long_insured_pension_age 65 → 63 from 1973-01-01. 5 expectations
+
+## 1990
+
+- **1990-07-01** [The Deutsche Mark becomes the currency of the GDR, wages and pensions are changed one to one](../events/DE/1990-06-currency-union.md) (DE, draft)
+  money_exchange_rate_wages none → 1; money_exchange_rate_claims none → 0.5; special_fund_size none → 95 DM. 10 expectations
+- **1990-10-03** [The GDR joins the Federal Republic, federal law applies in the east from 3 October 1990](../events/DE/1990-09-unification-treaty.md) (DE, draft)
+  federal_law_in_east 0 → 1; vat_share_eastern_states none → 0.55 from 1991-01-01; vat_share_eastern_states 0.55 → 0.60 from 1992-01-01; vat_share_eastern_states 0.60 → 0.65 from 1993-01-01; vat_share_eastern_states 0.65 → 0.70 from 1994-01-01. 4 expectations
+- **1990-12-02** [CDU/CSU and FDP win the first federal election after unification](../events/DE/1990-12-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
+
+## 1991
+
+- **1991-07-01** [Germany adds a solidarity surcharge of 7.5% to income and corporate tax for one year](../events/DE/1991-05-solidarity-surcharge.md) (DE, ended 1992-06-30, draft)
+  solidarity_rate 0 → 0.075; solidarity_rate 0.075 → 0 from 1992-07-01. 4 expectations
+
+## 1992
+
+- **1992-01-01** [Germany lets pensions follow pay after tax and plans to raise early retirement ages](../events/DE/1989-11-pension-reform-1992.md) (DE, draft)
+  pension_rise_after_tax_pay 0 → 1; child_years_from_1992 1 → 3; long_insured_pension_age 63 → 65 from 2001-01-01; women_pension_age 60 → 65 from 2001-01-01; unemployed_pension_age 60 → 65 from 2001-01-01; early_pension_deduction_month none → 0.003 from 2001-01-01. 4 expectations
+- **1992-01-01** [Germany takes the pensions of the eastern states into the western pension system](../events/DE/1991-06-pensions-east.md) (DE, draft)
+  pension_value_east none → 12.05. 6 expectations
+
+## 1993
+
+- **1993-01-01** [Germany limits the yearly number of ethnic Germans admitted from eastern Europe](../events/DE/1992-12-ethnic-german-quota.md) (DE, draft)
+  ethnic_german_quota none → 225000; ethnic_german_quota 225000 → 100000 from 2000-01-01. 1 expectations
+- **1993-07-01** [Germany narrows the constitutional right to asylum and cuts benefits for asylum seekers](../events/DE/1993-05-asylum-compromise.md) (DE, draft)
+  asylum_barred_via_safe_country 0 → 1; asylum_seeker_basic_need none → 360 DM from 1993-11-01; asylum_seeker_cash none → 80 DM from 1993-11-01. 2 expectations
+
+## 1994
+
+- **1994-10-16** [CDU/CSU and FDP keep their majority in the federal election](../events/DE/1994-10-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
+
+## 1995
+
+- **1995-01-01** [Solidarity pact: the eastern states join full tax sharing from 1995 and get special grants for ten years](../events/DE/1993-05-solidarity-pact.md) (DE, draft)
+  east_special_grants none → 14 DM; east_investment_aid none → 6.6 DM; solidarity_rate 0 → 0.075. 4 expectations
+- **1995-01-01** [Germany introduces compulsory long-term care insurance](../events/DE/1994-04-care-insurance.md) (DE, draft)
+  care_contribution_rate none → 0.01; care_contribution_rate 0.01 → 0.017 from 1996-07-01. 5 expectations
+
+## 1996
+
+- **1996-01-01** [A direct subsidy for owner-occupied homes replaces the tax deduction](../events/DE/1995-10-home-owner-subsidy.md) (DE, draft)
+  home_owner_subsidy none → 5000 DM; home_owner_subsidy_used none → 2500 DM; home_owner_subsidy_child none → 1500 DM. 2 expectations
+- **1996-01-01** [Germany raises the tax on buying property from 2% to 3.5% and rebuilds the inheritance tax after the wealth tax ends](../events/DE/1996-12-annual-tax-law-1997.md) (DE, draft)
+  inheritance_allowance_child 90000 DM → 400000 DM; property_transfer_tax_rate 0.02 → 0.035 from 1997-01-01. 2 expectations
+- **1996-10-01** [Germany lets employers cut sick pay to 80% and exempts more small firms from dismissal protection](../events/DE/1996-09-sick-pay-cut.md) (DE, ended 1998-12-31, draft)
+  sick_pay_share 1 → 0.8; dismissal_protection_from_staff 5 → 10. 3 expectations
+
+## 1997
+
+- **1997-01-01** [The Constitutional Court rejects how the German wealth tax values property, and the tax is not collected after 1996](../events/DE/1995-06-wealth-tax-ruling.md) (DE, draft)
+  wealth_tax_rate 0.01 → none. 4 expectations
+- **1997-01-01** [Germany raises the ages for early pensions sooner and faster than planned](../events/DE/1996-09-early-pension-ages.md) (DE, draft)
+  women_pension_age 60 → 65 from 2000-01-01; long_insured_pension_age 63 → 65 from 2000-01-01; unemployed_pension_age 63 → 65 from 2000-01-01. 5 expectations
+
+## 1998
+
+- **1998-07-01** [Germany decides that longer lives will slow down the yearly pension rise](../events/DE/1997-12-pension-demographic-factor.md) (DE, draft)
+  pension_demographic_factor 0 → 1 from 1999-07-01; pension_net_level_floor none → 0.64 from 1999-07-01; child_year_value 0.75 → 0.85; child_year_value 0.85 → 0.90 from 1999-07-01; child_year_value 0.90 → 1 from 2000-07-01; women_earliest_pension_age 60 → 62 from 2012-01-01. 7 expectations
+- **1998-09-27** [SPD and Greens win the federal election and replace CDU/CSU and FDP](../events/DE/1998-09-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
 
 ## 1999
 
+- **1999-01-01** [Germany restores full sick pay and dismissal protection in small firms](../events/DE/1998-12-sick-pay-restored.md) (DE, draft)
+  sick_pay_share 0.8 → 1; dismissal_protection_from_staff 10 → 5. 0 expectations
+- **1999-01-01** [Germany cuts income tax in steps to 2002 and pays for part of it by ending tax breaks for firms](../events/DE/1999-03-income-tax-relief-to-2002.md) (DE, draft)
+  corporate_tax_rate 0.45 → 0.40; basic_allowance 13067 DM → 13499 DM from 2000-01-01; lowest_income_tax_rate 0.239 → 0.229 from 2000-01-01; top_rate 0.53 → 0.51 from 2000-01-01; basic_allowance 13499 DM → 14093 DM from 2002-01-01; lowest_income_tax_rate 0.229 → 0.199 from 2002-01-01; top_rate 0.51 → 0.485 from 2002-01-01. 5 expectations
+- **1999-01-01** [Eleven countries adopt the euro, the Deutsche Mark is fixed at 1.95583 marks for one euro](../events/EU/1998-05-euro.md) (DE, draft)
+  marks_per_euro none → 1.95583. 1 expectations
+- **1999-04-01** [Germany suspends the pension cuts of 1997 and lowers the contribution rate to 19.5%](../events/DE/1998-12-pension-reform-suspended.md) (DE, draft)
+  pension_demographic_factor 1 → 0 from 1999-07-01; pension_contribution_rate 0.203 → 0.195. 3 expectations
 - **1999-04-01** [Germany introduces an electricity tax and raises fuel taxes to lower pension contributions](../events/DE/1999-03-ecological-tax-reform.md) (DE, draft)
   electricity_tax none → 20 DM; petrol_tax 980 DM → 1040 DM; diesel_tax 620 DM → 680 DM. 3 expectations
+- **1999-04-01** [Germany makes employers pay social contributions on small jobs](../events/DE/1999-03-small-jobs.md) (DE, draft)
+  minijob_contribution_rate none → 0.22. 5 expectations
 
 ## 2000
 
+- **2000-01-01** [Citizenship after eight instead of 15 years, and by birth for children of long-term residents](../events/DE/1999-05-citizenship-law.md) (DE, draft)
+  years_until_citizenship 15 → 8; citizenship_by_birth 0 → 1. 0 expectations
 - **2000-01-01** [Germany fixes four more yearly rises of fuel and electricity taxes until 2003](../events/DE/1999-11-energy-tax-steps-to-2003.md) (DE, draft)
   petrol_tax 1040 DM → 1100 DM; petrol_tax 1100 DM → 1160 DM from 2001-01-01; petrol_tax 1160 DM → 623.80 from 2002-01-01; petrol_tax 623.80 → 654.50 from 2003-01-01; diesel_tax 680 DM → 740 DM; diesel_tax 740 DM → 800 DM from 2001-01-01; diesel_tax 800 DM → 439.70 from 2002-01-01; diesel_tax 439.70 → 470.40 from 2003-01-01; electricity_tax 20 DM → 25 DM; electricity_tax 25 DM → 30 DM from 2001-01-01; electricity_tax 30 DM → 17.90 from 2002-01-01; electricity_tax 17.90 → 20.50 from 2003-01-01. 4 expectations
 - **2000-04-01** [Germany guarantees fixed payments for renewable electricity over 20 years](../events/DE/2000-02-renewable-energy-act.md) (DE, draft)
   solar_payment_new_roof none → 990 DM; wind_payment_new none → 178 DM; renewables_payment_years none → 20. 1 expectations
 
+## 2001
+
+- **2001-01-01** [Germany cuts corporate tax to 25% and the top income tax rate from 51% to 43% in three steps to 2005](../events/DE/2000-07-tax-reform-to-2005.md) (DE, draft)
+  corporate_tax_rate 0.40 → 0.25; corporate_tax_rate_paid_out 0.30 → none; declining_write_off_rate 0.30 → 0.20; basic_allowance 13499 DM → 14093 DM; lowest_income_tax_rate 0.229 → 0.199; top_rate 0.51 → 0.485; basic_allowance 14093 DM → 7235 from 2002-01-01; basic_allowance 7235 → 7426 from 2003-01-01; lowest_income_tax_rate 0.199 → 0.17 from 2003-01-01; top_rate 0.485 → 0.47 from 2003-01-01; basic_allowance 7426 → 7664 from 2005-01-01; lowest_income_tax_rate 0.17 → 0.15 from 2005-01-01; top_rate 0.47 → 0.43 from 2005-01-01. 6 expectations
+- **2001-07-01** [Germany lowers future pensions so that the contribution rate stays at 22% or less until 2030](../events/DE/2001-01-lower-pension-level.md) (DE, draft)
+  pension_rise_after_tax_pay 1 → 0; pension_private_saving_share none → 0.04 from 2003-07-01; pension_demographic_factor 1 → 0; widow_pension_share 0.60 → 0.55 from 2002-01-01. 6 expectations
+
 ## 2002
 
+- **2002-01-01** [Germany pays a subsidy to people who save for a private pension](../events/DE/2001-05-private-pension-subsidy.md) (DE, draft)
+  private_pension_subsidy none → 38; private_pension_subsidy 38 → 76 from 2004-01-01; private_pension_subsidy 76 → 114 from 2006-01-01; private_pension_subsidy 114 → 154 from 2008-01-01; private_pension_subsidy_child none → 46; private_pension_subsidy_child 46 → 92 from 2004-01-01; private_pension_subsidy_child 92 → 138 from 2006-01-01; private_pension_subsidy_child 138 → 185 from 2008-01-01. 4 expectations
+- **2002-01-01** [Second solidarity pact: grants for the eastern states go on until 2019 and shrink every year](../events/DE/2001-11-solidarity-pact-2.md) (DE, draft)
+  east_special_grants 14 DM → 10.532613; east_investment_aid 6.6 DM → 0; east_special_grants 10.532613 → 10.481484 from 2006-01-01; east_special_grants 10.481484 → 10.379225 from 2007-01-01; east_special_grants 10.379225 → 10.225838 from 2008-01-01; east_special_grants 10.225838 → 9.510029 from 2009-01-01; east_special_grants 9.510029 → 8.743091 from 2010-01-01; east_special_grants 8.743091 → 8.027283 from 2011-01-01; east_special_grants 8.027283 → 7.260345 from 2012-01-01; east_special_grants 7.260345 → 6.544536 from 2013-01-01; east_special_grants 6.544536 → 5.777598 from 2014-01-01; east_special_grants 5.777598 → 5.06179 from 2015-01-01; east_special_grants 5.06179 → 4.294852 from 2016-01-01; east_special_grants 4.294852 → 3.579043 from 2017-01-01; east_special_grants 3.579043 → 2.812105 from 2018-01-01; east_special_grants 2.812105 → 2.096297 from 2019-01-01. 3 expectations
 - **2002-04** [Germany bans new nuclear plants and limits the running ones to about 32 years](../events/DE/2001-12-nuclear-exit.md) (DE, draft)
   nuclear_operating_years none → 32. 1 expectations
+- **2002-09-22** [SPD and Greens keep their majority in the federal election](../events/DE/2002-09-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
+
+## 2003
+
+- **2003-01-01** [Germany puts off the income tax cut of 2003 by one year and raises corporate tax for 2003 to pay for flood damage](../events/DE/2002-09-flood-law-tax-cut-postponed.md) (DE, ended 2003-12-31, draft)
+  basic_allowance 7426 → 7235; lowest_income_tax_rate 0.17 → 0.199; top_rate 0.47 → 0.485; corporate_tax_rate 0.25 → 0.265; basic_allowance 7235 → 7426 from 2004-01-01; lowest_income_tax_rate 0.199 → 0.17 from 2004-01-01; top_rate 0.485 → 0.47 from 2004-01-01; corporate_tax_rate 0.265 → 0.25 from 2004-01-01. 3 expectations
+- **2003-01-01** [Germany loosens the rules for agency work and widens small jobs (Hartz I and II)](../events/DE/2002-12-hartz-i-and-ii.md) (DE, draft)
+  minijob_limit 325 → 400 from 2003-04-01; minijob_contribution_rate 0.22 → 0.23 from 2003-04-01; agency_work_months 24 → none from 2004-01-01. 4 expectations
+
+## 2004
+
+- **2004-01-01** [Germany introduces a fee for seeing a doctor and moves costs of health insurance to patients and taxes](../events/DE/2003-09-health-reform.md) (DE, draft)
+  doctor_visit_fee none → 10; health_insurance_tax_subsidy none → 1.0; health_insurance_tax_subsidy 1.0 → 2.5 from 2005-01-01; health_insurance_tax_subsidy 2.5 → 4.2 from 2006-01-01. 4 expectations
+- **2004-01-01** [Germany shortens unemployment benefit for older people and exempts more small firms from dismissal protection](../events/DE/2003-12-labour-market-law.md) (DE, draft)
+  dismissal_protection_from_staff 5 → 10; unemployment_benefit_months_longest 32 → 18 from 2006-02-01; unemployment_benefit_months_under_50 22 → 12 from 2006-02-01. 5 expectations
+- **2004-01-01** [Germany brings part of the income tax cut of 2005 forward to 2004](../events/DE/2003-12-tax-cut-brought-forward.md) (DE, draft)
+  basic_allowance 7426 → 7664; lowest_income_tax_rate 0.17 → 0.16; top_rate 0.47 → 0.45; commuter_allowance_near 0.36 → 0.30. 3 expectations
+- **2004-05-01** [Germany keeps workers from the new EU members behind work permits for up to seven years](../events/DE/2004-03-eu-enlargement-work-limits.md) (DE, draft)
+  free_movement_new_members none → 0; free_movement_new_members 0 → 1 from 2011-05-01. 5 expectations
 
 ## 2005
 
 - **2005-01-01** [Germany merges aid for the long-term unemployed with welfare into one flat payment (Hartz IV)](../events/DE/2003-12-hartz-iv.md) (DE)
   jobseeker_basic_payment_west none → 345; jobseeker_basic_payment_east none → 331. 4 expectations
+- **2005-01-01** [Germany moves the income tax on pensions from the years of paying in to the years of retirement](../events/DE/2004-05-pension-taxation.md) (DE, draft)
+  pension_taxed_share_new_pensioners none → 0.5; pension_taxed_share_new_pensioners 0.5 → 0.8 from 2006-01-01; pension_taxed_share_new_pensioners 0.8 → 1 from 2021-01-01; pension_contributions_tax_free_share none → 0.6; pension_contributions_tax_free_share 0.6 → 1 from 2006-01-01. 3 expectations
+- **2005-01-01** [First immigration law: courses for newcomers, rules for skilled people and founders, no points system](../events/DE/2004-07-immigration-law.md) (DE, draft)
+  integration_course_right 0 → 1; self_employed_investment none → 1000000; self_employed_jobs none → 10. 2 expectations
+- **2005-01-26** [Constitutional court lets the states charge general tuition fees](../events/DE/2005-01-tuition-fees-allowed.md) (DE, draft)
+  tuition_fee_ban 1 → 0. 0 expectations
 - **2005-07-01** [German pensions rise more slowly when there are more pensioners per contributor](../events/DE/2004-06-pension-sustainability-factor.md) (DE)
   pension_sustainability_weight none → 0.25. 3 expectations
+- **2005-09-18** [An early federal election leads to a government of CDU/CSU and SPD](../events/DE/2005-09-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
+
+## 2006
+
+- **2006-01-01** [Germany ends the subsidy for owner-occupied homes for all new cases](../events/DE/2005-12-end-of-home-owner-subsidy.md) (DE, draft)
+  home_owner_subsidy 1250 → none; home_owner_subsidy_child 800 → none. 4 expectations
 
 ## 2007
 
 - **2007-01-01** [Germany raises value added tax from 16% to 19% and cuts unemployment contributions](../events/DE/2006-05-vat-19-percent.md) (DE)
   vat_standard_rate 0.16 → 0.19; insurance_tax_rate 0.16 → 0.19; unemployment_contribution_rate 0.065 → 0.045. 3 expectations
+- **2007-01-01** [Germany adds a highest income tax rate of 45% above 250,000 euros and cuts tax breaks for commuters and savers](../events/DE/2006-06-highest-income-tax-rate.md) (DE, draft)
+  highest_rate none → 0.45; highest_rate_from none → 250000; saver_allowance 1370 → 750; commuter_allowance_near 0.30 → 0. 5 expectations
+- **2007-01-01** [Germany replaces the flat child-raising payment with a parental benefit tied to pay](../events/DE/2006-09-parental-benefit.md) (DE, draft)
+  parental_benefit_share none → 0.67; parental_benefit_most none → 1800; parental_benefit_months none → 14. 5 expectations
+- **2007-01-01** [The Constitutional Court brings back the tax deduction for the first 20 kilometres of the way to work, back to 2007](../events/DE/2008-12-commuter-allowance-ruling.md) (DE, draft)
+  commuter_allowance_near 0 → 0.30. 0 expectations
+- **2007-04-01** [Germany makes health insurance compulsory for everybody and sets one contribution rate for all public insurers](../events/DE/2007-02-health-fund.md) (DE, draft)
+  health_insurance_duty 0 → 1; health_insurance_tax_subsidy 1.5 → 2.5; health_same_rate_for_all_funds 0 → 1 from 2009-01-01; health_insurance_tax_subsidy 2.5 → 4.0 from 2009-01-01; health_insurance_tax_subsidy 4.0 → 14.0 from 2010-01-01. 2 expectations
+
+## 2008
+
+- **2008-01-01** [Germany cuts corporate tax from 25% to 15% from 2008 and taxes interest, dividends and share gains at a flat 25% from 2009](../events/DE/2007-05-business-tax-reform.md) (DE, draft)
+  corporate_tax_rate 0.25 → 0.15; trade_tax_base_rate 0.05 → 0.035; declining_write_off_rate 0.30 → none; capital_income_tax_rate none → 0.25 from 2009-01-01. 5 expectations
+- **2008-01-01** [Germany pays unemployment benefit for older people longer again](../events/DE/2008-01-longer-benefit-for-older.md) (DE, draft)
+  unemployment_benefit_months_longest 18 → 24. 4 expectations
+- **2008-10-18** [Germany offers its banks 400 billion euros of guarantees and up to 80 billion in loans](../events/DE/2008-10-bank-rescue.md) (DE, draft)
+  bank_guarantees none → 400; special_fund_size none → 70. 1 expectations
+
+## 2009
+
+- **2009-01-01** [Germany taxes all inherited wealth at market value, almost doubles the tax-free amount for children and frees most of family firms](../events/DE/2008-11-inheritance-tax-reform.md) (DE, draft)
+  inheritance_allowance_child 205000 → 400000; inheritance_business_exempt_share 0.35 → 0.85. 4 expectations
+- **2009-01-01** [Germany cuts taxes for investment, craftsmen and new cars in the financial crisis](../events/DE/2008-12-first-stimulus-package.md) (DE, draft)
+  declining_write_off_rate none → 0.25; craftsman_tax_credit_most 600 → 1200; car_tax_free_months none → 12 from 2008-11-05. 3 expectations
+- **2009-01-14** [Germany spends about 50 billion euros on its second package against the recession](../events/DE/2009-02-second-stimulus-package.md) (DE, draft)
+  basic_allowance 7664 → 7834 from 2009-01-01; basic_allowance 7834 → 8004 from 2010-01-01; lowest_income_tax_rate 0.15 → 0.14 from 2009-01-01; one_off_payment_per_person none → 100 from 2009; car_scrap_bonus none → 2500. 4 expectations
+- **2009-02-01** [Germany pays half of employers' social contributions on short-time work in the financial crisis](../events/DE/2009-02-short-time-work.md) (DE, draft)
+  short_time_refund_share none → 0.5; short_time_staff_share 0.33 → none. 2 expectations
+- **2009-09-27** [CDU/CSU and FDP win the federal election](../events/DE/2009-09-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
 
 ## 2010
 
+- **2010-01-01** [Germany raises child benefit by 20 euros a month and cuts value added tax on hotel nights from 19% to 7%](../events/DE/2009-12-growth-law-hotels.md) (DE, draft)
+  child_benefit_first_child 164 → 184; child_tax_allowance 6024 → 7008; vat_hotel_rate 0.19 → 0.07. 5 expectations
+- **2010-07-01** [Germany rules out that pensions fall when pay falls](../events/DE/2009-06-pensions-may-not-fall.md) (DE, draft)
+  pension_cut_ban 0 → 1. 2 expectations
 - **2010-12-14** [Germany lets its nuclear plants run twelve years longer on average](../events/DE/2010-10-nuclear-plants-run-longer.md) (DE, ended 2011-08-06, draft)
   nuclear_operating_years 32 → 44. 1 expectations
 
 ## 2011
 
+- **2011-01-01** [Germany writes a limit on new public debt into its constitution](../events/DE/2009-05-debt-rule.md) (DE, draft)
+  structural_deficit_limit_federal none → 0.0035; structural_deficit_limit_states none → 0. 1 expectations
+- **2011-07-01** [Germany suspends compulsory military and civilian service](../events/DE/2011-03-end-of-conscription.md) (DE, draft)
+  conscription_months 6 → 0. 3 expectations
 - **2011-08-06** [Germany closes eight nuclear plants at once and sets 2022 as the end for the rest](../events/DE/2011-06-nuclear-exit-by-2022.md) (DE, draft)
   nuclear_exit_year none → 2022; nuclear_operating_years 44 → 32. 7 expectations
 
@@ -47,8 +214,21 @@
 - **2012-01-01** [Germany raises the regular retirement age step by step from 65 to 67](../events/DE/2007-03-retirement-at-67.md) (DE)
   retirement_age 65 → 67; early_full_pension_age none → 65. 6 expectations
 
+## 2013
+
+- **2013-01-01** [Germany ends the fee for seeing a doctor](../events/DE/2012-11-doctor-fee-ends.md) (DE, draft)
+  doctor_visit_fee 10 → none. 2 expectations
+- **2013-08-01** [Germany gives every child from age one a right to day care from 2013](../events/DE/2008-09-day-care-right.md) (DE, draft)
+  childcare_right_from_age 3 → 1. 5 expectations
+- **2013-08-01** [Germany pays parents who do not use public day care](../events/DE/2012-11-stay-home-benefit.md) (DE, ended 2015-07-21, draft)
+  stay_home_benefit none → 100; stay_home_benefit 100 → 150 from 2014-08-01. 4 expectations
+- **2013-09-22** [The FDP leaves parliament, CDU/CSU and SPD form the government](../events/DE/2013-09-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
+
 ## 2014
 
+- **2014-01-01** [Germany keeps the pension contribution rate at 18.9% instead of letting it fall](../events/DE/2014-02-contribution-rate-kept.md) (DE, draft)
+  pension_contribution_rate 0.183 → 0.189. 4 expectations
 - **2014-07-01** [Germany allows a full pension at 63 after 45 years and credits more child years](../events/DE/2014-05-pension-at-63.md) (DE)
   early_full_pension_age 65 → 63; early_full_pension_age 63 → 65 from 2016; child_years_before_1992 1 → 2. 9 expectations
 - **2014-08-01** [Germany cuts payments for new renewable plants and limits how much is built each year](../events/DE/2014-06-renewables-reform.md) (DE, draft)
@@ -58,6 +238,39 @@
 
 - **2015-01-01** [Germany introduces its first national minimum wage](../events/DE/2014-07-minimum-wage.md) (DE)
   minimum_wage none → 8.50. 2 expectations
+- **2015-06-01** [Rent brake: new rents in tight markets may lie at most 10% above the local level](../events/DE/2015-03-rent-brake.md) (DE, draft)
+  rent_brake_above_local none → 0.10. 4 expectations
+- **2015-07-21** [Germany's constitutional court strikes down the payment for parents who do not use day care](../events/DE/2015-07-stay-home-benefit-ruling.md) (DE, draft)
+  stay_home_benefit 150 → none. 0 expectations
+- **2015-09-05** [Germany lets refugees from Hungary enter, with up to 800,000 asylum seekers expected in the year](../events/DE/2015-09-refugees-let-in.md) (DE, draft)
+  changes no legal rate. 2 expectations
+- **2015-10-24** [First asylum package: three more safe countries, longer stay in reception centres, federal money for each asylum seeker](../events/DE/2015-10-asylum-package-1.md) (DE, draft)
+  asylum_reception_months 3 → 6; asylum_federal_payment none → 670 from 2016-01-01. 3 expectations
+
+## 2016
+
+- **2016-03-17** [Second asylum package: no family reunion for two years for people with subsidiary protection, less cash](../events/DE/2016-02-asylum-package-2.md) (DE, draft)
+  family_reunion_subsidiary 1 → 0; asylum_seeker_cash 145 → 135. 1 expectations
+- **2016-07-01** [Germany keeps most of the inheritance tax break for firms but tests need above 26 million euros](../events/DE/2016-09-inheritance-tax-on-firms.md) (DE, draft)
+  inheritance_business_exempt_limit none → 26000000. 2 expectations
+
+## 2017
+
+- **2017-01-01** [Germany makes it easier to combine an early pension with work](../events/DE/2016-10-flexible-pension.md) (DE, draft)
+  pension_extra_earnings_limit 5400 → 6300 from 2017-07-01; pension_extra_earnings_taken none → 0.4 from 2017-07-01. 4 expectations
+- **2017-04-01** [Germany limits agency work with one firm to 18 months and requires equal pay after nine](../events/DE/2016-10-agency-work.md) (DE, draft)
+  agency_work_months none → 18. 1 expectations
+- **2017-09-24** [The AfD enters parliament, CDU/CSU and SPD go on governing after 171 days](../events/DE/2017-09-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
+
+## 2018
+
+- **2018-01-01** [Germany raises new pensions for people too ill to work](../events/DE/2017-06-disability-pensions.md) (DE, draft)
+  disability_pension_counted_to_age 62 → 65. 3 expectations
+- **2018-07-01** [Germany brings the pension value of the East up to the western one by 2024](../events/DE/2017-06-one-pension-value-east-west.md) (DE, draft)
+  pension_value_east_share 0.957 → 0.958; pension_value_east_share 0.958 → 0.965 from 2019-07-01; pension_value_east_share 0.965 → 0.972 from 2020-07-01; pension_value_east_share 0.972 → 0.979 from 2021-07-01; pension_value_east_share 0.979 → 0.986 from 2022-07-01; pension_value_east_share 0.986 → 0.993 from 2023-07-01; pension_value_east_share 0.993 → 1 from 2024-07-01. 3 expectations
+- **2018-09-18** [Families get 1,200 euros a year for each child when they buy or build their first home](../events/DE/2018-09-building-child-subsidy.md) (DE, ended 2021-03-31, draft)
+  building_child_subsidy none → 1200 from 2018-01-01. 3 expectations
 
 ## 2019
 
@@ -68,18 +281,114 @@
 
 - **2020-02-23** [Berlin freezes and caps rents of older flats, until the constitutional court voids the law](../events/DE/2020-01-berlin-rent-cap.md) (DE-BE, ended 2021-03-25)
   rent_freeze 0 → 1; rent_cap_highest none → 9.80. 3 expectations
+- **2020-03-01** [Skilled workers with vocational training may come without a shortage list and without a check for local candidates](../events/DE/2019-06-skilled-immigration.md) (DE, draft)
+  labour_market_test_skilled 1 → 0. 2 expectations
+- **2020-03** [Germany suspends its debt rule and borrows 156 billion euros at the start of the pandemic](../events/DE/2020-03-pandemic-budget-and-rescue-fund.md) (DE, draft)
+  federal_net_borrowing 0 → 155.987 from 2020; company_guarantees none → 400. 2 expectations
+- **2020-03-01** [Germany opens short-time work to more firms and refunds all social contributions in the pandemic](../events/DE/2020-03-short-time-work.md) (DE, draft)
+  short_time_refund_share none → 1; short_time_staff_share 0.33 → 0.10. 0 expectations
+- **2020-07-01** [Germany cuts value added tax from 19% to 16% for the second half of 2020](../events/DE/2020-06-vat-cut-half-year.md) (DE, ended 2020-12-31, draft)
+  vat_standard_rate 0.19 → 0.16; vat_reduced_rate 0.07 → 0.05; vat_standard_rate 0.16 → 0.19 from 2021-01-01; vat_reduced_rate 0.05 → 0.07 from 2021-01-01. 6 expectations
+- **2020-08-14** [Germany decides to end coal power by 2038 at the latest](../events/DE/2020-07-coal-exit.md) (DE, draft)
+  coal_exit_year none → 2038; coal_power_limit none → 30 from 2022-12-31; coal_power_limit 30 → 17 from 2030-04-01; coal_power_limit 17 → 0 from 2038-12-31. 2 expectations
+
+## 2021
+
+- **2021-01-01** [Germany decides a national CO2 price for heating and transport from 2021](../events/DE/2019-11-national-co2-price.md) (DE, draft)
+  co2_price_heat_transport none → 10; co2_price_heat_transport 10 → 20 from 2022-01-01; co2_price_heat_transport 20 → 25 from 2023-01-01; co2_price_heat_transport 25 → 30 from 2024-01-01; co2_price_heat_transport 30 → 35 from 2025-01-01. 0 expectations
+- **2021-01-01** [Germany ends the solidarity surcharge for about nine in ten income tax payers from 2021](../events/DE/2019-11-solidarity-surcharge-mostly-ended.md) (DE, draft)
+  solidarity_free_tax 972 → 16956. 6 expectations
+- **2021-01-01** [Germany adds a supplement to low pensions after 33 years of contributions](../events/DE/2020-07-basic-pension.md) (DE, draft)
+  basic_pension_years none → 33; basic_pension_income_limit_single none → 1250. 4 expectations
+- **2021-01-01** [Germany raises the planned CO2 price for heating and transport before it starts](../events/DE/2020-10-higher-co2-price.md) (DE, draft)
+  co2_price_heat_transport none → 25; co2_price_heat_transport 25 → 30 from 2022-01-01; co2_price_heat_transport 30 → 35 from 2023-01-01; co2_price_heat_transport 35 → 45 from 2024-01-01; co2_price_heat_transport 45 → 55 from 2025-01-01. 2 expectations
+- **2021-09-26** [SPD, Greens and FDP replace CDU/CSU and SPD after the federal election](../events/DE/2021-09-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
 
 ## 2022
 
+- **2022-01-01** [Germany pays everybody with earnings from work 300 euros and raises tax-free amounts for 2022 because of high energy prices](../events/DE/2022-05-tax-relief-for-high-prices.md) (DE, draft)
+  basic_allowance 9984 → 10347; work_expenses 1000 → 1200; one_off_payment_per_person none → 300 from 2022-09-01. 3 expectations
+- **2022-03-04** [The EU gives people displaced from Ukraine protection and work rights without an asylum case](../events/EU/2022-03-temporary-protection-ukraine.md) (EU, draft)
+  temporary_protection_ukraine 0 → 1. 3 expectations
+- **2022-06-01** [Germany lowers the tax on petrol and diesel for three months](../events/DE/2022-05-fuel-tax-cut.md) (DE, ended 2022-08-31, draft)
+  petrol_tax 654.50 → 359; diesel_tax 470.40 → 330; petrol_tax 359 → 654.50 from 2022-09-01; diesel_tax 330 → 470.40 from 2022-09-01. 1 expectations
 - **2022-06** [Russia throttles and then stops its gas deliveries to Germany](../events/RU/2022-06-gas-stop.md) (DE)
   gas_from_russia 1 → 0. 6 expectations
+- **2022-07-01** [Germany stops charging electricity users for renewable power](../events/DE/2022-04-end-of-renewables-surcharge.md) (DE, draft)
+  renewables_surcharge 37.23 → 0. 2 expectations
+- **2022-07-01** [Germany allows 100 billion euros of loans for its armed forces outside the debt rule](../events/DE/2022-06-armed-forces-fund.md) (DE, draft)
+  special_fund_size none → 100. 0 expectations
+- **2022-10-01** [Germany raises the minimum wage to 12 euros by law](../events/DE/2022-06-minimum-wage-12.md) (DE, draft)
+  minimum_wage 10.45 → 12; minijob_limit 450 → 520. 6 expectations
+- **2022-10** [Germany sets aside 200 billion euros against high energy prices](../events/DE/2022-10-energy-crisis-fund.md) (DE, draft)
+  special_fund_size none → 200. 0 expectations
 
 ## 2023
 
+- **2023-01-01** [Germany raises child benefit to 250 euros for every child](../events/DE/2022-11-child-benefit-250.md) (DE, draft)
+  child_benefit_first_child 219 → 250; child_benefit_third_child 225 → 250; child_tax_allowance 8388 → 8548 from 2022-01-01; child_tax_allowance 8548 → 8952; child_tax_allowance 8952 → 9312 from 2024-01-01. 3 expectations
+- **2023-01-01** [Germany replaces Hartz IV with the citizen's benefit and raises the basic payment](../events/DE/2022-11-citizens-benefit.md) (DE, draft)
+  basic_income_support_single 449 → 502. 3 expectations
+- **2023-01-01** [Germany moves the income tax curve up with prices for 2023 and 2024](../events/DE/2022-11-income-tax-inflation-law.md) (DE, draft)
+  basic_allowance 10347 → 10908; second_zone_from 14926 → 15999; top_rate_from 58596 → 62809; solidarity_free_tax 16956 → 17543; basic_allowance 10908 → 11604 from 2024-01-01; second_zone_from 15999 → 17005 from 2024-01-01; top_rate_from 62809 → 66760 from 2024-01-01; solidarity_free_tax 17543 → 18130 from 2024-01-01. 5 expectations
 - **2023-01-01** [Germany lets its last three nuclear plants run until mid-April 2023](../events/DE/2022-11-nuclear-plants-until-april-2023.md) (DE, ended 2023-04-15, draft)
   nuclear_exit_year 2022 → 2023. 3 expectations
+- **2023-01-01** [Germany caps the price of gas and electricity for most of the normal use in 2023](../events/DE/2022-12-energy-price-caps.md) (DE, ended 2023-12-31, draft)
+  gas_price_cap none → 120; electricity_price_cap none → 400. 2 expectations
+- **2023-01-01** [Germany lets early pensioners earn as much as they like](../events/DE/2022-12-no-earnings-limit-early-pension.md) (DE, draft)
+  pension_extra_earnings_limit 46060 → none. 2 expectations
+- **2023-07-01** [Germany raises care contributions and makes them depend on the number of children](../events/DE/2023-05-care-rate-by-children.md) (DE, draft)
+  care_contribution_rate 0.0305 → 0.034; care_contribution_childless_extra 0.0035 → 0.006; care_discount_per_child none → 0.0025. 3 expectations
+- **2023-11-15** [The constitutional court takes 60 billion euros of loans from the climate fund](../events/DE/2023-11-court-climate-fund.md) (DE, draft)
+  changes no legal rate. 0 expectations
+- **2023-11-18** [Second skilled workers law: lower pay floor for the EU Blue Card, more room for workers with experience](../events/DE/2023-06-skilled-immigration-2.md) (DE, draft)
+  skilled_worker_salary_floor 58400 → 43800; western_balkans_quota 25000 → 50000 from 2024-06. 4 expectations
+
+## 2024
+
+- **2024-01-01** [Germany requires new heating systems to use 65% renewable energy](../events/DE/2023-09-heating-law.md) (DE, ended 2026-07-29, draft)
+  heating_renewable_share none → 0.65. 3 expectations
+- **2024-04-01** [Germany lets firms write off new machines faster until the end of 2024, in a law much smaller than planned](../events/DE/2024-02-growth-chances-law.md) (DE, draft)
+  declining_write_off_rate none → 0.20; declining_write_off_rate 0.20 → none from 2025-01-01. 5 expectations
+- **2024-06-27** [Citizenship after five instead of eight years, and nobody has to give up the old one](../events/DE/2024-01-citizenship-law.md) (DE, draft)
+  years_until_citizenship 8 → 5; years_until_citizenship_fast 6 → 3; dual_citizenship 0 → 1. 0 expectations
 
 ## 2025
 
+- **2025-01-01** [Property tax is based on new values from 2025, with a base rate about a tenth of the old one](../events/DE/2019-10-property-tax-reform.md) (DE, draft)
+  property_tax_base_rate_homes 0.0035 → 0.00034. 1 expectations
 - **2025-01-01** [Germany raises the income tax allowance and shifts the tax curve for 2025 and 2026](../events/DE/2024-12-income-tax-relief.md) (DE)
   basic_allowance 11784 → 12096; second_zone_from 17005 → 17443; top_rate_from 66760 → 68480; solidarity_free_tax 18130 → 19950; basic_allowance 12096 → 12348 from 2026-01-01; second_zone_from 17443 → 17799 from 2026-01-01; top_rate_from 68480 → 69878 from 2026-01-01; solidarity_free_tax 19950 → 20350 from 2026-01-01. 5 expectations
+- **2025-02-23** [An early federal election leads to a government of CDU/CSU and SPD](../events/DE/2025-02-federal-election.md) (DE, draft)
+  changes no legal rate. 0 expectations
+- **2025-03** [Germany loosens its debt rule for defence and the states and allows a 500 billion euro fund](../events/DE/2025-03-debt-rule-change.md) (DE, draft)
+  defence_outside_debt_rule_from none → 0.01; structural_deficit_limit_states 0 → 0.0035; special_fund_size none → 500. 2 expectations
+- **2025-07-01** [Germany lets firms write off machines at up to 30% a year until 2027 and then cuts corporate tax from 15% to 10% by 2032](../events/DE/2025-06-investment-tax-law.md) (DE, draft)
+  declining_write_off_rate none → 0.30; corporate_tax_rate 0.15 → 0.14 from 2028-01-01; corporate_tax_rate 0.14 → 0.13 from 2029-01-01; corporate_tax_rate 0.13 → 0.12 from 2030-01-01; corporate_tax_rate 0.12 → 0.11 from 2031-01-01; corporate_tax_rate 0.11 → 0.10 from 2032-01-01. 6 expectations
+- **2025-10-30** [Germany ends the path to citizenship after three years](../events/DE/2025-10-end-of-fast-citizenship.md) (DE, draft)
+  years_until_citizenship_fast 3 → none. 0 expectations
+
+## 2026
+
+- **2026-01-01** [Germany extends the pension level of 48% to 2031 and credits a third child year](../events/DE/2025-12-pension-level-until-2031.md) (DE, draft)
+  pension_level_floor none → 0.48; child_years_before_1992 2.5 → 3 from 2027-01-01. 8 expectations
+- **2026-01-01** [Germany taxes restaurant meals at 7% instead of 19% for good and raises the deduction for the way to work](../events/DE/2025-12-restaurant-vat-seven-percent.md) (DE, draft)
+  vat_restaurant_rate 0.19 → 0.07; commuter_allowance_near 0.30 → 0.38. 5 expectations
+- **2026-01-01** [Germany frees 2,000 euros of pay a month from income tax for employees past retirement age](../events/DE/2025-12-tax-free-pay-in-retirement.md) (DE, draft)
+  tax_free_pay_after_pension_age none → 2000. 3 expectations
+- **2026-05-01** [Germany lowers the tax on petrol and diesel for May and June 2026](../events/DE/2026-04-fuel-tax-cut.md) (DE, ended 2026-06-30, draft)
+  petrol_tax 654.50 → 514.10; diesel_tax 470.40 → 330; petrol_tax 514.10 → 654.50 from 2026-07-01; diesel_tax 330 → 470.40 from 2026-07-01. 2 expectations
+- **2026-07-01** [Germany tightens the rules of basic support for jobseekers again](../events/DE/2026-03-basic-support-tighter.md) (DE, draft)
+  basic_payment_first_cut 0.10 → 0.30. 4 expectations
+- **2026-07-29** [Germany drops the 65% rule for new heating systems](../events/DE/2026-07-heating-rule-dropped.md) (DE, draft)
+  heating_renewable_share 0.65 → none. 2 expectations
+
+## 2027
+
+- **2027-01-01** [Germany replaces the subsidised private pension with cheaper contracts and a subsidy that grows with saving](../events/DE/2026-03-private-pension-reform.md) (DE, draft)
+  private_pension_subsidy 175 → 540. 4 expectations
+- **2027-01-01** [Germany holds back health spending and raises payments of patients, small-job employers and spouses](../events/DE/2026-07-health-contributions-law.md) (DE, draft)
+  medicine_copayment_most 10 → 15; health_insurance_tax_subsidy 14.5 → 13.15; health_insurance_tax_subsidy 13.15 → 12.95 from 2028-01-01; health_spouse_extra none → 0.025 from 2028-01-01. 6 expectations
+- **2027-01-01** [Germany rebuilds care insurance and charges childless members, spouses and small-job employers more](../events/DE/2026-12-care-reform.md) (DE, draft)
+  care_contribution_childless_extra 0.006 → 0.009; care_spouse_extra none → 0.0052 from 2028-01-01. 7 expectations

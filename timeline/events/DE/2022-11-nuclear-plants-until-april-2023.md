@@ -14,7 +14,7 @@ reacts_to: [RU-2022-06-gas-stop, DE-2011-06-nuclear-exit-by-2022]
 clouded_by: [RU-2022-06-gas-stop]
 research: [german-nuclear-exit-cost]
 status: draft
-checked: 2026-12-25
+checked:
 ---
 
 ## What changed

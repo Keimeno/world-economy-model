@@ -14,7 +14,7 @@ reacts_to: [DE-2000-02-renewable-energy-act]
 clouded_by: []
 research: [renewables-cut-spot-price-germany]
 status: draft
-checked: 2026-12-25
+checked:
 ---
 
 ## What changed

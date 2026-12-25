@@ -14,7 +14,7 @@ reacts_to: [DE-2010-10-nuclear-plants-run-longer]
 clouded_by: []
 research: [german-nuclear-exit-cost]
 status: draft
-checked: 2026-12-25
+checked:
 ---
 
 ## What changed

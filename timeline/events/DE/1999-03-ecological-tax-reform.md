@@ -14,7 +14,7 @@ reacts_to: []
 clouded_by: []
 research: []
 status: draft
-checked: 2026-12-25
+checked:
 ---
 
 ## What changed

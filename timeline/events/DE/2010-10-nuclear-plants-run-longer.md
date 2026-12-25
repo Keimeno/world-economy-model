@@ -14,13 +14,13 @@ reacts_to: [DE-2001-12-nuclear-exit]
 clouded_by: [DE-2011-06-nuclear-exit-by-2022]
 research: [german-nuclear-exit-cost]
 status: draft
-checked: 2026-12-25
+checked:
 ---
 
 ## What changed
 
 The 17 nuclear plants were given 1,804 terawatt hours more to produce. That is eight more years for plants that started until 1980, 14 more years for the younger ones and twelve on average. The ban on
-new plants stayed. The Bundestag voted 309 to 280 with 2 abstentions [vote].
+new plants stayed. The Bundestag voted 308 to 289 with 2 abstentions, as announced [vote].
 
 ## Changes
 
@@ -44,5 +44,5 @@ new plants stayed. The Bundestag voted 309 to 280 with 2 abstentions [vote].
 
 ## Not covered
 
-44 years is our sum: 32 years from the law of 2002 plus the average of twelve in the draft. The draft expects the longer operation to dampen electricity prices, but gives no figure. A tax on nuclear fuel
+The list of names printed in the record counts 309 to 280 with 2 abstentions. 44 years is our sum: 32 years from the law of 2002 plus the average of twelve in the draft. The draft expects the longer operation to dampen electricity prices, but gives no figure. A tax on nuclear fuel
 and payments of the power companies into an energy and climate fund were agreed at the same time; both have no lever and were not looked up.

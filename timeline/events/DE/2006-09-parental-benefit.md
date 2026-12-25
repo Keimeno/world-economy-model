@@ -1,0 +1,56 @@
+---
+id: DE-2006-09-parental-benefit
+title: Germany replaces the flat child-raising payment with a parental benefit tied to pay
+kind: law
+areas: [family policy]
+decided_by: DE
+places: [DE]
+announced: 2006-06-20
+decided: 2006-09-29
+effective: 2007-01-01
+ended:
+part_of:
+reacts_to: []
+clouded_by: []
+research: []
+status: draft
+checked:
+---
+
+## What changed
+
+A parent who stays at home after a birth gets 67% of earlier pay after tax, at least 300 and at most 1,800 euros a month. It is paid for 12 months, and for 14 if the other parent takes at least two of them. It
+applies to children born from 2007 on and replaces a payment that did not depend on earlier pay.
+
+## Changes
+
+| lever | place | from | to | unit | starts | full from | ends | moves | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| parental_benefit_share | DE | none | 0.67 | share | 2007-01-01 |  |  |  | law |
+| parental_benefit_most | DE | none | 1800 | euros a month | 2007-01-01 |  |  | by decision | law |
+| parental_benefit_months | DE | none | 14 | months | 2007-01-01 |  |  |  | law |
+
+## Expected at the time
+
+| who | made | version | outcome | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2006-06-20 | draft | federal spending on parental benefit | 2007 |  | 1600 |  | million euros | draft |
+| governing parties, in the draft | 2006-06-20 | draft | federal spending on parental benefit | 2008 |  | 4040 |  | million euros | draft |
+| governing parties, in the draft | 2006-06-20 | draft | federal spending on parental benefit | 2009 |  | 4050 |  | million euros | draft |
+| DIW Berlin | 2006-11-29 | law | mothers with a child in its second year who work | second year | 36 | 40 | 4 | % | diw |
+| DIW Berlin | 2006-11-29 | law | average hours of mothers with a child in its second year, almost | second year |  |  | 12 | % | diw |
+
+## Sources
+
+| key | what | published | read | url |
+| --- | --- | --- | --- | --- |
+| draft | Bundestag paper 16/1889, draft law, pages 2 and 3 | 2006-06-20 | part | https://dserver.bundestag.de/btd/16/018/1601889.pdf |
+| committee | Bundestag paper 16/2785, text of the family committee, pages 3, 8 and 9 | 2006-09-27 | part | https://dserver.bundestag.de/btd/16/027/1602785.pdf |
+| law | Bundesrat paper 698/06, the law as passed on 29 September 2006, pages 4 and 5 | 2006-10-13 | part | https://dserver.bundestag.de/brd/2006/0698-06.pdf |
+| vote | Bundestag, record of session 55, page 27 of the file | 2006-09-29 | part | https://dserver.bundestag.de/btp/16/16055.pdf |
+| diw | DIW Berlin, press release on Wochenbericht 48/2006 | 2006-11-29 | part | https://www.diw.de/de/diw_01.c.60504.de/elterngeld__kuerzere_erwerbspausen_von_muettern_erwartet.html |
+
+## Not covered
+
+Vote: the governing parties against the opposition, by show of hands [vote]; the committee added about 5 million euros a year for families with several small children [committee]. The old payment would have cost
+1,940 million euros in 2007 and ran out after that. DIW writes "almost 40%". The higher share for low pay and the least amount of 300 euros have no lever.

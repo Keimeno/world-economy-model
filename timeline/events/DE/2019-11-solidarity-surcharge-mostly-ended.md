@@ -1,0 +1,56 @@
+---
+id: DE-2019-11-solidarity-surcharge-mostly-ended
+title: Germany ends the solidarity surcharge for about nine in ten income tax payers from 2021
+kind: law
+areas: [income tax]
+decided_by: DE
+places: [DE]
+announced: 2019-10-16
+decided: 2019-11-14
+effective: 2021-01-01
+ended:
+part_of:
+reacts_to: [DE-1993-05-solidarity-pact]
+clouded_by: []
+research: []
+status: draft
+checked:
+---
+
+## What changed
+
+The rate of 5.5% stayed, but the income tax up to which nobody pays it rose from 972 to 16,956 euros a year. Just above that limit the surcharge starts low and rises step
+by step. High earners, companies and people who pay the flat tax on interest and dividends went on paying. The draft called it a first step towards ending the surcharge.
+The Bundestag voted 369 to 278.
+
+## Changes
+
+| lever | place | from | to | unit | starts | full from | ends | moves | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| solidarity_free_tax | DE | 972 | 16956 | euros a year | 2021-01-01 |  |  | by decision | draft, data |
+
+## Expected at the time
+
+| who | made | version | outcome | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2019-10-16 | draft | tax revenue, federal budget | 2021 |  |  | -9.800 | billion euros | draft |
+| government, in the draft | 2019-10-16 | draft | tax revenue, federal budget | 2024 |  |  | -12.110 | billion euros | draft |
+| government, in the draft | 2019-10-16 | draft | tax revenue, federal budget | full year |  |  | -10.890 | billion euros | draft |
+| IZA and ZEW institutes, paid by the economics ministry | 2019-09 | similar plan | tax revenue, before people change their work | 2021 |  |  | -12.8 | billion euros | iza |
+| IZA and ZEW institutes, paid by the economics ministry | 2019-09 | similar plan | tax revenue, with more work | 2021 |  |  | -10.8 | billion euros | iza |
+| IZA and ZEW institutes, paid by the economics ministry | 2019-09 | similar plan | labour supply | 2021 |  |  | 70.1 | thousand full-time jobs | iza |
+
+## Sources
+
+| key | what | published | read | url |
+| --- | --- | --- | --- | --- |
+| draft | Bundestag paper 19/14103, draft law, pages 1, 2, 7 and 8 | 2019-10-16 | part | https://dserver.bundestag.de/btd/19/141/1914103.pdf |
+| vote | Bundestag, record of session 127, page 32 | 2019-11-14 | part | https://dserver.bundestag.de/btp/19/19127.pdf |
+| law | Bundesrat paper 597/19, vote of 14 November 2019, draft unchanged | 2019-11-15 | part | https://dserver.bundestag.de/brd/2019/0597-19.pdf |
+| iza | IZA Research Report 90, study for the economics ministry, pages 2 and 9 | 2019-09 | part | https://epflicht.ulb.uni-bonn.de/download/pdf/576279 |
+| data | Finance ministry, Datensammlung zur Steuerpolitik 2026, PDF page 65 | 2026 | part | https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile |
+
+## Not covered
+
+Votes and version: [vote], [law]. The study assumed a tax-free amount of 16,988 euros of tax, not a limit of 16,956 above which the surcharge starts, so it relieves high
+earners more than the law does. Couples have twice the amounts. The slope just above the limit (11.9%) has no lever.
