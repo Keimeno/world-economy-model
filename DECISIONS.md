@@ -77,3 +77,13 @@ not see each other's work; how far apart are they). Evidence that the three diff
 smaller ([note](research/forecast-record/ecb-inflation-errors-and-assumptions.md)); four institutes read the plans of one German party as anything between +4 and -199 billion euros a year
 ([summary](research/party-platforms/_summary.md)). Every start is equal weights, and a weight moves only as far as the number of settled cases supports, because tuned weights failed on new years
 ([backtest 7](backtests/README.md)). What would change our mind: equal weights that win on new cases, too. Then they stay.
+
+**18. Official tables get a second home in a private repository.** Owner.
+Why: offices overwrite old figures, so our dated copies are often the only record, and one Mac is not enough. Private, because the IMF's terms are unclear on republishing complete files. New files are only
+added, each with its checksum. The papers (about 800 MB of PDFs) stay out: most can be downloaded again. What would change our mind: more than a few gigabytes of tables; then a storage service with
+write protection.
+
+**19. The pension calculator is written in TypeScript only.** Owner.
+Why: the German tax and pension rules exist in it, they handle 2.6 million people a second, and one language needs no bridge. Rust comes with the experiments on world trade, where it was 11 times faster.
+
+**20. German rules from Zenarios move into this public repository.** Owner.

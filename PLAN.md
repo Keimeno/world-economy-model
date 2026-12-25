@@ -182,7 +182,7 @@ Rules for all of them:
 | Effect sizes | experiments | 1,023 rows of evidence, 74% of them without a range and in 54 units; about 70 ranges proposed in two summaries are the start of the checked list |
 | Who buys from whom: 80 economies, 50 industries | experiments | one free OECD file |
 | Past decisions with date and size | replays | being built in `timeline/` |
-| Second place for raw copies | everything | missing; so far they exist on one Mac only |
+| Second place for raw copies | everything | official tables: a private repository, add-only, with checksums. Source documents (papers as PDF): still on one Mac only |
 
 Licences: Eurostat is free with credit, for commercial use without the rows for countries outside the EU, EFTA and the candidates. IMF figures need permission for commercial use.
 
