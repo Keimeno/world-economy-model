@@ -1,0 +1,21 @@
+{
+  "about": "Earliest age, in months, at which many people of a birth year could take an old-age pension before the general 63. Average over the birth months of the year. The first entry also holds for everybody born earlier, the last for later. Exceptions for old contracts are left out",
+  "read": "2026-12-25",
+  "men": {
+    "about": "Pension after unemployment or part-time work before retirement, § 237 (1) and (3) SGB VI: born before 1952, from 60, for those born 1946 to 1948 in monthly steps from 63. From 1952 on long insured, § 36 and § 236",
+    "source": "https://www.gesetze-im-internet.de/sgb_6/anlage_19.html",
+    "months": { "1945": 720, "1946": 726.5, "1947": 738.5, "1948": 750.5, "1949": 756 }
+  },
+  "women": {
+    "about": "Pension for women, § 237a (1) SGB VI: born before 1952, from 60",
+    "source": "https://www.gesetze-im-internet.de/sgb_6/__237a.html",
+    "months": { "1951": 720, "1952": 756 }
+  },
+  "until2007": {
+    "about": "The same as the law stood until 20 April 2007, for the birth years where it differed: people with 35 years of insurance could have started at 62 instead of 63, in steps from 1948 on. The law of 2007 dropped that (Bundestag paper 16/3794, page 41). Men born in 1948 had an earlier way after unemployment",
+    "source": "https://dserver.bundestag.de/btd/13/080/1308011.pdf",
+    "page": 28,
+    "men": { "1949": 746.5, "1950": 744 },
+    "women": { "1952": 744 }
+  }
+}
