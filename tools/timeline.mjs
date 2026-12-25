@@ -1,6 +1,8 @@
 // The timeline of decisions and events. No packages needed.
 //   node tools/timeline.mjs check [DE | path/to/event.md]   checks events, places, levers and rates; prints what to fix
 //   node tools/timeline.mjs build                           writes timeline/built/ (only if the check finds no errors)
+//   node tools/timeline.mjs value <lever> <place> <day> [known by]   the legal value on that day, as decided by the other day
+//   node tools/timeline.mjs history <place> [years ...]             all legal values of a place at a few points in time
 //   node tools/timeline.mjs question <event id> [YYYY]      turns an event into an engine question, printed as JSON
 // The event files are the only source: never edit timeline/built/ by hand. Format: timeline/HOW-TO-ADD.md
 import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
@@ -11,7 +13,7 @@ import { list, front, table, csv, readCsv } from "./notes.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const KINDS = ["law", "court", "budget", "central-bank", "treaty", "election", "war", "crisis", "disaster", "technology", "company"];
 const NO_LEVER = ["election", "war", "crisis", "disaster", "technology", "court", "company"]; // may change no legal rate
-const KEYS = ["id", "title", "kind", "areas", "decided_by", "places", "announced", "decided", "effective", "ended", "part_of", "reacts_to", "clouded_by", "research", "status", "checked"];
+const KEYS = ["id", "title", "kind", "areas", "decided_by", "places", "announced", "decided", "effective", "ended", "part_of", "reacts_to", "clouded_by", "research", "status", "checked"], EXTRA = ["replaces"];
 const NEEDED = ["id", "title", "kind", "areas", "decided_by", "places", "effective", "status"];
 export const COLS = {
   Changes: ["lever", "place", "from", "to", "unit", "starts", "full from", "ends", "moves", "source"],
@@ -62,7 +64,7 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
     if (!p) { bad("no header between --- lines"); continue; }
     if (p.error) { bad(p.error); continue; }
     const m = p.meta, id = `${folder}-${basename(f, ".md")}`;
-    for (const k of Object.keys(m)) if (!KEYS.includes(k)) bad(`unknown field "${k}"`);
+    for (const k of Object.keys(m)) if (![...KEYS, ...EXTRA].includes(k)) bad(`unknown field "${k}"`);
     for (const k of KEYS) if (!(k in m)) bad(`missing "${k}:" (leave it empty if there is nothing to say)`);
     for (const k of NEEDED) if (k in m && !list(m[k]).length) bad(`"${k}" must not be empty`);
     if (m.id !== id) bad(`id must be "${id}", from folder and file name`);
@@ -107,7 +109,7 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
       inOrder(bad, c.starts, c["full from"], `${at}: complete before it starts`); inOrder(bad, c.starts, c.ends, `${at}: ends before it starts`);
       if (/euro|dollar|pound|money/.test(l.unit) ? !MOVES.includes(c.moves) : c.moves) bad(/euro|dollar|pound|money/.test(l.unit) ? `${at}: "moves" must say how the amount goes on (${MOVES.join(", ")})` : `${at}: "moves" is only for amounts of money`);
       cite(c.source, at);
-      values.push({ ...c, value: inEuros(c.to), original: c.to === inEuros(c.to) ? "" : c.to, decided: m.decided, event: id, status: m.status, url: sources.get(c.source.split(/,\s*/)[0])?.url ?? "" });
+      values.push({ ...c, value: inEuros(c.to), original: c.to === inEuros(c.to) ? "" : c.to, decided: m.decided, replaces: list(m.replaces), event: id, status: m.status, url: sources.get(c.source.split(/,\s*/)[0])?.url ?? "" });
     }
     for (const e of t["Expected at the time"]) {
       const at = `expectation of ${e.who}`;
@@ -152,7 +154,7 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
   }
   const ids = new Map(events.map((e) => [e.id, e]));
   for (const e of events) {
-    for (const k of ["part_of", "reacts_to", "clouded_by"]) for (const x of list(e[k])) if (!ids.has(x)) say(errors, e.file)(`${k}: no event "${x}"`);
+    for (const k of ["part_of", "reacts_to", "clouded_by", "replaces"]) for (const x of list(e[k])) if (!ids.has(x)) say(errors, e.file)(`${k}: no event "${x}"`);
     for (const o of events) if (o.id < e.id && Math.abs(months(first(o.effective), first(e.effective))) <= 2 && overlap(o.places, e.places) && e.changes.some((c) => o.changes.some((d) => d.lever === c.lever && d.place === c.place))) say(warnings, e.file)(`may be the same event as ${o.id}`);
   }
   return { errors, warnings, places, levers, events, values, overlap };
@@ -184,6 +186,19 @@ export function build(data, out = join(ROOT, "timeline/built")) {
   return near.length;
 }
 
+/** The legal value on a day, as far as it was decided by another day (a replay sees only decisions made until then). The value that began last holds;
+ *  if two began on the same day, the one decided later. When a temporary rule ends, the one before it is back. A step planned by an earlier law stays
+ *  planned, unless a later one names that law under `replaces`. Between "starts" and "full from" the value is on its way: `partly` is true. */
+export function valueAt(data, lever, place, day, known = "9999") {
+  const up = []; for (let c = place; c && !up.includes(c); c = data.places.get(c)?.parent) up.push(c);
+  const made = (v) => first(v.decided || v.starts), by = last(known); // rows of old lists without a day of decision: known from the day they start
+  const mine = data.values.filter((v) => v.lever === lever && up.includes(v.place) && v.status === "checked" && made(v) <= by);
+  const gone = (v) => mine.some((w) => w.replaces?.includes(v.event) && made(w) > made(v) && first(v.starts) > made(w));
+  const v = mine.filter((v) => first(v.starts) <= day && (!v.ends || last(v.ends) >= day) && !gone(v))
+    .sort((a, b) => up.indexOf(a.place) - up.indexOf(b.place) || first(b.starts).localeCompare(first(a.starts)) || made(b).localeCompare(made(a)))[0];
+  return v ? { value: v.value, unit: v.unit, since: v.starts, partly: Boolean(v["full from"] && first(v["full from"]) > day), from: v.event || v.list, url: v.url } : null;
+}
+
 /** The engine question "what did this law change?", with every value the event brings by the end of the given year. */
 export function question(data, id, year) {
   const e = data.events.find((x) => x.id === id);
@@ -200,7 +215,14 @@ export function question(data, id, year) {
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const [cmd, arg, year] = process.argv.slice(2), data = load();
-  if (cmd === "question") {
+  if (cmd === "history") { // all legal values of a place at a few points in time: the quickest way to see a series that stopped being kept up
+    const days = (year ? process.argv.slice(4) : ["1990", "2000", "2005", "2010", "2015", "2020", "2026"]).map((y) => first(`${y}-07-01`)), used = [...data.levers.keys()].filter((l) => days.some((d) => valueAt(data, l, arg, d)));
+    console.log("on 1 July".padEnd(40) + days.map((d) => d.slice(0, 4).padStart(10)).join(""));
+    for (const l of used) console.log(l.padEnd(40) + days.map((d) => { const v = valueAt(data, l, arg, d); return (v ? v.value.slice(0, 8) + (v.partly ? "~" : "") : "-").padStart(10); }).join(""));
+  } else if (cmd === "value") {
+    const [, l, p, d, k] = process.argv.slice(2);
+    console.log(!data.levers.has(l) ? `no lever "${l}"` : JSON.stringify(valueAt(data, l, p, first(d), k) ?? "no value in the timeline"));
+  } else if (cmd === "question") {
     try { const q = question(data, arg, year); if (q.skipped.length) console.error(`left out, no block yet: ${q.skipped.join(", ")}`); console.log(JSON.stringify(q.question, null, 2)); } catch (e) { console.error(e.message); process.exit(1); }
   } else {
     const wanted = process.argv.slice(3), mine = (x) => !arg || cmd !== "check" || (/\.(md|csv)$/.test(arg) ? wanted.some((a) => resolve(ROOT, "timeline", x.file) === resolve(a)) : x.file.startsWith(`events/${arg}/`) || x.file.startsWith(`places/${arg}`) || x.file.includes(`${arg}-`));

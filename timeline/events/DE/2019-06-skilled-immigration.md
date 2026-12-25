@@ -5,7 +5,7 @@ kind: law
 areas: [migration, work]
 decided_by: DE
 places: [DE]
-announced: 2019-03-13
+announced: 2019-01-04
 decided: 2019-06-07
 effective: 2020-03-01
 ended:
@@ -46,9 +46,10 @@ insurance or show enough savings for old age; the committee added this [committe
 | law | Bundesrat paper 278/19, the law as passed on 7 June 2019: the draft with the changes of the committee | 2019-06-07 | part | https://dserver.bundestag.de/brd/2019/0278-19.pdf |
 | vote | Bundestag, record of session 105, page 69 | 2019-06-07 | part | https://dserver.bundestag.de/btp/19/19105.pdf |
 | start | Bundestag paper 20/6500, page 2: law in force since 1 March 2020 | 2023-04-24 | part | https://dserver.bundestag.de/btd/20/065/2006500.pdf |
+| firstprint | Bundesrat paper 7/19, first print of the draft, page 1 | 2019-01-04 | part | https://dserver.bundestag.de/brd/2019/0007-19.pdf |
 
 ## Not covered
 
 Vote: [vote]. Law as passed: [law]. Start: [start]. The government may bring the check back at short notice. In the first forecast, 28,000 is the number who came in 2017. The
 pay floor for people over 45 is tied to the income limit of the pension insurance and has no lever. The law on toleration for trainees and workers, passed on the same day, has
-no entry.
+no entry. First print of the draft: [firstprint].

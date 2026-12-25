@@ -30,9 +30,9 @@ SPD had written the draft together; the Bundestag passed it with a large majorit
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | pension_rise_after_tax_pay | DE | 0 | 1 | yes or no | 1992-01-01 |  |  |  | law |
 | child_years_from_1992 | DE | 1 | 3 | years per child | 1992-01-01 |  |  |  | law |
-| long_insured_pension_age | DE | 63 | 65 | years | 2001-01-01 | 2006 |  |  | draft, law |
-| women_pension_age | DE | 60 | 65 | years | 2001-01-01 | 2012 |  |  | draft, law |
-| unemployed_pension_age | DE | 60 | 65 | years | 2001-01-01 | 2012 |  |  | draft, law |
+| long_insured_pension_age | DE | 63 | 65 | years | 2001-01-01 | 2008 |  |  | draft, law |
+| women_pension_age | DE | 60 | 65 | years | 2001-01-01 | 2017 |  |  | draft, law |
+| unemployed_pension_age | DE | 60 | 65 | years | 2001-01-01 | 2017 |  |  | draft, law |
 | early_pension_deduction_month | DE | none | 0.003 | share | 2001-01-01 |  |  |  | law |
 
 ## Expected at the time
@@ -59,4 +59,4 @@ SPD had written the draft together; the Bundestag passed it with a large majorit
 Vote: [vote], by standing up, with some abstentions from the SPD. The committee [report] and the printed law kept the steps of the draft. "Full from" is the year in
 which people with the full step reach the old age. The forecasts were made for West Germany alone, before the borders opened. "None" for the deduction: an early pension
 came without one. How years at school, in training or without work count changed too; that has no lever yet. The cover page of the draft rounds the federal share to
-"about" 19 1/2%, its table part says 19.4%.
+"about" 19 1/2%, its table part says 19.4%. "Full from" for the ages is our calculation: the last group of the steps reaches the old age in 2006 (35 insured years) and 2012 (women, unemployed), and the new age two and five years later.

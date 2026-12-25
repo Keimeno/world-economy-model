@@ -31,3 +31,4 @@ petrol_tax,DE,2026-09-25,2026-10-01,2026-12-31,514.10,euros per 1000 litres,"Bun
 diesel_tax,DE,2026-09-25,2026-10-01,2026-12-31,330.00,euros per 1000 litres,"Bundestag research service, note 14/26 of 19 October 2026, page 1",https://www.bundestag.de/resource/blob/1225468/tankrabatt.pdf
 petrol_tax,DE,2026-09-25,2027-01-01,,654.50,euros per 1000 litres,"Energy Tax Act, section 2, the normal rate, back after the cut ends",https://www.gesetze-im-internet.de/energiestg/__2.html
 diesel_tax,DE,2026-09-25,2027-01-01,,470.40,euros per 1000 litres,"Energy Tax Act, section 2, the normal rate, back after the cut ends",https://www.gesetze-im-internet.de/energiestg/__2.html
+renewables_surcharge,DE,,2023-01-01,,0,euros per megawatt hour,"Bundestag paper 20/1630, page 4: draft of 2022 that makes the zero permanent",https://dserver.bundestag.de/btd/20/016/2001630.pdf

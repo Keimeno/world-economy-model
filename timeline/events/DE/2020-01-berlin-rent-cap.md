@@ -29,8 +29,6 @@ abstention. The constitutional court declared it void, because federal law alrea
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | rent_freeze | DE-BE | 0 | 1 | yes or no | 2020-02-23 |  | 2025-02-22 |  | law |
 | rent_cap_highest | DE-BE | none | 9.80 | euros per square metre and month | 2020-02-23 | 2020-11-23 | 2025-02-22 | with pay | law, overview |
-| rent_freeze | DE-BE | 1 | 0 | yes or no | 2021-04-15 |  |  |  | ruling, known |
-| rent_cap_highest | DE-BE | 9.80 | none | euros per square metre and month | 2021-04-15 |  |  | not given | ruling, known, law |
 
 ## Expected at the time
 
@@ -56,5 +54,5 @@ abstention. The constitutional court declared it void, because federal law alrea
 
 Frozen rents were to follow prices from 2022, by at most 1.3% a year and never above the table; the table was to follow real pay in Berlin every two years [law]. Small houses had limits 10% higher [law].
 Day of the vote: [parliament], numbers: [ruling]. The city government published the plan on 18 June 2019 [draft]. Noerr writes that the limits for new contracts began in November 2020; the law says so only for the cut of
-running rents [law]. The law was void from the start, but landlords and tenants lived with it until the decision became known, so the last two rows start on that day; `ended` is the day of the decision. The court's own page does not answer
+running rents [law]. The law was void from the start, but landlords and tenants lived with it until the decision became known, so the entry on the ruling takes the rules back from that day; `ended` is the day of the decision. The court's own page does not answer
 automated readers.

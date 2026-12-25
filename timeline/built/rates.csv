@@ -149,9 +149,14 @@ child_benefit_third_child,DE,2025-01-01,,,,255,,euros a month,,2024-12-19,,,chec
 child_benefit_third_child,DE,2026-01-01,,,255,259,,euros a month,by decision,2024-12-19,,DE-2024-12-income-tax-relief,checked,https://dserver.bundestag.de/brd/2024/0637-24.pdf
 child_benefit_third_child,DE,2026-01-01,,,,259,,euros a month,,2024-12-19,,,checked,https://dserver.bundestag.de/brd/2024/0637-24.pdf
 child_tax_allowance,DE,2010-01-01,,,6024,7008,,euros a year,by decision,2009-12-04,,DE-2009-12-growth-law-hotels,checked,https://dserver.bundestag.de/btd/17/000/1700015.pdf
+child_tax_allowance,DE,2015-01-01,,,,7152,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
+child_tax_allowance,DE,2020-01-01,,,,7812,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
+child_tax_allowance,DE,2021-01-01,,,,8388,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 child_tax_allowance,DE,2022-01-01,,,8388,8548,,euros a year,by decision,2022-11-10,,DE-2022-11-child-benefit-250,checked,https://dserver.bundestag.de/btd/20/034/2003496.pdf
+child_tax_allowance,DE,2022-01-01,,,,8548,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 child_tax_allowance,DE,2023-01-01,,,8548,8952,,euros a year,by decision,2022-11-10,,DE-2022-11-child-benefit-250,checked,https://dserver.bundestag.de/brd/2022/0576-22.pdf
-child_tax_allowance,DE,2024-01-01,,,8952,9312,,euros a year,by decision,2022-11-10,,DE-2022-11-child-benefit-250,checked,https://dserver.bundestag.de/brd/2022/0576-22.pdf
+child_tax_allowance,DE,2024-01-01,,,8952,9312,,euros a year,by decision,2022-11-10,"DE-work-family-health.csv, 2024-10-18",DE-2022-11-child-benefit-250,checked,https://dserver.bundestag.de/brd/2022/0576-22.pdf
+child_tax_allowance,DE,2024-01-01,,,,9540,,euros a year,,2024-10-18,,,checked,https://dserver.bundestag.de/btd/20/127/2012778.pdf
 child_tax_allowance,DE,2025-01-01,,,9540,9600,,euros a year,by decision,2024-12-19,,DE-2024-12-income-tax-relief,checked,https://dserver.bundestag.de/btd/20/143/2014309.pdf
 child_tax_allowance,DE,2026-01-01,,,9600,9756,,euros a year,by decision,2024-12-19,,DE-2024-12-income-tax-relief,checked,https://dserver.bundestag.de/btd/20/143/2014309.pdf
 child_year_value,DE,1998-07-01,,,0.75,0.85,,share,,1997-12-11,,DE-1997-12-pension-demographic-factor,checked,https://media.offenegesetze.de/bgbl1/1997/bgbl1_1997_85.pdf
@@ -355,6 +360,7 @@ home_owner_subsidy_child,DE,2004-01-01,,,,800,,euros a year,,,,,checked,https://
 home_owner_subsidy_child,DE,2006-01-01,,,800,none,,euros a year,not at all,2005-12-15,,DE-2005-12-end-of-home-owner-subsidy,checked,https://dserver.bundestag.de/btd/16/001/1600108.pdf
 home_owner_subsidy_used,DE,1996-01-01,,,none,1278.23,2500 DM,euros a year,not at all,1995-10-27,,DE-1995-10-home-owner-subsidy,checked,https://dserver.bundestag.de/btd/13/027/1302784.pdf
 home_owner_subsidy_used,DE,2004-01-01,,,1278,1250,,euros a year,not at all,2003-12-19,,DE-2003-12-tax-cut-brought-forward,checked,https://dserver.bundestag.de/btd/15/022/1502261.pdf
+home_owner_subsidy_used,DE,2004-01-01,,,,1250,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/eigzulg/BJNR178310995.html
 home_owner_subsidy_used,DE,2006-01-01,,,1250,none,,euros a year,not at all,2005-12-15,,DE-2005-12-end-of-home-owner-subsidy,checked,https://dserver.bundestag.de/btd/16/001/1600108.pdf
 inheritance_allowance_child,DE,1996-01-01,,,46016.27,204516.75,400000 DM,euros,by decision,1996-12-12,,DE-1996-12-annual-tax-law-1997,checked,https://dserver.bundestag.de/btd/13/059/1305951.pdf
 inheritance_allowance_child,DE,2009-01-01,,,205000,400000,,euros,by decision,2008-11-27,,DE-2008-11-inheritance-tax-reform,checked,https://dserver.bundestag.de/brd/2008/0888-08.pdf
@@ -366,13 +372,14 @@ insurance_tax_rate,DE,2007-01-01,,,0.16,0.19,,share,,2006-05-19,,DE-2006-05-vat-
 integration_course_right,DE,2005-01-01,,,0,1,,yes or no,,2004-07-01,,DE-2004-07-immigration-law,checked,https://dserver.bundestag.de/btd/15/034/1503479.pdf
 jobseeker_basic_payment_east,DE,2005-01-01,,,none,331,,euros a month,with pensions,2003-12-19,,DE-2003-12-hartz-iv,checked,https://dserver.bundestag.de/btd/15/015/1501516.pdf
 jobseeker_basic_payment_east,DE,2005-01-01,,,,331,,euros a month,,2003-12-19,,,checked,https://www.bundestag.de/resource/blob/487576/2c34be6f99c7781d70a56b8b826fb6f6/WD-6-135-16-pdf-data.pdf
-jobseeker_basic_payment_east,DE,2006-07-01,,,,345,,euros a month,,,,,checked,https://www.bundestag.de/resource/blob/487576/2c34be6f99c7781d70a56b8b826fb6f6/WD-6-135-16-pdf-data.pdf
+jobseeker_basic_payment_east,DE,2006-07-01,,,,none,,euros a month,,,,,checked,https://www.bundestag.de/resource/blob/487576/2c34be6f99c7781d70a56b8b826fb6f6/WD-6-135-16-pdf-data.pdf
 jobseeker_basic_payment_west,DE,2005-01-01,,,none,345,,euros a month,with pensions,2003-12-19,,DE-2003-12-hartz-iv,checked,https://dserver.bundestag.de/btd/15/015/1501516.pdf
 jobseeker_basic_payment_west,DE,2005-01-01,,,,345,,euros a month,,2003-12-19,,,checked,https://www.bundestag.de/resource/blob/487576/2c34be6f99c7781d70a56b8b826fb6f6/WD-6-135-16-pdf-data.pdf
+jobseeker_basic_payment_west,DE,2006-07-01,,,,none,,euros a month,,,,,checked,https://www.bundestag.de/resource/blob/487576/2c34be6f99c7781d70a56b8b826fb6f6/WD-6-135-16-pdf-data.pdf
 labour_market_test_skilled,DE,2020-03-01,,,1,0,,yes or no,,2019-06-07,,DE-2019-06-skilled-immigration,checked,https://dserver.bundestag.de/btd/19/082/1908285.pdf
 long_insured_pension_age,DE,1973-01-01,,,65,63,,years,,1972-09-21,,DE-1972-09-flexible-retirement-at-63,checked,https://media.offenegesetze.de/bgbl1/1972/bgbl1_1972_112.pdf
-long_insured_pension_age,DE,2000-01-01,2001-12,,63,65,,years,,1996-09-13,,DE-1996-09-early-pension-ages,checked,https://media.offenegesetze.de/bgbl1/1996/bgbl1_1996_48.pdf
-long_insured_pension_age,DE,2001-01-01,2006,,63,65,,years,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://dserver.bundestag.de/btd/11/041/1104124.pdf
+long_insured_pension_age,DE,2000-01-01,2003-12,,63,65,,years,,1996-09-13,,DE-1996-09-early-pension-ages,checked,https://media.offenegesetze.de/bgbl1/1996/bgbl1_1996_48.pdf
+long_insured_pension_age,DE,2001-01-01,2008,,63,65,,years,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://dserver.bundestag.de/btd/11/041/1104124.pdf
 long_insured_pension_age,DE,2014-01-01,2031,,65,67,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://media.offenegesetze.de/bgbl1/2007/bgbl1_2007_16.pdf
 lowest_income_tax_rate,DE,1958-01-01,,,,0.20,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 lowest_income_tax_rate,DE,1965-01-01,,,,0.19,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
@@ -470,7 +477,8 @@ pension_contribution_ceiling_east,DE,2020-01-01,,,,77400,,euros a year,,,,,check
 pension_contribution_ceiling_east,DE,2021-01-01,,,,80400,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
 pension_contribution_ceiling_east,DE,2022-01-01,,,,81000,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
 pension_contribution_ceiling_east,DE,2023-01-01,,,,85200,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
-pension_contribution_ceiling_east,DE,2024-01-01,,2024-12-31,,89400,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
+pension_contribution_ceiling_east,DE,2024-01-01,,,,89400,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
+pension_contribution_ceiling_east,DE,2025-01-01,,,,none,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
 pension_contribution_ceiling_west,DE,1952-09-01,,,,4601.63,9000 DM,euros a year,,,,,checked,https://www.gesetze-im-internet.de/sgb_6/anlage_2.html
 pension_contribution_ceiling_west,DE,1959-01-01,,,,4908.4,9600 DM,euros a year,,,,,checked,https://www.gesetze-im-internet.de/sgb_6/anlage_2.html
 pension_contribution_ceiling_west,DE,1960-01-01,,,,5215.18,10200 DM,euros a year,,,,,checked,https://www.gesetze-im-internet.de/sgb_6/anlage_2.html
@@ -626,7 +634,8 @@ pension_value_east,DE,2019-07-01,,,,31.89,,euros a month,,,,,checked,https://dse
 pension_value_east,DE,2020-07-01,,,,33.23,,euros a month,,,,,checked,https://dserver.bundestag.de/btd/20/094/2009400.pdf
 pension_value_east,DE,2021-07-01,,,,33.47,,euros a month,,,,,checked,https://dserver.bundestag.de/btd/20/094/2009400.pdf
 pension_value_east,DE,2022-07-01,,,,35.52,,euros a month,,,,,checked,https://dserver.bundestag.de/btd/20/094/2009400.pdf
-pension_value_east,DE,2023-07-01,,2024-06-30,,37.60,,euros a month,,,,,checked,https://dserver.bundestag.de/btd/20/094/2009400.pdf
+pension_value_east,DE,2023-07-01,,,,37.60,,euros a month,,,,,checked,https://dserver.bundestag.de/btd/20/094/2009400.pdf
+pension_value_east,DE,2024-07-01,,,,none,,euros a month,,,,,checked,https://dserver.bundestag.de/btd/20/094/2009400.pdf
 pension_value_east_share,DE,2018-07-01,,,0.957,0.958,,share,,2017-06-01,,DE-2017-06-one-pension-value-east-west,checked,https://dserver.bundestag.de/btd/18/125/1812584.pdf
 pension_value_east_share,DE,2019-07-01,,,0.958,0.965,,share,,2017-06-01,,DE-2017-06-one-pension-value-east-west,checked,https://dserver.bundestag.de/btd/18/125/1812584.pdf
 pension_value_east_share,DE,2020-07-01,,,0.965,0.972,,share,,2017-06-01,,DE-2017-06-one-pension-value-east-west,checked,https://dserver.bundestag.de/btd/18/125/1812584.pdf
@@ -751,16 +760,18 @@ renewables_surcharge,DE,2020-01-01,,,,67.56,,euros per megawatt hour,,,,,checked
 renewables_surcharge,DE,2021-01-01,,,,65.00,,euros per megawatt hour,,,,,checked,https://www.netztransparenz.de/de-de/Erneuerbare-Energien-und-Umlagen/EEG/EEG-Finanzierung/EEG-Umlagen
 renewables_surcharge,DE,2022-01-01,,2022-06-30,,37.23,,euros per megawatt hour,,2021-10-15,,,checked,https://www.netztransparenz.de/de-de/Erneuerbare-Energien-und-Umlagen/EEG/EEG-Finanzierung/EEG-Umlagen
 renewables_surcharge,DE,2022-07-01,,2022-12-31,37.23,0,,euros per megawatt hour,not at all,2022-04-28,,DE-2022-04-end-of-renewables-surcharge,checked,https://dserver.bundestag.de/btd/20/010/2001025.pdf
+renewables_surcharge,DE,2023-01-01,,,,0,,euros per megawatt hour,,,,,checked,https://dserver.bundestag.de/btd/20/016/2001630.pdf
 rent_brake_above_local,DE,2015-06-01,,,none,0.10,,share,,2015-03-05,,DE-2015-03-rent-brake,checked,https://dserver.bundestag.de/btd/18/031/1803121.pdf
 rent_cap_highest,DE-BE,2020-02-23,2020-11-23,2025-02-22,none,9.80,,euros per square metre and month,with pay,2020-01-30,,DE-2020-01-berlin-rent-cap,checked,https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2020/ausgabe-nr-6-vom-22-2-2020-s-49-56.pdf
-rent_cap_highest,DE-BE,2021-04-15,,,9.80,none,,euros per square metre and month,not given,2020-01-30,,DE-2020-01-berlin-rent-cap,checked,https://www.servat.unibe.ch/dfr/bv157223.html
+rent_cap_highest,DE-BE,2021-04-15,,,9.80,none,,euros per square metre and month,not given,2021-03-25,,DE-2021-03-berlin-rent-cap-ruling,checked,https://www.servat.unibe.ch/dfr/bv157223.html
 rent_freeze,DE-BE,2020-02-23,,2025-02-22,0,1,,yes or no,,2020-01-30,,DE-2020-01-berlin-rent-cap,checked,https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2020/ausgabe-nr-6-vom-22-2-2020-s-49-56.pdf
-rent_freeze,DE-BE,2021-04-15,,,1,0,,yes or no,,2020-01-30,,DE-2020-01-berlin-rent-cap,checked,https://www.servat.unibe.ch/dfr/bv157223.html
+rent_freeze,DE-BE,2021-04-15,,,1,0,,yes or no,,2021-03-25,,DE-2021-03-berlin-rent-cap-ruling,checked,https://www.servat.unibe.ch/dfr/bv157223.html
 rent_rise_limit_three_years,DE,2001-09-01,,,,0.20,,share,,,,,checked,https://dserver.bundestag.de/btd/14/045/1404553.pdf
 retirement_age,DE,2012-01-01,2031,,65,67,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://media.offenegesetze.de/bgbl1/2007/bgbl1_2007_16.pdf
 saver_allowance,DE,2004-01-01,,,1550,1370,,euros a year,by decision,2003-12-19,,DE-2003-12-tax-cut-brought-forward,checked,https://dserver.bundestag.de/btd/15/022/1502261.pdf
 saver_allowance,DE,2007-01-01,,,1370,750,,euros a year,by decision,2006-06-29,,DE-2006-06-highest-income-tax-rate,checked,https://dserver.bundestag.de/btd/16/015/1601545.pdf
 saver_allowance,DE,2009-01-01,,,750,801,,euros a year,by decision,2007-05-25,,DE-2007-05-business-tax-reform,checked,https://dserver.bundestag.de/btd/16/054/1605452.pdf
+saver_allowance,DE,2023-01-01,,,,1000,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 second_zone_from,DE,2009-01-01,,,12739,13139,,euros a year,by decision,2009-02-13,,DE-2009-02-second-stimulus-package,checked,https://dserver.bundestag.de/brd/2009/0120-09.pdf
 second_zone_from,DE,2010-01-01,,,13139,13469,,euros a year,by decision,2009-02-13,,DE-2009-02-second-stimulus-package,checked,https://dserver.bundestag.de/brd/2009/0120-09.pdf
 second_zone_from,DE,2023-01-01,,,14926,15999,,euros a year,by decision,2022-11-10,,DE-2022-11-income-tax-inflation-law,checked,https://dserver.bundestag.de/brd/2022/0576-22.pdf
@@ -882,8 +893,8 @@ tuition_fee,DE-NW,2011-10-01,,,,0,,euros a semester,,2010-09,,,checked,https://w
 tuition_fee,DE-SL,2007-10-01,,,,500,,euros a semester,,2006-07,,,checked,https://www.diw.de/documents/publikationen/73/diw_01.c.799378.de/dp1900.pdf
 tuition_fee,DE-SL,2010-04-01,,,,0,,euros a semester,,2009-12,,,checked,https://www.diw.de/documents/publikationen/73/diw_01.c.799378.de/dp1900.pdf
 tuition_fee_ban,DE,2005-01-26,,,1,0,,yes or no,,2005-01-26,,DE-2005-01-tuition-fees-allowed,checked,https://www.servat.unibe.ch/dfr/bv112226.html
-unemployed_pension_age,DE,2000-01-01,2001-12,,63,65,,years,,1996-09-13,,DE-1996-09-early-pension-ages,checked,https://media.offenegesetze.de/bgbl1/1996/bgbl1_1996_48.pdf
-unemployed_pension_age,DE,2001-01-01,2012,,60,65,,years,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://dserver.bundestag.de/btd/11/041/1104124.pdf
+unemployed_pension_age,DE,2000-01-01,2003-12,,63,65,,years,,1996-09-13,,DE-1996-09-early-pension-ages,checked,https://media.offenegesetze.de/bgbl1/1996/bgbl1_1996_48.pdf
+unemployed_pension_age,DE,2001-01-01,2017,,60,65,,years,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://dserver.bundestag.de/btd/11/041/1104124.pdf
 unemployment_benefit_months_longest,DE,2006-02-01,,,32,18,,months,,2003-12-19,,DE-2003-12-labour-market-law,checked,https://dserver.bundestag.de/btd/15/015/1501587.pdf
 unemployment_benefit_months_longest,DE,2008-01-01,,,18,24,,months,,2008-01-25,,DE-2008-01-longer-benefit-for-older,checked,https://dserver.bundestag.de/btd/15/015/1501587.pdf
 unemployment_benefit_months_under_50,DE,2006-02-01,,,22,12,,months,,2003-12-19,,DE-2003-12-labour-market-law,checked,https://dserver.bundestag.de/btd/13/059/1305935.pdf
@@ -934,9 +945,10 @@ widow_pension_share,DE,2002-01-01,,,0.60,0.55,,share,,2001-01-26,,DE-2001-01-low
 wind_payment_new,DE,2000-04-01,,,none,91.01,178 DM,euros per megawatt hour,not at all,2000-02-25,,DE-2000-02-renewable-energy-act,checked,https://www.clearingstelle-eeg-kwkg.de/sites/default/files/5-EEG_2000_BGBl-I-305.pdf
 women_earliest_pension_age,DE,2012-01-01,,,60,62,,years,,1997-12-11,"DE-2007-03-retirement-at-67, 2007-03-09",DE-1997-12-pension-demographic-factor,checked,https://media.offenegesetze.de/bgbl1/1997/bgbl1_1997_85.pdf
 women_earliest_pension_age,DE,2012-01-01,,,62,63,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
-women_pension_age,DE,2000-01-01,2004-12,,60,65,,years,,1996-09-13,,DE-1996-09-early-pension-ages,checked,https://media.offenegesetze.de/bgbl1/1996/bgbl1_1996_48.pdf
-women_pension_age,DE,2001-01-01,2012,,60,65,,years,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://dserver.bundestag.de/btd/11/041/1104124.pdf
+women_pension_age,DE,2000-01-01,2009-12,,60,65,,years,,1996-09-13,,DE-1996-09-early-pension-ages,checked,https://media.offenegesetze.de/bgbl1/1996/bgbl1_1996_48.pdf
+women_pension_age,DE,2001-01-01,2017,,60,65,,years,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://dserver.bundestag.de/btd/11/041/1104124.pdf
 work_expenses,DE,2022-01-01,,,1000,1200,,euros a year,by decision,2022-05-12,,DE-2022-05-tax-relief-for-high-prices,checked,https://dserver.bundestag.de/brd/2022/0205-22.pdf
+work_expenses,DE,2023-01-01,,,,1230,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 years_until_citizenship,DE,1993-07-01,,,,15,,years,,1993-05-26,,,checked,https://dserver.bundestag.de/btd/14/005/1400533.pdf
 years_until_citizenship,DE,2000-01-01,,,15,8,,years,,1999-05-07,,DE-1999-05-citizenship-law,checked,https://dserver.bundestag.de/btd/14/005/1400533.pdf
 years_until_citizenship,DE,2024-06-27,,,8,5,,years,,2024-01-19,,DE-2024-01-citizenship-law,checked,https://dserver.bundestag.de/btd/20/090/2009044.pdf

@@ -13,6 +13,7 @@ part_of:
 reacts_to: [DE-1989-11-pension-reform-1992]
 clouded_by: []
 research: []
+replaces: [DE-1989-11-pension-reform-1992]
 status: checked
 checked: 2026-12-25
 ---
@@ -28,9 +29,9 @@ capped. The Bundesrat objected; the Bundestag overruled it with 341 to 324 votes
 
 | lever | place | from | to | unit | starts | full from | ends | moves | source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| women_pension_age | DE | 60 | 65 | years | 2000-01-01 | 2004-12 |  |  | law |
-| long_insured_pension_age | DE | 63 | 65 | years | 2000-01-01 | 2001-12 |  |  | law |
-| unemployed_pension_age | DE | 63 | 65 | years | 2000-01-01 | 2001-12 |  |  | law |
+| women_pension_age | DE | 60 | 65 | years | 2000-01-01 | 2009-12 |  |  | law |
+| long_insured_pension_age | DE | 63 | 65 | years | 2000-01-01 | 2003-12 |  |  | law |
+| unemployed_pension_age | DE | 63 | 65 | years | 2000-01-01 | 2003-12 |  |  | law |
 
 ## Expected at the time
 
@@ -59,4 +60,4 @@ Vote: [vote]. The draft wanted to start with women in 1997; after the hearing th
 draft only. "Full from" is the month in which the first people with the full step reach the old age: women born in December 1944 and people without work born in
 December 1941 turn 60, people with 35 insured years born in December 1938 turn 63 [law]. Rules for people from abroad count for those who came after 6 May 1996 [law].
 For people without work another bill of 1996 brought 63, step by step from 1997 [draft]; it has no entry. The rules for school years, cures and people from abroad have
-no lever yet.
+no lever yet. "Full from" is our calculation: the last group of the steps reached the old age in December 2004 (women) and December 2001 (the others), and the new age five and two years later.

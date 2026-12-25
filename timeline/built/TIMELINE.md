@@ -1,7 +1,7 @@
 <!-- Built by tools/timeline.mjs. Do not edit: change the event files and build again. -->
 # Timeline
 
-135 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
+136 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
 
 ## 1957
 
@@ -280,7 +280,7 @@
 ## 2020
 
 - **2020-02-23** [Berlin freezes and caps rents of older flats, until the constitutional court voids the law](../events/DE/2020-01-berlin-rent-cap.md) (DE-BE, ended 2021-03-25)
-  rent_freeze 0 → 1; rent_cap_highest none → 9.80; rent_freeze 1 → 0 from 2021-04-15; rent_cap_highest 9.80 → none from 2021-04-15. 3 expectations
+  rent_freeze 0 → 1; rent_cap_highest none → 9.80. 3 expectations
 - **2020-03-01** [Skilled workers with vocational training may come without a shortage list and without a check for local candidates](../events/DE/2019-06-skilled-immigration.md) (DE)
   labour_market_test_skilled 1 → 0. 2 expectations
 - **2020-03** [Germany suspends its debt rule and borrows 156 billion euros at the start of the pandemic](../events/DE/2020-03-pandemic-budget-and-rescue-fund.md) (DE)
@@ -302,6 +302,8 @@
   basic_pension_years none → 33; basic_pension_income_limit_single none → 1250. 4 expectations
 - **2021-01-01** [Germany raises the planned CO2 price for heating and transport before it starts](../events/DE/2020-10-higher-co2-price.md) (DE)
   co2_price_heat_transport none → 25; co2_price_heat_transport 25 → 30 from 2022-01-01; co2_price_heat_transport 30 → 35 from 2023-01-01; co2_price_heat_transport 35 → 45 from 2024-01-01; co2_price_heat_transport 45 → 55 from 2025-01-01; co2_price_heat_transport 55 → 55 to 65 from 2026-01-01. 2 expectations
+- **2021-04-15** [Germany's constitutional court declares Berlin's rent cap void](../events/DE/2021-03-berlin-rent-cap-ruling.md) (DE-BE)
+  rent_freeze 1 → 0; rent_cap_highest 9.80 → none. 0 expectations
 - **2021-09-26** [SPD, Greens and FDP replace CDU/CSU and SPD after the federal election](../events/DE/2021-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 

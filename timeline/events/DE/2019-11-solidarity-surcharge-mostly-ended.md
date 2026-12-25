@@ -5,7 +5,7 @@ kind: law
 areas: [income tax]
 decided_by: DE
 places: [DE]
-announced: 2019-10-16
+announced: 2019-08-30
 decided: 2019-11-14
 effective: 2021-01-01
 ended:
@@ -50,8 +50,9 @@ surcharge. The Bundestag voted 369 to 278 with 3 abstentions.
 | iza | IZA Research Report 90, study for the economics ministry, pages 2, 3, 4, 7, 9 and 11 | 2019-09 | part | https://epflicht.ulb.uni-bonn.de/download/pdf/576279 |
 | code | Solidarity surcharge law of 1995, section 3: what the surcharge is charged on, and who has a tax-free limit |  | part | https://www.gesetze-im-internet.de/solzg_1995/__3.html |
 | data | Finance ministry, Datensammlung zur Steuerpolitik 2026, PDF page 65 | 2026 | part | https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile |
+| firstprint | Bundesrat paper 396/19, first print of the draft, page 1 | 2019-08-30 | part | https://dserver.bundestag.de/brd/2019/0396-19.pdf |
 
 ## Not covered
 
 Votes and version: [vote], [law]. The study assumed a tax-free amount of 16,988 euros of tax, not a limit of 16,956 above which the surcharge starts, so it relieves high
-earners more than the law does. Couples have twice the amounts. The slope just above the limit (11.9%) has no lever.
+earners more than the law does. Couples have twice the amounts. The slope just above the limit (11.9%) has no lever. First print of the draft: [firstprint].

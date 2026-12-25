@@ -5,7 +5,7 @@ import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, cpSync, rmSync } f
 import { join, dirname } from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
-import { load, build, question, sameTime } from "./timeline.mjs";
+import { load, build, question, sameTime, valueAt } from "./timeline.mjs";
 import { answer, MODULES } from "../engine/run.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), ".."), REAL = join(ROOT, "timeline"), WAGE = "events/DE/2014-07-minimum-wage.md", TAX = "events/DE/2024-12-income-tax-relief.md", CAP = "events/DE/2020-01-berlin-rent-cap.md";
@@ -87,6 +87,17 @@ test("a late forecast about a later year is a warning, a late one about nothing 
 test("the former GDR overlaps with its states, not with the others", () => {
   assert.ok(real.overlap(["DE-EAST"], ["DE-SN"]) && real.overlap(["DE-14511"], ["DE-EAST"]) && real.overlap(["DE-EAST"], ["DE"]));
   assert.ok(!real.overlap(["DE-EAST"], ["DE-BY"]));
+});
+test("the legal value of a day, as known then", () => {
+  const v = (lever, place, day, known) => valueAt(real, lever, place, day, known)?.value;
+  assert.deepEqual(["2020-06-30", "2020-10-01", "2021-02-01"].map((d) => v("vat_standard_rate", "DE", d)), ["0.19", "0.16", "0.19"]); // temporary, then back
+  assert.equal(v("top_rate", "DE", "2006-01-01"), "0.42"); // a law about 2004 does not cancel the step planned for 2005
+  assert.deepEqual([v("unemployment_contribution_rate", "DE", "2007-02-01", "2006-07"), v("unemployment_contribution_rate", "DE", "2007-02-01")], ["0.045", "0.042"]);
+  assert.equal(valueAt(real, "women_pension_age", "DE", "2002-01-01", "1995").from, "DE-1989-11-pension-reform-1992");
+  assert.equal(valueAt(real, "women_pension_age", "DE", "2002-01-01").from, "DE-1996-09-early-pension-ages"); // names the law it replaces
+  assert.equal(v("property_transfer_tax_rate", "DE-05315", "2020-01-01"), "0.065"); // Cologne has the rate of its state
+  assert.equal(v("pension_value_east", "DE", "2026-12-01"), "none"); // gone for good, not back to the value before
+  assert.equal(v("pension_level_floor", "DE", "2027-01-01", "2024"), undefined);
 });
 test("lists events at the same time, also across levels of places", () => {
   const near = sameTime(real), has = (a, b) => near.some((n) => n.event === a && n.other === b);

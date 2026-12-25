@@ -5,7 +5,7 @@ kind: law
 areas: [income tax, family policy]
 decided_by: DE
 places: [DE]
-announced: 2024-09-09
+announced: 2024-08-16
 decided: 2024-12-19
 effective: 2025-01-01
 ended:
@@ -60,8 +60,9 @@ than the draft: among other things it left out a faster write-off for machines a
 | committee | Bundestag paper 20/14309, report of the finance committee, pages 1 to 3 | 2024-12-18 | part | https://dserver.bundestag.de/btd/20/143/2014309.pdf |
 | law | Bundesrat paper 637/24, the law as passed on 19 December 2024, pages 1 and 3 to 6 | 2024-12-20 | part | https://dserver.bundestag.de/brd/2024/0637-24.pdf |
 | law2024 | Bundestag paper 20/12783, tax curve of 2024, page 5, passed unchanged on 18 October 2024 (Bundesrat paper 531/24) | 2024-09-09 | part | https://dserver.bundestag.de/btd/20/127/2012783.pdf |
+| firstprint | Bundesrat paper 373/24, first print of the draft, page 1 | 2024-08-16 | part | https://dserver.bundestag.de/brd/2024/0373-24.pdf |
 
 ## Not covered
 
 The estimates cover the whole law, child benefit included. A monthly extra of 25 euros instead of 20 for children in families on basic support has no lever. The child
-allowance is for both parents together, with the part for care and schooling. For the tax curve and the surcharge, couples have twice the amounts.
+allowance is for both parents together, with the part for care and schooling. For the tax curve and the surcharge, couples have twice the amounts. First print of the draft: [firstprint].

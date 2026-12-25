@@ -88,7 +88,8 @@ pension_value_east,DE,,2019-07-01,,31.89,euros a month,"Bundestag paper 20/9400,
 pension_value_east,DE,,2020-07-01,,33.23,euros a month,"Bundestag paper 20/9400, page 50, pension values East and West",https://dserver.bundestag.de/btd/20/094/2009400.pdf
 pension_value_east,DE,,2021-07-01,,33.47,euros a month,"Bundestag paper 20/9400, page 50, pension values East and West",https://dserver.bundestag.de/btd/20/094/2009400.pdf
 pension_value_east,DE,,2022-07-01,,35.52,euros a month,"Bundestag paper 20/9400, page 50, pension values East and West",https://dserver.bundestag.de/btd/20/094/2009400.pdf
-pension_value_east,DE,,2023-07-01,2024-06-30,37.60,euros a month,"Bundestag paper 20/9400, page 50, pension values East and West",https://dserver.bundestag.de/btd/20/094/2009400.pdf
+pension_value_east,DE,,2023-07-01,,37.60,euros a month,"Bundestag paper 20/9400, page 50, pension values East and West",https://dserver.bundestag.de/btd/20/094/2009400.pdf
+pension_value_east,DE,,2024-07-01,,none,euros a month,"Bundestag paper 20/9400, page 50, pension values East and West",https://dserver.bundestag.de/btd/20/094/2009400.pdf
 pension_contribution_ceiling_west,DE,,1952-09-01,,9000 DM,euros a year,"Social Code VI, annex 2, general pension insurance",https://www.gesetze-im-internet.de/sgb_6/anlage_2.html
 pension_contribution_ceiling_west,DE,,1959-01-01,,9600 DM,euros a year,"Social Code VI, annex 2, general pension insurance",https://www.gesetze-im-internet.de/sgb_6/anlage_2.html
 pension_contribution_ceiling_west,DE,,1960-01-01,,10200 DM,euros a year,"Social Code VI, annex 2, general pension insurance",https://www.gesetze-im-internet.de/sgb_6/anlage_2.html
@@ -189,7 +190,8 @@ pension_contribution_ceiling_east,DE,,2020-01-01,,77400,euros a year,"Social Cod
 pension_contribution_ceiling_east,DE,,2021-01-01,,80400,euros a year,"Social Code VI, annex 2a, general pension insurance",https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
 pension_contribution_ceiling_east,DE,,2022-01-01,,81000,euros a year,"Social Code VI, annex 2a, general pension insurance",https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
 pension_contribution_ceiling_east,DE,,2023-01-01,,85200,euros a year,"Social Code VI, annex 2a, general pension insurance",https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
-pension_contribution_ceiling_east,DE,,2024-01-01,2024-12-31,89400,euros a year,"Social Code VI, annex 2a, general pension insurance",https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
+pension_contribution_ceiling_east,DE,,2024-01-01,,89400,euros a year,"Social Code VI, annex 2a, general pension insurance",https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
+pension_contribution_ceiling_east,DE,,2025-01-01,,none,euros a year,"Social Code VI, annex 2a, general pension insurance",https://www.gesetze-im-internet.de/sgb_6/anlage_2a.html
 pension_extra_earnings_limit,DE,,2020-01-01,2020-12-31,44590,euros a year,"Bundestag paper 19/18107, page 11, pandemic rule for 2020",https://dserver.bundestag.de/btd/19/181/1918107.pdf
 pension_extra_earnings_limit,DE,,2021-01-01,2022-12-31,46060,euros a year,"Social association VdK, statement of 23 November 2022, page 3, pandemic rule for 2021 and 2022",https://www.bundestag.de/resource/blob/922328/cf520c9e905f3038a59f1fa900b1a09d/Unaufgefordert-VdK-data.pdf
 private_pension_subsidy,DE,,2018-01-01,,175,euros a year,"Income Tax Act, section 84",https://www.gesetze-im-internet.de/estg/__84.html
