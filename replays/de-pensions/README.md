@@ -68,3 +68,24 @@ Made after the parts were built and before the first replay was run. All of them
 5. **Known look-ahead that stays:** population and employees only in today's revised figures; one pay survey published in 2008 used for the reports of 2005 to 2007 (measured: hardly any effect); the settings of
    the population and work blocks were chosen on other countries or on starts up to 2000, partly with later outcomes (measured: hardly any effect). Two builders had seen German results of open years.
 6. **The locked part is run once.** The script refuses a second run unless a reason is given, and every run is logged.
+
+## The choice, 25 December 2026, after the open part and before the locked part
+
+By the rule above the lowest score wins: **pay as in the report, contributors and points from our own blocks, ranges from draws** ([open results](results/open.md), [choice.json](choice.json)). On the reports of 2005 to
+2014 with outcomes up to 2015 it misses by 0.805 of the report's miss; "no change" by 1.122. An independent reviewer calculated the scores again with a program of their own and got the same.
+
+What we know about its weak spots before the locked run:
+
+- **The lead is fragile.** It rests on a correction for our contributors index, which grows faster than the official one. The correction is learned only from years before each report, and in the early reports it is
+  close to zero. With 0.5 points a year the lead over the report is gone. For the reports of 2015 to 2025 the learned correction is 0.1 to 0.8 points.
+- **The ranges are probably too narrow.** For the pension value they held in 49% of the 55 open cases up to 2015. The report's estimate for its own year is taken as right, so the range for the next year is often a
+  single number. Earlier misses gave wider ranges that nearly always held, but scored worse.
+
+Declared besides point 5 above:
+
+- The two trend settings of the pensioners block were chosen on German starts of 2005 to 2014 with outcomes up to 2024. They reach into the locked years.
+- Bills already passed by the cabinet count for us whenever the report counts them, although the text above says "the law published by then".
+- The correction for the contributors index was not among the candidates of the first text.
+
+The locked run stores every forecast. From the same run we also work out how often ranges from earlier misses would have held. For the pass mark only the chosen ranges count. If they fail, the published prediction uses
+ranges from the real misses of all reports, as written above.
