@@ -96,6 +96,7 @@ test("the legal value of a day, as known then", () => {
   assert.equal(valueAt(real, "women_pension_age", "DE", "2002-01-01", "1995").from, "DE-1989-11-pension-reform-1992");
   assert.equal(valueAt(real, "women_pension_age", "DE", "2002-01-01").from, "DE-1996-09-early-pension-ages"); // names the law it replaces
   assert.equal(v("property_transfer_tax_rate", "DE-05315", "2020-01-01"), "0.065"); // Cologne has the rate of its state
+  assert.deepEqual([v("east_special_grants", "DE-SN", "2010-06-01"), v("east_special_grants", "DE-BY", "2010-06-01")], ["8.743091", undefined]); // only in the former GDR
   assert.equal(v("pension_value_east", "DE", "2026-12-01"), "none"); // gone for good, not back to the value before
   assert.equal(v("pension_level_floor", "DE", "2027-01-01", "2024"), undefined);
 });

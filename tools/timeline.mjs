@@ -190,7 +190,8 @@ export function build(data, out = join(ROOT, "timeline/built")) {
  *  if two began on the same day, the one decided later. When a temporary rule ends, the one before it is back. A step planned by an earlier law stays
  *  planned, unless a later one names that law under `replaces`. Between "starts" and "full from" the value is on its way: `partly` is true. */
 export function valueAt(data, lever, place, day, known = "9999") {
-  const up = []; for (let c = place; c && !up.includes(c); c = data.places.get(c)?.parent) up.push(c);
+  const up = [], groups = [...data.places.values()].filter((p) => p.members); // the place itself, groups it belongs to (the former GDR), its state, its country
+  for (let c = place; c && !up.includes(c); c = data.places.get(c)?.parent) up.push(c, ...groups.filter((g) => g.members.split(" ").includes(c)).map((g) => g.code));
   const made = (v) => first(v.decided || v.starts), by = last(known); // rows of old lists without a day of decision: known from the day they start
   const mine = data.values.filter((v) => v.lever === lever && up.includes(v.place) && v.status === "checked" && made(v) <= by);
   const gone = (v) => mine.some((w) => w.replaces?.includes(v.event) && made(w) > made(v) && first(v.starts) > made(w));
