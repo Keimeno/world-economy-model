@@ -64,3 +64,16 @@ Postponed with a trigger each: converting currencies, a store for results, autom
 Everything in Rust: a full trade solver was 4 times slower than the simple version in our test, not 10 to 50 times, and one file per question replaces 100,000 calls. Fitted statistical models for how
 uncertain values hang together: there is no data to fit them yet, so the answer shows both ends. Ranks instead of straight lines for "what matters most": adopted because it costs nothing, but in our
 one case both named the same main assumption.
+
+**18. Three answers for every dated prediction: simple rule, our model, AI.** Owner. Set up after the German timeline is finished.
+AI may not put numbers into the model, but it may compete with it, in a file of its own. Why: an AI remembers the past, so it can only be tested on what has not happened yet, and that record starts on
+the day we begin. One model was right about US growth in 96% of the quarters before its training ended and in 40% after ([note](research/language-models/memorization-problem.md)). Many small questions
+that are settled within weeks teach faster than a few for 2030. What would change our mind: after 100 settled questions no kind of question where the order of the three is clear.
+
+**19. Weights are measured, not chosen.** Owner asked for the weights, the method is proposed. Replaces decision 3.
+There is no single set of weights. They differ by kind of question and by how far ahead we look, and "how much does it count" is three questions with one test each:
+numbers or judgement (the three answers of decision 18, scored alike), which inputs (put in the true value afterwards and see how much of the miss disappears), and how we read things (several readers who do
+not see each other's work; how far apart are they). Evidence that the three differ a lot: with the true oil price and other outside values the ECB's miss for inflation two years ahead would have been 40%
+smaller ([note](research/forecast-record/ecb-inflation-errors-and-assumptions.md)); four institutes read the plans of one German party as anything between +4 and -199 billion euros a year
+([summary](research/party-platforms/_summary.md)). Every start is equal weights, and a weight moves only as far as the number of settled cases supports, because tuned weights failed on new years
+([backtest 7](backtests/README.md)). What would change our mind: equal weights that win on new cases, too. Then they stay.

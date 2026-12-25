@@ -41,6 +41,16 @@ Cases are split before anyone looks at results: learn, choose, and a locked part
 | Shocks that cross borders | US downturns, war in Ukraine in about 40 countries, tariffs of 2018 and 2025 | the same miss for all |
 | Regions | about 1,200 districts since 2014 | each region's own trend |
 
+## Next, for the weights
+
+What counts how much, by kind of question and years ahead ([decision 19](DECISIONS.md)).
+
+| Question | Test | Cases |
+| --- | --- | --- |
+| Numbers or judgement? | simple rule, our model and AI answer the same dated question, same score | live only, from the day the log starts |
+| Which inputs? | run a replay with what was known, then put in the true value of one input at a time | the forecasts in the German timeline, IMF editions |
+| How do we read it? | two or more readers turn the same law or programme into numbers without seeing each other | laws in the German timeline whose official cost is known |
+
 **Famous cases** are examples, not proof: everybody knows how they ended, and they shaped our design.
 
 | Case | Said beforehand | What came |
