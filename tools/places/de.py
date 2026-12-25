@@ -98,13 +98,15 @@ for code, (label, same) in extra.items():  # a dissolved district of that name k
     assert target, (code, label)
     places[target]["eurostat"] = f"{code} {places[target].get('eurostat', '')}".strip()
 
-order = lambda c: (["country", "region", "district"].index(places[c]["level"]), c)
+# Not a state: the area of the former GDR. East Berlin belongs to it, but offices only count Berlin as a whole.
+places["DE-EAST"] = dict(name="Eastern Germany (area of the former GDR)", level="group", parent="DE", members="DE-BE DE-BB DE-MV DE-SN DE-ST DE-TH")
+order = lambda c: (["country", "group", "region", "district"].index(places[c]["level"]), c)
 with open(OUT / "DE.csv", "w", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
-    w.writerow(["code", "name", "level", "parent", "from", "to", "eurostat"])
+    w.writerow(["code", "name", "level", "parent", "from", "to", "eurostat", "members"])
     for c in sorted(places, key=order):
         p = places[c]
-        w.writerow([c, p["name"], p["level"], p["parent"], p.get("from", ""), p.get("to", ""), p.get("eurostat", "")])
+        w.writerow([c, p["name"], p["level"], p["parent"], p.get("from", ""), p.get("to", ""), p.get("eurostat", ""), p.get("members", "")])
 with open(OUT / "DE-changes.csv", "w", newline="") as f:
     w = csv.DictWriter(f, ["date", "old", "new", "what", "people", "source"], lineterminator="\n")
     w.writeheader()

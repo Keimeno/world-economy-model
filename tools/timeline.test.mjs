@@ -17,7 +17,7 @@ function planted(file, from, to) {
     for (const d of ["events", "places", "rates"]) cpSync(join(REAL, d), join(dir, d), { recursive: true });
     cpSync(join(REAL, "levers.csv"), join(dir, "levers.csv"));
     const text = readFileSync(join(dir, file), "utf8");
-    assert.ok(text.includes(from), `the test looks for "${from}", which is no longer in ${file}`);
+    assert.ok(from instanceof RegExp ? from.test(text) : text.includes(from), `the test looks for "${from}", which is no longer in ${file}`);
     writeFileSync(join(dir, file), text.replace(from, to));
     return load(dir, join(ROOT, "research"));
   } finally { rmSync(dir, { recursive: true, force: true }); }
@@ -51,6 +51,9 @@ const MISTAKES = [
   ["law without changes", WAGE, "## Changes", "## Change", /needs "## Changes"/],
   ["two values for one day, no dates to decide", "rates/DE-work-family-health.csv", "DE,2006-11-30,2007-01-01", "DE,,2007-01-01", /do not tell which one holds/],
   ["lever listed twice", "levers.csv", "minimum_wage,work", "retirement_age,work", /listed twice/],
+  ["checked without a day", WAGE, /^checked: .*$/m, "checked:", /need the day of the check/],
+  ["range upside down", WAGE, "| none | 8.50 |", "| none | 9 to 8 |", /low to high/],
+  ["unknown member of a group", "places/DE.csv", "DE-BE DE-BB DE-MV", "DE-BE DE-XX DE-MV", /unknown member/],
   ["unknown parent", "places/DE.csv", "DE-BE,Berlin,region,DE,", "DE-BE,Berlin,region,XX,", /unknown parent/],
 ];
 for (const [name, file, from, to, says] of MISTAKES) test(`finds: ${name}`, () => {
@@ -69,6 +72,21 @@ test("warns when the same change is entered twice", () => {
 test("a later decision replaces a rate that never applied", () => {
   const v = real.values.filter((x) => x.lever === "unemployment_contribution_rate" && x.starts === "2007-01-01");
   assert.deepEqual(v.map((x) => [x.value, Boolean(x.replaced)]).sort(), [["0.042", false], ["0.045", true]]);
+});
+test("a range set by the law is allowed, and 8.5 is the same as 8.50", () => {
+  assert.deepEqual(planted(CAP, "| none | 9.80 |", "| none | 3.92 to 9.80 |").errors, []);
+  assert.deepEqual(planted(WAGE, "| none | 8.50 |", "| none | 8.5 |").errors, []); // the rate list says 8.50 for the same day
+  assert.ok(planted(WAGE, "| none | 8.50 |", "| 8.5 | 8.50 |").errors.some((e) => /nothing changes/.test(e.text)));
+});
+test("a late forecast about a later year is a warning, a late one about nothing in particular an error", () => {
+  const late = (y) => planted(WAGE, "competitive market | 2014-02 | similar plan | jobs | long run |", `competitive market | 2018-02 | similar plan | jobs | ${y} |`);
+  assert.deepEqual(late("2025").errors, []);
+  assert.ok(late("2025").warnings.some((w) => /about a later time/.test(w.text)));
+  assert.ok(late("2016").errors.length && late("long run").errors.length);
+});
+test("the former GDR overlaps with its states, not with the others", () => {
+  assert.ok(real.overlap(["DE-EAST"], ["DE-SN"]) && real.overlap(["DE-14511"], ["DE-EAST"]) && real.overlap(["DE-EAST"], ["DE"]));
+  assert.ok(!real.overlap(["DE-EAST"], ["DE-BY"]));
 });
 test("lists events at the same time, also across levels of places", () => {
   const near = sameTime(real), has = (a, b) => near.some((n) => n.event === a && n.other === b);

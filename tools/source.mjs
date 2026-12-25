@@ -2,7 +2,7 @@
 //   node tools/source.mjs find <url> <words or /regex/> [how many]     passages around each hit, with the page
 //   node tools/source.mjs page <url> <page>                            text of one page (web pages: part 1, 2, 3 ...)
 //   node tools/source.mjs picture <url> <page>                         page as a picture, for tables that are not in the text
-//   node tools/source.mjs compare <event.md> ...                       is every number of the entry in the source it names?
+//   node tools/source.mjs compare <event.md or rates.csv> ...          is every number in the source it names?
 // Each source is fetched once and kept in data/raw/sources/. A site that refuses automated readers is not asked again.
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -10,6 +10,7 @@ import { createHash } from "node:crypto";
 import { join, dirname, resolve, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { load } from "./timeline.mjs";
+import { readCsv } from "./notes.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), ".."), KEEP = join(ROOT, "data/raw/sources");
 const base = (url) => join(KEEP, createHash("sha256").update(url).digest("hex").slice(0, 16));
@@ -36,33 +37,51 @@ export async function pages(url) {
     const text = plain(new TextDecoder(type).decode(body)).replace(/\s+/g, " ");
     out = Array.from({ length: Math.ceil(text.length / 6000) }, (_, i) => ({ page: i + 1, text: text.slice(i * 6000, (i + 1) * 6000 + 200) }));
   }
+  const all = out.map((p) => p.text).join(" ");
+  if (all.length < 4000 && /vorübergehend nicht erreichbar|temporarily unavailable|Wartungsarbeiten/i.test(all)) throw new Error("the site is down for maintenance; try again later or use another source");
   out = out.map((p) => ({ page: p.page, text: p.text.replace(/\u00ad/g, "").replace(/([a-zäöüß])-\s*\n\s*(?=[a-zäöüß])/g, "$1") }));
   writeFileSync(txt, JSON.stringify({ url, read: new Date().toISOString().slice(0, 10), pages: out }));
   return out;
 }
 
 const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/** The same comparison for rows of legal rates: is the value on the page the row links to? */
+export async function compareRates(file) {
+  const out = { found: 0, open: [], unread: [] }, texts = new Map();
+  for (const r of readCsv(readFileSync(file, "utf8"))) {
+    if (!texts.has(r.url)) try { texts.set(r.url, (await pages(r.url)).map((p) => p.text).join(" ").replace(/\s+/g, " ")); } catch (e) { texts.set(r.url, null); out.unread.push(`${r.url}: ${e.message}`); }
+    const t = texts.get(r.url), at = `${r.lever} ${r.place} ${r.starts} ${r.value}`;
+    if (t === null || r.value === "none") continue;
+    if (r.value.replace(/ DM$/, "").split(" to ").every((v) => occurs(v, r.unit, t))) out.found += 1; else out.open.push(at);
+  }
+  return out;
+}
 /** All ways a German or English text may write a number: 13725, 13 725, 13.725, 13,725, and 0.19 as 19. */
 function spellings(value, unit) {
   const out = new Set(), n = Math.abs(Number(value)), add = (x) => {
-    for (const d of [0, 1, 2, 3, 4]) { const t = x.toFixed(d); if (Math.abs(+t - x) > 1e-9) continue; const [a, b] = t.split("."); for (const sep of ["", " ", ".", ","]) for (const dot of b ? [",", "."] : [""]) if (!b || sep !== dot) out.add(a.replace(/\B(?=(\d{3})+$)/g, sep) + (b ? dot + b : "")); }
+    for (const d of [0, 1, 2, 3, 4, 5]) { const t = x.toFixed(d); if (Math.abs(+t - x) > 1e-9) continue; const [a, b] = t.split("."); for (const sep of ["", " ", ".", ","]) for (const dot of b ? [",", "."] : [""]) if (!b || sep !== dot) out.add(a.replace(/\B(?=(\d{3})+$)/g, sep) + (b ? dot + b : "")); }
   };
   add(n);
   if (/share/.test(unit)) add(+(n * 100).toFixed(6));
   if (/billion/.test(unit)) add(+(n * 1000).toFixed(6));
+  if (/billion/.test(unit)) add(Math.round(n * 1e9));
+  if (/thousand/.test(unit)) add(Math.round(n * 1000));
+  if (/megawatt hour/.test(unit)) add(+(n / 10).toFixed(6)); // pfennigs or cents per kilowatt hour
   if (/million/.test(unit)) { add(+(n / 1000).toFixed(6)); add(+(n * 1e6).toFixed(0)); }
   if (n >= 1e6) add(n / 1e6);
   if (n >= 1e9) add(n / 1e9);
   return [...out];
 }
 
+const occurs = (v, unit, t) => spellings(v, unit).some((f) => new RegExp(`(^|[^\\d.,]|[^\\d][.,])${escape(f)}(?!\\d|[.,]\\d)`).test(t));
+
 export async function compare(event) {
   const texts = new Map(), out = { found: 0, open: [], unread: [] };
   for (const s of event.sources) {
     try {
       const t = s.read === "note" ? event.research.map((n) => { const d = join(ROOT, "research"); const f = readdirSync(d, { withFileTypes: true }).filter((x) => x.isDirectory()).map((x) => join(d, x.name, `${n}.md`)).find(existsSync); return f ? readFileSync(f, "utf8") : ""; }).join(" ") : (await pages(s.url)).map((p) => p.text).join(" ");
-      if (t.trim().length < 200) throw new Error("has no text, probably scanned: read it with `picture`");
-      texts.set(s.key, t.replace(/\s+/g, " "));
+      if (t.replace(/\(no text on this page\)/g, "").trim().length < 200) throw new Error("has no text, probably scanned: read it with `picture`");
+      texts.set(s.key, t.replace(/\s+/g, " ").replace(/(\d), (\d\d)(?!\d)/g, "$1,$2 $1, $2")); // "17, 90" is a misprint for 17,90
     } catch (e) { out.unread.push(`${s.key}: ${e.message}`); }
   }
   const rows = [...event.changes.flatMap((r) => ["from", "to"].map((c) => [`change of ${r.lever}`, c, r])), ...event.expected.flatMap((r) => ["without", "with", "change"].map((c) => [`${r.who}: ${r.outcome} ${r.for}`, c, r]))];
@@ -70,7 +89,7 @@ export async function compare(event) {
     if (!r[col] || r[col] === "none" || /yes or no/.test(r.unit)) continue;
     const t = r.source.split(/,\s*/).map((k) => texts.get(k) ?? "").join(" ");
     for (const v of r[col].replace(/ DM$/, "").split(" to ")) {
-      if (spellings(v, r.unit).some((f) => new RegExp(`(^|[^\\d.,]|[^\\d][.,])${escape(f)}(?!\\d|[.,]\\d)`).test(t))) out.found += 1;
+      if (occurs(v, r.unit, t)) out.found += 1;
       else if (col === "change" && r.without && r.with) out.found += 1; // our own subtraction, checked by timeline.mjs
       else out.open.push(`${name}, ${col} ${v} [${r.source}]`);
     }
@@ -93,6 +112,12 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
       if (!existsSync(`${base(a)}.pdf`)) throw new Error("not a PDF");
       execFileSync("osascript", ["-l", "JavaScript", join(ROOT, "tools/pdfpage.js"), `${base(a)}.pdf`, b, png], { stdio: "ignore" });
       console.log(png);
+    } else if (cmd === "compare" && a?.endsWith(".csv")) {
+      for (const f of process.argv.slice(3)) {
+        const r = await compareRates(f);
+        console.log(`${f}: ${r.found} values found on the page they name, ${r.open.length} not found, ${r.unread.length} pages not readable`);
+        r.unread.forEach((x) => console.log(`  page ${x}`)); r.open.forEach((x) => console.log(`  not found: ${x}`));
+      }
     } else if (cmd === "compare") {
       const { events } = load(), want = process.argv.slice(3).map((f) => relative(join(ROOT, "timeline"), resolve(f)));
       const list = events.filter((e) => !want.length || want.includes(e.path));

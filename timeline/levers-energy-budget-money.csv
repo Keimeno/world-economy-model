@@ -1,7 +1,0 @@
-lever,area,unit,min,max,block,about
-nuclear_operating_years,energy and climate,years,0,100,,normal operating time of a nuclear plant before it has to stop
-solar_payment_new_roof,energy and climate,euros per megawatt hour,0,2000,,guaranteed payment for electricity from a new small solar roof
-wind_payment_new,energy and climate,euros per megawatt hour,0,1000,,"guaranteed payment for electricity from a new wind turbine on land, first years"
-renewables_payment_years,energy and climate,years,0,100,,years a new renewable plant gets its guaranteed payment
-self_use_surcharge_share,energy and climate,share,0,1,,part of the renewables surcharge due on electricity that the owner of a new plant uses himself
-coal_power_limit,energy and climate,gigawatts,0,200,,coal power capacity that may still sell electricity

@@ -1,492 +1,493 @@
-code,name,level,parent,from,to,eurostat
-DE,Germany,country,EU,,,DE
-DE-BB,Brandenburg,region,DE,,,DE4
-DE-BE,Berlin,region,DE,,,DE3
-DE-BW,Baden-Württemberg,region,DE,,,DE1
-DE-BY,Bayern,region,DE,,,DE2
-DE-HB,Bremen,region,DE,,,DE5
-DE-HE,Hessen,region,DE,,,DE7
-DE-HH,Hamburg,region,DE,,,DE6
-DE-MV,Mecklenburg-Vorpommern,region,DE,,,DE8
-DE-NI,Niedersachsen,region,DE,,,DE9
-DE-NW,Nordrhein-Westfalen,region,DE,,,DEA
-DE-RP,Rheinland-Pfalz,region,DE,,,DEB
-DE-SH,Schleswig-Holstein,region,DE,,,DEF
-DE-SL,Saarland,region,DE,,,DEC
-DE-SN,Sachsen,region,DE,,,DED
-DE-ST,Sachsen-Anhalt,region,DE,,,DEE
-DE-TH,Thüringen,region,DE,,,DEG
-DE-01001,"Flensburg, Stadt",district,DE-SH,,,DEF01
-DE-01002,"Kiel, Landeshauptstadt",district,DE-SH,,,DEF02
-DE-01003,"Lübeck, Hansestadt",district,DE-SH,,,DEF03
-DE-01004,"Neumünster, Stadt",district,DE-SH,,,DEF04
-DE-01051,Dithmarschen,district,DE-SH,,,DEF05
-DE-01053,Herzogtum Lauenburg,district,DE-SH,,,DEF06
-DE-01054,Nordfriesland,district,DE-SH,,,DEF07
-DE-01055,Ostholstein,district,DE-SH,,,DEF08
-DE-01056,Pinneberg,district,DE-SH,,,DEF09
-DE-01057,Plön,district,DE-SH,,,DEF0A
-DE-01058,Rendsburg-Eckernförde,district,DE-SH,,,DEF0B
-DE-01059,Schleswig-Flensburg,district,DE-SH,,,DEF0C
-DE-01060,Segeberg,district,DE-SH,,,DEF0D
-DE-01061,Steinburg,district,DE-SH,,,DEF0E
-DE-01062,Stormarn,district,DE-SH,,,DEF0F
-DE-02000,"Hamburg, Freie und Hansestadt",district,DE-HH,,,DE600
-DE-03101,"Braunschweig, Stadt",district,DE-NI,,,DE911
-DE-03102,"Salzgitter, Stadt",district,DE-NI,,,DE912
-DE-03103,"Wolfsburg, Stadt",district,DE-NI,,,DE913
-DE-03151,Gifhorn,district,DE-NI,,,DE914
-DE-03152,Göttingen,district,DE-NI,,2016-11-01,DE915
-DE-03153,Goslar,district,DE-NI,,,DE916
-DE-03154,Helmstedt,district,DE-NI,,,DE917
-DE-03155,Northeim,district,DE-NI,,,DE918
-DE-03156,Osterode am Harz,district,DE-NI,,2016-11-01,DE919
-DE-03157,Peine,district,DE-NI,,,DE91A
-DE-03158,Wolfenbüttel,district,DE-NI,,,DE91B
-DE-03159,Göttingen,district,DE-NI,2016-11-01,,DE91C
-DE-03241,Region Hannover,district,DE-NI,,,DE929
-DE-03251,Diepholz,district,DE-NI,,,DE922
-DE-03252,Hameln-Pyrmont,district,DE-NI,,,DE923
-DE-03254,Hildesheim,district,DE-NI,,,DE925
-DE-03255,Holzminden,district,DE-NI,,,DE926
-DE-03256,Nienburg (Weser),district,DE-NI,,,DE927
-DE-03257,Schaumburg,district,DE-NI,,,DE928
-DE-03351,Celle,district,DE-NI,,,DE931
-DE-03352,Cuxhaven,district,DE-NI,,,DE932
-DE-03353,Harburg,district,DE-NI,,,DE933
-DE-03354,Lüchow-Dannenberg,district,DE-NI,,,DE934
-DE-03355,Lüneburg,district,DE-NI,,,DE935
-DE-03356,Osterholz,district,DE-NI,,,DE936
-DE-03357,Rotenburg (Wümme),district,DE-NI,,,DE937
-DE-03358,Heidekreis,district,DE-NI,,,DE938
-DE-03359,Stade,district,DE-NI,,,DE939
-DE-03360,Uelzen,district,DE-NI,,,DE93A
-DE-03361,Verden,district,DE-NI,,,DE93B
-DE-03401,"Delmenhorst, Stadt",district,DE-NI,,,DE941
-DE-03402,"Emden, Stadt",district,DE-NI,,,DE942
-DE-03403,"Oldenburg (Oldenburg), Stadt",district,DE-NI,,,DE943
-DE-03404,"Osnabrück, Stadt",district,DE-NI,,,DE944
-DE-03405,"Wilhelmshaven, Stadt",district,DE-NI,,,DE945
-DE-03451,Ammerland,district,DE-NI,,,DE946
-DE-03452,Aurich,district,DE-NI,,,DE947
-DE-03453,Cloppenburg,district,DE-NI,,,DE948
-DE-03454,Emsland,district,DE-NI,,,DE949
-DE-03455,Friesland,district,DE-NI,,,DE94A
-DE-03456,Grafschaft Bentheim,district,DE-NI,,,DE94B
-DE-03457,Leer,district,DE-NI,,,DE94C
-DE-03458,Oldenburg,district,DE-NI,,,DE94D
-DE-03459,Osnabrück,district,DE-NI,,,DE94E
-DE-03460,Vechta,district,DE-NI,,,DE94F
-DE-03461,Wesermarsch,district,DE-NI,,,DE94G
-DE-03462,Wittmund,district,DE-NI,,,DE94H
-DE-04011,"Bremen, Stadt",district,DE-HB,,,DE501
-DE-04012,"Bremerhaven, Stadt",district,DE-HB,,,DE502
-DE-05111,"Düsseldorf, Stadt",district,DE-NW,,,DEA11
-DE-05112,"Duisburg, Stadt",district,DE-NW,,,DEA12
-DE-05113,"Essen, Stadt",district,DE-NW,,,DEA13
-DE-05114,"Krefeld, Stadt",district,DE-NW,,,DEA14
-DE-05116,"Mönchengladbach, Stadt",district,DE-NW,,,DEA15
-DE-05117,"Mülheim an der Ruhr, Stadt",district,DE-NW,,,DEA16
-DE-05119,"Oberhausen, Stadt",district,DE-NW,,,DEA17
-DE-05120,"Remscheid, Stadt",district,DE-NW,,,DEA18
-DE-05122,"Solingen, Klingenstadt",district,DE-NW,,,DEA19
-DE-05124,"Wuppertal, Stadt",district,DE-NW,,,DEA1A
-DE-05154,Kleve,district,DE-NW,,,DEA1B
-DE-05158,Mettmann,district,DE-NW,,,DEA1C
-DE-05162,Rhein-Kreis Neuss,district,DE-NW,,,DEA1D
-DE-05166,Viersen,district,DE-NW,,,DEA1E
-DE-05170,Wesel,district,DE-NW,,,DEA1F
-DE-05313,"Aachen, Stadt",district,DE-NW,,2009-10-21,
-DE-05314,"Bonn, Stadt",district,DE-NW,,,DEA22
-DE-05315,"Köln, Stadt",district,DE-NW,,,DEA23
-DE-05316,"Leverkusen, Stadt",district,DE-NW,,,DEA24
-DE-05334,Städteregion Aachen,district,DE-NW,2009-10-21,,DEA2D
-DE-05354,Aachen,district,DE-NW,,2009-10-21,
-DE-05358,Düren,district,DE-NW,,,DEA26
-DE-05362,Rhein-Erft-Kreis,district,DE-NW,,,DEA27
-DE-05366,Euskirchen,district,DE-NW,,,DEA28
-DE-05370,Heinsberg,district,DE-NW,,,DEA29
-DE-05374,Oberbergischer Kreis,district,DE-NW,,,DEA2A
-DE-05378,Rheinisch-Bergischer Kreis,district,DE-NW,,,DEA2B
-DE-05382,Rhein-Sieg-Kreis,district,DE-NW,,,DEA2C
-DE-05512,"Bottrop, Stadt",district,DE-NW,,,DEA31
-DE-05513,"Gelsenkirchen, Stadt",district,DE-NW,,,DEA32
-DE-05515,"Münster, Stadt",district,DE-NW,,,DEA33
-DE-05554,Borken,district,DE-NW,,,DEA34
-DE-05558,Coesfeld,district,DE-NW,,,DEA35
-DE-05562,Recklinghausen,district,DE-NW,,,DEA36
-DE-05566,Steinfurt,district,DE-NW,,,DEA37
-DE-05570,Warendorf,district,DE-NW,,,DEA38
-DE-05711,"Bielefeld, Stadt",district,DE-NW,,,DEA41
-DE-05754,Gütersloh,district,DE-NW,,,DEA42
-DE-05758,Herford,district,DE-NW,,,DEA43
-DE-05762,Höxter,district,DE-NW,,,DEA44
-DE-05766,Lippe,district,DE-NW,,,DEA45
-DE-05770,Minden-Lübbecke,district,DE-NW,,,DEA46
-DE-05774,Paderborn,district,DE-NW,,,DEA47
-DE-05911,"Bochum, Stadt",district,DE-NW,,,DEA51
-DE-05913,"Dortmund, Stadt",district,DE-NW,,,DEA52
-DE-05914,"Hagen, Stadt der FernUniversität",district,DE-NW,,,DEA53
-DE-05915,"Hamm, Stadt",district,DE-NW,,,DEA54
-DE-05916,"Herne, Stadt",district,DE-NW,,,DEA55
-DE-05954,Ennepe-Ruhr-Kreis,district,DE-NW,,,DEA56
-DE-05958,Hochsauerlandkreis,district,DE-NW,,,DEA57
-DE-05962,Märkischer Kreis,district,DE-NW,,,DEA58
-DE-05966,Olpe,district,DE-NW,,,DEA59
-DE-05970,Siegen-Wittgenstein,district,DE-NW,,,DEA5A
-DE-05974,Soest,district,DE-NW,,,DEA5B
-DE-05978,Unna,district,DE-NW,,,DEA5C
-DE-06411,"Darmstadt, Wissenschaftsstadt",district,DE-HE,,,DE711
-DE-06412,"Frankfurt am Main, Stadt",district,DE-HE,,,DE712
-DE-06413,"Offenbach am Main, Stadt",district,DE-HE,,,DE713
-DE-06414,"Wiesbaden, Landeshauptstadt",district,DE-HE,,,DE714
-DE-06431,Bergstraße,district,DE-HE,,,DE715
-DE-06432,Darmstadt-Dieburg,district,DE-HE,,,DE716
-DE-06433,Groß-Gerau,district,DE-HE,,,DE717
-DE-06434,Hochtaunuskreis,district,DE-HE,,,DE718
-DE-06435,Main-Kinzig-Kreis,district,DE-HE,,,DE719
-DE-06436,Main-Taunus-Kreis,district,DE-HE,,,DE71A
-DE-06437,Odenwaldkreis,district,DE-HE,,,DE71B
-DE-06438,Offenbach,district,DE-HE,,,DE71C
-DE-06439,Rheingau-Taunus-Kreis,district,DE-HE,,,DE71D
-DE-06440,Wetteraukreis,district,DE-HE,,,DE71E
-DE-06531,Gießen,district,DE-HE,,,DE721
-DE-06532,Lahn-Dill-Kreis,district,DE-HE,,,DE722
-DE-06533,Limburg-Weilburg,district,DE-HE,,,DE723
-DE-06534,Marburg-Biedenkopf,district,DE-HE,,,DE724
-DE-06535,Vogelsbergkreis,district,DE-HE,,,DE725
-DE-06611,"Kassel, documenta-Stadt",district,DE-HE,,,DE731
-DE-06631,Fulda,district,DE-HE,,,DE732
-DE-06632,Hersfeld-Rotenburg,district,DE-HE,,,DE733
-DE-06633,Kassel,district,DE-HE,,,DE734
-DE-06634,Schwalm-Eder-Kreis,district,DE-HE,,,DE735
-DE-06635,Waldeck-Frankenberg,district,DE-HE,,,DE736
-DE-06636,Werra-Meißner-Kreis,district,DE-HE,,,DE737
-DE-07111,"Koblenz, kreisfreie Stadt",district,DE-RP,,,DEB11
-DE-07131,Ahrweiler,district,DE-RP,,,DEB12
-DE-07132,Altenkirchen (Westerwald),district,DE-RP,,,DEB13
-DE-07133,Bad Kreuznach,district,DE-RP,,,DEB14
-DE-07134,Birkenfeld,district,DE-RP,,,DEB15
-DE-07135,Cochem-Zell,district,DE-RP,,,DEB16 DEB1C
-DE-07137,Mayen-Koblenz,district,DE-RP,,,DEB17
-DE-07138,Neuwied,district,DE-RP,,,DEB18
-DE-07140,Rhein-Hunsrück-Kreis,district,DE-RP,,,DEB19 DEB1D
-DE-07141,Rhein-Lahn-Kreis,district,DE-RP,,,DEB1A
-DE-07143,Westerwaldkreis,district,DE-RP,,,DEB1B
-DE-07211,"Trier, kreisfreie Stadt",district,DE-RP,,,DEB21
-DE-07231,Bernkastel-Wittlich,district,DE-RP,,,DEB22
-DE-07232,Eifelkreis Bitburg-Prüm,district,DE-RP,,,DEB23
-DE-07233,Vulkaneifel,district,DE-RP,,,DEB24
-DE-07235,Trier-Saarburg,district,DE-RP,,,DEB25
-DE-07311,"Frankenthal (Pfalz), kreisfreie Stadt",district,DE-RP,,,DEB31
-DE-07312,"Kaiserslautern, kreisfreie Stadt",district,DE-RP,,,DEB32
-DE-07313,"Landau in der Pfalz, kreisfreie Stadt",district,DE-RP,,,DEB33
-DE-07314,"Ludwigshafen am Rhein, kreisfreie Stadt",district,DE-RP,,,DEB34
-DE-07315,"Mainz, kreisfreie Stadt",district,DE-RP,,,DEB35
-DE-07316,"Neustadt an der Weinstraße, kreisfreie Stadt",district,DE-RP,,,DEB36
-DE-07317,"Pirmasens, kreisfreie Stadt",district,DE-RP,,,DEB37
-DE-07318,"Speyer, kreisfreie Stadt",district,DE-RP,,,DEB38
-DE-07319,"Worms, kreisfreie Stadt",district,DE-RP,,,DEB39
-DE-07320,"Zweibrücken, kreisfreie Stadt",district,DE-RP,,,DEB3A
-DE-07331,Alzey-Worms,district,DE-RP,,,DEB3B
-DE-07332,Bad Dürkheim,district,DE-RP,,,DEB3C
-DE-07333,Donnersbergkreis,district,DE-RP,,,DEB3D
-DE-07334,Germersheim,district,DE-RP,,,DEB3E
-DE-07335,Kaiserslautern,district,DE-RP,,,DEB3F
-DE-07336,Kusel,district,DE-RP,,,DEB3G
-DE-07337,Südliche Weinstraße,district,DE-RP,,,DEB3H
-DE-07338,Rhein-Pfalz-Kreis,district,DE-RP,,,DEB3I
-DE-07339,Mainz-Bingen,district,DE-RP,,,DEB3J
-DE-07340,Südwestpfalz,district,DE-RP,,,DEB3K
-DE-08111,"Stuttgart, Stadtkreis",district,DE-BW,,,DE111
-DE-08115,Böblingen,district,DE-BW,,,DE112
-DE-08116,Esslingen,district,DE-BW,,,DE113
-DE-08117,Göppingen,district,DE-BW,,,DE114
-DE-08118,Ludwigsburg,district,DE-BW,,,DE115
-DE-08119,Rems-Murr-Kreis,district,DE-BW,,,DE116
-DE-08121,"Heilbronn, Stadtkreis",district,DE-BW,,,DE117
-DE-08125,Heilbronn,district,DE-BW,,,DE118
-DE-08126,Hohenlohekreis,district,DE-BW,,,DE119
-DE-08127,Schwäbisch Hall,district,DE-BW,,,DE11A
-DE-08128,Main-Tauber-Kreis,district,DE-BW,,,DE11B
-DE-08135,Heidenheim,district,DE-BW,,,DE11C
-DE-08136,Ostalbkreis,district,DE-BW,,,DE11D
-DE-08211,"Baden-Baden, Stadtkreis",district,DE-BW,,,DE121
-DE-08212,"Karlsruhe, Stadtkreis",district,DE-BW,,,DE122
-DE-08215,Karlsruhe,district,DE-BW,,,DE123
-DE-08216,Rastatt,district,DE-BW,,,DE124
-DE-08221,"Heidelberg, Stadtkreis",district,DE-BW,,,DE125
-DE-08222,"Mannheim, Stadtkreis",district,DE-BW,,,DE126
-DE-08225,Neckar-Odenwald-Kreis,district,DE-BW,,,DE127
-DE-08226,Rhein-Neckar-Kreis,district,DE-BW,,,DE128
-DE-08231,"Pforzheim, Stadtkreis",district,DE-BW,,,DE129
-DE-08235,Calw,district,DE-BW,,,DE12A
-DE-08236,Enzkreis,district,DE-BW,,,DE12B
-DE-08237,Freudenstadt,district,DE-BW,,,DE12C
-DE-08311,"Freiburg im Breisgau, Stadtkreis",district,DE-BW,,,DE131
-DE-08315,Breisgau-Hochschwarzwald,district,DE-BW,,,DE132
-DE-08316,Emmendingen,district,DE-BW,,,DE133
-DE-08317,Ortenaukreis,district,DE-BW,,,DE134
-DE-08325,Rottweil,district,DE-BW,,,DE135
-DE-08326,Schwarzwald-Baar-Kreis,district,DE-BW,,,DE136
-DE-08327,Tuttlingen,district,DE-BW,,,DE137
-DE-08335,Konstanz,district,DE-BW,,,DE138
-DE-08336,Lörrach,district,DE-BW,,,DE139
-DE-08337,Waldshut,district,DE-BW,,,DE13A
-DE-08415,Reutlingen,district,DE-BW,,,DE141
-DE-08416,Tübingen,district,DE-BW,,,DE142
-DE-08417,Zollernalbkreis,district,DE-BW,,,DE143
-DE-08421,"Ulm, Stadtkreis",district,DE-BW,,,DE144
-DE-08425,Alb-Donau-Kreis,district,DE-BW,,,DE145
-DE-08426,Biberach,district,DE-BW,,,DE146
-DE-08435,Bodenseekreis,district,DE-BW,,,DE147
-DE-08436,Ravensburg,district,DE-BW,,,DE148
-DE-08437,Sigmaringen,district,DE-BW,,,DE149
-DE-09161,Ingolstadt,district,DE-BY,,,DE211
-DE-09162,"München, Landeshauptstadt",district,DE-BY,,,DE212
-DE-09163,Rosenheim,district,DE-BY,,,DE213
-DE-09171,Altötting,district,DE-BY,,,DE214
-DE-09172,Berchtesgadener Land,district,DE-BY,,,DE215
-DE-09173,Bad Tölz-Wolfratshausen,district,DE-BY,,,DE216
-DE-09174,Dachau,district,DE-BY,,,DE217
-DE-09175,Ebersberg,district,DE-BY,,,DE218
-DE-09176,Eichstätt,district,DE-BY,,,DE219
-DE-09177,Erding,district,DE-BY,,,DE21A
-DE-09178,Freising,district,DE-BY,,,DE21B
-DE-09179,Fürstenfeldbruck,district,DE-BY,,,DE21C
-DE-09180,Garmisch-Partenkirchen,district,DE-BY,,,DE21D
-DE-09181,Landsberg am Lech,district,DE-BY,,,DE21E
-DE-09182,Miesbach,district,DE-BY,,,DE21F
-DE-09183,Mühldorf a.Inn,district,DE-BY,,,DE21G
-DE-09184,München,district,DE-BY,,,DE21H
-DE-09185,Neuburg-Schrobenhausen,district,DE-BY,,,DE21I
-DE-09186,Pfaffenhofen a.d.Ilm,district,DE-BY,,,DE21J
-DE-09187,Rosenheim,district,DE-BY,,,DE21K
-DE-09188,Starnberg,district,DE-BY,,,DE21L
-DE-09189,Traunstein,district,DE-BY,,,DE21M
-DE-09190,Weilheim-Schongau,district,DE-BY,,,DE21N
-DE-09261,Landshut,district,DE-BY,,,DE221
-DE-09262,Passau,district,DE-BY,,,DE222
-DE-09263,Straubing,district,DE-BY,,,DE223
-DE-09271,Deggendorf,district,DE-BY,,,DE224
-DE-09272,Freyung-Grafenau,district,DE-BY,,,DE225
-DE-09273,Kelheim,district,DE-BY,,,DE226
-DE-09274,Landshut,district,DE-BY,,,DE227
-DE-09275,Passau,district,DE-BY,,,DE228
-DE-09276,Regen,district,DE-BY,,,DE229
-DE-09277,Rottal-Inn,district,DE-BY,,,DE22A
-DE-09278,Straubing-Bogen,district,DE-BY,,,DE22B
-DE-09279,Dingolfing-Landau,district,DE-BY,,,DE22C
-DE-09361,Amberg,district,DE-BY,,,DE231
-DE-09362,Regensburg,district,DE-BY,,,DE232
-DE-09363,Weiden i.d.OPf.,district,DE-BY,,,DE233
-DE-09371,Amberg-Sulzbach,district,DE-BY,,,DE234
-DE-09372,Cham,district,DE-BY,,,DE235
-DE-09373,Neumarkt i.d.OPf.,district,DE-BY,,,DE236
-DE-09374,Neustadt a.d.Waldnaab,district,DE-BY,,,DE237
-DE-09375,Regensburg,district,DE-BY,,,DE238
-DE-09376,Schwandorf,district,DE-BY,,,DE239
-DE-09377,Tirschenreuth,district,DE-BY,,,DE23A
-DE-09461,Bamberg,district,DE-BY,,,DE241
-DE-09462,Bayreuth,district,DE-BY,,,DE242
-DE-09463,Coburg,district,DE-BY,,,DE243
-DE-09464,Hof,district,DE-BY,,,DE244
-DE-09471,Bamberg,district,DE-BY,,,DE245
-DE-09472,Bayreuth,district,DE-BY,,,DE246
-DE-09473,Coburg,district,DE-BY,,,DE247
-DE-09474,Forchheim,district,DE-BY,,,DE248
-DE-09475,Hof,district,DE-BY,,,DE249
-DE-09476,Kronach,district,DE-BY,,,DE24A
-DE-09477,Kulmbach,district,DE-BY,,,DE24B
-DE-09478,Lichtenfels,district,DE-BY,,,DE24C
-DE-09479,Wunsiedel i.Fichtelgebirge,district,DE-BY,,,DE24D
-DE-09561,Ansbach,district,DE-BY,,,DE251
-DE-09562,Erlangen,district,DE-BY,,,DE252
-DE-09563,Fürth,district,DE-BY,,,DE253
-DE-09564,Nürnberg,district,DE-BY,,,DE254
-DE-09565,Schwabach,district,DE-BY,,,DE255
-DE-09571,Ansbach,district,DE-BY,,,DE256
-DE-09572,Erlangen-Höchstadt,district,DE-BY,,,DE257
-DE-09573,Fürth,district,DE-BY,,,DE258
-DE-09574,Nürnberger Land,district,DE-BY,,,DE259
-DE-09575,Neustadt a.d.Aisch-Bad Windsheim,district,DE-BY,,,DE25A
-DE-09576,Roth,district,DE-BY,,,DE25B
-DE-09577,Weißenburg-Gunzenhausen,district,DE-BY,,,DE25C
-DE-09661,Aschaffenburg,district,DE-BY,,,DE261
-DE-09662,Schweinfurt,district,DE-BY,,,DE262
-DE-09663,Würzburg,district,DE-BY,,,DE263
-DE-09671,Aschaffenburg,district,DE-BY,,,DE264
-DE-09672,Bad Kissingen,district,DE-BY,,,DE265
-DE-09673,Rhön-Grabfeld,district,DE-BY,,,DE266
-DE-09674,Haßberge,district,DE-BY,,,DE267
-DE-09675,Kitzingen,district,DE-BY,,,DE268
-DE-09676,Miltenberg,district,DE-BY,,,DE269
-DE-09677,Main-Spessart,district,DE-BY,,,DE26A
-DE-09678,Schweinfurt,district,DE-BY,,,DE26B
-DE-09679,Würzburg,district,DE-BY,,,DE26C
-DE-09761,Augsburg,district,DE-BY,,,DE271
-DE-09762,Kaufbeuren,district,DE-BY,,,DE272
-DE-09763,Kempten (Allgäu),district,DE-BY,,,DE273
-DE-09764,Memmingen,district,DE-BY,,,DE274
-DE-09771,Aichach-Friedberg,district,DE-BY,,,DE275
-DE-09772,Augsburg,district,DE-BY,,,DE276
-DE-09773,Dillingen a.d.Donau,district,DE-BY,,,DE277
-DE-09774,Günzburg,district,DE-BY,,,DE278
-DE-09775,Neu-Ulm,district,DE-BY,,,DE279
-DE-09776,Lindau (Bodensee),district,DE-BY,,,DE27A
-DE-09777,Ostallgäu,district,DE-BY,,,DE27B
-DE-09778,Unterallgäu,district,DE-BY,,,DE27C
-DE-09779,Donau-Ries,district,DE-BY,,,DE27D
-DE-09780,Oberallgäu,district,DE-BY,,,DE27E
-DE-10041,Regionalverband Saarbrücken,district,DE-SL,,,DEC01
-DE-10042,Merzig-Wadern,district,DE-SL,,,DEC02
-DE-10043,Neunkirchen,district,DE-SL,,,DEC03
-DE-10044,Saarlouis,district,DE-SL,,,DEC04
-DE-10045,Saarpfalz-Kreis,district,DE-SL,,,DEC05
-DE-10046,St. Wendel,district,DE-SL,,,DEC06
-DE-11000,"Berlin, Stadt",district,DE-BE,,,DE300
-DE-12051,"Brandenburg an der Havel, Stadt",district,DE-BB,,,DE401
-DE-12052,"Cottbus, Stadt",district,DE-BB,,,DE402
-DE-12053,"Frankfurt (Oder), Stadt",district,DE-BB,,,DE403
-DE-12054,"Potsdam, Stadt",district,DE-BB,,,DE404
-DE-12060,Barnim,district,DE-BB,,,DE405
-DE-12061,Dahme-Spreewald,district,DE-BB,,,DE406
-DE-12062,Elbe-Elster,district,DE-BB,,,DE407
-DE-12063,Havelland,district,DE-BB,,,DE408
-DE-12064,Märkisch-Oderland,district,DE-BB,,,DE409
-DE-12065,Oberhavel,district,DE-BB,,,DE40A
-DE-12066,Oberspreewald-Lausitz,district,DE-BB,,,DE40B
-DE-12067,Oder-Spree,district,DE-BB,,,DE40C
-DE-12068,Ostprignitz-Ruppin,district,DE-BB,,,DE40D
-DE-12069,Potsdam-Mittelmark,district,DE-BB,,,DE40E
-DE-12070,Prignitz,district,DE-BB,,,DE40F
-DE-12071,Spree-Neiße,district,DE-BB,,,DE40G
-DE-12072,Teltow-Fläming,district,DE-BB,,,DE40H
-DE-12073,Uckermark,district,DE-BB,,,DE40I
-DE-13001,Greifswald,district,DE-MV,,2011-09-04,
-DE-13002,Neubrandenburg,district,DE-MV,,2011-09-04,
-DE-13003,Rostock,district,DE-MV,,,DE803
-DE-13004,Schwerin,district,DE-MV,,,DE804
-DE-13005,Stralsund,district,DE-MV,,2011-09-04,
-DE-13006,Wismar,district,DE-MV,,2011-09-04,
-DE-13051,Bad Doberan,district,DE-MV,,2011-09-04,
-DE-13052,Demmin,district,DE-MV,,2011-09-04,
-DE-13053,Güstrow,district,DE-MV,,2011-09-04,
-DE-13054,Ludwigslust,district,DE-MV,,2011-09-04,
-DE-13055,Mecklenburg-Strelitz,district,DE-MV,,2011-09-04,
-DE-13056,Müritz,district,DE-MV,,2011-09-04,
-DE-13057,Nordvorpommern,district,DE-MV,,2011-09-04,
-DE-13058,Nordwestmecklenburg,district,DE-MV,,2011-09-04,
-DE-13059,Ostvorpommern,district,DE-MV,,2011-09-04,
-DE-13060,Parchim,district,DE-MV,,2011-09-04,
-DE-13061,Rügen,district,DE-MV,,2011-09-04,
-DE-13062,Uecker-Randow,district,DE-MV,,2011-09-04,
-DE-13071,Mecklenburgische Seenplatte,district,DE-MV,2011-09-04,,DE80J
-DE-13072,Landkreis Rostock,district,DE-MV,2011-09-04,,DE80K
-DE-13073,Vorpommern-Rügen,district,DE-MV,2011-09-04,,DE80L
-DE-13074,Nordwestmecklenburg,district,DE-MV,2011-09-04,,DE80M
-DE-13075,Vorpommern-Greifswald,district,DE-MV,2011-09-04,,DE80N
-DE-13076,Ludwigslust-Parchim,district,DE-MV,2011-09-04,,DE80O
-DE-14161,"Chemnitz, Stadt",district,DE-SN,,2008-08-01,
-DE-14166,"Plauen, Stadt",district,DE-SN,,2008-08-01,
-DE-14167,"Zwickau, Stadt",district,DE-SN,,2008-08-01,
-DE-14171,Annaberg,district,DE-SN,,2008-08-01,
-DE-14173,Chemnitzer Land,district,DE-SN,,2008-08-01,
-DE-14177,Freiberg,district,DE-SN,,2008-08-01,
-DE-14178,Vogtlandkreis,district,DE-SN,,2008-08-01,
-DE-14181,Mittlerer Erzgebirgskreis,district,DE-SN,,2008-08-01,
-DE-14182,Mittweida,district,DE-SN,,2008-08-01,
-DE-14188,Stollberg,district,DE-SN,,2008-08-01,
-DE-14191,Aue-Schwarzenberg,district,DE-SN,,2008-08-01,
-DE-14193,Zwickauer Land,district,DE-SN,,2008-08-01,
-DE-14262,"Dresden, Stadt",district,DE-SN,,2008-08-01,
-DE-14263,"Görlitz, Stadt",district,DE-SN,,2008-08-01,
-DE-14264,"Hoyerswerda, Stadt",district,DE-SN,,2008-08-01,
-DE-14272,Bautzen,district,DE-SN,,2008-08-01,
-DE-14280,Meißen,district,DE-SN,,2008-08-01,
-DE-14284,Niederschlesischer Oberlausitzkreis,district,DE-SN,,2008-08-01,
-DE-14285,Riesa-Großenhain,district,DE-SN,,2008-08-01,
-DE-14286,Löbau-Zittau,district,DE-SN,,2008-08-01,
-DE-14287,Sächsische Schweiz,district,DE-SN,,2008-08-01,
-DE-14290,Weißeritzkreis,district,DE-SN,,2008-08-01,
-DE-14292,Kamenz,district,DE-SN,,2008-08-01,
-DE-14365,"Leipzig, Stadt",district,DE-SN,,2008-08-01,
-DE-14374,Delitzsch,district,DE-SN,,2008-08-01,
-DE-14375,Döbeln,district,DE-SN,,2008-08-01,
-DE-14379,Leipziger Land,district,DE-SN,,2008-08-01,
-DE-14383,Muldentalkreis,district,DE-SN,,2008-08-01,
-DE-14389,Torgau-Oschatz,district,DE-SN,,2008-08-01,
-DE-14511,"Chemnitz, Stadt",district,DE-SN,2008-08-01,,DED41
-DE-14521,Erzgebirgskreis,district,DE-SN,2008-08-01,,DED42
-DE-14522,Mittelsachsen,district,DE-SN,2008-08-01,,DED43
-DE-14523,Vogtlandkreis,district,DE-SN,2008-08-01,,DED44
-DE-14524,Zwickau,district,DE-SN,2008-08-01,,DED45
-DE-14612,"Dresden, Stadt",district,DE-SN,2008-08-01,,DED21
-DE-14625,Bautzen,district,DE-SN,2008-08-01,,DED2C
-DE-14626,Görlitz,district,DE-SN,2008-08-01,,DED2D
-DE-14627,Meißen,district,DE-SN,2008-08-01,,DED2E
-DE-14628,Sächsische Schweiz-Osterzgebirge,district,DE-SN,2008-08-01,,DED2F
-DE-14713,"Leipzig, Stadt",district,DE-SN,2008-08-01,,DED51
-DE-14729,Leipzig,district,DE-SN,2008-08-01,,DED52
-DE-14730,Nordsachsen,district,DE-SN,2008-08-01,,DED53
-DE-15001,"Dessau-Roßlau, Stadt",district,DE-ST,2007-07-01,,DEE01
-DE-15002,"Halle (Saale), Stadt",district,DE-ST,2007-07-01,,DEE02
-DE-15003,"Magdeburg, Landeshauptstadt",district,DE-ST,2007-07-01,,DEE03
-DE-15081,Altmarkkreis Salzwedel,district,DE-ST,2007-07-01,,DEE04
-DE-15082,Anhalt-Bitterfeld,district,DE-ST,2007-07-01,,DEE05
-DE-15083,Börde,district,DE-ST,2007-07-01,,DEE07
-DE-15084,Burgenlandkreis,district,DE-ST,2007-07-01,,DEE08
-DE-15085,Harz,district,DE-ST,2007-07-01,,DEE09
-DE-15086,Jerichower Land,district,DE-ST,2007-07-01,,DEE06
-DE-15087,Mansfeld-Südharz,district,DE-ST,2007-07-01,,DEE0A
-DE-15088,Saalekreis,district,DE-ST,2007-07-01,,DEE0B
-DE-15089,Salzlandkreis,district,DE-ST,2007-07-01,,DEE0C
-DE-15090,Stendal,district,DE-ST,2007-07-01,,DEE0D
-DE-15091,Wittenberg,district,DE-ST,2007-07-01,,DEE0E
-DE-15101,"Dessau, Stadt",district,DE-ST,,2007-07-01,
-DE-15151,Anhalt-Zerbst,district,DE-ST,,2007-07-01,
-DE-15153,Bernburg,district,DE-ST,,2007-07-01,
-DE-15154,Bitterfeld,district,DE-ST,,2007-07-01,
-DE-15159,Köthen,district,DE-ST,,2007-07-01,
-DE-15171,Wittenberg,district,DE-ST,,2007-07-01,
-DE-15202,"Halle (Saale), Stadt",district,DE-ST,,2007-07-01,
-DE-15256,Burgenlandkreis,district,DE-ST,,2007-07-01,
-DE-15260,Mansfelder Land,district,DE-ST,,2007-07-01,
-DE-15261,Merseburg-Querfurt,district,DE-ST,,2007-07-01,
-DE-15265,Saalkreis,district,DE-ST,,2007-07-01,
-DE-15266,Sangerhausen,district,DE-ST,,2007-07-01,
-DE-15268,Weißenfels,district,DE-ST,,2007-07-01,
-DE-15303,"Magdeburg, Landeshauptstadt",district,DE-ST,,2007-07-01,
-DE-15352,Aschersleben-Staßfurt,district,DE-ST,,2007-07-01,
-DE-15355,Bördekreis,district,DE-ST,,2007-07-01,
-DE-15357,Halberstadt,district,DE-ST,,2007-07-01,
-DE-15358,Jerichower Land,district,DE-ST,,2007-07-01,
-DE-15362,Ohrekreis,district,DE-ST,,2007-07-01,
-DE-15363,Stendal,district,DE-ST,,2007-07-01,
-DE-15364,Quedlinburg,district,DE-ST,,2007-07-01,
-DE-15367,Schönebeck,district,DE-ST,,2007-07-01,
-DE-15369,Wernigerode,district,DE-ST,,2007-07-01,
-DE-15370,Altmarkkreis Salzwedel,district,DE-ST,,2007-07-01,
-DE-16051,"Erfurt, Stadt",district,DE-TH,,,DEG01
-DE-16052,"Gera, Stadt",district,DE-TH,,,DEG02
-DE-16053,"Jena, Stadt",district,DE-TH,,,DEG03
-DE-16054,"Suhl, Stadt",district,DE-TH,,,DEG04 DEG0S
-DE-16055,"Weimar, Stadt",district,DE-TH,,,DEG05
-DE-16056,"Eisenach, Stadt",district,DE-TH,,2021-07-01,DEG0N
-DE-16061,Eichsfeld,district,DE-TH,,,DEG06
-DE-16062,Nordhausen,district,DE-TH,,,DEG07
-DE-16063,Wartburgkreis,district,DE-TH,2021-07-01,,DEG0P DEG0R
-DE-16064,Unstrut-Hainich-Kreis,district,DE-TH,,,DEG09
-DE-16065,Kyffhäuserkreis,district,DE-TH,,,DEG0A
-DE-16066,Schmalkalden-Meiningen,district,DE-TH,,,DEG0B DEG0Q
-DE-16067,Gotha,district,DE-TH,,,DEG0C
-DE-16068,Sömmerda,district,DE-TH,,,DEG0D
-DE-16069,Hildburghausen,district,DE-TH,,,DEG0E
-DE-16070,Ilm-Kreis,district,DE-TH,,,DEG0F DEG0T
-DE-16071,Weimarer Land,district,DE-TH,,,DEG0G
-DE-16072,Sonneberg,district,DE-TH,,,DEG0H DEG0V
-DE-16073,Saalfeld-Rudolstadt,district,DE-TH,,,DEG0I DEG0U
-DE-16074,Saale-Holzland-Kreis,district,DE-TH,,,DEG0J
-DE-16075,Saale-Orla-Kreis,district,DE-TH,,,DEG0K
-DE-16076,Greiz,district,DE-TH,,,DEG0L
-DE-16077,Altenburger Land,district,DE-TH,,,DEG0M
+code,name,level,parent,from,to,eurostat,members
+DE,Germany,country,EU,,,DE,
+DE-EAST,Eastern Germany (area of the former GDR),group,DE,,,,DE-BE DE-BB DE-MV DE-SN DE-ST DE-TH
+DE-BB,Brandenburg,region,DE,,,DE4,
+DE-BE,Berlin,region,DE,,,DE3,
+DE-BW,Baden-Württemberg,region,DE,,,DE1,
+DE-BY,Bayern,region,DE,,,DE2,
+DE-HB,Bremen,region,DE,,,DE5,
+DE-HE,Hessen,region,DE,,,DE7,
+DE-HH,Hamburg,region,DE,,,DE6,
+DE-MV,Mecklenburg-Vorpommern,region,DE,,,DE8,
+DE-NI,Niedersachsen,region,DE,,,DE9,
+DE-NW,Nordrhein-Westfalen,region,DE,,,DEA,
+DE-RP,Rheinland-Pfalz,region,DE,,,DEB,
+DE-SH,Schleswig-Holstein,region,DE,,,DEF,
+DE-SL,Saarland,region,DE,,,DEC,
+DE-SN,Sachsen,region,DE,,,DED,
+DE-ST,Sachsen-Anhalt,region,DE,,,DEE,
+DE-TH,Thüringen,region,DE,,,DEG,
+DE-01001,"Flensburg, Stadt",district,DE-SH,,,DEF01,
+DE-01002,"Kiel, Landeshauptstadt",district,DE-SH,,,DEF02,
+DE-01003,"Lübeck, Hansestadt",district,DE-SH,,,DEF03,
+DE-01004,"Neumünster, Stadt",district,DE-SH,,,DEF04,
+DE-01051,Dithmarschen,district,DE-SH,,,DEF05,
+DE-01053,Herzogtum Lauenburg,district,DE-SH,,,DEF06,
+DE-01054,Nordfriesland,district,DE-SH,,,DEF07,
+DE-01055,Ostholstein,district,DE-SH,,,DEF08,
+DE-01056,Pinneberg,district,DE-SH,,,DEF09,
+DE-01057,Plön,district,DE-SH,,,DEF0A,
+DE-01058,Rendsburg-Eckernförde,district,DE-SH,,,DEF0B,
+DE-01059,Schleswig-Flensburg,district,DE-SH,,,DEF0C,
+DE-01060,Segeberg,district,DE-SH,,,DEF0D,
+DE-01061,Steinburg,district,DE-SH,,,DEF0E,
+DE-01062,Stormarn,district,DE-SH,,,DEF0F,
+DE-02000,"Hamburg, Freie und Hansestadt",district,DE-HH,,,DE600,
+DE-03101,"Braunschweig, Stadt",district,DE-NI,,,DE911,
+DE-03102,"Salzgitter, Stadt",district,DE-NI,,,DE912,
+DE-03103,"Wolfsburg, Stadt",district,DE-NI,,,DE913,
+DE-03151,Gifhorn,district,DE-NI,,,DE914,
+DE-03152,Göttingen,district,DE-NI,,2016-11-01,DE915,
+DE-03153,Goslar,district,DE-NI,,,DE916,
+DE-03154,Helmstedt,district,DE-NI,,,DE917,
+DE-03155,Northeim,district,DE-NI,,,DE918,
+DE-03156,Osterode am Harz,district,DE-NI,,2016-11-01,DE919,
+DE-03157,Peine,district,DE-NI,,,DE91A,
+DE-03158,Wolfenbüttel,district,DE-NI,,,DE91B,
+DE-03159,Göttingen,district,DE-NI,2016-11-01,,DE91C,
+DE-03241,Region Hannover,district,DE-NI,,,DE929,
+DE-03251,Diepholz,district,DE-NI,,,DE922,
+DE-03252,Hameln-Pyrmont,district,DE-NI,,,DE923,
+DE-03254,Hildesheim,district,DE-NI,,,DE925,
+DE-03255,Holzminden,district,DE-NI,,,DE926,
+DE-03256,Nienburg (Weser),district,DE-NI,,,DE927,
+DE-03257,Schaumburg,district,DE-NI,,,DE928,
+DE-03351,Celle,district,DE-NI,,,DE931,
+DE-03352,Cuxhaven,district,DE-NI,,,DE932,
+DE-03353,Harburg,district,DE-NI,,,DE933,
+DE-03354,Lüchow-Dannenberg,district,DE-NI,,,DE934,
+DE-03355,Lüneburg,district,DE-NI,,,DE935,
+DE-03356,Osterholz,district,DE-NI,,,DE936,
+DE-03357,Rotenburg (Wümme),district,DE-NI,,,DE937,
+DE-03358,Heidekreis,district,DE-NI,,,DE938,
+DE-03359,Stade,district,DE-NI,,,DE939,
+DE-03360,Uelzen,district,DE-NI,,,DE93A,
+DE-03361,Verden,district,DE-NI,,,DE93B,
+DE-03401,"Delmenhorst, Stadt",district,DE-NI,,,DE941,
+DE-03402,"Emden, Stadt",district,DE-NI,,,DE942,
+DE-03403,"Oldenburg (Oldenburg), Stadt",district,DE-NI,,,DE943,
+DE-03404,"Osnabrück, Stadt",district,DE-NI,,,DE944,
+DE-03405,"Wilhelmshaven, Stadt",district,DE-NI,,,DE945,
+DE-03451,Ammerland,district,DE-NI,,,DE946,
+DE-03452,Aurich,district,DE-NI,,,DE947,
+DE-03453,Cloppenburg,district,DE-NI,,,DE948,
+DE-03454,Emsland,district,DE-NI,,,DE949,
+DE-03455,Friesland,district,DE-NI,,,DE94A,
+DE-03456,Grafschaft Bentheim,district,DE-NI,,,DE94B,
+DE-03457,Leer,district,DE-NI,,,DE94C,
+DE-03458,Oldenburg,district,DE-NI,,,DE94D,
+DE-03459,Osnabrück,district,DE-NI,,,DE94E,
+DE-03460,Vechta,district,DE-NI,,,DE94F,
+DE-03461,Wesermarsch,district,DE-NI,,,DE94G,
+DE-03462,Wittmund,district,DE-NI,,,DE94H,
+DE-04011,"Bremen, Stadt",district,DE-HB,,,DE501,
+DE-04012,"Bremerhaven, Stadt",district,DE-HB,,,DE502,
+DE-05111,"Düsseldorf, Stadt",district,DE-NW,,,DEA11,
+DE-05112,"Duisburg, Stadt",district,DE-NW,,,DEA12,
+DE-05113,"Essen, Stadt",district,DE-NW,,,DEA13,
+DE-05114,"Krefeld, Stadt",district,DE-NW,,,DEA14,
+DE-05116,"Mönchengladbach, Stadt",district,DE-NW,,,DEA15,
+DE-05117,"Mülheim an der Ruhr, Stadt",district,DE-NW,,,DEA16,
+DE-05119,"Oberhausen, Stadt",district,DE-NW,,,DEA17,
+DE-05120,"Remscheid, Stadt",district,DE-NW,,,DEA18,
+DE-05122,"Solingen, Klingenstadt",district,DE-NW,,,DEA19,
+DE-05124,"Wuppertal, Stadt",district,DE-NW,,,DEA1A,
+DE-05154,Kleve,district,DE-NW,,,DEA1B,
+DE-05158,Mettmann,district,DE-NW,,,DEA1C,
+DE-05162,Rhein-Kreis Neuss,district,DE-NW,,,DEA1D,
+DE-05166,Viersen,district,DE-NW,,,DEA1E,
+DE-05170,Wesel,district,DE-NW,,,DEA1F,
+DE-05313,"Aachen, Stadt",district,DE-NW,,2009-10-21,,
+DE-05314,"Bonn, Stadt",district,DE-NW,,,DEA22,
+DE-05315,"Köln, Stadt",district,DE-NW,,,DEA23,
+DE-05316,"Leverkusen, Stadt",district,DE-NW,,,DEA24,
+DE-05334,Städteregion Aachen,district,DE-NW,2009-10-21,,DEA2D,
+DE-05354,Aachen,district,DE-NW,,2009-10-21,,
+DE-05358,Düren,district,DE-NW,,,DEA26,
+DE-05362,Rhein-Erft-Kreis,district,DE-NW,,,DEA27,
+DE-05366,Euskirchen,district,DE-NW,,,DEA28,
+DE-05370,Heinsberg,district,DE-NW,,,DEA29,
+DE-05374,Oberbergischer Kreis,district,DE-NW,,,DEA2A,
+DE-05378,Rheinisch-Bergischer Kreis,district,DE-NW,,,DEA2B,
+DE-05382,Rhein-Sieg-Kreis,district,DE-NW,,,DEA2C,
+DE-05512,"Bottrop, Stadt",district,DE-NW,,,DEA31,
+DE-05513,"Gelsenkirchen, Stadt",district,DE-NW,,,DEA32,
+DE-05515,"Münster, Stadt",district,DE-NW,,,DEA33,
+DE-05554,Borken,district,DE-NW,,,DEA34,
+DE-05558,Coesfeld,district,DE-NW,,,DEA35,
+DE-05562,Recklinghausen,district,DE-NW,,,DEA36,
+DE-05566,Steinfurt,district,DE-NW,,,DEA37,
+DE-05570,Warendorf,district,DE-NW,,,DEA38,
+DE-05711,"Bielefeld, Stadt",district,DE-NW,,,DEA41,
+DE-05754,Gütersloh,district,DE-NW,,,DEA42,
+DE-05758,Herford,district,DE-NW,,,DEA43,
+DE-05762,Höxter,district,DE-NW,,,DEA44,
+DE-05766,Lippe,district,DE-NW,,,DEA45,
+DE-05770,Minden-Lübbecke,district,DE-NW,,,DEA46,
+DE-05774,Paderborn,district,DE-NW,,,DEA47,
+DE-05911,"Bochum, Stadt",district,DE-NW,,,DEA51,
+DE-05913,"Dortmund, Stadt",district,DE-NW,,,DEA52,
+DE-05914,"Hagen, Stadt der FernUniversität",district,DE-NW,,,DEA53,
+DE-05915,"Hamm, Stadt",district,DE-NW,,,DEA54,
+DE-05916,"Herne, Stadt",district,DE-NW,,,DEA55,
+DE-05954,Ennepe-Ruhr-Kreis,district,DE-NW,,,DEA56,
+DE-05958,Hochsauerlandkreis,district,DE-NW,,,DEA57,
+DE-05962,Märkischer Kreis,district,DE-NW,,,DEA58,
+DE-05966,Olpe,district,DE-NW,,,DEA59,
+DE-05970,Siegen-Wittgenstein,district,DE-NW,,,DEA5A,
+DE-05974,Soest,district,DE-NW,,,DEA5B,
+DE-05978,Unna,district,DE-NW,,,DEA5C,
+DE-06411,"Darmstadt, Wissenschaftsstadt",district,DE-HE,,,DE711,
+DE-06412,"Frankfurt am Main, Stadt",district,DE-HE,,,DE712,
+DE-06413,"Offenbach am Main, Stadt",district,DE-HE,,,DE713,
+DE-06414,"Wiesbaden, Landeshauptstadt",district,DE-HE,,,DE714,
+DE-06431,Bergstraße,district,DE-HE,,,DE715,
+DE-06432,Darmstadt-Dieburg,district,DE-HE,,,DE716,
+DE-06433,Groß-Gerau,district,DE-HE,,,DE717,
+DE-06434,Hochtaunuskreis,district,DE-HE,,,DE718,
+DE-06435,Main-Kinzig-Kreis,district,DE-HE,,,DE719,
+DE-06436,Main-Taunus-Kreis,district,DE-HE,,,DE71A,
+DE-06437,Odenwaldkreis,district,DE-HE,,,DE71B,
+DE-06438,Offenbach,district,DE-HE,,,DE71C,
+DE-06439,Rheingau-Taunus-Kreis,district,DE-HE,,,DE71D,
+DE-06440,Wetteraukreis,district,DE-HE,,,DE71E,
+DE-06531,Gießen,district,DE-HE,,,DE721,
+DE-06532,Lahn-Dill-Kreis,district,DE-HE,,,DE722,
+DE-06533,Limburg-Weilburg,district,DE-HE,,,DE723,
+DE-06534,Marburg-Biedenkopf,district,DE-HE,,,DE724,
+DE-06535,Vogelsbergkreis,district,DE-HE,,,DE725,
+DE-06611,"Kassel, documenta-Stadt",district,DE-HE,,,DE731,
+DE-06631,Fulda,district,DE-HE,,,DE732,
+DE-06632,Hersfeld-Rotenburg,district,DE-HE,,,DE733,
+DE-06633,Kassel,district,DE-HE,,,DE734,
+DE-06634,Schwalm-Eder-Kreis,district,DE-HE,,,DE735,
+DE-06635,Waldeck-Frankenberg,district,DE-HE,,,DE736,
+DE-06636,Werra-Meißner-Kreis,district,DE-HE,,,DE737,
+DE-07111,"Koblenz, kreisfreie Stadt",district,DE-RP,,,DEB11,
+DE-07131,Ahrweiler,district,DE-RP,,,DEB12,
+DE-07132,Altenkirchen (Westerwald),district,DE-RP,,,DEB13,
+DE-07133,Bad Kreuznach,district,DE-RP,,,DEB14,
+DE-07134,Birkenfeld,district,DE-RP,,,DEB15,
+DE-07135,Cochem-Zell,district,DE-RP,,,DEB16 DEB1C,
+DE-07137,Mayen-Koblenz,district,DE-RP,,,DEB17,
+DE-07138,Neuwied,district,DE-RP,,,DEB18,
+DE-07140,Rhein-Hunsrück-Kreis,district,DE-RP,,,DEB19 DEB1D,
+DE-07141,Rhein-Lahn-Kreis,district,DE-RP,,,DEB1A,
+DE-07143,Westerwaldkreis,district,DE-RP,,,DEB1B,
+DE-07211,"Trier, kreisfreie Stadt",district,DE-RP,,,DEB21,
+DE-07231,Bernkastel-Wittlich,district,DE-RP,,,DEB22,
+DE-07232,Eifelkreis Bitburg-Prüm,district,DE-RP,,,DEB23,
+DE-07233,Vulkaneifel,district,DE-RP,,,DEB24,
+DE-07235,Trier-Saarburg,district,DE-RP,,,DEB25,
+DE-07311,"Frankenthal (Pfalz), kreisfreie Stadt",district,DE-RP,,,DEB31,
+DE-07312,"Kaiserslautern, kreisfreie Stadt",district,DE-RP,,,DEB32,
+DE-07313,"Landau in der Pfalz, kreisfreie Stadt",district,DE-RP,,,DEB33,
+DE-07314,"Ludwigshafen am Rhein, kreisfreie Stadt",district,DE-RP,,,DEB34,
+DE-07315,"Mainz, kreisfreie Stadt",district,DE-RP,,,DEB35,
+DE-07316,"Neustadt an der Weinstraße, kreisfreie Stadt",district,DE-RP,,,DEB36,
+DE-07317,"Pirmasens, kreisfreie Stadt",district,DE-RP,,,DEB37,
+DE-07318,"Speyer, kreisfreie Stadt",district,DE-RP,,,DEB38,
+DE-07319,"Worms, kreisfreie Stadt",district,DE-RP,,,DEB39,
+DE-07320,"Zweibrücken, kreisfreie Stadt",district,DE-RP,,,DEB3A,
+DE-07331,Alzey-Worms,district,DE-RP,,,DEB3B,
+DE-07332,Bad Dürkheim,district,DE-RP,,,DEB3C,
+DE-07333,Donnersbergkreis,district,DE-RP,,,DEB3D,
+DE-07334,Germersheim,district,DE-RP,,,DEB3E,
+DE-07335,Kaiserslautern,district,DE-RP,,,DEB3F,
+DE-07336,Kusel,district,DE-RP,,,DEB3G,
+DE-07337,Südliche Weinstraße,district,DE-RP,,,DEB3H,
+DE-07338,Rhein-Pfalz-Kreis,district,DE-RP,,,DEB3I,
+DE-07339,Mainz-Bingen,district,DE-RP,,,DEB3J,
+DE-07340,Südwestpfalz,district,DE-RP,,,DEB3K,
+DE-08111,"Stuttgart, Stadtkreis",district,DE-BW,,,DE111,
+DE-08115,Böblingen,district,DE-BW,,,DE112,
+DE-08116,Esslingen,district,DE-BW,,,DE113,
+DE-08117,Göppingen,district,DE-BW,,,DE114,
+DE-08118,Ludwigsburg,district,DE-BW,,,DE115,
+DE-08119,Rems-Murr-Kreis,district,DE-BW,,,DE116,
+DE-08121,"Heilbronn, Stadtkreis",district,DE-BW,,,DE117,
+DE-08125,Heilbronn,district,DE-BW,,,DE118,
+DE-08126,Hohenlohekreis,district,DE-BW,,,DE119,
+DE-08127,Schwäbisch Hall,district,DE-BW,,,DE11A,
+DE-08128,Main-Tauber-Kreis,district,DE-BW,,,DE11B,
+DE-08135,Heidenheim,district,DE-BW,,,DE11C,
+DE-08136,Ostalbkreis,district,DE-BW,,,DE11D,
+DE-08211,"Baden-Baden, Stadtkreis",district,DE-BW,,,DE121,
+DE-08212,"Karlsruhe, Stadtkreis",district,DE-BW,,,DE122,
+DE-08215,Karlsruhe,district,DE-BW,,,DE123,
+DE-08216,Rastatt,district,DE-BW,,,DE124,
+DE-08221,"Heidelberg, Stadtkreis",district,DE-BW,,,DE125,
+DE-08222,"Mannheim, Stadtkreis",district,DE-BW,,,DE126,
+DE-08225,Neckar-Odenwald-Kreis,district,DE-BW,,,DE127,
+DE-08226,Rhein-Neckar-Kreis,district,DE-BW,,,DE128,
+DE-08231,"Pforzheim, Stadtkreis",district,DE-BW,,,DE129,
+DE-08235,Calw,district,DE-BW,,,DE12A,
+DE-08236,Enzkreis,district,DE-BW,,,DE12B,
+DE-08237,Freudenstadt,district,DE-BW,,,DE12C,
+DE-08311,"Freiburg im Breisgau, Stadtkreis",district,DE-BW,,,DE131,
+DE-08315,Breisgau-Hochschwarzwald,district,DE-BW,,,DE132,
+DE-08316,Emmendingen,district,DE-BW,,,DE133,
+DE-08317,Ortenaukreis,district,DE-BW,,,DE134,
+DE-08325,Rottweil,district,DE-BW,,,DE135,
+DE-08326,Schwarzwald-Baar-Kreis,district,DE-BW,,,DE136,
+DE-08327,Tuttlingen,district,DE-BW,,,DE137,
+DE-08335,Konstanz,district,DE-BW,,,DE138,
+DE-08336,Lörrach,district,DE-BW,,,DE139,
+DE-08337,Waldshut,district,DE-BW,,,DE13A,
+DE-08415,Reutlingen,district,DE-BW,,,DE141,
+DE-08416,Tübingen,district,DE-BW,,,DE142,
+DE-08417,Zollernalbkreis,district,DE-BW,,,DE143,
+DE-08421,"Ulm, Stadtkreis",district,DE-BW,,,DE144,
+DE-08425,Alb-Donau-Kreis,district,DE-BW,,,DE145,
+DE-08426,Biberach,district,DE-BW,,,DE146,
+DE-08435,Bodenseekreis,district,DE-BW,,,DE147,
+DE-08436,Ravensburg,district,DE-BW,,,DE148,
+DE-08437,Sigmaringen,district,DE-BW,,,DE149,
+DE-09161,Ingolstadt,district,DE-BY,,,DE211,
+DE-09162,"München, Landeshauptstadt",district,DE-BY,,,DE212,
+DE-09163,Rosenheim,district,DE-BY,,,DE213,
+DE-09171,Altötting,district,DE-BY,,,DE214,
+DE-09172,Berchtesgadener Land,district,DE-BY,,,DE215,
+DE-09173,Bad Tölz-Wolfratshausen,district,DE-BY,,,DE216,
+DE-09174,Dachau,district,DE-BY,,,DE217,
+DE-09175,Ebersberg,district,DE-BY,,,DE218,
+DE-09176,Eichstätt,district,DE-BY,,,DE219,
+DE-09177,Erding,district,DE-BY,,,DE21A,
+DE-09178,Freising,district,DE-BY,,,DE21B,
+DE-09179,Fürstenfeldbruck,district,DE-BY,,,DE21C,
+DE-09180,Garmisch-Partenkirchen,district,DE-BY,,,DE21D,
+DE-09181,Landsberg am Lech,district,DE-BY,,,DE21E,
+DE-09182,Miesbach,district,DE-BY,,,DE21F,
+DE-09183,Mühldorf a.Inn,district,DE-BY,,,DE21G,
+DE-09184,München,district,DE-BY,,,DE21H,
+DE-09185,Neuburg-Schrobenhausen,district,DE-BY,,,DE21I,
+DE-09186,Pfaffenhofen a.d.Ilm,district,DE-BY,,,DE21J,
+DE-09187,Rosenheim,district,DE-BY,,,DE21K,
+DE-09188,Starnberg,district,DE-BY,,,DE21L,
+DE-09189,Traunstein,district,DE-BY,,,DE21M,
+DE-09190,Weilheim-Schongau,district,DE-BY,,,DE21N,
+DE-09261,Landshut,district,DE-BY,,,DE221,
+DE-09262,Passau,district,DE-BY,,,DE222,
+DE-09263,Straubing,district,DE-BY,,,DE223,
+DE-09271,Deggendorf,district,DE-BY,,,DE224,
+DE-09272,Freyung-Grafenau,district,DE-BY,,,DE225,
+DE-09273,Kelheim,district,DE-BY,,,DE226,
+DE-09274,Landshut,district,DE-BY,,,DE227,
+DE-09275,Passau,district,DE-BY,,,DE228,
+DE-09276,Regen,district,DE-BY,,,DE229,
+DE-09277,Rottal-Inn,district,DE-BY,,,DE22A,
+DE-09278,Straubing-Bogen,district,DE-BY,,,DE22B,
+DE-09279,Dingolfing-Landau,district,DE-BY,,,DE22C,
+DE-09361,Amberg,district,DE-BY,,,DE231,
+DE-09362,Regensburg,district,DE-BY,,,DE232,
+DE-09363,Weiden i.d.OPf.,district,DE-BY,,,DE233,
+DE-09371,Amberg-Sulzbach,district,DE-BY,,,DE234,
+DE-09372,Cham,district,DE-BY,,,DE235,
+DE-09373,Neumarkt i.d.OPf.,district,DE-BY,,,DE236,
+DE-09374,Neustadt a.d.Waldnaab,district,DE-BY,,,DE237,
+DE-09375,Regensburg,district,DE-BY,,,DE238,
+DE-09376,Schwandorf,district,DE-BY,,,DE239,
+DE-09377,Tirschenreuth,district,DE-BY,,,DE23A,
+DE-09461,Bamberg,district,DE-BY,,,DE241,
+DE-09462,Bayreuth,district,DE-BY,,,DE242,
+DE-09463,Coburg,district,DE-BY,,,DE243,
+DE-09464,Hof,district,DE-BY,,,DE244,
+DE-09471,Bamberg,district,DE-BY,,,DE245,
+DE-09472,Bayreuth,district,DE-BY,,,DE246,
+DE-09473,Coburg,district,DE-BY,,,DE247,
+DE-09474,Forchheim,district,DE-BY,,,DE248,
+DE-09475,Hof,district,DE-BY,,,DE249,
+DE-09476,Kronach,district,DE-BY,,,DE24A,
+DE-09477,Kulmbach,district,DE-BY,,,DE24B,
+DE-09478,Lichtenfels,district,DE-BY,,,DE24C,
+DE-09479,Wunsiedel i.Fichtelgebirge,district,DE-BY,,,DE24D,
+DE-09561,Ansbach,district,DE-BY,,,DE251,
+DE-09562,Erlangen,district,DE-BY,,,DE252,
+DE-09563,Fürth,district,DE-BY,,,DE253,
+DE-09564,Nürnberg,district,DE-BY,,,DE254,
+DE-09565,Schwabach,district,DE-BY,,,DE255,
+DE-09571,Ansbach,district,DE-BY,,,DE256,
+DE-09572,Erlangen-Höchstadt,district,DE-BY,,,DE257,
+DE-09573,Fürth,district,DE-BY,,,DE258,
+DE-09574,Nürnberger Land,district,DE-BY,,,DE259,
+DE-09575,Neustadt a.d.Aisch-Bad Windsheim,district,DE-BY,,,DE25A,
+DE-09576,Roth,district,DE-BY,,,DE25B,
+DE-09577,Weißenburg-Gunzenhausen,district,DE-BY,,,DE25C,
+DE-09661,Aschaffenburg,district,DE-BY,,,DE261,
+DE-09662,Schweinfurt,district,DE-BY,,,DE262,
+DE-09663,Würzburg,district,DE-BY,,,DE263,
+DE-09671,Aschaffenburg,district,DE-BY,,,DE264,
+DE-09672,Bad Kissingen,district,DE-BY,,,DE265,
+DE-09673,Rhön-Grabfeld,district,DE-BY,,,DE266,
+DE-09674,Haßberge,district,DE-BY,,,DE267,
+DE-09675,Kitzingen,district,DE-BY,,,DE268,
+DE-09676,Miltenberg,district,DE-BY,,,DE269,
+DE-09677,Main-Spessart,district,DE-BY,,,DE26A,
+DE-09678,Schweinfurt,district,DE-BY,,,DE26B,
+DE-09679,Würzburg,district,DE-BY,,,DE26C,
+DE-09761,Augsburg,district,DE-BY,,,DE271,
+DE-09762,Kaufbeuren,district,DE-BY,,,DE272,
+DE-09763,Kempten (Allgäu),district,DE-BY,,,DE273,
+DE-09764,Memmingen,district,DE-BY,,,DE274,
+DE-09771,Aichach-Friedberg,district,DE-BY,,,DE275,
+DE-09772,Augsburg,district,DE-BY,,,DE276,
+DE-09773,Dillingen a.d.Donau,district,DE-BY,,,DE277,
+DE-09774,Günzburg,district,DE-BY,,,DE278,
+DE-09775,Neu-Ulm,district,DE-BY,,,DE279,
+DE-09776,Lindau (Bodensee),district,DE-BY,,,DE27A,
+DE-09777,Ostallgäu,district,DE-BY,,,DE27B,
+DE-09778,Unterallgäu,district,DE-BY,,,DE27C,
+DE-09779,Donau-Ries,district,DE-BY,,,DE27D,
+DE-09780,Oberallgäu,district,DE-BY,,,DE27E,
+DE-10041,Regionalverband Saarbrücken,district,DE-SL,,,DEC01,
+DE-10042,Merzig-Wadern,district,DE-SL,,,DEC02,
+DE-10043,Neunkirchen,district,DE-SL,,,DEC03,
+DE-10044,Saarlouis,district,DE-SL,,,DEC04,
+DE-10045,Saarpfalz-Kreis,district,DE-SL,,,DEC05,
+DE-10046,St. Wendel,district,DE-SL,,,DEC06,
+DE-11000,"Berlin, Stadt",district,DE-BE,,,DE300,
+DE-12051,"Brandenburg an der Havel, Stadt",district,DE-BB,,,DE401,
+DE-12052,"Cottbus, Stadt",district,DE-BB,,,DE402,
+DE-12053,"Frankfurt (Oder), Stadt",district,DE-BB,,,DE403,
+DE-12054,"Potsdam, Stadt",district,DE-BB,,,DE404,
+DE-12060,Barnim,district,DE-BB,,,DE405,
+DE-12061,Dahme-Spreewald,district,DE-BB,,,DE406,
+DE-12062,Elbe-Elster,district,DE-BB,,,DE407,
+DE-12063,Havelland,district,DE-BB,,,DE408,
+DE-12064,Märkisch-Oderland,district,DE-BB,,,DE409,
+DE-12065,Oberhavel,district,DE-BB,,,DE40A,
+DE-12066,Oberspreewald-Lausitz,district,DE-BB,,,DE40B,
+DE-12067,Oder-Spree,district,DE-BB,,,DE40C,
+DE-12068,Ostprignitz-Ruppin,district,DE-BB,,,DE40D,
+DE-12069,Potsdam-Mittelmark,district,DE-BB,,,DE40E,
+DE-12070,Prignitz,district,DE-BB,,,DE40F,
+DE-12071,Spree-Neiße,district,DE-BB,,,DE40G,
+DE-12072,Teltow-Fläming,district,DE-BB,,,DE40H,
+DE-12073,Uckermark,district,DE-BB,,,DE40I,
+DE-13001,Greifswald,district,DE-MV,,2011-09-04,,
+DE-13002,Neubrandenburg,district,DE-MV,,2011-09-04,,
+DE-13003,Rostock,district,DE-MV,,,DE803,
+DE-13004,Schwerin,district,DE-MV,,,DE804,
+DE-13005,Stralsund,district,DE-MV,,2011-09-04,,
+DE-13006,Wismar,district,DE-MV,,2011-09-04,,
+DE-13051,Bad Doberan,district,DE-MV,,2011-09-04,,
+DE-13052,Demmin,district,DE-MV,,2011-09-04,,
+DE-13053,Güstrow,district,DE-MV,,2011-09-04,,
+DE-13054,Ludwigslust,district,DE-MV,,2011-09-04,,
+DE-13055,Mecklenburg-Strelitz,district,DE-MV,,2011-09-04,,
+DE-13056,Müritz,district,DE-MV,,2011-09-04,,
+DE-13057,Nordvorpommern,district,DE-MV,,2011-09-04,,
+DE-13058,Nordwestmecklenburg,district,DE-MV,,2011-09-04,,
+DE-13059,Ostvorpommern,district,DE-MV,,2011-09-04,,
+DE-13060,Parchim,district,DE-MV,,2011-09-04,,
+DE-13061,Rügen,district,DE-MV,,2011-09-04,,
+DE-13062,Uecker-Randow,district,DE-MV,,2011-09-04,,
+DE-13071,Mecklenburgische Seenplatte,district,DE-MV,2011-09-04,,DE80J,
+DE-13072,Landkreis Rostock,district,DE-MV,2011-09-04,,DE80K,
+DE-13073,Vorpommern-Rügen,district,DE-MV,2011-09-04,,DE80L,
+DE-13074,Nordwestmecklenburg,district,DE-MV,2011-09-04,,DE80M,
+DE-13075,Vorpommern-Greifswald,district,DE-MV,2011-09-04,,DE80N,
+DE-13076,Ludwigslust-Parchim,district,DE-MV,2011-09-04,,DE80O,
+DE-14161,"Chemnitz, Stadt",district,DE-SN,,2008-08-01,,
+DE-14166,"Plauen, Stadt",district,DE-SN,,2008-08-01,,
+DE-14167,"Zwickau, Stadt",district,DE-SN,,2008-08-01,,
+DE-14171,Annaberg,district,DE-SN,,2008-08-01,,
+DE-14173,Chemnitzer Land,district,DE-SN,,2008-08-01,,
+DE-14177,Freiberg,district,DE-SN,,2008-08-01,,
+DE-14178,Vogtlandkreis,district,DE-SN,,2008-08-01,,
+DE-14181,Mittlerer Erzgebirgskreis,district,DE-SN,,2008-08-01,,
+DE-14182,Mittweida,district,DE-SN,,2008-08-01,,
+DE-14188,Stollberg,district,DE-SN,,2008-08-01,,
+DE-14191,Aue-Schwarzenberg,district,DE-SN,,2008-08-01,,
+DE-14193,Zwickauer Land,district,DE-SN,,2008-08-01,,
+DE-14262,"Dresden, Stadt",district,DE-SN,,2008-08-01,,
+DE-14263,"Görlitz, Stadt",district,DE-SN,,2008-08-01,,
+DE-14264,"Hoyerswerda, Stadt",district,DE-SN,,2008-08-01,,
+DE-14272,Bautzen,district,DE-SN,,2008-08-01,,
+DE-14280,Meißen,district,DE-SN,,2008-08-01,,
+DE-14284,Niederschlesischer Oberlausitzkreis,district,DE-SN,,2008-08-01,,
+DE-14285,Riesa-Großenhain,district,DE-SN,,2008-08-01,,
+DE-14286,Löbau-Zittau,district,DE-SN,,2008-08-01,,
+DE-14287,Sächsische Schweiz,district,DE-SN,,2008-08-01,,
+DE-14290,Weißeritzkreis,district,DE-SN,,2008-08-01,,
+DE-14292,Kamenz,district,DE-SN,,2008-08-01,,
+DE-14365,"Leipzig, Stadt",district,DE-SN,,2008-08-01,,
+DE-14374,Delitzsch,district,DE-SN,,2008-08-01,,
+DE-14375,Döbeln,district,DE-SN,,2008-08-01,,
+DE-14379,Leipziger Land,district,DE-SN,,2008-08-01,,
+DE-14383,Muldentalkreis,district,DE-SN,,2008-08-01,,
+DE-14389,Torgau-Oschatz,district,DE-SN,,2008-08-01,,
+DE-14511,"Chemnitz, Stadt",district,DE-SN,2008-08-01,,DED41,
+DE-14521,Erzgebirgskreis,district,DE-SN,2008-08-01,,DED42,
+DE-14522,Mittelsachsen,district,DE-SN,2008-08-01,,DED43,
+DE-14523,Vogtlandkreis,district,DE-SN,2008-08-01,,DED44,
+DE-14524,Zwickau,district,DE-SN,2008-08-01,,DED45,
+DE-14612,"Dresden, Stadt",district,DE-SN,2008-08-01,,DED21,
+DE-14625,Bautzen,district,DE-SN,2008-08-01,,DED2C,
+DE-14626,Görlitz,district,DE-SN,2008-08-01,,DED2D,
+DE-14627,Meißen,district,DE-SN,2008-08-01,,DED2E,
+DE-14628,Sächsische Schweiz-Osterzgebirge,district,DE-SN,2008-08-01,,DED2F,
+DE-14713,"Leipzig, Stadt",district,DE-SN,2008-08-01,,DED51,
+DE-14729,Leipzig,district,DE-SN,2008-08-01,,DED52,
+DE-14730,Nordsachsen,district,DE-SN,2008-08-01,,DED53,
+DE-15001,"Dessau-Roßlau, Stadt",district,DE-ST,2007-07-01,,DEE01,
+DE-15002,"Halle (Saale), Stadt",district,DE-ST,2007-07-01,,DEE02,
+DE-15003,"Magdeburg, Landeshauptstadt",district,DE-ST,2007-07-01,,DEE03,
+DE-15081,Altmarkkreis Salzwedel,district,DE-ST,2007-07-01,,DEE04,
+DE-15082,Anhalt-Bitterfeld,district,DE-ST,2007-07-01,,DEE05,
+DE-15083,Börde,district,DE-ST,2007-07-01,,DEE07,
+DE-15084,Burgenlandkreis,district,DE-ST,2007-07-01,,DEE08,
+DE-15085,Harz,district,DE-ST,2007-07-01,,DEE09,
+DE-15086,Jerichower Land,district,DE-ST,2007-07-01,,DEE06,
+DE-15087,Mansfeld-Südharz,district,DE-ST,2007-07-01,,DEE0A,
+DE-15088,Saalekreis,district,DE-ST,2007-07-01,,DEE0B,
+DE-15089,Salzlandkreis,district,DE-ST,2007-07-01,,DEE0C,
+DE-15090,Stendal,district,DE-ST,2007-07-01,,DEE0D,
+DE-15091,Wittenberg,district,DE-ST,2007-07-01,,DEE0E,
+DE-15101,"Dessau, Stadt",district,DE-ST,,2007-07-01,,
+DE-15151,Anhalt-Zerbst,district,DE-ST,,2007-07-01,,
+DE-15153,Bernburg,district,DE-ST,,2007-07-01,,
+DE-15154,Bitterfeld,district,DE-ST,,2007-07-01,,
+DE-15159,Köthen,district,DE-ST,,2007-07-01,,
+DE-15171,Wittenberg,district,DE-ST,,2007-07-01,,
+DE-15202,"Halle (Saale), Stadt",district,DE-ST,,2007-07-01,,
+DE-15256,Burgenlandkreis,district,DE-ST,,2007-07-01,,
+DE-15260,Mansfelder Land,district,DE-ST,,2007-07-01,,
+DE-15261,Merseburg-Querfurt,district,DE-ST,,2007-07-01,,
+DE-15265,Saalkreis,district,DE-ST,,2007-07-01,,
+DE-15266,Sangerhausen,district,DE-ST,,2007-07-01,,
+DE-15268,Weißenfels,district,DE-ST,,2007-07-01,,
+DE-15303,"Magdeburg, Landeshauptstadt",district,DE-ST,,2007-07-01,,
+DE-15352,Aschersleben-Staßfurt,district,DE-ST,,2007-07-01,,
+DE-15355,Bördekreis,district,DE-ST,,2007-07-01,,
+DE-15357,Halberstadt,district,DE-ST,,2007-07-01,,
+DE-15358,Jerichower Land,district,DE-ST,,2007-07-01,,
+DE-15362,Ohrekreis,district,DE-ST,,2007-07-01,,
+DE-15363,Stendal,district,DE-ST,,2007-07-01,,
+DE-15364,Quedlinburg,district,DE-ST,,2007-07-01,,
+DE-15367,Schönebeck,district,DE-ST,,2007-07-01,,
+DE-15369,Wernigerode,district,DE-ST,,2007-07-01,,
+DE-15370,Altmarkkreis Salzwedel,district,DE-ST,,2007-07-01,,
+DE-16051,"Erfurt, Stadt",district,DE-TH,,,DEG01,
+DE-16052,"Gera, Stadt",district,DE-TH,,,DEG02,
+DE-16053,"Jena, Stadt",district,DE-TH,,,DEG03,
+DE-16054,"Suhl, Stadt",district,DE-TH,,,DEG04 DEG0S,
+DE-16055,"Weimar, Stadt",district,DE-TH,,,DEG05,
+DE-16056,"Eisenach, Stadt",district,DE-TH,,2021-07-01,DEG0N,
+DE-16061,Eichsfeld,district,DE-TH,,,DEG06,
+DE-16062,Nordhausen,district,DE-TH,,,DEG07,
+DE-16063,Wartburgkreis,district,DE-TH,2021-07-01,,DEG0P DEG0R,
+DE-16064,Unstrut-Hainich-Kreis,district,DE-TH,,,DEG09,
+DE-16065,Kyffhäuserkreis,district,DE-TH,,,DEG0A,
+DE-16066,Schmalkalden-Meiningen,district,DE-TH,,,DEG0B DEG0Q,
+DE-16067,Gotha,district,DE-TH,,,DEG0C,
+DE-16068,Sömmerda,district,DE-TH,,,DEG0D,
+DE-16069,Hildburghausen,district,DE-TH,,,DEG0E,
+DE-16070,Ilm-Kreis,district,DE-TH,,,DEG0F DEG0T,
+DE-16071,Weimarer Land,district,DE-TH,,,DEG0G,
+DE-16072,Sonneberg,district,DE-TH,,,DEG0H DEG0V,
+DE-16073,Saalfeld-Rudolstadt,district,DE-TH,,,DEG0I DEG0U,
+DE-16074,Saale-Holzland-Kreis,district,DE-TH,,,DEG0J,
+DE-16075,Saale-Orla-Kreis,district,DE-TH,,,DEG0K,
+DE-16076,Greiz,district,DE-TH,,,DEG0L,
+DE-16077,Altenburger Land,district,DE-TH,,,DEG0M,

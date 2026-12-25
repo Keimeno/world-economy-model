@@ -42,7 +42,7 @@ unemployment_benefit_months_under_50,benefits,months,0,60,,longest time unemploy
 unemployment_benefit_share,benefits,share,0,1,,"unemployment benefit as share of last pay after tax, without children"
 short_time_work_months,work,months,0,60,,longest time short-time pay is paid
 short_time_work_share,work,share,0,1,,"short-time pay as share of the lost pay after tax, without children"
-dismissal_protection_from_staff,work,employees,0,1000,,size of firm from which protection against dismissal applies
+dismissal_protection_from_staff,work,employees,0,1000,,largest firm that is still free of the rules against dismissal
 agency_work_months,work,months,0,240,,longest time an agency worker may stay with one firm
 weekly_hours_limit,work,hours a week,0,100,,highest normal working week the law allows
 basic_income_support_single,benefits,euros a month,0,5000,,"means-tested basic payment, single adult, whole country"
@@ -78,7 +78,7 @@ coal_exit_year,energy and climate,year,1990,2100,,latest year in which coal powe
 heating_renewable_share,energy and climate,share,0,1,,share of renewable energy a new heating system must reach
 structural_deficit_limit_federal,public budget,share,0,1,,largest structural deficit of the federal budget against GDP that the debt rule allows
 structural_deficit_limit_states,public budget,share,0,1,,largest structural deficit of the states together against GDP that the debt rule allows
-special_fund_size,public budget,billion euros,0,5000,,loans allowed for a special fund outside the normal budget
+special_fund_size,public budget,billion euros,0,5000,,"loans allowed for the special fund the event names, outside the normal budget; different funds, so never a series"
 bank_guarantees,banks and money,billion euros,0,5000,,state guarantees offered to banks
 car_scrap_bonus,public budget,euros per car,0,50000,,payment for scrapping an old car when buying a new one
 one_off_payment_per_person,public budget,euros,0,50000,,single payment to a large group of people
@@ -90,3 +90,82 @@ skilled_worker_salary_floor,migration,euros a year,0,500000,,lowest yearly salar
 home_owner_subsidy,housing,euros a year,0,50000,,basic state subsidy for a new own home
 rent_brake_above_local,housing,share,0,1,,"how far a new rent may lie above the local comparison, in areas with a tight market"
 rent_rise_limit_three_years,housing,share,0,1,,highest rise of a running rent within three years
+nuclear_operating_years,energy and climate,years,0,100,,normal operating time of a nuclear plant before it has to stop
+solar_payment_new_roof,energy and climate,euros per megawatt hour,0,2000,,guaranteed payment for electricity from a new small solar roof
+wind_payment_new,energy and climate,euros per megawatt hour,0,1000,,"guaranteed payment for electricity from a new wind turbine on land, first years"
+renewables_payment_years,energy and climate,years,0,100,,years a new renewable plant gets its guaranteed payment
+self_use_surcharge_share,energy and climate,share,0,1,,part of the renewables surcharge due on electricity that the owner of a new plant uses himself
+coal_power_limit,energy and climate,gigawatts,0,200,,coal power capacity that may still sell electricity
+craftsman_tax_credit_most,income tax,euros a year,0,20000,,highest amount taken off the income tax bill for work by craftsmen at home
+car_tax_free_months,public budget,months,0,120,,months without car tax for a newly registered car
+federal_net_borrowing,public budget,billion euros,0,5000,,new loans the federal budget law of the year allows
+company_guarantees,public budget,billion euros,0,5000,,state guarantees offered to large companies outside the banks
+defence_outside_debt_rule_from,public budget,share,0,1,,share of GDP above which defence spending does not count in the debt rule
+pensions_follow_pay,pensions,yes or no,0,1,,running pensions are raised again and again in line with average pay
+pension_accrual_rate,pensions,share,0,0.1,,"yearly pension earned with one contribution year, as share of the pay that counts"
+pension_rise_after_tax_pay,pensions,yes or no,0,1,,the yearly pension rise follows pay after tax and contributions instead of pay before income tax
+pension_demographic_factor,pensions,yes or no,0,1,,a longer life expectancy of people aged 65 lowers the yearly pension rise
+pension_net_level_floor,pensions,share,0,1,,"level below which that factor may not push pensions: standard pension after 45 average years against average pay, both after tax"
+pension_private_saving_share,pensions,share,0,1,,share of pay counted as private saving for old age and taken off the yearly pension rise
+pension_cut_ban,pensions,yes or no,0,1,,the pension value may not fall even if pay falls
+long_insured_pension_age,pensions,years,50,80,,age for a pension without deduction after 35 insured years
+women_pension_age,pensions,years,50,80,,age for the special pension for women without deduction
+unemployed_pension_age,pensions,years,50,80,,age for the special pension after unemployment or part-time work before retirement without deduction
+women_earliest_pension_age,pensions,years,50,80,,earliest age at which women can draw a pension with a deduction
+early_pension_deduction_month,pensions,share,0,0.05,,share taken off the pension for each month it is drawn before the normal age
+child_years_from_1992,pensions,years per child,0,10,,contribution years credited per child born in 1992 or later
+child_year_value,pensions,share,0,2,,value of one credited child year against a year of average pay
+widow_pension_share,pensions,share,0,1,,pension of a widow or widower as share of the pension of the person who died
+private_pension_subsidy_child,pensions,euros a year,0,10000,,state subsidy for a private pension contract for each child
+pension_contributions_tax_free_share,income tax,share,0,1,,"share of pension contributions, employer and employee together, that is free of income tax"
+pension_extra_earnings_limit,pensions,euros a year,0,500000,,yearly pay up to which an early pension is paid in full
+pension_extra_earnings_taken,pensions,share,0,1,,share of the pay above the limit that is taken off an early pension
+pension_value_east_share,pensions,share,0,1.5,,pension value in the eastern states against the western one
+disability_pension_counted_to_age,pensions,years,50,80,,age up to which a pension for people too ill to work is calculated as if they had gone on working
+basic_pension_years,pensions,years,0,60,,contribution years needed for the supplement to low pensions
+basic_pension_income_limit_single,pensions,euros a month,0,20000,,"income up to which the supplement to low pensions is paid in full, one person"
+tax_free_pay_after_pension_age,income tax,euros a month,0,50000,,pay free of income tax for employees past the regular retirement age
+vat_hotel_rate,consumption tax,share,0,1,,value added tax on a night in a hotel
+trade_tax_base_rate,business tax,share,0,1,,"base rate of the local business tax, before each municipality applies its own multiplier"
+inheritance_business_exempt_share,wealth taxes,share,0,1,,part of an inherited firm that stays free of tax under the normal rule
+inheritance_business_exempt_limit,wealth taxes,euros,0,100000000000,,value of an inherited firm up to which the normal exemption applies without a further test
+saver_allowance,income tax,euros a year,0,100000,,"interest and dividends free of tax, one person"
+commuter_allowance_near,income tax,euros per kilometre,0,10,,"income tax deduction per kilometre between home and work, for the first ten kilometres"
+money_exchange_rate_claims,unification,marks of the West per mark of the East,0,10,,"rate at which savings above the personal allowance, debts and loans were changed in the currency union"
+federal_law_in_east,unification,yes or no,0,1,,law of the Federal Republic applies in the area of the former GDR
+vat_share_eastern_states,unification,share,0,2,,value added tax per head for the eastern states against the western states
+east_special_grants,unification,billion euros a year,0,1000,,yearly federal grants to the eastern states and Berlin for burdens left by the division
+east_investment_aid,unification,billion euros a year,0,1000,,yearly federal money for investment by the eastern states and Berlin and their municipalities
+asylum_barred_via_safe_country,migration,yes or no,0,1,,people who arrive through a country listed as safe cannot claim the right to asylum
+asylum_seeker_basic_need,migration,euros a month,0,5000,,"basic need of the head of a household of asylum seekers, without housing and pocket money"
+asylum_seeker_cash,migration,euros a month,0,5000,,"cash for personal needs, one adult asylum seeker"
+asylum_reception_months,migration,months,0,60,,longest time asylum seekers have to live in a reception centre
+asylum_federal_payment,migration,euros a month,0,10000,,federal payment to the states for each asylum seeker while the case is open
+family_reunion_subsidiary,migration,yes or no,0,1,,people with subsidiary protection may bring their closest family
+temporary_protection_ukraine,migration,yes or no,0,1,,people displaced from Ukraine get protection and may work without an asylum case
+ethnic_german_quota,migration,people a year,0,5000000,,most ethnic Germans from eastern Europe with their families admitted in a year
+integration_course_right,migration,yes or no,0,1,,newcomers who come to stay have a right to a language and integration course paid mainly by the state
+self_employed_investment,migration,euros,0,100000000,,investment that as a rule is enough for a residence permit as a founder
+self_employed_jobs,migration,jobs,0,1000,,new jobs that as a rule are enough for a residence permit as a founder
+labour_market_test_skilled,migration,yes or no,0,1,,a firm may hire a skilled worker from outside the EU only if nobody with priority is available
+western_balkans_quota,migration,people a year,0,1000000,,yearly approvals for workers from six countries of the Western Balkans for any job
+years_until_citizenship_fast,migration,years,0,50,,shortest legal stay before citizenship for people with special achievements
+citizenship_by_birth,migration,yes or no,0,1,,a child of foreign parents becomes German by birth in Germany if a parent has lived there legally long enough
+dual_citizenship,migration,yes or no,0,1,,people who become German may keep their old citizenship
+tuition_fee_ban,education,yes or no,0,1,,federal law forbids the states to charge general fees for a first degree
+conscription_months,defence,months,0,60,,length of compulsory basic military service
+home_owner_subsidy_used,housing,euros a year,0,50000,,basic state subsidy for buying an existing own home
+home_owner_subsidy_child,housing,euros a year,0,20000,,extra yearly subsidy for each child for a new own home
+building_child_subsidy,housing,euros a year,0,20000,,"yearly payment for each child to families who buy or build their first own home, for ten years"
+property_tax_base_rate_homes,housing,share,0,1,,"federal base rate of the property tax on homes, multiplied by the rate of each municipality"
+minijob_contribution_rate,work,share,0,1,,"flat contributions to health and pension insurance an employer pays on top of the pay of a small job, outside private homes, without tax"
+short_time_refund_share,work,share,0,1,,share of the employer's social contributions for lost hours that the employment agency refunds
+short_time_staff_share,work,share,0,1,,share of the staff that must lose pay before short-time pay is granted
+basic_payment_first_cut,benefits,share,0,1,,cut of the means-tested basic payment after a first breach of duty
+care_discount_per_child,health and care,share,0,1,,"cut in the care contribution rate for each child under 25, from the second to the fifth"
+care_spouse_extra,health and care,share,0,1,,extra care contribution rate for an insured husband or wife without own contributions
+health_spouse_extra,health and care,share,0,1,,extra health contribution rate for an insured husband or wife without own contributions
+health_insurance_tax_subsidy,health and care,billion euros a year,0,1000,,federal tax money for public health insurance
+health_insurance_duty,health and care,yes or no,0,1,,everybody living in the country must have health insurance
+health_same_rate_for_all_funds,health and care,yes or no,0,1,,one contribution rate for all public health insurers instead of a rate of each fund
+medicine_copayment_most,health and care,euros per item,0,1000,,highest amount a patient pays for one prescribed medicine

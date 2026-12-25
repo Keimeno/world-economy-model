@@ -18,7 +18,7 @@ One agent writes an area, another one, who wrote none of it, checks it. Nobody d
 | What | Where |
 | --- | --- |
 | Draft laws, committee reports | `https://dserver.bundestag.de/btd/<period>/<first 3 of 5 digits>/<period><5 digits>.pdf`: paper 16/3794 is `btd/16/037/1603794.pdf`. Page 1 to 5 hold goal and cost, the reasons near the end hold forecasts |
-| The law as passed | Bundesrat prints `https://dserver.bundestag.de/brd/<year>/<4 digits>-<yy>.pdf`, for example `brd/2024/0637-24.pdf`. First page: day of the vote |
+| The law as passed | Bundesrat prints `https://dserver.bundestag.de/brd/<year>/<4 digits>-<yy>.pdf`, for example `brd/2024/0637-24.pdf`. First page: day of the vote. Before about 2002 `brd/<year>/D<number>+<yy>.pdf`, for example `brd/2000/D410+00.pdf`. Prints up to 2007 are often scans: use `picture` for the first page and the committee paper for the values |
 | Votes | plenary records `https://dserver.bundestag.de/btp/<period>/<period><3 digits>.pdf` |
 | Law in force, with its history in the footnotes | `https://www.gesetze-im-internet.de/<law>/__<section>.html` |
 | Finding paper numbers | web search limited to bundestag.de, bundesrat.de, and the ministry |

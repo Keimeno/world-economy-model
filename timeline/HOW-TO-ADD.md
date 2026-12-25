@@ -44,7 +44,7 @@ All lines must be there; an empty one means "nothing to say" or "not found".
 | `clouded_by` | ids of events that make its effect hard to see. Everything else nearby is listed by itself in `built/same-time.csv` |
 | `research` | ids of our research notes about the outcome |
 | `status` | `draft` until every row has been compared with its source, then `checked`. The engine ignores drafts |
-| `checked` | day of that comparison |
+| `checked` | day of that comparison, empty for drafts |
 
 Dates are `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if the source says no more.
 
@@ -57,14 +57,14 @@ Dates are `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if the source says no more.
 | Column | Meaning |
 | --- | --- |
 | `lever`, `unit` | exactly as in `levers.csv` |
-| `from`, `to` | numbers; shares as 0.19; `none` if there was no rule. Yes or no is 1 or 0. Amounts from before the euro stay as in the law, `630 DM`; the build converts them |
+| `from`, `to` | numbers; shares as 0.19; `none` if there was no rule. Yes or no is 1 or 0. Amounts from before the euro stay as in the law, `630 DM`; the build converts them. `55 to 65` if the law itself sets a range |
 | `starts`, `full from` | first day, and the day it is complete if it comes in slowly |
 | `ends` | only if the law itself set an end |
 | `moves` | for money only: `by decision`, `with prices`, `with pay`, `with pensions`, `not at all`, `not given` |
 
 A war, crisis, election, disaster, court ruling, company decision or technology may have no Changes at all.
 
-**Expected at the time:** forecasts and official estimates made before the change was complete.
+**Expected at the time:** forecasts and official estimates made before the change was complete, or, after a sudden shock or ruling, soon after it and about a later year.
 
 | Column | Meaning |
 | --- | --- |
@@ -90,4 +90,4 @@ replaced before it started. If the dates do not tell, the check stops.
 ## Places
 
 `places/<country>.csv` is made by a script from official lists (`tools/places/de.py`). States use ISO codes (`DE-BE`), smaller places the key of their own statistics office (`DE-11000`).
-Eurostat's codes stand next to them. `<country>-changes.csv` lists mergers and moved borders with their date.
+Eurostat's codes stand next to them. `DE-EAST` is the area of the former GDR; use it when a rule holds only there. `<country>-changes.csv` lists mergers and moved borders with their date.
