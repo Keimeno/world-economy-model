@@ -1,0 +1,74 @@
+{
+  "id": "de-2025-die-linke",
+  "question": "What would the 2025 tax plans of Die Linke change in the yearly take-home income of employees?",
+  "engine": "0.1",
+  "context": {
+    "households": [
+      {
+        "adults": 1,
+        "pay": [
+          40000,
+          60000,
+          80000,
+          120000
+        ]
+      },
+      {
+        "adults": 2,
+        "pay": [
+          60000,
+          80000,
+          120000,
+          180000
+        ]
+      }
+    ]
+  },
+  "changes": [
+    {
+      "block": "german-taxes",
+      "lever": "basic_allowance",
+      "value": 16800,
+      "source": "ZEW, Reformvorschläge der Parteien 2025, page 10"
+    },
+    {
+      "block": "german-taxes",
+      "lever": "second_zone_from",
+      "value": 22021,
+      "source": "assumption: ZEW does not print this corner; moved up with the basic allowance"
+    },
+    {
+      "block": "german-taxes",
+      "lever": "top_rate_from",
+      "value": 70000,
+      "source": "ZEW, Reformvorschläge der Parteien 2025, page 10"
+    },
+    {
+      "block": "german-taxes",
+      "lever": "top_rate",
+      "value": 0.53,
+      "source": "ZEW, Reformvorschläge der Parteien 2025, page 10"
+    },
+    {
+      "block": "german-taxes",
+      "lever": "highest_rate_from",
+      "value": 260533,
+      "source": "ZEW, Reformvorschläge der Parteien 2025, page 10"
+    },
+    {
+      "block": "german-taxes",
+      "lever": "highest_rate",
+      "value": 0.6,
+      "source": "ZEW, Reformvorschläge der Parteien 2025, page 10"
+    },
+    {
+      "block": "german-taxes",
+      "lever": "payment_per_person",
+      "value": 320,
+      "source": "ZEW, Reformvorschläge der Parteien 2025, page 10"
+    }
+  ],
+  "ask": [
+    "take_home_change"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "de-2025-bsw",
+  "question": "What would the 2025 tax plans of BSW change in the yearly take-home income of employees?",
+  "engine": "0.1",
+  "context": {
+    "households": [
+      {
+        "adults": 1,
+        "pay": [
+          40000,
+          60000,
+          80000,
+          120000
+        ]
+      },
+      {
+        "adults": 2,
+        "pay": [
+          60000,
+          80000,
+          120000,
+          180000
+        ]
+      }
+    ]
+  },
+  "changes": [
+    {
+      "block": "german-taxes",
+      "lever": "basic_allowance",
+      "value": 16600,
+      "source": "ZEW, Reformvorschläge der Parteien 2025, page 11"
+    },
+    {
+      "block": "german-taxes",
+      "lever": "top_rate_from",
+      "value": 56630,
+      "source": "ZEW, Reformvorschläge der Parteien 2025, page 11"
+    }
+  ],
+  "ask": [
+    "take_home_change"
+  ]
+}
