@@ -1,0 +1,4 @@
+code,name,level,parent,from,to,eurostat
+world,World,world,,,,
+EU,European Union,group,world,,,
+RU,Russia,country,world,,,RU
