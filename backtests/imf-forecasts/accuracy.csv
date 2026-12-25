@@ -1,0 +1,234 @@
+indicator,group,years_ahead,years,n,imf,last,average,imf_median,last_median,average_median,imf80,bias
+growth,advanced economies,0,all years,572,1.31,3.11,2.59,0.75,1.68,1.57,1.92,-0.35
+growth,advanced economies,0,without 2020-21,500,1.12,2.36,2.18,0.67,1.41,1.32,1.64,-0.11
+growth,G7,0,all years,112,0.68,2.76,1.98,0.46,1.23,1.02,0.98,0.02
+growth,G7,0,without 2020-21,98,0.58,1.77,1.37,0.41,0.98,0.83,0.95,0.09
+growth,Germany,0,all years,16,0.7,2.43,1.63,0.4,1.02,0.91,0.98,-0.27
+growth,Germany,0,without 2020-21,14,0.56,1.87,1.29,0.35,0.99,0.79,0.95,-0.2
+growth,all other countries,0,all years,2395,2.06,3.9,3.41,1.16,1.84,2.02,2.94,0.26
+growth,all other countries,0,without 2020-21,2086,1.79,2.98,2.88,1.05,1.5,1.78,2.64,0.2
+growth,advanced economies,1,all years,536,2.26,3.74,2.57,1.32,2.44,1.51,3.57,0.9
+growth,advanced economies,1,without 2020-21,464,1.93,3.46,2.23,1.15,2.01,1.27,2.74,0.6
+growth,G7,1,all years,105,1.75,3.21,1.89,0.86,2.03,0.86,2.53,1.0
+growth,G7,1,without 2020-21,91,1.29,2.79,1.33,0.79,1.46,0.83,1.77,0.64
+growth,Germany,1,all years,15,1.99,3.06,1.54,1.35,2.27,0.78,4.56,1.05
+growth,Germany,1,without 2020-21,13,1.64,2.91,1.27,1.26,2.27,0.78,2.99,0.56
+growth,all other countries,1,all years,2236,3.19,4.37,3.52,1.73,2.31,2.06,4.48,1.49
+growth,all other countries,1,without 2020-21,1928,2.62,3.96,3.01,1.51,2.05,1.85,3.59,0.98
+growth,advanced economies,2,all years,464,2.11,3.12,2.26,1.26,2.01,1.38,3.23,0.57
+growth,advanced economies,2,without 2020-21,392,1.54,2.73,1.75,1.06,1.73,1.12,2.42,0.42
+growth,G7,2,all years,91,1.63,2.58,1.58,0.85,1.22,0.84,1.83,0.64
+growth,G7,2,without 2020-21,77,0.87,1.95,0.84,0.55,0.92,0.75,1.55,0.42
+growth,Germany,2,all years,13,1.4,2.34,1.23,1.1,1.32,0.69,1.83,0.38
+growth,Germany,2,without 2020-21,11,1.0,2.02,0.81,0.97,1.32,0.65,1.67,-0.01
+growth,all other countries,2,all years,1925,3.25,4.29,3.54,1.81,2.37,2.02,4.4,1.53
+growth,all other countries,2,without 2020-21,1618,2.58,3.82,2.93,1.6,2.14,1.82,3.49,1.08
+growth,advanced economies,3,all years,428,2.17,2.84,2.36,1.22,1.9,1.48,3.37,0.51
+growth,advanced economies,3,without 2020-21,356,1.56,2.45,1.79,1.01,1.61,1.17,2.44,0.35
+growth,G7,3,all years,84,1.78,2.17,1.74,0.86,1.28,0.87,2.69,0.71
+growth,G7,3,without 2020-21,70,0.98,1.52,0.93,0.69,1.07,0.74,1.83,0.48
+growth,Germany,3,all years,12,1.18,1.69,1.2,0.86,0.94,0.68,1.27,0.38
+growth,Germany,3,without 2020-21,10,0.71,1.39,0.72,0.66,0.94,0.61,1.11,-0.0
+growth,all other countries,3,all years,1769,3.49,4.07,3.8,1.94,2.43,2.17,4.79,1.67
+growth,all other countries,3,without 2020-21,1463,2.81,3.57,3.15,1.68,2.08,1.85,3.69,1.16
+growth,advanced economies,4,all years,428,2.22,3.14,2.44,1.26,2.11,1.58,3.53,0.6
+growth,advanced economies,4,without 2020-21,356,1.62,2.72,1.87,1.07,1.66,1.24,2.54,0.45
+growth,G7,4,all years,84,1.74,2.26,1.76,0.91,1.14,0.88,2.62,0.69
+growth,G7,4,without 2020-21,70,0.92,1.55,0.95,0.72,1.05,0.76,1.57,0.43
+growth,Germany,4,all years,12,1.25,2.12,1.32,0.95,1.4,0.78,1.57,0.59
+growth,Germany,4,without 2020-21,10,0.78,1.85,0.85,0.66,1.4,0.78,1.57,0.27
+growth,all other countries,4,all years,1767,3.52,4.14,3.85,2.0,2.46,2.19,4.74,1.6
+growth,all other countries,4,without 2020-21,1463,2.83,3.57,3.19,1.77,2.19,1.97,3.8,1.1
+growth,advanced economies,5,all years,392,2.21,3.2,2.41,1.25,2.24,1.55,3.67,0.52
+growth,advanced economies,5,without 2020-21,320,1.53,2.82,1.77,1.05,1.8,1.18,2.15,0.32
+growth,G7,5,all years,77,1.75,2.39,1.79,0.85,1.46,0.84,2.43,0.63
+growth,G7,5,without 2020-21,63,0.85,1.65,0.89,0.64,1.22,0.6,1.19,0.33
+growth,Germany,5,all years,11,1.34,2.01,1.33,0.73,1.18,0.99,1.47,0.56
+growth,Germany,5,without 2020-21,9,0.83,1.64,0.84,0.63,0.66,0.77,1.47,0.2
+growth,all other countries,5,all years,1611,3.6,4.33,3.93,2.01,2.62,2.3,4.81,1.69
+growth,all other countries,5,without 2020-21,1311,2.83,3.7,3.22,1.74,2.3,1.98,3.87,1.15
+inflation,advanced economies,0,all years,575,0.74,1.69,1.84,0.47,1.07,1.21,1.06,-0.27
+inflation,advanced economies,0,without 2020-21,503,0.71,1.71,1.92,0.45,1.02,1.22,0.94,-0.23
+inflation,G7,0,all years,112,0.5,1.35,1.37,0.34,0.97,0.87,0.69,-0.27
+inflation,G7,0,without 2020-21,98,0.47,1.34,1.4,0.31,0.96,0.85,0.66,-0.23
+inflation,Germany,0,all years,16,0.43,1.38,1.47,0.23,0.9,1.04,0.33,-0.28
+inflation,Germany,0,without 2020-21,14,0.42,1.3,1.48,0.23,0.74,0.95,0.33,-0.24
+inflation,all other countries,0,all years,2381,4223.1,421.87,76.5,1.14,1.8,2.42,2.7,4176.65
+inflation,all other countries,0,without 2020-21,2074,4839.73,474.58,80.41,1.14,1.85,2.53,2.77,4787.2
+inflation,advanced economies,1,all years,539,1.64,2.07,1.88,1.05,1.45,1.24,2.23,-0.45
+inflation,advanced economies,1,without 2020-21,467,1.68,2.19,1.98,0.99,1.48,1.24,2.25,-0.53
+inflation,G7,1,all years,105,1.33,1.75,1.42,0.95,1.37,0.86,1.72,-0.45
+inflation,G7,1,without 2020-21,91,1.32,1.8,1.48,0.87,1.36,0.86,1.72,-0.52
+inflation,Germany,1,all years,15,1.54,1.95,1.51,1.22,1.57,0.93,2.03,-0.71
+inflation,Germany,1,without 2020-21,13,1.52,1.98,1.53,0.95,1.57,0.85,1.56,-0.76
+inflation,all other countries,1,all years,2221,4546.34,470.64,95.71,1.72,2.2,2.44,4.1,4476.99
+inflation,all other countries,1,without 2020-21,1915,44.14,50.9,58.91,1.73,2.31,2.6,4.17,-34.7
+inflation,advanced economies,2,all years,467,1.36,1.79,1.54,1.09,1.32,1.11,1.99,0.02
+inflation,advanced economies,2,without 2020-21,395,1.37,1.9,1.58,1.07,1.41,1.05,2.02,-0.05
+inflation,G7,2,all years,91,1.12,1.45,1.09,0.84,1.13,0.68,1.62,-0.1
+inflation,G7,2,without 2020-21,77,1.1,1.52,1.08,0.72,1.13,0.64,1.62,-0.17
+inflation,Germany,2,all years,13,1.29,1.6,1.05,1.13,1.29,0.8,1.77,-0.2
+inflation,Germany,2,without 2020-21,11,1.25,1.66,0.98,0.93,1.23,0.5,1.57,-0.28
+inflation,all other countries,2,all years,1912,5280.61,535.62,99.29,1.72,2.21,2.54,3.94,5191.32
+inflation,all other countries,2,without 2020-21,1607,53.28,57.61,58.53,1.72,2.33,2.68,3.97,-50.9
+inflation,advanced economies,3,all years,431,1.57,1.95,1.87,1.17,1.41,1.23,1.97,-0.14
+inflation,advanced economies,3,without 2020-21,359,1.63,2.17,1.98,1.13,1.59,1.22,2.0,-0.25
+inflation,G7,3,all years,84,1.26,1.4,1.31,0.84,0.9,0.79,1.77,-0.19
+inflation,G7,3,without 2020-21,70,1.26,1.55,1.35,0.71,1.05,0.78,1.81,-0.29
+inflation,Germany,3,all years,12,1.39,1.46,1.34,0.91,1.19,0.93,1.83,-0.31
+inflation,Germany,3,without 2020-21,10,1.41,1.61,1.31,0.85,1.19,0.65,1.87,-0.46
+inflation,all other countries,3,all years,1757,5750.16,584.74,109.5,1.87,2.41,2.79,4.25,5649.6
+inflation,all other countries,3,without 2020-21,1453,6942.91,703.76,128.38,1.87,2.49,2.93,4.37,6823.73
+inflation,advanced economies,4,all years,431,1.76,2.23,2.14,1.2,1.53,1.47,2.21,-0.28
+inflation,advanced economies,4,without 2020-21,359,1.86,2.39,2.29,1.2,1.63,1.54,2.39,-0.42
+inflation,G7,4,all years,84,1.44,1.71,1.58,0.98,1.21,1.01,1.87,-0.35
+inflation,G7,4,without 2020-21,70,1.49,1.79,1.67,0.83,1.29,1.04,1.9,-0.48
+inflation,Germany,4,all years,12,1.59,1.72,1.66,1.04,0.86,1.01,1.87,-0.5
+inflation,Germany,4,without 2020-21,10,1.66,1.75,1.7,1.01,0.86,0.76,3.81,-0.65
+inflation,all other countries,4,all years,1756,5758.58,586.94,110.32,1.99,2.73,2.88,4.5,5652.39
+inflation,all other countries,4,without 2020-21,1453,6954.87,705.33,129.18,2.04,2.86,2.98,4.71,6829.02
+inflation,advanced economies,5,all years,395,1.84,2.46,2.23,1.22,1.56,1.58,2.4,-0.23
+inflation,advanced economies,5,without 2020-21,323,1.96,2.63,2.42,1.2,1.59,1.71,2.62,-0.39
+inflation,G7,5,all years,77,1.5,1.87,1.66,1.06,1.18,1.12,1.94,-0.31
+inflation,G7,5,without 2020-21,63,1.56,1.92,1.78,0.89,1.13,1.12,2.01,-0.44
+inflation,Germany,5,all years,11,1.53,1.89,1.77,1.21,0.77,1.25,1.87,-0.46
+inflation,Germany,5,without 2020-21,9,1.56,1.92,1.83,0.35,0.77,0.91,3.31,-0.6
+inflation,all other countries,5,all years,1602,73.08,62.98,62.9,2.04,2.83,2.9,4.7,-45.96
+inflation,all other countries,5,without 2020-21,1302,84.29,72.87,72.7,2.08,3.03,2.97,4.84,-55.86
+unemployment,advanced economies,0,all years,564,0.63,0.83,1.9,0.37,0.57,1.21,0.88,0.36
+unemployment,advanced economies,0,without 2020-21,492,0.5,0.82,1.92,0.34,0.54,1.19,0.73,0.23
+unemployment,G7,0,all years,112,0.43,0.66,1.49,0.26,0.42,1.29,0.61,0.28
+unemployment,G7,0,without 2020-21,98,0.33,0.57,1.52,0.24,0.42,1.3,0.45,0.19
+unemployment,Germany,0,all years,16,0.49,0.46,1.93,0.33,0.39,2.12,0.67,0.49
+unemployment,Germany,0,without 2020-21,14,0.5,0.43,2.07,0.33,0.38,2.26,0.67,0.5
+unemployment,all other countries,0,all years,841,1.21,1.28,2.15,0.62,0.61,1.35,1.75,0.16
+unemployment,all other countries,0,without 2020-21,717,1.04,1.11,2.0,0.54,0.54,1.28,1.6,0.12
+unemployment,advanced economies,1,all years,528,1.07,1.43,2.1,0.72,0.96,1.36,1.62,0.2
+unemployment,advanced economies,1,without 2020-21,456,1.04,1.5,2.12,0.67,1.0,1.35,1.58,0.22
+unemployment,G7,1,all years,105,0.89,1.15,1.64,0.56,0.82,1.38,1.29,0.3
+unemployment,G7,1,without 2020-21,91,0.82,1.13,1.69,0.57,0.83,1.42,1.25,0.36
+unemployment,Germany,1,all years,15,0.94,0.77,2.28,0.58,0.76,2.45,1.06,0.86
+unemployment,Germany,1,without 2020-21,13,1.04,0.82,2.44,0.67,0.77,2.68,1.06,1.04
+unemployment,all other countries,1,all years,767,1.65,1.84,2.4,0.91,1.0,1.57,2.57,-0.06
+unemployment,all other countries,1,without 2020-21,644,1.49,1.73,2.25,0.83,0.9,1.45,2.37,0.13
+unemployment,advanced economies,2,all years,359,1.2,1.73,2.19,0.84,1.1,1.42,1.79,0.22
+unemployment,advanced economies,2,without 2020-21,287,1.28,1.89,2.23,0.88,1.22,1.4,1.99,0.43
+unemployment,G7,2,all years,70,0.99,1.36,1.77,0.83,1.14,1.51,1.39,0.32
+unemployment,G7,2,without 2020-21,56,0.97,1.4,1.86,0.85,1.14,1.56,1.38,0.58
+unemployment,Germany,2,all years,10,0.82,0.95,2.93,0.99,1.06,3.3,1.1,0.69
+unemployment,Germany,2,without 2020-21,8,0.94,1.15,3.24,1.03,1.14,3.44,1.1,0.94
+unemployment,all other countries,2,all years,636,2.01,2.22,2.58,1.14,1.17,1.69,3.2,-0.3
+unemployment,all other countries,2,without 2020-21,510,1.85,2.12,2.42,1.01,1.08,1.6,3.09,0.03
+unemployment,advanced economies,3,all years,323,1.34,2.0,2.24,0.89,1.22,1.58,2.14,0.29
+unemployment,advanced economies,3,without 2020-21,251,1.45,2.16,2.31,0.98,1.29,1.52,2.21,0.44
+unemployment,G7,3,all years,63,1.07,1.51,1.87,0.95,1.38,1.65,1.57,0.36
+unemployment,G7,3,without 2020-21,49,1.11,1.6,1.98,0.97,1.38,1.85,1.57,0.59
+unemployment,Germany,3,all years,9,0.96,1.1,3.33,1.3,1.38,3.54,1.42,0.93
+unemployment,all other countries,3,all years,569,2.28,2.34,2.73,1.38,1.3,1.85,3.77,-0.49
+unemployment,all other countries,3,without 2020-21,444,2.14,2.21,2.57,1.24,1.2,1.73,3.66,-0.2
+unemployment,advanced economies,4,all years,323,1.38,2.23,2.3,0.93,1.43,1.73,2.14,0.44
+unemployment,advanced economies,4,without 2020-21,251,1.48,2.33,2.42,0.97,1.49,1.78,2.33,0.52
+unemployment,G7,4,all years,63,1.13,1.68,1.99,0.97,1.62,1.89,1.66,0.47
+unemployment,G7,4,without 2020-21,49,1.17,1.77,2.13,1.02,1.68,1.97,1.7,0.61
+unemployment,Germany,4,all years,9,1.13,1.32,3.55,1.07,1.7,3.94,1.81,1.13
+unemployment,all other countries,4,all years,564,2.61,2.68,2.99,1.5,1.56,1.94,4.24,-0.55
+unemployment,all other countries,4,without 2020-21,439,2.5,2.57,2.87,1.42,1.44,1.92,4.04,-0.32
+unemployment,advanced economies,5,all years,287,1.49,2.57,2.28,1.08,1.72,1.7,2.21,0.6
+unemployment,advanced economies,5,without 2020-21,215,1.56,2.62,2.42,1.12,1.72,1.83,2.37,0.69
+unemployment,G7,5,all years,56,1.3,1.93,2.08,1.16,1.82,1.96,1.83,0.58
+unemployment,G7,5,without 2020-21,42,1.33,2.04,2.23,1.25,1.92,2.08,1.97,0.72
+unemployment,Germany,5,all years,8,1.43,1.64,3.92,1.34,1.6,3.93,2.14,1.43
+unemployment,all other countries,5,all years,498,2.9,3.0,3.2,1.83,1.75,2.18,4.61,-0.64
+unemployment,all other countries,5,without 2020-21,374,2.78,2.87,3.1,1.74,1.69,2.16,4.34,-0.35
+public debt,advanced economies,0,all years,400,4.11,4.79,13.37,2.68,3.01,9.46,5.96,1.05
+public debt,advanced economies,0,without 2020-21,364,4.03,4.83,13.61,2.64,3.02,9.55,5.84,0.83
+public debt,G7,0,all years,84,3.11,3.75,16.33,1.92,2.45,13.79,5.35,1.3
+public debt,G7,0,without 2020-21,77,3.12,3.88,16.23,1.99,2.48,12.98,4.79,1.16
+public debt,Germany,0,all years,12,2.41,3.06,7.48,1.9,2.96,5.18,4.29,0.11
+public debt,Germany,0,without 2020-21,11,2.48,3.31,7.93,2.15,3.15,5.37,4.29,-0.03
+public debt,all other countries,0,all years,1544,6.28,6.66,16.22,3.34,3.71,10.38,9.52,-0.07
+public debt,all other countries,0,without 2020-21,1393,6.21,6.52,16.29,3.23,3.6,10.08,9.4,-0.38
+public debt,advanced economies,1,all years,364,7.13,8.14,15.31,4.49,5.48,11.4,10.85,-0.3
+public debt,advanced economies,1,without 2020-21,328,6.19,7.57,15.3,4.04,5.13,11.43,8.88,1.39
+public debt,G7,1,all years,77,5.78,7.11,19.07,3.47,4.89,16.39,8.88,-1.17
+public debt,G7,1,without 2020-21,70,4.18,5.8,18.52,2.82,4.56,15.45,6.75,0.89
+public debt,Germany,1,all years,11,3.21,5.75,7.68,1.6,6.91,6.98,3.9,-1.02
+public debt,Germany,1,without 2020-21,10,2.04,5.43,8.06,1.59,5.9,7.01,3.9,0.37
+public debt,all other countries,1,all years,1394,9.55,10.41,18.63,5.84,6.18,11.96,14.8,-2.24
+public debt,all other countries,1,without 2020-21,1244,8.88,9.78,17.99,5.4,5.85,11.58,13.97,-1.08
+public debt,advanced economies,2,all years,329,9.94,10.16,16.85,7.08,7.24,12.81,15.42,-2.39
+public debt,advanced economies,2,without 2020-21,257,8.25,9.57,17.19,6.25,6.5,12.92,12.08,1.37
+public debt,G7,2,all years,70,8.11,9.6,21.74,4.77,8.06,20.57,14.52,-3.74
+public debt,G7,2,without 2020-21,56,4.57,7.28,20.94,2.79,5.89,18.96,7.03,0.89
+public debt,Germany,2,all years,10,4.49,7.57,7.55,1.1,8.26,6.62,16.56,-2.68
+public debt,Germany,2,without 2020-21,8,1.35,7.77,8.37,0.96,8.26,8.28,1.93,0.91
+public debt,all other countries,2,all years,1245,12.6,12.89,20.8,8.4,8.59,13.82,19.43,-5.24
+public debt,all other countries,2,without 2020-21,949,11.99,12.01,20.06,7.79,7.73,12.98,18.62,-3.59
+public debt,advanced economies,3,all years,292,11.72,11.02,17.82,9.5,7.5,13.99,18.33,-5.28
+public debt,advanced economies,3,without 2020-21,220,10.46,10.93,17.93,8.33,7.24,14.08,16.24,-2.03
+public debt,G7,3,all years,63,10.39,11.04,24.25,7.72,10.92,23.65,18.99,-7.31
+public debt,G7,3,without 2020-21,49,6.89,9.08,23.29,5.2,8.19,20.97,11.77,-2.92
+public debt,Germany,3,all years,9,7.21,7.89,7.03,4.46,6.32,6.55,17.6,-3.89
+public debt,all other countries,3,all years,1097,15.3,14.88,22.71,9.91,9.88,14.99,22.85,-8.73
+public debt,all other countries,3,without 2020-21,803,14.57,13.78,21.95,9.4,9.28,13.9,22.15,-7.45
+public debt,advanced economies,4,all years,292,12.65,11.71,18.11,9.99,8.26,13.93,19.29,-6.71
+public debt,advanced economies,4,without 2020-21,221,12.12,11.74,17.91,9.06,8.02,13.86,18.21,-4.75
+public debt,G7,4,all years,63,12.5,11.49,25.06,10.22,11.91,23.7,20.61,-9.18
+public debt,G7,4,without 2020-21,49,9.94,10.01,23.58,8.2,10.31,21.32,16.81,-5.67
+public debt,Germany,4,all years,9,9.37,7.16,6.92,7.1,3.12,7.19,16.85,-4.69
+public debt,all other countries,4,all years,1103,17.7,17.1,24.02,12.02,11.93,16.56,26.75,-10.96
+public debt,all other countries,4,without 2020-21,810,16.98,16.13,23.01,11.64,11.33,15.51,26.34,-9.81
+public debt,advanced economies,5,all years,257,13.93,12.57,19.3,10.84,9.13,14.74,21.07,-7.35
+public debt,advanced economies,5,without 2020-21,186,13.24,12.51,18.64,10.47,9.38,14.16,20.19,-5.39
+public debt,G7,5,all years,56,14.51,12.21,26.91,13.38,12.45,26.08,21.41,-11.09
+public debt,G7,5,without 2020-21,42,11.84,10.57,24.83,10.62,11.25,24.02,19.14,-7.28
+public debt,Germany,5,all years,8,10.29,7.35,6.55,11.11,3.38,6.21,15.2,-4.98
+public debt,all other countries,5,all years,954,20.12,19.45,25.41,13.86,13.37,18.0,30.22,-13.53
+public debt,all other countries,5,without 2020-21,666,19.24,18.08,24.1,13.76,12.54,16.67,29.44,-11.72
+budget balance,advanced economies,0,all years,498,1.4,2.17,2.6,0.95,1.26,1.91,2.12,-0.54
+budget balance,advanced economies,0,without 2020-21,426,1.27,1.62,2.4,0.82,1.0,1.76,1.91,-0.43
+budget balance,G7,0,all years,97,1.01,1.88,2.47,0.68,0.97,2.18,1.43,-0.51
+budget balance,G7,0,without 2020-21,83,0.86,1.2,2.07,0.63,0.8,1.83,1.25,-0.47
+budget balance,Germany,0,all years,14,0.86,1.0,2.38,0.78,0.38,2.17,1.43,-0.86
+budget balance,Germany,0,without 2020-21,12,0.75,0.65,2.07,0.6,0.29,2.06,1.22,-0.75
+budget balance,all other countries,0,all years,1928,2.73,3.28,3.97,1.39,1.68,2.25,3.61,-0.39
+budget balance,all other countries,0,without 2020-21,1624,2.59,2.94,3.87,1.34,1.5,2.13,3.37,-0.32
+budget balance,advanced economies,1,all years,462,1.99,2.91,2.62,1.25,1.89,2.04,2.78,0.19
+budget balance,advanced economies,1,without 2020-21,390,1.54,2.47,2.39,1.07,1.6,1.84,2.22,-0.48
+budget balance,G7,1,all years,90,1.77,2.85,2.47,0.88,1.72,2.24,2.78,0.73
+budget balance,G7,1,without 2020-21,76,1.1,2.15,2.04,0.81,1.48,1.87,1.66,-0.14
+budget balance,Germany,1,all years,13,1.73,1.86,2.53,1.28,1.19,2.42,2.53,0.1
+budget balance,Germany,1,without 2020-21,11,1.33,1.18,2.27,0.95,1.11,2.36,1.79,-0.6
+budget balance,all other countries,1,all years,1774,3.62,4.18,4.32,1.9,2.27,2.46,4.97,0.39
+budget balance,all other countries,1,without 2020-21,1470,3.34,4.06,4.25,1.7,2.1,2.35,4.54,0.16
+budget balance,advanced economies,2,all years,363,2.3,3.37,2.63,1.46,2.47,2.07,3.5,0.78
+budget balance,advanced economies,2,without 2020-21,291,1.55,2.87,2.37,1.19,2.09,1.94,2.28,-0.3
+budget balance,G7,2,all years,76,2.19,3.45,2.45,1.21,2.82,2.2,3.48,1.29
+budget balance,G7,2,without 2020-21,62,1.12,2.74,1.99,0.91,2.03,1.89,1.67,0.02
+budget balance,Germany,2,all years,11,2.13,2.22,2.71,1.13,1.35,2.67,4.09,0.29
+budget balance,Germany,2,without 2020-21,9,1.44,1.51,2.52,0.74,1.23,2.67,2.85,-0.8
+budget balance,all other countries,2,all years,1471,3.93,4.63,4.62,2.23,2.59,2.58,5.34,1.12
+budget balance,all other countries,2,without 2020-21,1167,3.71,4.69,4.56,1.99,2.39,2.43,4.8,0.76
+budget balance,advanced economies,3,all years,326,2.46,3.42,2.76,1.61,2.67,2.26,3.83,1.04
+budget balance,advanced economies,3,without 2020-21,255,1.7,2.95,2.52,1.34,2.23,2.01,2.69,-0.05
+budget balance,G7,3,all years,68,2.45,3.45,2.44,1.38,3.38,2.24,4.07,1.53
+budget balance,G7,3,without 2020-21,55,1.38,2.82,1.98,1.27,2.21,2.01,2.03,0.24
+budget balance,Germany,3,all years,10,2.23,2.67,2.81,1.12,2.58,2.85,5.25,0.54
+budget balance,Germany,3,without 2020-21,8,1.47,2.1,2.67,0.93,1.49,2.76,3.16,-0.65
+budget balance,all other countries,3,all years,1318,4.32,4.79,5.02,2.48,2.69,2.76,5.78,1.68
+budget balance,all other countries,3,without 2020-21,1017,4.17,4.86,4.96,2.25,2.48,2.56,5.33,1.39
+budget balance,advanced economies,4,all years,327,2.65,3.54,2.87,1.82,2.89,2.24,4.14,1.17
+budget balance,advanced economies,4,without 2020-21,256,2.0,3.3,2.64,1.46,2.7,2.13,3.17,0.2
+budget balance,G7,4,all years,69,2.94,3.76,2.52,1.97,3.59,2.15,4.84,1.95
+budget balance,G7,4,without 2020-21,55,1.83,3.24,2.04,1.48,2.92,1.9,2.89,0.58
+budget balance,Germany,4,all years,10,2.48,3.03,2.88,2.02,3.61,3.07,4.84,0.93
+budget balance,Germany,4,without 2020-21,8,1.87,2.61,2.78,1.25,2.73,2.89,3.21,-0.07
+budget balance,all other countries,4,all years,1318,4.49,4.87,5.07,2.56,2.67,2.81,6.15,1.8
+budget balance,all other countries,4,without 2020-21,1016,4.41,4.89,4.92,2.35,2.49,2.52,5.78,1.48
+budget balance,advanced economies,5,all years,291,2.92,3.76,3.01,2.06,2.83,2.43,4.31,1.23
+budget balance,advanced economies,5,without 2020-21,220,2.21,3.7,2.75,1.66,2.78,2.06,3.39,0.06
+budget balance,G7,5,all years,62,3.37,3.93,2.6,2.2,3.67,2.06,5.13,2.22
+budget balance,G7,5,without 2020-21,48,2.16,3.57,2.07,1.69,3.37,1.87,3.76,0.67
+budget balance,Germany,5,all years,9,2.69,3.28,2.95,2.39,3.6,3.15,4.47,1.06
+budget balance,all other countries,5,all years,1163,4.53,5.21,5.05,2.7,2.83,2.93,6.14,1.93
+budget balance,all other countries,5,without 2020-21,863,4.42,5.15,4.77,2.47,2.59,2.64,5.82,1.52
