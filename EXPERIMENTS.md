@@ -1,38 +1,64 @@
 # Experiments
 
-Test nearly everything on the past before trusting it on the future. Rules for every test: use only what was known at the time,
-compare with "no change" and one simple rule, fix the pass mark first, and write the result down even if it is bad.
+Test nearly everything on the past before trusting it on the future. Rules for every test: use only what was known at the time, compare with "no change" and one simple
+rule, fix the pass mark first, and write the result down even if it is bad.
 
 ## Done
 
 | Test | Result | What it means |
 | --- | --- | --- |
-| [AI's spread until now](backtests/ai-spread/hindcast.py), EU firms | Standing at the end of **2023**, every rule gives about 9% for 2026. Standing at the end of **2024**, the S-curve gives 33.0%. It came **32.5%** | The start of a wave cannot be predicted, its spread can, for one or two years. Across 12 places the S-curve missed by 4.5 points |
-| [Population](backtests/population/cohort.py), 49 countries | Older people: 4% off after 10 years, 10% after 20. Working age: 4% and 7%. Children: 8% and 18% | Ageing is nearly certain, births and migration are not |
-| [Tuning](backtests/tuning/blend.py) forecasts of growth, inflation, unemployment | A mix tuned on 2008 to 2014 was up to 3% better there. On 2015 to 2022 it was better in 1 of 6 cases, worse in 4 | Tuning weights finds noise. Better rules and better data help, turning knobs does not |
-| [Tax rules](backtests/german-households/zew_households.mjs), five German programmes | 7 euros a year off on average | Rules can be exact |
+| [AI's spread until now](backtests/ai-spread/hindcast.py), EU firms, 2026 (32.5% came) | Standing at the end of 2023 every rule gives about 9%, at the end of 2024 the S-curve gives 33.0%, at the end of 2025 only 28.5% | The start of a wave cannot be seen. After that the curve is about 5 points off, one to two years ahead. The hit of 33.0% was partly luck |
+| [Population](backtests/population/cohort.py), 49 countries | Older people: 4% off after 10 years, 10% after 20. Working age: 4% and 7%. Children: 8% and 18% | All three need a range, older people too: the rule forgets that people live longer |
+| [Longer lives](backtests/design-checks/longevity.py) | Miss for people aged 65 to 84 after 20 years: 9.0% with the old rule, 7.1% when survival keeps improving at half the past speed | The fault is known, not solved. The speed was chosen on the same data |
+| [Tuning](backtests/tuning/blend.py) forecasts of growth, inflation, unemployment | A mix tuned on 2008 to 2014 was up to 3% better there. On 2015 to 2022 it was better in 1 of 6 cases, worse in 4 | Tuning weights finds noise. Better rules and better data help |
+| [Tax rules](backtests/german-households/zew_households.mjs), five German programmes | 7 euros a year off on average, 310 at the lowest pay | Tax rules can be exact. Benefits are missing |
+| [Pension formula](backtests/design-checks/pension_formula.py), 2005 to 2026 | 0.65 points a year off with two inputs | The better test for pensions, still incomplete |
 | [IMF forecasts](backtests/imf-forecasts/accuracy.py) | 7 to 12% better than a ten-year average | Do not compete on plain growth forecasts |
 | [Budget cuts](backtests/imf-forecasts/policy_test.py) in Europe | 1 point of growth lost per 1% cut in 2010, nothing after 2013 | Effects depend on the situation |
 | [Jobs by district](backtests/local-jobs/granularity.py) | Country known: 65% of the differences between large regions explained, 22% between districts | Numbers for regions, exposure for districts |
+| [Separate or linked](backtests/design-checks/linked_draws.mjs) uncertain values | AI's effect on output by 2030: 2.6 to 12.6% drawn separately, 1.5 to 33% moving together | Always show both |
+| [Same path in both runs](backtests/design-checks/paired_runs.mjs) | Gain under one programme with pay uncertain by 10%: 2,080 to 2,810 euros with the same pay, -1,900 to 6,190 with different pay | An uncertain economy does not spoil a comparison |
+| [Inputs against a second source](backtests/second-source/compare.py) | The results on IMF forecasts hold. Growth figures move by 0.7 points on average after two years | Keep every edition |
 
-## Next, all possible with free data
+## Next, for rules and people
 
-| Test | Standing in | Known result | To beat |
-| --- | --- | --- | --- |
-| German pension contribution rate | 2005, 2010, 2017, 2020 | 18.6% in 2025 | the government's report of that year |
-| Computers and office work | 1995 | jobs by occupation in 2005 | every occupation keeps its share |
-| Robots in German factories | 1994 | factory and service jobs in 2014 | no change |
-| War in Ukraine | February 2022 | growth misses of about 40 countries in 2022 and 2023 | same miss for all |
-| How much a US downturn reaches others | each year since 2008 | growth misses by country | same miss for all |
-| German minimum wage | 2014 | 0 to 260,000 jobs | no effect |
-| End of Russian gas | March 2022 | 0 to 4.1% of GDP | no effect |
-| Swiss franc jump | January 2015 | growth 1.5%, factory jobs -4% | no effect |
-| Ten Dutch programmes | October 2025 | results of the planning bureau | one-line model |
+| Test | Pass mark |
+| --- | --- |
+| Pension value and contribution rate, every year since 2005, with the real inputs | within 0.1 points |
+| People by age in 49 countries, 85 and older included | better score than the simple rule; 80% ranges hold in 70 to 90% of the cases |
+| Pension of an average earner in five other countries | within 2 points of the OECD |
+| Official calculators for tax, child benefit, basic income support and housing benefit | to the euro |
+| All household types published by ZEW, lowest pay included | less than 25 euros a year off on average |
 
-## How we tune without fooling ourselves
+## Next, for the economy and the world
 
-1. Three periods: learn on the first, choose on the second, and touch the third once, at the very end.
+Cases are split before anyone looks at results: learn, choose, and a locked part that is opened once.
+
+| Experiment | Cases | To beat |
+| --- | --- | --- |
+| Budget changes and growth | 324 cases in 31 economies, 1978 to 2020 | no effect; the same effect everywhere |
+| Technology and jobs | computers from 1995, robots from 1994, AI since 2021, by country and industry | no change; the same trend |
+| Shocks that cross borders | US downturns, war in Ukraine in about 40 countries, tariffs of 2018 and 2025 | the same miss for all |
+| Regions | about 1,200 districts since 2014 | each region's own trend |
+
+**Famous cases** are examples, not proof: everybody knows how they ended, and they shaped our design.
+
+| Case | Said beforehand | What came |
+| --- | --- | --- |
+| German minimum wage 2015 | 426,000 to 911,000 jobs lost | 0 to 260,000 |
+| Budget cuts in Europe 2010 | misses unrelated to the cuts | 1.1% of GDP lost per 1% cut, on top of the forecast |
+| Germany without Russian gas 2022 | 0.5 to 12.7% of GDP lost | 0 to 4.1% |
+| Swiss franc 2015 | growth -0.5 or 0.9% | 1.5%; factory jobs -4% |
+| US tariffs 2025 | prices +2.3% | +0.5 to 1.0% |
+
+The bar is high: in 7 of 18 past events "no effect" was closer than the best-known forecast.
+
+## How we test without fooling ourselves
+
+1. Three parts: learn on the first, choose on the second, open the third once, at the very end.
 2. Count the tries. Twenty attempts will find one that looks good by chance.
 3. Tune the few numbers with a meaning (how fast people react), never weights without one.
-4. A range has to hold as often as it says: 80% ranges in 80% of the cases, checked for every block.
-5. When a test fails, the reason goes into one of four boxes: wrong input, wrong rule, wrong size of effect, or a shock.
+4. Score the distance and the width of the range together. "Inside the range" alone can be had with a range that is wide enough.
+5. Cases that share one shock count as one. Four forecasts of the same year are not four tests.
+6. Say whether the figures are as published then or revised since.
+7. When a test fails, the reason goes into one of four boxes: wrong input, wrong rule, wrong size of effect, or a shock.

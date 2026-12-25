@@ -2,16 +2,20 @@
 
 - Start with `PLAN.md`, `QUESTIONS.md` and `EXPERIMENTS.md`, then `research/WHAT-IT-MEANS.md`. Search notes with `node tools/find.mjs <words>`; do not read whole
   topic folders.
-- Effect sizes come from `research/effects.csv` with their range and trust grade, never from memory. If one is missing, add
+- Follow `STANDARDS.md`. Never overwrite a figure, a decision or a prediction: add a new entry with the reason. New decisions go to `DECISIONS.md` with their evidence.
+- Two calculators, one direction: rules and people are built now; the economy and the world are experiments that hand over yearly paths once they pass (`PLAN.md`, section 2).
+- Zenarios is private and this repository is public. Never copy Zenarios code or data in here without asking the owner.
+- Effect sizes come from the notes behind `research/effects.csv`, never from memory. That table is evidence; a calculation uses only a short checked list with ranges. If one is missing, add
   a note first (`research/HOW-TO-ADD.md`), then run `node tools/build-index.mjs`.
 - `INDEX.md`, `_index.md`, `index.json` and the CSV files in `research/` are generated. Change the notes instead.
 - Past decisions and events: `timeline/HOW-TO-ADD.md`, one file each, then `node tools/timeline.mjs build` and `node --test tools/timeline.test.mjs`.
   Nothing in an event file may tell how it turned out. Figures are never typed: `node tools/data.mjs`.
-- Language models read and explain. No number in a result may come from one.
+- Language models read and explain. They may prepare a reading of a vague text, a person decides it. No other number in a result may come from one.
 - Exact where law or bookkeeping decides, drawn from a range where people decide, a switch where nobody can know (`PLAN.md`,
-  section 2).
-- Every result is a difference with a range, and is compared with "no effect" and a simple rule.
-- Backtests use only what was published at the time.
+  section 3).
+- Every result is a difference with a range, shown with values drawn separately and moving together, and is compared with "no effect" and a simple rule. Do not quote
+  the ranges of the sketch in `engine/`, they are too narrow.
+- Backtests use only what was published at the time, or say that the figures were revised since.
 - All parties and governments are described the same way.
 - `engine/`: a question is data in `questions/`, a mechanism is a block in `modules/`, the runner has no special cases. Run
   `node --test engine/test.mjs` after every change.

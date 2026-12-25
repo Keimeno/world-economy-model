@@ -1,6 +1,6 @@
 # Engine, first sketch
 
-A small working example of the structure in [PLAN.md](../PLAN.md): two blocks, eight questions, five tests.
+A small working example of questions as data: two blocks, eight questions, five tests. Step 0 of the [plan](../PLAN.md) replaces it.
 
 ```bash
 node engine/run.mjs engine/questions/de-2025-fdp.json
@@ -15,6 +15,14 @@ node --test engine/test.mjs
 | `questions/` | one data file per question | every day |
 | `known/` and `test.mjs` | published results the engine has to match | a new case is added |
 
-Limits: `german-taxes` covers employees without children under the law of 2024 and has no benefits. In `ai-2030` the dials are
-drawn independently between the published modest and extreme values, so its range shows how much the dials matter; it is not a
-forecast. The tax code is imported from the neighbouring Zenarios repository; a shared package would be cleaner.
+Limits: `german-taxes` covers employees without children under the law of 2024 and has no benefits. The tax code is imported from the
+neighbouring Zenarios repository, so that part does not run without it.
+
+**Known faults, to be fixed in step 0**
+
+- **Ranges are too narrow.** Uncertain values are drawn separately, and low and high are hard limits. `ai-2030` gives 2.6 to 12.6% more output; if the values move
+  together it is 1.5 to 33% ([check](../backtests/design-checks/linked_draws.mjs)). Do not quote its ranges.
+- **Impossible tax brackets pass the check.** With the top rate beginning before the zone below it, take-home pay comes out about 7,700 euros too high, or as no number at all
+  ([check](../backtests/design-checks/paired_runs.mjs)).
+- **No pairs.** Each block compares with its own starting point, and the order of the changes slightly moves the result.
+- **Versions.** A question is tied to the exact version of the engine, so a new version would refuse all old questions.

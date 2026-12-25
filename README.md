@@ -1,14 +1,16 @@
 # World Economy Model
 
-Working title. An engine for questions like "what would this party's programme do to jobs, prices and incomes?" and "what
-happens to work as AI takes over more of it?", from the world down to the household. There is only a first sketch of the
-engine so far: this folder holds the research, the first backtests, dated predictions and the plan.
+Working title. A calculator for questions like "where does Germany's pension system lead?", "what would this programme change for my household?" and
+"what happens to work as AI takes over more of it?". Rules and people come first, the economy and the world follow as experiments. There is only a first
+sketch so far: this folder holds the research, the first backtests, dated predictions and the plan.
 
 | Where | What |
 | --- | --- |
-| [PLAN.md](PLAN.md) | The goal, what is calculated and what is drawn, the build order with pass marks |
+| [PLAN.md](PLAN.md) | The goal, the two calculators, the build order with pass marks |
 | [QUESTIONS.md](QUESTIONS.md) | What it should answer first: where does Germany's pension system lead? |
 | [EXPERIMENTS.md](EXPERIMENTS.md) | What we tested on the past, and what comes next |
+| [STANDARDS.md](STANDARDS.md) | Rules for code, money, ranges and records, and what checks each of them |
+| [DECISIONS.md](DECISIONS.md) | Every decision with its reason and evidence; only added to |
 | [research/INDEX.md](research/INDEX.md) | What others found: one note per source, by topic and by question, plus tables for code |
 | [timeline](timeline/README.md) | What was decided, when, by how much, and what people expected; places with old and new borders |
 | [data](data/README.md) | Official figures as dated copies, fetched by script |
@@ -16,6 +18,7 @@ engine so far: this folder holds the research, the first backtests, dated predic
 | [predictions](predictions/README.md) | Dated predictions about AI with ranges, to be scored later |
 | [engine](engine/README.md) | First working sketch: blocks, questions as data, tests |
 | [prototypes/ai-dials](prototypes/ai-dials/README.md) | A published AI model, rebuilt and checked |
+| [prototypes/standards-trial](prototypes/standards-trial/README.md) | The rules for money and records, tried with planted mistakes |
 
 ```bash
 node engine/run.mjs engine/questions/ai-2030.json   # answer one question

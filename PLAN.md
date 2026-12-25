@@ -1,226 +1,214 @@
 # World Economy Model: the plan
 
-Working title. A calculator for "what if" questions about economies and societies: change a law, a budget, a price, a
-technology or a war, and see who gains, who loses, by how much, and how sure we are.
+Working title. Second version of 25 December 2026, after two outside reviews and our own checks. What changed and why is in
+[DECISIONS.md](DECISIONS.md). Nothing here is built yet, except the first sketch in [engine/](engine/README.md).
 
-**The goal: any country, any policy, any event, all in one connected world.** A war changes trade and energy, these change
-prices and jobs, these change pensions and the budget, and in the end the money in one household. The household tool is not a
-second product. It is the same result, read out for one family.
+**The goal: any country, any policy, any event.** Change a law, a budget, a price, a technology or a war, and see who gains, who loses, by how much,
+and how sure we are. Every answer is a difference ("against today's law") with a range.
 
-Next to this file: [QUESTIONS.md](QUESTIONS.md) (what to answer, German pensions first) and [EXPERIMENTS.md](EXPERIMENTS.md)
-(what we tested and what comes next).
+**The way there: two calculators, joined in one direction.** The first covers rules and people: population, pensions, taxes, households. It can be close to
+exact and is built now. The second covers the economy and the world: AI, trade, war, budgets. It stays an experiment until it beats simple rules on past
+cases. It hands the first one yearly paths of pay, jobs and prices. The household tool is a view of the first.
 
-Based on [the research](research/WHAT-IT-MEANS.md) and [our own tests](backtests/README.md) of 25 December 2026.
+**The first question:** where does Germany's pension system lead? ([QUESTIONS.md](QUESTIONS.md))
+
+| File | What is in it |
+| --- | --- |
+| [STANDARDS.md](STANDARDS.md) | rules for code, money, ranges and records, and what checks each of them |
+| [DECISIONS.md](DECISIONS.md) | every decision with its reason and evidence |
+| [EXPERIMENTS.md](EXPERIMENTS.md) | what we tested on the past, and what comes next |
+| [backtests](backtests/README.md) | the numbers behind this plan |
+| [research](research/WHAT-IT-MEANS.md) | what others found |
 
 ## 1. What it can answer
 
 | Question | Can it? | Why |
 | --- | --- | --- |
-| What would this programme change for a household like mine? | **Yes for taxes, benefits are missing** | For employees without children our tax code matches a research institute to 7 euros a year on average. |
-| Which of two programmes does more for low incomes, jobs, house prices? | **Yes, to be built** | Errors that hit both sides cancel out. The Dutch have done it since 1986. |
-| What happens if gas stops, a tariff comes, a border closes? | **Yes, with a wide range** | An industry model got Britain's lockdown right within a point. For German gas the big model alone was ten times too low. |
-| What happens to jobs and pay if AI takes over x% of the work? | **As scenarios with dials** | Two leading studies use the same formula and differ tenfold: the inputs decide. |
-| What will growth be in 2028? | Only as background | The best forecasters beat a ten-year average by 7 to 12%. |
+| Where does today's pension law lead, and what would change it? | **Yes, with ranges. Built first** | The law is exact. People, jobs and pay are ranges. |
+| What would this programme change for a household like mine? | **Taxes yes, benefits after that** | For employees without children our tax code is 7 euros a year off on average, compared with a research institute. At the lowest pay it is 310 off, because benefits are missing. |
+| Which of two programmes does more for low incomes, jobs, house prices? | **Later** | Errors that hit both sides cancel out, and the Dutch have done it since 1986. The hard part is reading: [four institutes](research/party-platforms/_summary.md) put the plans of one German party between +4 and -199 billion euros a year, partly because they count different things. |
+| What happens if gas stops, a tariff comes, a border closes? | **Experiment** | An industry model got Britain's lockdown right within a point. For German gas the big model alone was ten times too low. |
+| What happens to jobs and pay if AI takes over x% of the work? | **Experiment, as scenarios** | Two leading studies use the same formula and differ tenfold: the inputs decide. |
+| What will growth be in 2028? | Only as background | The IMF beats a ten-year average by 7 to 12%. |
 | When is the next recession, where will shares stand? | **No** | Seen a year ahead in 8 of 113 cases. |
-
-Every answer is a **difference with a range**: "against today's law, between -0.4 and +0.1%, most likely -0.2%".
 
 | Place | What we may say |
 | --- | --- |
-| World, country | Size and direction of a change, with a range |
+| Household type | Euros a year from taxes, benefits and pensions |
+| Country | Size and direction of a change, with a range |
 | Large region (a German state) | The same, plus the region's own trend |
 | District | "Hit about twice as hard as average", with a range |
 | Below | Facts only, no effects |
-| Household type | Euros a year from taxes and benefits |
 
-**Any country, honestly.** Every country gets an answer, on one of three levels, and the answer says which. The range grows
-where the data gets thin.
+**Any country, honestly.** Every country gets an answer on one of three levels, and the answer says which: its own rules and figures (38 countries for taxes,
+Germany first for pensions), its own figures with effects from similar countries (about 180), or averages of similar countries.
 
-| Level | What it uses | Countries |
-| --- | --- | --- |
-| Own rules | own tax and pension law, own figures | 38 for taxes, Germany first for the rest |
-| Own figures | own population, trade and national accounts, effect sizes from similar countries | about 180 |
-| Neighbours | averages of similar countries | the rest |
-
-## 2. What is calculated and what is drawn
-
-Our tests decide this, not taste. Exact where rules or bookkeeping decide, drawn from a range where people decide, and a
-switch where nobody can know.
-
-| Part | How | What our tests and the research say |
-| --- | --- | --- |
-| Taxes, contributions, benefits, pension formulas | exact | law; 7 euros a year off for German taxes |
-| Bookkeeping: budgets, trade, who owes whom | exact | must add up in every year, or the run stops |
-| Ageing of people already born | nearly exact | older people 4% off after 10 years, 10% after 20 |
-| Births, migration | drawn | working age 4% and 7% off, children 8% and 18% |
-| Spread of a technology that is already visible | curve with a range | AI in EU firms 2026: 33.0% said two years before, 32.5% came |
-| How people and firms react: jobs, prices, hours, investment | drawn from published ranges | size right within a third in only 4 of 18 past events |
-| General growth, inflation, unemployment | simple rule with a wide range | the best forecasters win by 7 to 12% |
-| Start of a new technology, war, crisis, result of an election | a switch in the question | at the end of 2023 every rule missed the AI wave |
-| The policy itself | the input | read three ways if the text is vague |
-
-Many runs (thousands) carry the drawn parts through the exact ones. That gives the range, and shows which assumption decides.
-
-## 3. How it works
-
-1. **Question.** You ask in plain words. A language model turns it into a case sheet: which rule changes, by how much, when,
-   where. Every line shows its source and can be edited. Vague promises get a low, a middle and a high reading, because
-   reading is the largest source of error.
-2. **Effects.** For each change the engine looks up the published range (`research/effects.csv`) that fits the situation: slack
-   or boom, interest rates near zero or not, small open country or not.
-3. **World model.** Countries and industries, linked by who buys from whom. Critical inputs such as gas get a line of their own,
-   and a simple formula runs next to it as a check. Three switches are always visible, because they explain most differences
-   between models: how the central bank reacts, whether there is spare capacity, whether public debt pushes up interest rates.
-4. **Households.** The Zenarios tax rules, plus benefits, for a set of typical households weighted to the population.
-5. **Places.** Exposure of the place times the measured effect.
-6. **Many runs.** Starting data, effect sizes and the method itself are drawn at random in thousands of runs. The spread is the
-   answer, and the engine names the three assumptions that matter most.
-7. **Answer.** A language model explains the result. It may only use numbers from the run. Next to it stand the assumptions,
-   which can be changed with sliders, a short grade sheet (data, checks, backtest, fit for this question) and the date after
-   which the answer should no longer be used.
-
-Every measure of a programme is run alone and then together with the others, because measures help or block each other.
-
-A programme is shown in three layers: as written, as a likely coalition would change it, and what is likely to be carried
-out (governing parties keep about 61% of their promises). The party's name has no effect in the engine, only its measures.
-
-Language models read and explain. They never supply a number: they remember the past, so a backtest with them would look
-better than it is.
-
-## 4. What has to be set up
-
-| Per | What | State |
-| --- | --- | --- |
-| Country | Yearly figures from seven free sources | one program for all countries |
-| Country | Tax and contribution rules | done for 38; each needs a way to pass in changed rules |
-| Country | Benefits | mostly missing, the largest piece; the EU's open model EUROMOD could supply them (licence still to confirm) |
-| Country | Typical households with weights | missing; official household records may not be used commercially, published tables may |
-| World | Who buys from whom: 80 economies, 50 industries | one free file |
-| Lever | Effect with range and conditions | about 70 proposed ranges in the two policy summaries, 1,000 single results in the table |
-| Programme | 19 to 177 measures per party in the Dutch case | read by a language model, checked by a person |
-| Past measures | Date and size of each | nobody offers a list; we build it for the test countries |
-| AI | 6 to 8 dials with low, middle and high | proposed in the research, first version runs |
-
-## 5. What we reuse
-
-- **Zenarios:** tax rules for 38 countries (most within 0.75 to 2 points of the OECD's figures, 63 German payslips to the
-  cent), repeatable random numbers, readers for World Bank, OECD and Eurostat data, 400 German districts, and the French 2027
-  page with its way of storing measures: wording, source, what is still missing.
-- **Not from Zenarios:** the projection engine. It follows one household and knows no economy around it.
-- **PaperScores:** the Rust service with its job queue, batch calls to language models, spending limit and check that every
-  quote really stands in the source. That is the machine for reading programmes and studies.
-- **Open models:** the World Bank's country models and solver, the Federal Reserve's US model as a check, the Bank of
-  England's package for scoring forecasts.
-
-## 6. Speed
-
-TypeScript for households, Rust for the world model only (11 times faster there, `backtests/speed`). Measured: one scenario
-through 80 countries and 50 industries in 26 ms, 10,000 variants over 10 years in about 6 minutes on this Mac, a smaller world
-in 8 seconds. We do not simulate every single person: the research shows no gain for growth forecasts, and typical households
-are enough for taxes.
-
-## 7. Code structure
-
-Few blocks of code, many questions as data. A first working version is in [engine/](engine/README.md): 120 lines, two blocks,
-eight questions.
+## 2. Two calculators
 
 ```
-engine/
-  run.mjs          checks a question, draws uncertain values, runs the blocks, reports
-  modules/         one block per mechanism: german-taxes, ai-output, later world-model, benefits, regions
-  state/           the shared world: places, years, quantities with units
-  questions/       one data file per question
-  events/          wars, shocks, technologies: data files that questions can include
-  views/           household, country, table: read the state, calculate nothing new
-  known/           published results that every version has to match
-data/              dated editions, never overwritten
+ECONOMY AND WORLD, experiments             RULES AND PEOPLE, built first
+
+AI and technology  \                       people by age
+budgets and laws    \    yearly paths of     -> work and pay
+trade, energy, war   >   pay, jobs, prices,    -> pension law and its money
+regions             /    interest, migration     -> households in euros
 ```
 
-A question looks like this. It holds no code, and every change names its source:
+Until an experiment has passed, the paths come from official forecasts, with a low and a high version.
 
-```json
-{
-  "id": "ai-2030",
-  "question": "How far could AI move output, pay and labour's share by 2030?",
-  "engine": "0.1",
-  "changes": [
-    { "block": "ai-output", "lever": "reach", "value": { "low": 0.2, "middle": 0.3, "high": 0.5 }, "source": "Korinek and others 2026, table 1" }
-  ],
-  "ask": ["output", "pay", "labour_share"]
-}
-```
+**An example.** A US downturn hits a pensioner in Germany. The second calculator turns it into a path of German jobs and pay. The first turns that path into less
+money for the pension system, a smaller rise of pensions, and euros a month for one household.
 
-**How everything works together.** All blocks read and write one shared state: people by age, jobs, pay, prices, output by
-industry, budgets, trade, for every place and year. Blocks never call each other. The runner goes year by year and runs the
-blocks a question needs, so a war, a US downturn and a pension reform can stand in the same question. An event is a data file
-like a question. A **view** reads the state for one purpose: one household, one country page, one table.
+**Why not everything in one.**
 
-**How far can configuration go?** Three steps, and each new wish starts at the first:
+- Blocks that change the same data within one year get in each other's way. In a [small test](backtests/design-checks/block_order.mjs) the result depended on which
+  block ran first, and the books were up to 5% off.
+- An uncertain economy does not spoil a comparison, as long as both runs use the same path. With pay uncertain by 10%, a single person on 50,000 euros gains
+  2,080 to 2,810 euros a year under one programme. With a different pay in each run it would be -1,900 to 6,190 ([test](backtests/design-checks/paired_runs.mjs)).
+- The two can be built, checked and replaced apart. If the experiments fail, population, pensions and households still stand.
 
-1. **Change values.** Any lever of any block, as a number or a range. Covers most questions, no code.
-2. **Choose a method.** Where experts disagree, a block offers named variants (for example two ways to count what a tax rise
-   costs). The question picks one, or runs both.
-3. **Add a block.** Only when the mechanism does not exist yet. The runner stays as it is, and every question can use the block.
+**Feedback** (households spend less, so firms earn less) comes in when a replay shows that it makes results better. The blocks concerned are then repeated within
+the year until nothing moves.
 
-**What keeps it maintainable**
+**Nothing is counted twice.** A published effect of a budget cut already contains how households react. A block that uses it is never combined with a block that
+calculates the same reaction.
 
-- A block knows nothing about parties, elections or files. It names its levers with unit and limits, and has one function.
-- The runner has no special cases. If a question does not fit, a lever or block is missing, never an `if`.
-- Strict checks: unknown fields, values outside the limits and changes without a source are errors, with the reason.
-- Every question names the engine version, later the data edition too. A saved answer can be repeated exactly.
-- Known results are tests. Today: five party programmes against ZEW and three AI scenarios against the paper.
-- Every lever needs a question that uses it and a test that covers it. What nobody uses goes out.
-- When it grows: TypeScript with Zod for the checks, as in Zenarios, the tax rules as a shared package for both projects, and
-  Rust behind the same interface for the world model.
+## 3. Exact, range or switch
 
-## 8. Build order, each step with a pass mark
+| Part | How | What our checks and the research say |
+| --- | --- | --- |
+| Taxes, contributions, pension formulas | exact | 7 euros a year off for German employees without children |
+| Money within the first calculator | exact | adds up every year; what comes from outside has a named account |
+| Growing older, for people already born | narrow range | people aged 65 to 84: 4% off after 10 years, 10% after 20, mostly too low, because people live longer |
+| Births and migration | wide range | working age 4% and 7% off, children 8% and 18% |
+| Pay, jobs, prices | path with a range, from outside | even the IMF is only 7 to 12% better than an average |
+| Spread of a technology that is already visible | curve, about 5 points up or down, one to two years ahead | AI in EU firms 2026: 33.0% expected two years before, 28.5% one year before, 32.5% came |
+| How people and firms react | range from studies, by situation | size right within a third in only 4 of 18 past events |
+| Start of a technology, war, crisis, result of an election | switch in the question | at the end of 2023 no rule saw the AI wave |
+| The policy itself | the input, as written | several readings where the text is vague |
 
-Every step ends with something that can be used and with tests that all later versions must pass again.
+**How ranges are made.** Low and high are the 10% and 90% points, not hard limits. Uncertain values can hang together, so every answer shows its range twice: with
+values drawn separately and with values that move together. This decides a lot: for AI's effect on output by 2030 the sketch gives 2.6 to 12.6%, and 1.5 to 33% if the
+uncertain values move together ([test](backtests/design-checks/linked_draws.mjs)). Details are in [STANDARDS.md](STANDARDS.md).
 
-| Step | What we build | What it answers when done | Pass mark |
+## 4. From question to answer
+
+1. **A question is a data file:** what changes, by how much, when, where, from which source. A change is a number, a table (a tax curve, a list of who is covered) or a
+   named variant of a rule. A single party's wish never becomes a lever of its own.
+2. **A programme counts as written.** Numbers in the text are taken over. Where it is vague, a person sets a low, a middle and a high reading with the reason. A language
+   model may prepare this, but until a person has checked it the answer carries the lowest grade.
+3. **Effects come from a short checked list,** each with range, situation and a link to the notes. `research/effects.csv` is the evidence behind it, not the input.
+4. **Two runs on the same draws:** today's law and the change. Every measure also runs alone, because measures help or block each other.
+5. **The answer:** the difference, both ranges, the assumption that decides most, a grade (data, checks, replays, fit for this question) and the date after which it should
+   no longer be used. A language model may explain it, only with numbers from the run.
+
+The party's name has no effect. We do not guess coalitions or which promises will be kept.
+
+## 5. Build order
+
+Each step ends with something usable, and later versions have to pass its tests again.
+
+| Step | What we build | What you can ask then |
+| --- | --- | --- |
+| **0. Small foundation** | labels for amounts, figures with two dates, paired runs with ranges and scores, one check command | nothing new yet |
+| **1. People** | population by single age, 85 and older included; births, life expectancy and migration as ranges | How does a country age, and who can work? |
+| **2. German pensions** | pension law, money in and out, work and pay, typical lives; then five other countries | Where does today's system lead, is it enough, what would change it? |
+| **3. Households** | benefits, typical households, a view for one household | What does this programme mean for a household like mine? |
+| **4. Joined questions** | paths from experiments that have passed go into the first calculator | What do a US downturn, AI or a war mean for pensions and households here? |
+| **5. Reading programmes** | from a party programme to a list of changes, checked by a person | What does a whole programme do? |
+
+**Done when**
+
+- **Step 0:** the German taxes of the sketch give the same results in the new structure. The AI question shows both ranges. Impossible tax brackets and all planted mistakes
+  are refused.
+- **Step 1:** in 49 countries it scores better than today's [simple rule](backtests/population/cohort.py) for the working age, for 65 to 84 and for 85 and older, and the 80%
+  ranges hold in 70 to 90% of the cases.
+- **Step 2:** three things.
+  1. Fed with the real pay, jobs and people of each year, the law part gives the yearly rise of the pension value since 2005 within 0.1 points in every year, and the
+     contribution rate in the years in which no law fixed it. A [first try](backtests/design-checks/pension_formula.py) with two inputs is 0.65 points off on average.
+  2. In Austria, Sweden, the Netherlands, Denmark and France the pension of an average earner comes within 2 points of the OECD's figure.
+  3. The first predictions are published with ranges: the pension value of July 2027 (known in spring 2027), the contribution rate of 2028 (known in autumn 2027), then both
+     for 2030 and 2035.
+- **Step 3:** official calculators are met to the euro. Every household type that ZEW published, lowest pay included, is less than 25 euros a year off on average.
+- **Step 4:** the downturn of 2009 is replayed with the forecasts of early 2009, and German pension rises and contributions from 2009 to 2012 score better than "no downturn".
+- **Step 5:** for the German programmes of 2025 our readings span those of the four institutes, counted over the same taxes. The Dutch list of about 1,030 measures is found
+  and dated; that is the easy case, because parties and planning bureau settle the wording together.
+
+**Not a proof:** foreseeing the contribution rate of 2025. It is one number, and a law of 2018 made 18.6% the minimum until 2025.
+
+**Alongside, in its own session: the timeline.** [timeline/](timeline/README.md) collects past decisions and events and delivers the cases for replays, in this order: a
+trial with ten German events, then all of Germany with several agents at once, then the rest of the world once Germany is verified. Step 2 needs pension and labour law first.
+
+**Alongside: the public record.** We know how every past case ended, so only dated predictions prove accuracy. The [first ten](predictions/README.md) are from 25 December
+2026; each step adds its own.
+
+## 6. Experiments on the economy and the world
+
+| Experiment | Past cases | Has to beat | First hurdle |
 | --- | --- | --- | --- |
-| **0. Foundation** | shared state, checks, dated data store, the runner year by year, scoring | nothing yet, carries all the rest | the two blocks of the sketch run on it, same results |
-| **1. People** | population of every country by age: ageing exact, births and migration drawn | how countries age | 80% ranges hold in 80% of the cases for 49 countries |
-| **2. Pensions, Germany first** | work and pay (simple), pension rules, money, typical lives, then five other systems | question 1 | contribution rate 2025 closer than the government's reports of 2010, 2017 and 2020 |
-| **3. Households** | tax rules as a shared package, benefits, typical households with weights | question 2, and the **household tool** | seven German programmes including low incomes: within 1 point of ZEW per tenth |
-| **4. A country's economy** | jobs, pay, prices, budget, effect sizes by situation | what a law does to a country | the outcome inside our range in 4 of 5 past events, closer than "no effect" in 4 of 5 |
-| **5. AI and technology** | spread, jobs, pay, state income | question 3 | computers from 1995 and robots from 1994 beat "nothing changes" |
-| **6. The connected world** | trade and energy between countries, events: war, tariffs, a US downturn | question 4 | Ukraine 2022, Russian gas and the Swiss franc beat "same miss for all" |
-| **7. Regions** | large regions, then exposure by district | where it hits | better than each region's own trend |
-| **8. Reading programmes** | party programme to list of changes, checked by a person | whole programmes of any party | the Dutch list of about 1,030 measures found and dated |
+| Budgets and laws: growth, jobs | [324 budget changes](research/data-sources/fiscal-change-records.md) in 31 economies, 1978 to 2020 | "no effect" and "the same effect everywhere" | the list exists only as tables in an IMF paper; commercial reuse needs permission |
+| Technology: spread, jobs, pay | computers from 1995, robots from 1994, AI in firms since 2021 | "no change" and "the same trend" | the start of a wave stays a switch |
+| Trade, energy, war | US downturns, Ukraine 2022, Russian gas, Swiss franc 2015, tariffs 2018 and 2025 | "the same miss for all countries" | trade tables from the OECD; the free GTAP 10 archive may be used, republishing it is unclear |
+| Regions | jobs in about 1,200 European districts since 2014 | each region's own trend | offices overwrite old figures |
 
-**Runs next to all steps:** the public record. A dated prediction is the only proof of accuracy, and its clock starts when it is
-written down. The [first ten](predictions/README.md) are from 25 December 2026; each step adds its own.
+Rules for all of them:
 
-**What we can build now:** steps 0 to 3. The data is free, the rules are law, and most of the code exists in Zenarios. Steps 4 to
-6 start as experiments and become blocks only if they pass. If they fail, the first four steps still stand: ageing, pensions,
-taxes and households for real countries.
+1. Cases are split before anyone looks at results: one part to learn from, one to choose with, and a locked part that is opened once.
+2. The famous cases shaped our design. They are examples, not proof.
+3. The score counts the distance from the outcome and the width of the range, so a wide range costs points.
+4. Effects published after the event are switched off (`source_year` in `effects.csv`).
+5. How the central bank reacts, whether there is spare capacity and whether debt raises interest rates are separate scenarios. They are not mixed into one range.
+6. An experiment is a folder with a script and a result. Only when it passes does its path go into the first calculator.
 
-**One date to keep in mind:** the French presidential election on 18 April and 2 May 2027. The French income tax of three
-candidates is already calculated on the Zenarios website, so France is the natural second country for step 3.
+## 7. Not in this plan
 
-## 9. Cases to try first
+- One system of equations for the whole world.
+- Results by income tenth. They need household records (SOEP, EU-SILC) that may not be used commercially.
+- The French election of 2027. The French page of Zenarios goes its own way.
+- A general language for laws. Each country's law is its own code.
+- Our own growth forecast as a product.
+- What nothing needs yet: converting currencies, a store for results, automatic reruns, an invented test country, answers calculated in advance. Each has a trigger in
+  [STANDARDS.md](STANDARDS.md).
 
-The tests for steps 3 to 6. The full list with what is done is in [EXPERIMENTS.md](EXPERIMENTS.md).
+## 8. What has to be set up
 
-| Case | Said beforehand | What came | Tests |
-| --- | --- | --- | --- |
-| Seven German programmes 2025 | results from ZEW, ifo, DIW, IW | | households, then budget |
-| Ten Dutch programmes 2025 | CPB: about 1,030 measures in, 40 results per party out | | everything at country level |
-| German minimum wage 2015 | 426,000 to 911,000 jobs lost | 0 to 260,000 | households, jobs |
-| Budget cuts in Europe 2010 | misses unrelated to the cuts | 1.1% of GDP lost per 1% cut, on top of the forecast | slump or boom |
-| Germany without Russian gas 2022 | 0.5 to 12.7% of GDP lost | 0 to 4.1% | industry links |
-| Swiss franc 2015 | growth -0.5 or 0.9% | 1.5%; factory jobs -4% | currency, exports |
-| US tariffs 2025 | prices +2.3% | +0.5 to 1.0% | trade, who pays |
-| AI in Germany, the US and India | nothing to compare yet | | dials; a dated live record |
+| What | For | State |
+| --- | --- | --- |
+| Population by single age, 49 countries | step 1 | here, from Eurostat, up to age 99; only in today's revised version, old editions were not kept |
+| Pension value, contribution rate, average pay, life tables since the 1950s | step 2 | in Zenarios. One pay figure was still provisional and made a test look 3 points wrong |
+| Income and spending of the pension system by year | step 2 | published by the pension insurance, to be fetched |
+| German pension and tax rules as code | steps 0, 2, 3 | in Zenarios, which is private. This repository is public, so nothing is copied before the owner agrees |
+| Benefits | step 3 | missing, the largest piece. The EU's open model EUROMOD could supply some; licence to be confirmed |
+| Effect sizes | experiments | 1,023 rows of evidence, 74% of them without a range and in 54 units; about 70 ranges proposed in two summaries are the start of the checked list |
+| Who buys from whom: 80 economies, 50 industries | experiments | one free OECD file |
+| Past decisions with date and size | replays | being built in `timeline/` |
+| Second place for raw copies | everything | missing; so far they exist on one Mac only |
 
-The bar is high: in 7 of 18 past events "no effect" was closer than the best-known forecast. In every replay all effect
-sizes published after the event are switched off (`source_year` in `effects.csv`), or the engine would know the answer.
+Licences: Eurostat is free with credit, for commercial use without the rows for countries outside the EU, EFTA and the candidates. IMF figures need permission for commercial use.
 
-## 10. Risks
+## 9. What we reuse
 
-- **False precision.** One number without a range would be the fastest way to lose trust.
-- **Politics.** Same rules, order and length for every party, all inputs open, no scores, no advice on whom to vote for.
+- **Zenarios:** tax rules for 38 countries (most within 0.75 to 2 points of the OECD's figures, 63 German payslips to the cent), German pension rules, repeatable random numbers,
+  readers for World Bank, OECD and Eurostat data, 400 German districts. Not its projection engine: it follows one household and knows no economy around it.
+- **PaperScores:** the Rust service with its job queue, batch calls to language models, spending limit and the check that every quote really stands in the source. That is the
+  machine for reading programmes and studies.
+- **Open models:** the World Bank's country models and solver, the Federal Reserve's US model as a check, the Bank of England's package for scoring forecasts.
+
+## 10. Speed
+
+- **First calculator:** TypeScript. The German tax rules handle 2.6 million people a second on one core.
+- **Second calculator:** a simple pass through 80 countries and 50 industries takes 26 ms in Rust. With prices, demand and wages that adjust it takes about
+  [4 times as long](backtests/design-checks/trade_solver.rs), measured with made-up data. 10,000 variants over ten years are then a matter of roughly 25 minutes on this Mac.
+- So experiments run beforehand and store their paths. Sliders work on the first calculator or on stored paths. The two programs exchange one file per question.
+- We do not simulate every single person: the research shows no gain for growth forecasts, and typical households are enough for taxes.
+
+## 11. Risks
+
+- **False precision.** One number without a range, or a range that is too narrow, would be the fastest way to lose trust.
+- **Knowing the end.** Our design was made by people who know what happened. Locked cases and dated predictions are the answer to that.
+- **Too much foundation.** Step 0 ends when pensions can start.
+- **Wrong inputs.** A replay with wrong figures proves the wrong thing. Even official growth figures move for years: in 35 rich countries today's figure is 0.7 points away,
+  on average, from the one published two years after the event ([check 8](backtests/README.md)).
 - **Fixed effects.** An effect learned in one crisis failed in the next period (backtest 2).
-- **Old data.** Regional figures are overwritten by the offices. We save dated copies from day one.
-- **Licences.** IMF figures need permission for commercial reuse; household records are for research only.
+- **Politics.** Same rules, order and length for every party, all inputs open, no scores, no advice on whom to vote for.
+- **Old data and licences.** Offices overwrite regional figures, so we save dated copies from day one. Household records are for research only.
