@@ -19,7 +19,7 @@
   money_exchange_rate_wages none → 1; money_exchange_rate_claims none → 0.5; special_fund_size none → 95 DM. 10 expectations
 - **1990-10-03** [The GDR joins the Federal Republic, federal law applies in the east from 3 October 1990](../events/DE/1990-09-unification-treaty.md) (DE, draft)
   federal_law_in_east 0 → 1; vat_share_eastern_states none → 0.55 from 1991-01-01; vat_share_eastern_states 0.55 → 0.60 from 1992-01-01; vat_share_eastern_states 0.60 → 0.65 from 1993-01-01; vat_share_eastern_states 0.65 → 0.70 from 1994-01-01. 4 expectations
-- **1990-12-02** [CDU/CSU and FDP win the first federal election after unification](../events/DE/1990-12-federal-election.md) (DE, draft)
+- **1990-12-02** [CDU/CSU and FDP win the first federal election after unification](../events/DE/1990-12-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 1991
@@ -43,7 +43,7 @@
 
 ## 1994
 
-- **1994-10-16** [CDU/CSU and FDP keep their majority in the federal election](../events/DE/1994-10-federal-election.md) (DE, draft)
+- **1994-10-16** [CDU/CSU and FDP keep their majority in the federal election](../events/DE/1994-10-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 1995
@@ -73,7 +73,7 @@
 
 - **1998-07-01** [Germany decides that longer lives will slow down the yearly pension rise](../events/DE/1997-12-pension-demographic-factor.md) (DE, draft)
   pension_demographic_factor 0 → 1 from 1999-07-01; pension_net_level_floor none → 0.64 from 1999-07-01; child_year_value 0.75 → 0.85; child_year_value 0.85 → 0.90 from 1999-07-01; child_year_value 0.90 → 1 from 2000-07-01; women_earliest_pension_age 60 → 62 from 2012-01-01. 7 expectations
-- **1998-09-27** [SPD and Greens win the federal election and replace CDU/CSU and FDP](../events/DE/1998-09-federal-election.md) (DE, draft)
+- **1998-09-27** [SPD and Greens win the federal election and replace CDU/CSU and FDP](../events/DE/1998-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 1999
@@ -115,7 +115,7 @@
   east_special_grants 14 DM → 10.532613; east_investment_aid 6.6 DM → 0; east_special_grants 10.532613 → 10.481484 from 2006-01-01; east_special_grants 10.481484 → 10.379225 from 2007-01-01; east_special_grants 10.379225 → 10.225838 from 2008-01-01; east_special_grants 10.225838 → 9.510029 from 2009-01-01; east_special_grants 9.510029 → 8.743091 from 2010-01-01; east_special_grants 8.743091 → 8.027283 from 2011-01-01; east_special_grants 8.027283 → 7.260345 from 2012-01-01; east_special_grants 7.260345 → 6.544536 from 2013-01-01; east_special_grants 6.544536 → 5.777598 from 2014-01-01; east_special_grants 5.777598 → 5.06179 from 2015-01-01; east_special_grants 5.06179 → 4.294852 from 2016-01-01; east_special_grants 4.294852 → 3.579043 from 2017-01-01; east_special_grants 3.579043 → 2.812105 from 2018-01-01; east_special_grants 2.812105 → 2.096297 from 2019-01-01. 3 expectations
 - **2002-04** [Germany bans new nuclear plants and limits the running ones to about 32 years](../events/DE/2001-12-nuclear-exit.md) (DE, draft)
   nuclear_operating_years none → 32. 1 expectations
-- **2002-09-22** [SPD and Greens keep their majority in the federal election](../events/DE/2002-09-federal-election.md) (DE, draft)
+- **2002-09-22** [SPD and Greens keep their majority in the federal election](../events/DE/2002-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 2003
@@ -148,7 +148,7 @@
   tuition_fee_ban 1 → 0. 0 expectations
 - **2005-07-01** [German pensions rise more slowly when there are more pensioners per contributor](../events/DE/2004-06-pension-sustainability-factor.md) (DE)
   pension_sustainability_weight none → 0.25. 3 expectations
-- **2005-09-18** [An early federal election leads to a government of CDU/CSU and SPD](../events/DE/2005-09-federal-election.md) (DE, draft)
+- **2005-09-18** [An early federal election leads to a government of CDU/CSU and SPD](../events/DE/2005-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 2006
@@ -188,7 +188,7 @@
   basic_allowance 7664 → 7834 from 2009-01-01; basic_allowance 7834 → 8004 from 2010-01-01; lowest_income_tax_rate 0.15 → 0.14 from 2009-01-01; one_off_payment_per_person none → 100 from 2009; car_scrap_bonus none → 2500. 4 expectations
 - **2009-02-01** [Germany pays half of employers' social contributions on short-time work in the financial crisis](../events/DE/2009-02-short-time-work.md) (DE, draft)
   short_time_refund_share none → 0.5; short_time_staff_share 0.33 → none. 2 expectations
-- **2009-09-27** [CDU/CSU and FDP win the federal election](../events/DE/2009-09-federal-election.md) (DE, draft)
+- **2009-09-27** [CDU/CSU and FDP win the federal election](../events/DE/2009-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 2010
@@ -222,7 +222,7 @@
   childcare_right_from_age 3 → 1. 5 expectations
 - **2013-08-01** [Germany pays parents who do not use public day care](../events/DE/2012-11-stay-home-benefit.md) (DE, ended 2015-07-21, draft)
   stay_home_benefit none → 100; stay_home_benefit 100 → 150 from 2014-08-01. 4 expectations
-- **2013-09-22** [The FDP leaves parliament, CDU/CSU and SPD form the government](../events/DE/2013-09-federal-election.md) (DE, draft)
+- **2013-09-22** [The FDP leaves parliament, CDU/CSU and SPD form the government](../events/DE/2013-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 2014
@@ -260,7 +260,7 @@
   pension_extra_earnings_limit 5400 → 6300 from 2017-07-01; pension_extra_earnings_taken none → 0.4 from 2017-07-01. 4 expectations
 - **2017-04-01** [Germany limits agency work with one firm to 18 months and requires equal pay after nine](../events/DE/2016-10-agency-work.md) (DE, draft)
   agency_work_months none → 18. 1 expectations
-- **2017-09-24** [The AfD enters parliament, CDU/CSU and SPD go on governing after 171 days](../events/DE/2017-09-federal-election.md) (DE, draft)
+- **2017-09-24** [The AfD enters parliament, CDU/CSU and SPD go on governing after 171 days](../events/DE/2017-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 2018
@@ -302,7 +302,7 @@
   basic_pension_years none → 33; basic_pension_income_limit_single none → 1250. 4 expectations
 - **2021-01-01** [Germany raises the planned CO2 price for heating and transport before it starts](../events/DE/2020-10-higher-co2-price.md) (DE, draft)
   co2_price_heat_transport none → 25; co2_price_heat_transport 25 → 30 from 2022-01-01; co2_price_heat_transport 30 → 35 from 2023-01-01; co2_price_heat_transport 35 → 45 from 2024-01-01; co2_price_heat_transport 45 → 55 from 2025-01-01. 2 expectations
-- **2021-09-26** [SPD, Greens and FDP replace CDU/CSU and SPD after the federal election](../events/DE/2021-09-federal-election.md) (DE, draft)
+- **2021-09-26** [SPD, Greens and FDP replace CDU/CSU and SPD after the federal election](../events/DE/2021-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 2022
@@ -360,7 +360,7 @@
   property_tax_base_rate_homes 0.0035 → 0.00034. 1 expectations
 - **2025-01-01** [Germany raises the income tax allowance and shifts the tax curve for 2025 and 2026](../events/DE/2024-12-income-tax-relief.md) (DE)
   basic_allowance 11784 → 12096; second_zone_from 17005 → 17443; top_rate_from 66760 → 68480; solidarity_free_tax 18130 → 19950; basic_allowance 12096 → 12348 from 2026-01-01; second_zone_from 17443 → 17799 from 2026-01-01; top_rate_from 68480 → 69878 from 2026-01-01; solidarity_free_tax 19950 → 20350 from 2026-01-01. 5 expectations
-- **2025-02-23** [An early federal election leads to a government of CDU/CSU and SPD](../events/DE/2025-02-federal-election.md) (DE, draft)
+- **2025-02-23** [An early federal election leads to a government of CDU/CSU and SPD](../events/DE/2025-02-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 - **2025-03** [Germany loosens its debt rule for defence and the states and allows a 500 billion euro fund](../events/DE/2025-03-debt-rule-change.md) (DE, draft)
   defence_outside_debt_rule_from none → 0.01; structural_deficit_limit_states 0 → 0.0035; special_fund_size none → 500. 2 expectations
