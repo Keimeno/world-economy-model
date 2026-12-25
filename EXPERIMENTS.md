@@ -43,7 +43,7 @@ Cases are split before anyone looks at results: learn, choose, and a locked part
 
 ## Next, for the weights
 
-What counts how much, by kind of question and years ahead ([decision 19](DECISIONS.md)).
+What counts how much, by kind of question and years ahead ([decision 22](DECISIONS.md)).
 
 | Question | Test | Cases |
 | --- | --- | --- |

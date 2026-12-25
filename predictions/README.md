@@ -1,5 +1,7 @@
 # Predictions with a date
 
+> **Every month:** the [three-way log](log/README.md) asks a simple rule, our model and an AI the same questions about diesel, prices and unemployment in seven countries, and scores them alike.
+
 A prediction counts only if it was written down before the outcome, with a range, next to a simple rule, and is scored
 later. This is our record. **Rows in [predictions.csv](predictions.csv) are never changed after the day they were made**; only
 the column `outcome` is filled in. New predictions get new rows. The ranges are meant to hold in 80% of cases.

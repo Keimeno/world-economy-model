@@ -20,4 +20,5 @@
 - `engine/`: a question is data in `questions/`, a mechanism is a block in `modules/`, the runner has no special cases. Run
   `node --test engine/test.mjs` after every change.
 - `predictions/predictions.csv`: never change a row after the day it was made; only fill in `outcome`. New predictions get new
-  rows, and their numbers come from tested rules, not from a language model.
+  rows, and their numbers come from tested rules, not from a language model. The one exception is the contest in `predictions/log/`: there the AI answers too, in
+  `answers-ai.csv` only, without having seen the other answers.

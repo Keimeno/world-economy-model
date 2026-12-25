@@ -87,3 +87,6 @@ write protection.
 Why: the German tax and pension rules exist in it, they handle 2.6 million people a second, and one language needs no bridge. Rust comes with the experiments on world trade, where it was 11 times faster.
 
 **20. German rules from Zenarios move into this public repository.** Owner.
+
+**21 and 22. Two numbers corrected.** The numbers 18 and 19 were given twice on this day. From now on the three answers for every prediction are decision 21, and the measured weights are decision 22. The texts above stay as they are.
+The log runs since 25 December 2026: [predictions/log](predictions/log/README.md).

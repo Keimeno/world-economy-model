@@ -1,6 +1,7 @@
 // The three-way prediction log: simple rule, our model and AI answer the same dated questions and are scored alike.
 //   node predictions/log/log.mjs test      how the rules did on the past; the last years were looked at once, after choosing
 //   node predictions/log/log.mjs ask       writes today's questions with the answers of the simple rule and our model
+//   node predictions/log/log.mjs ai <model> <answers.csv> ...    takes in the AI's answers of the same day, each one and the middle of all
 //   node predictions/log/log.mjs score     enters outcomes that have come out and prints who is ahead
 //   node predictions/log/log.mjs check     nothing changed afterwards, every answer complete and in order
 // Rows are only added. The AI's answers come from agents that see the questions and the past figures, never these answers (README.md).
@@ -106,6 +107,23 @@ function ask(today) {
   return questions.length;
 }
 
+/** Joins independent runs of an AI: the middle of the lows, of the middles and of the highs. */
+export function join3(runs, open) {
+  const by = runs.map((r) => new Map(r.map((a) => [a.id, a]))), bad = [], rows = [];
+  for (const id of open) {
+    const each = by.map((m) => m.get(id));
+    each.forEach((a, i) => { if (!a || !["low", "middle", "high"].every((k) => a[k] !== "" && Number.isFinite(+a[k])) || +a.low > +a.middle || +a.middle > +a.high) bad.push(`run ${i + 1}: ${id} is missing or not in order`); });
+    if (each.every(Boolean)) rows.push({ id, runs: each, low: median(each.map((a) => +a.low)), middle: median(each.map((a) => +a.middle)), high: median(each.map((a) => +a.high)) });
+  }
+  return { bad, rows };
+}
+function takeIn(today, model, files) {
+  const open = read("questions").filter((q) => q.asked === today && !read("answers-ai").some((a) => a.question === q.id)).map((q) => q.id), { bad, rows } = join3(files.map((f) => readCsv(readFileSync(f, "utf8"))), open);
+  if (bad.length) throw new Error(`nothing taken in:\n  ${bad.join("\n  ")}`);
+  add("answers-ai", rows.flatMap((r) => [{ question: r.id, by: "AI", made: today, low: r.low, middle: r.middle, high: r.high, model, why: `middle of ${files.length} runs` }, ...r.runs.map((a, i) => ({ question: r.id, by: `AI run ${i + 1}`, made: today, low: a.low, middle: a.middle, high: a.high, model, why: a.why }))]));
+  return rows.length;
+}
+
 function outcomes(today) {
   const d = data(), have = new Set(read("outcomes").map((o) => o.question)), rows = [];
   for (const q of read("questions")) { const v = d[q.series][q.place]?.get(q.time), key = `${q.series === "inflation" ? "price_index" : q.series} ${q.place} ${q.time}`; if (v !== undefined && !have.has(q.id) && !d.soft.has(key)) rows.push({ question: q.id, value: q.series === "diesel" ? v.toFixed(0) : v.toFixed(2), published_by: d.name, entered: today }); }
@@ -142,6 +160,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
     console.log("score on 2022 to 2026, simple rule = 1; share of cases inside the 80% range\n");
     for (const { topic, h, simple, model, tried } of Object.values(choose(data()))) console.log(`${topic.padEnd(13)}${String(h).padStart(3)} ${TOPICS[topic].name.padEnd(7)} chosen part ${(model.s / simple.s).toFixed(2)}  locked part ${(model.locked.score / simple.locked.score).toFixed(2)}  inside: simple ${(100 * simple.locked.inside).toFixed(0)}%, model ${(100 * model.locked.inside).toFixed(0)}%  ${model.m.locked.length} cases, ${tried} tried: ${model.name}`);
   } else if (cmd === "ask") console.log(`${ask(today)} questions written`);
+  else if (cmd === "ai") console.log(`${takeIn(today, process.argv[3], process.argv.slice(4))} questions answered by the AI`);
   else if (cmd === "score") {
     console.log(`${outcomes(today)} new outcomes`);
     for (const g of table(read("questions"), [...read("answers"), ...read("answers-ai").filter((a) => a.by === "AI")], read("outcomes"))) console.log(`${g.group.padEnd(26)} ${g.settled} settled, ${g.times} different dates   ${Object.entries(g.share).map(([b, s]) => `${b} ${s.toFixed(2)}`).join("   ")}`);
