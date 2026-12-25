@@ -53,3 +53,18 @@ and say so.
 3. **Forecast, locked part:** the average miss is smaller than the report's for the pension value and for the covering rate, and 80% ranges hold in 70 to 90% of the cases.
 
 If 1 and 2 hold but 3 does not, we say that our forecast is no better than the government's, publish it with ranges taken from the real misses, and name what is missing.
+
+## Additions, 25 December 2026, still before any result
+
+Made after the parts were built and before the first replay was run. All of them make the test stricter or fill a gap.
+
+1. **Choosing uses only outcomes up to 2015.** The reports of 2005 to 2014 also have outcomes from 2016 on, the same years the locked reports are scored on. So the choice counts only what a forecaster
+   could have known at the end of 2015. The choice with all outcomes of the open reports is shown next to it.
+2. **Covering rate** = rate x (spending - income other than contributions) / contributions. Contributions include those for children and for the unemployed; federal subsidies are taken as they are. The same
+   formula holds for our forecast, the report and the outcome. The outcome of a year comes from the first report that prints its closed accounts.
+3. **Pension value** is compared as a level in percent, and for next year also as the rise in points.
+4. **Ranges,** two candidates, chosen on the open reports by the range score: from draws (pay, contributors, points per person, with errors learned from years before the report), or from the misses of the same
+   method in earlier reports that were known by then.
+5. **Known look-ahead that stays:** population and employees only in today's revised figures; one pay survey published in 2008 used for the reports of 2005 to 2007 (measured: hardly any effect); the settings of
+   the population and work blocks were chosen on other countries or on starts up to 2000, partly with later outcomes (measured: hardly any effect). Two builders had seen German results of open years.
+6. **The locked part is run once.** The script refuses a second run unless a reason is given, and every run is logged.
