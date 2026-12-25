@@ -1,0 +1,1320 @@
+year,level,code,name,forecast_made,jobs_before,forecast_growth_pct,band_low_pct,band_high_pct,actual_growth_pct
+2016,state,,Schleswig-Holstein,2016-04,915500,2.7,1.8,3.6,2.86
+2016,state,,Hamburg,2016-04,915900,2.8,1.5,4,2.27
+2016,state,,Niedersachsen,2016-04,2790600,2.4,1.3,3.6,1.80
+2016,state,,Bremen,2016-04,312700,2.1,1.2,3,2.43
+2016,state,,Nordrhein-Westfalen,2016-04,6445500,2.1,0.9,3.2,2.08
+2016,state,,Hessen,2016-04,2416100,2.3,1.4,3.2,2.31
+2016,state,,Rheinland-Pfalz,2016-04,1344800,1.8,0.8,2.9,1.60
+2016,state,,Baden-Württemberg,2016-04,4367000,2.2,1.1,3.2,2.33
+2016,state,,Bayern,2016-04,5185000,2.5,1.3,3.7,2.55
+2016,state,,Saarland,2016-04,377500,1.3,0.3,2.3,0.82
+2016,state,,Berlin,2016-04,1315200,3.4,2.1,4.6,4.22
+2016,state,,Brandenburg,2016-04,803400,1.8,0.5,3.2,1.68
+2016,state,,Mecklenburg-Vorpommern,2016-04,548900,1.3,0.1,2.4,1.28
+2016,state,,Sachsen,2016-04,1530000,1.8,0.5,3,1.78
+2016,state,,Sachsen-Anhalt,2016-04,775500,1.1,0.2,2,1.21
+2016,state,,Thüringen,2016-04,785400,1.2,0.2,2.3,1.16
+2016,district,30,Greifswald Mecklenburg-Vorpommern,2016-04,79000,1.1,-0.4,2.7,1.77
+2016,district,31,Neubrandenburg Mecklenburg-Vorpommern,2016-04,90700,0.7,-0.6,2,1.10
+2016,district,32,Rostock Mecklenburg-Vorpommern,2016-04,150800,2,1.1,3,1.33
+2016,district,33,Schwerin Mecklenburg-Vorpommern,2016-04,158500,0.8,-0.3,1.9,0.95
+2016,district,34,Stralsund Mecklenburg-Vorpommern,2016-04,69900,1.7,0.6,2.9,1.57
+2016,district,35,Cottbus Brandenburg,2016-04,208400,1.2,0,2.5,1.15
+2016,district,36,Eberswalde Brandenburg,2016-04,84900,2.4,1.2,3.4,1.41
+2016,district,37,Frankfurt (Oder) Brandenburg,2016-04,127600,1.7,0.2,3.2,1.72
+2016,district,38,Neuruppin Brandenburg,2016-04,157800,1.6,-0.1,3.3,1.46
+2016,district,39,Potsdam Brandenburg,2016-04,224700,2.4,1.4,3.5,2.40
+2016,district,41,Bernburg Sachsen-Anhalt,2016-04,61600,0.6,-0.5,1.9,0.97
+2016,district,42,Dessau-Roßlau-Wittenberg Sachsen-Anhalt,2016-04,129400,0.5,-0.9,1.8,0.62
+2016,district,43,Halberstadt Sachsen-Anhalt,2016-04,71800,1.4,0.4,2.5,1.25
+2016,district,44,Halle Sachsen-Anhalt,2016-04,161800,1.5,0.5,2.5,1.61
+2016,district,45,Magdeburg Sachsen-Anhalt,2016-04,191200,0.9,-0.2,2,1.52
+2016,district,46,Weißenfels Sachsen-Anhalt,2016-04,56000,2,0.7,3,2.14
+2016,district,47,Sangerhausen Sachsen-Anhalt,2016-04,40400,1,0,2.2,1.24
+2016,district,48,Stendal Sachsen-Anhalt,2016-04,63300,0.6,-0.8,1.9,-0.16
+2016,district,71,Annaberg-Buchholz Sachsen,2016-04,111900,1.8,0.8,2.7,1.52
+2016,district,72,Bautzen Sachsen,2016-04,191300,1.7,0.4,3.1,1.62
+2016,district,73,Chemnitz Sachsen,2016-04,112200,1.1,0.1,2,1.43
+2016,district,74,Dresden Sachsen,2016-04,247500,1.8,0.6,3,2.26
+2016,district,75,Leipzig Sachsen,2016-04,249300,2.7,1.6,3.8,2.93
+2016,district,76,Oschatz Sachsen,2016-04,144300,1.5,0.1,3,1.80
+2016,district,77,Pirna Sachsen,2016-04,75500,2.1,0.8,3.4,1.32
+2016,district,78,Plauen Sachsen,2016-04,79200,1.3,0.6,2,1.26
+2016,district,79,Riesa Sachsen,2016-04,86400,1.5,0.6,2.4,1.62
+2016,district,80,Freiberg Sachsen,2016-04,109600,1.8,0.6,3,1.00
+2016,district,92,Zwickau Sachsen,2016-04,122800,1.1,0.1,2,0.73
+2016,district,93,Erfurt Thüringen,2016-04,213700,1.3,0,2.6,2.11
+2016,district,94,Altenburg-Gera Thüringen,2016-04,123100,0.5,-0.5,1.5,0.32
+2016,district,95,Gotha Thüringen,2016-04,82800,1.1,-0.2,2.5,0.97
+2016,district,96,Jena Thüringen,2016-04,116100,1.1,-0.3,2.5,1.12
+2016,district,97,Nordhausen Thüringen,2016-04,85500,2.1,0.8,3.4,1.17
+2016,district,98,Suhl Thüringen,2016-04,164200,1.5,0.5,2.5,0.67
+2016,district,111,Bad Oldesloe Schleswig-Holstein,2016-04,124100,2.7,1.8,3.6,2.98
+2016,district,115,Elmshorn Schleswig-Holstein,2016-04,170400,3.2,2.5,3.9,3.70
+2016,district,119,Flensburg Schleswig-Holstein,2016-04,148100,3.1,2.2,4.1,2.70
+2016,district,123,Hamburg Hamburg,2016-04,915900,2.8,1.7,3.8,2.27
+2016,district,127,Heide Schleswig-Holstein,2016-04,75000,1.5,0.7,2.3,1.60
+2016,district,131,Kiel Schleswig-Holstein,2016-04,143000,2,1,3.1,1.89
+2016,district,135,Lübeck Schleswig-Holstein,2016-04,146600,2.8,1.7,3.8,3.00
+2016,district,139,Neumünster Schleswig-Holstein,2016-04,108300,3.1,2.3,4.1,3.60
+2016,district,211,Braunschweig-Goslar Niedersachsen,2016-04,238500,1.6,0,3.1,0.92
+2016,district,214,Bremen-Bremerhaven Bremen/Niedersachsen,2016-04,336800,1.8,0.9,2.7,2.43
+2016,district,221,Celle Niedersachsen,2016-04,100100,1.8,0.5,3.1,0.70
+2016,district,224,Emden-Leer Niedersachsen,2016-04,149900,3.2,1.6,4.8,1.67
+2016,district,231,Göttingen Niedersachsen,2016-04,167900,2.2,1,3.4,1.67
+2016,district,234,Hameln Niedersachsen,2016-04,113800,2.1,1.1,3.2,1.67
+2016,district,237,Hannover Niedersachsen,2016-04,483000,2.2,0.9,3.4,1.93
+2016,district,241,Helmstedt Niedersachsen,2016-04,181100,1.9,-0.4,4.3,0.77
+2016,district,244,Hildesheim Niedersachsen,2016-04,116900,2.4,1.4,3.3,2.05
+2016,district,251,Lüneburg-Uelzen Niedersachsen,2016-04,153000,2.9,1.6,4.1,2.55
+2016,district,257,Nordhorn Niedersachsen,2016-04,171000,3.6,2.3,4.9,2.75
+2016,district,261,Oldenburg-Wilhelmshaven Niedersachsen,2016-04,256100,2.5,1.4,3.7,2.03
+2016,district,264,Osnabrück Niedersachsen,2016-04,207700,2.5,1.3,3.7,1.93
+2016,district,267,Stade Niedersachsen,2016-04,156000,2.5,1.3,3.7,1.60
+2016,district,274,Vechta Niedersachsen,2016-04,124200,3.7,2.3,5.2,3.14
+2016,district,277,Nienburg-Verden Niedersachsen,2016-04,147300,2.6,1.6,3.7,1.56
+2016,district,311,Aachen-Düren Nordrhein-Westfalen,2016-04,345500,2.4,1.3,3.5,2.60
+2016,district,315,Bergisch Gladbach Nordrhein-Westfalen,2016-04,231900,2,1,3,2.11
+2016,district,317,Bielefeld Nordrhein-Westfalen,2016-04,306400,2.8,1.7,3.9,3.17
+2016,district,321,Bochum Nordrhein-Westfalen,2016-04,170000,1,0.3,1.7,1.12
+2016,district,323,Bonn Nordrhein-Westfalen,2016-04,315000,2.4,1,3.8,2.70
+2016,district,325,Brühl Nordrhein-Westfalen,2016-04,186600,2.4,1.1,3.5,2.47
+2016,district,327,Coesfeld Nordrhein-Westfalen,2016-04,199800,3.2,1.9,4.4,2.65
+2016,district,331,Detmold Nordrhein-Westfalen,2016-04,107700,1.4,0.4,2.4,0.84
+2016,district,333,Dortmund Nordrhein-Westfalen,2016-04,219300,2.1,0.8,3.5,2.92
+2016,district,337,Düsseldorf Nordrhein-Westfalen,2016-04,391900,2.3,1.4,3.3,2.70
+2016,district,341,Duisburg Nordrhein-Westfalen,2016-04,165600,1.3,0.3,2.4,1.09
+2016,district,343,Essen Nordrhein-Westfalen,2016-04,235300,2,0.8,3.2,1.78
+2016,district,345,Gelsenkirchen Nordrhein-Westfalen,2016-04,109600,0.8,-0.5,2.1,1.19
+2016,district,347,Hagen Nordrhein-Westfalen,2016-04,172000,1.3,0.2,2.4,1.05
+2016,district,351,Hamm Nordrhein-Westfalen,2016-04,175400,2.9,1.5,4.3,2.45
+2016,district,353,Herford Nordrhein-Westfalen,2016-04,211700,1.8,0.9,2.7,1.46
+2016,district,355,Iserlohn Nordrhein-Westfalen,2016-04,156200,1.9,0.7,3.2,1.22
+2016,district,357,Köln Nordrhein-Westfalen,2016-04,525900,2.7,1.5,3.9,2.74
+2016,district,361,Krefeld Nordrhein-Westfalen,2016-04,171600,1.7,0.8,2.8,1.92
+2016,district,364,Mettmann Nordrhein-Westfalen,2016-04,178300,1.5,0.5,2.5,1.63
+2016,district,365,Mönchengladbach Nordrhein-Westfalen,2016-04,234100,1.8,0.6,2.9,1.92
+2016,district,367,Ahlen-Münster Nordrhein-Westfalen,2016-04,245200,2.2,1,3.4,2.00
+2016,district,371,Oberhausen Nordrhein-Westfalen,2016-04,122200,1.4,0,2.8,0.90
+2016,district,373,Paderborn Nordrhein-Westfalen,2016-04,155400,1.7,0.6,2.8,1.99
+2016,district,375,Recklinghausen Nordrhein-Westfalen,2016-04,159500,0.9,-0.6,2.3,0.63
+2016,district,377,Rheine Nordrhein-Westfalen,2016-04,147200,3.3,2.2,4.4,2.99
+2016,district,381,Siegen Nordrhein-Westfalen,2016-04,165500,1.9,0.8,3,1.69
+2016,district,383,Meschede-Soest Nordrhein-Westfalen,2016-04,206100,2.2,1.1,3.3,1.60
+2016,district,387,Wesel Nordrhein-Westfalen,2016-04,222400,2.2,0.9,3.5,2.02
+2016,district,391,Solingen-Wuppertal Nordrhein-Westfalen,2016-04,212200,1.6,0.5,2.7,1.79
+2016,district,411,Bad Hersfeld-Fulda Hessen,2016-04,134100,2.5,1.3,3.7,2.54
+2016,district,415,Darmstadt Hessen,2016-04,262400,2.7,1.6,3.9,2.78
+2016,district,419,Frankfurt Hessen,2016-04,542800,2.1,0.8,3.3,2.03
+2016,district,427,Gießen Hessen,2016-04,202600,2.1,0.9,3.2,2.62
+2016,district,431,Hanau Hessen,2016-04,124900,2.7,1.6,3.8,3.20
+2016,district,433,Bad Homburg Hessen,2016-04,273600,2.7,1.7,3.6,2.67
+2016,district,435,Kassel Hessen,2016-04,205200,1.9,0.5,3.4,1.17
+2016,district,439,Korbach Hessen,2016-04,112100,2.2,1.1,3.4,1.69
+2016,district,443,Limburg-Wetzlar Hessen,2016-04,140000,2.4,1.4,3.4,1.93
+2016,district,447,Marburg Hessen,2016-04,87800,1.6,0.3,2.7,1.48
+2016,district,451,Offenbach Hessen,2016-04,160700,2.2,1.4,3,2.80
+2016,district,459,Wiesbaden Hessen,2016-04,169900,2.1,1.1,2.9,2.83
+2016,district,511,Bad Kreuznach Rheinland-Pfalz,2016-04,111500,2.2,1.1,3.2,2.15
+2016,district,515,Kaiserslautern-Pirmasens Rheinland-Pfalz,2016-04,158800,1.7,0.6,2.8,1.39
+2016,district,519,Koblenz-Mayen Rheinland-Pfalz,2016-04,185600,2.5,1.7,3.4,2.05
+2016,district,523,Ludwigshafen Rheinland-Pfalz,2016-04,169900,2.2,0.9,3.6,1.47
+2016,district,527,Mainz Rheinland-Pfalz,2016-04,222300,1.1,-0.1,2.2,1.08
+2016,district,535,Montabaur Rheinland-Pfalz,2016-04,95500,2,0.8,3,1.88
+2016,district,543,Landau Rheinland-Pfalz,2016-04,140700,1.5,0.2,2.8,1.49
+2016,district,547,Neuwied Rheinland-Pfalz,2016-04,92700,1.5,0.8,2.3,1.73
+2016,district,555,Saarland Saarland,2016-04,377500,1.3,0.4,2.2,0.82
+2016,district,563,Trier Rheinland-Pfalz,2016-04,167800,2,0.8,3,1.61
+2016,district,611,Aalen Baden-Württemberg,2016-04,168200,1.8,0.7,3,1.61
+2016,district,614,Balingen Baden-Württemberg,2016-04,110000,2.5,1.4,3.5,2.27
+2016,district,617,Freiburg Baden-Württemberg,2016-04,241900,2.6,1.4,3.8,2.69
+2016,district,621,Göppingen Baden-Württemberg,2016-04,286100,2.2,1.1,3.4,2.80
+2016,district,624,Heidelberg Baden-Württemberg,2016-04,248200,1.9,0.8,3,2.42
+2016,district,627,Heilbronn Baden-Württemberg,2016-04,195400,3.4,2.3,4.7,3.58
+2016,district,631,Karlsruhe-Rastatt Baden-Württemberg,2016-04,433100,1.6,0.6,2.6,1.73
+2016,district,634,Konstanz-Ravensburg Baden-Württemberg,2016-04,291500,2.4,1.1,3.7,2.37
+2016,district,637,Lörrach Baden-Württemberg,2016-04,127400,2.8,1.7,3.8,2.59
+2016,district,641,Ludwigsburg Baden-Württemberg,2016-04,190800,2,0.7,3.4,1.89
+2016,district,644,Mannheim Baden-Württemberg,2016-04,180800,1.8,0.8,2.9,1.60
+2016,district,647,Nagold-Pforzheim Baden-Württemberg,2016-04,201600,1.9,0.9,3,2.18
+2016,district,651,Offenburg Baden-Württemberg,2016-04,168400,2,1,3.1,2.14
+2016,district,664,Reutlingen Baden-Württemberg,2016-04,182100,2.5,1.3,3.7,2.75
+2016,district,671,Waiblingen Baden-Württemberg,2016-04,139300,1.9,0.8,3.2,3.09
+2016,district,674,Schwäbisch Hall-Tauberbischofsheim Baden-Württemberg,2016-04,227700,1.9,0.8,3,2.02
+2016,district,677,Stuttgart Baden-Württemberg,2016-04,559100,2.3,1.3,3.4,2.27
+2016,district,684,Ulm Baden-Württemberg,2016-04,217600,2.2,1.2,3.2,2.94
+2016,district,687,Rottweil-Villingen-Schwenningen Baden-Württemberg,2016-04,197800,2.1,1.1,3.1,1.87
+2016,district,711,Ansbach-Weißenburg Bayern,2016-04,150200,2.7,1.6,3.9,2.53
+2016,district,715,Aschaffenburg Bayern,2016-04,133900,1.4,0.2,2.7,1.34
+2016,district,723,Bayreuth-Hof Bayern,2016-04,180900,2,0.9,3,1.66
+2016,district,727,Bamberg-Coburg Bayern,2016-04,230500,1.7,0.7,2.7,1.34
+2016,district,729,Fürth Bayern,2016-04,234800,2.2,1,3.5,2.43
+2016,district,735,Nürnberg Bayern,2016-04,357000,2.2,1.1,3.3,2.32
+2016,district,739,Regensburg Bayern,2016-04,238400,3.3,2.3,4.4,3.52
+2016,district,743,Schwandorf Bayern,2016-04,154400,2.2,1,3.4,1.68
+2016,district,747,Schweinfurt Bayern,2016-04,166400,1.6,0.3,2.8,1.20
+2016,district,751,Weiden Bayern,2016-04,78500,2.5,1.1,3.8,2.68
+2016,district,759,Würzburg Bayern,2016-04,197300,1.9,0.9,2.8,1.62
+2016,district,811,Augsburg Bayern,2016-04,239300,2.5,1.6,3.5,2.55
+2016,district,815,Deggendorf Bayern,2016-04,125000,2.4,1.3,3.5,2.40
+2016,district,819,Donauwörth Bayern,2016-04,199900,2.2,1,3.4,1.75
+2016,district,823,Freising Bayern,2016-04,194600,2.8,1.5,4.1,2.98
+2016,district,827,Ingolstadt Bayern,2016-04,205200,3.8,2.5,5.1,3.61
+2016,district,831,Kempten-Memmingen Bayern,2016-04,251400,2.5,1.6,3.6,2.51
+2016,district,835,Landshut-Pfarrkirchen Bayern,2016-04,167100,2.4,1.1,3.7,2.33
+2016,district,843,München Bayern,2016-04,1009400,2.6,1.3,3.8,3.31
+2016,district,847,Passau Bayern,2016-04,114500,3.1,2.4,3.8,2.79
+2016,district,855,Rosenheim Bayern,2016-04,179600,3.2,2,4.3,2.34
+2016,district,859,Traunstein Bayern,2016-04,177500,2.7,1.5,4,2.65
+2016,district,863,Weilheim Bayern,2016-04,199200,3.3,2.2,4.3,3.31
+2016,district,900,Berlin Berlin,2016-04,1315200,3.4,2.2,4.6,4.22
+2017,state,,Schleswig-Holstein,2017-03,941700,2.9,2,3.8,2.45
+2017,state,,Hamburg,2017-03,936700,2.3,1.1,3.5,1.99
+2017,state,,Niedersachsen,2017-03,2840900,2.9,1.8,4.1,2.40
+2017,state,,Bremen,2017-03,320300,1.8,1,2.7,1.81
+2017,state,,Nordrhein-Westfalen,2017-03,6579700,2.4,1.3,3.5,2.24
+2017,state,,Hessen,2017-03,2472000,2.5,1.6,3.3,2.46
+2017,state,,Rheinland-Pfalz,2017-03,1366300,2.1,1.1,3.2,1.92
+2017,state,,Baden-Württemberg,2017-03,4468600,2.5,1.5,3.4,2.37
+2017,state,,Bayern,2017-03,5317100,2.3,1.2,3.5,2.64
+2017,state,,Saarland,2017-03,380600,1.2,0.2,2.2,1.31
+2017,state,,Berlin,2017-03,1370700,3.6,2.5,4.7,4.25
+2017,state,,Brandenburg,2017-03,816900,2.2,0.9,3.5,1.89
+2017,state,,Mecklenburg-Vorpommern,2017-03,555900,1.6,0.4,2.8,1.35
+2017,state,,Sachsen,2017-03,1557300,1.9,0.7,3.1,1.65
+2017,state,,Sachsen-Anhalt,2017-03,784900,1.4,0.5,2.3,1.04
+2017,state,,Thüringen,2017-03,794500,1.7,0.7,2.7,0.89
+2017,district,30,Greifswald Mecklenburg-Vorpommern,2017-03,80400,2.1,0.5,3.7,1.62
+2017,district,31,Neubrandenburg Mecklenburg-Vorpommern,2017-03,91700,1,-0.3,2.3,1.09
+2017,district,32,Rostock Mecklenburg-Vorpommern,2017-03,152800,1.6,0.5,2.6,1.64
+2017,district,33,Schwerin Mecklenburg-Vorpommern,2017-03,160000,1.6,0.4,2.8,1.12
+2017,district,34,Stralsund Mecklenburg-Vorpommern,2017-03,71000,1.8,0.4,3.1,1.27
+2017,district,35,Cottbus Brandenburg,2017-03,210800,2.2,0.9,3.7,2.37
+2017,district,36,Eberswalde Brandenburg,2017-03,86100,1.3,0,2.6,1.63
+2017,district,37,Frankfurt (Oder) Brandenburg,2017-03,129800,1.5,0,3.1,2.00
+2017,district,38,Neuruppin Brandenburg,2017-03,160100,1.6,-0.2,3.3,0.69
+2017,district,39,Potsdam Brandenburg,2017-03,230100,3.3,2.1,4.4,2.30
+2017,district,41,Bernburg Sachsen-Anhalt,2017-03,62200,1.4,0.2,2.6,1.13
+2017,district,42,Dessau-Roßlau-Wittenberg Sachsen-Anhalt,2017-03,130200,0.9,-0.5,2.2,1.15
+2017,district,43,Halberstadt Sachsen-Anhalt,2017-03,72700,1.7,0.6,2.9,0.96
+2017,district,44,Halle Sachsen-Anhalt,2017-03,164400,1.2,0.1,2.3,0.36
+2017,district,45,Magdeburg Sachsen-Anhalt,2017-03,194100,1.5,0.4,2.6,1.44
+2017,district,46,Weißenfels Sachsen-Anhalt,2017-03,57200,2.1,0.9,3.3,2.27
+2017,district,47,Sangerhausen Sachsen-Anhalt,2017-03,40900,2,0.7,3.2,1.47
+2017,district,48,Stendal Sachsen-Anhalt,2017-03,63200,1.1,-0.3,2.7,0.00
+2017,district,71,Annaberg-Buchholz Sachsen,2017-03,113600,2.1,1.1,3.2,1.41
+2017,district,72,Bautzen Sachsen,2017-03,194400,1.7,0.2,3.1,1.34
+2017,district,73,Chemnitz Sachsen,2017-03,113800,1.3,0.4,2.3,1.67
+2017,district,74,Dresden Sachsen,2017-03,253100,2.3,1,3.5,2.65
+2017,district,75,Leipzig Sachsen,2017-03,256600,3,1.8,4.2,2.57
+2017,district,76,Oschatz Sachsen,2017-03,146900,1.8,0.3,3.3,1.50
+2017,district,77,Pirna Sachsen,2017-03,76500,1.8,0.4,3.4,1.57
+2017,district,78,Plauen Sachsen,2017-03,80200,1.2,0.5,2,0.87
+2017,district,79,Riesa Sachsen,2017-03,87800,1.9,1,3,1.48
+2017,district,80,Freiberg Sachsen,2017-03,110700,0.8,-0.5,2.2,-0.27
+2017,district,92,Zwickau Sachsen,2017-03,123700,1,-0.2,2,0.97
+2017,district,93,Erfurt Thüringen,2017-03,218200,2.3,1,3.6,1.24
+2017,district,94,Altenburg-Gera Thüringen,2017-03,123500,1.1,0,2.1,0.57
+2017,district,95,Gotha Thüringen,2017-03,83600,1.6,0.1,3,1.44
+2017,district,96,Jena Thüringen,2017-03,117400,2,0.5,3.4,1.11
+2017,district,97,Nordhausen Thüringen,2017-03,86500,1.6,0.2,3.1,0.46
+2017,district,98,Suhl Thüringen,2017-03,165300,1.3,0.1,2.4,0.48
+2017,district,111,Bad Oldesloe Schleswig-Holstein,2017-03,127800,3.2,2.2,4.1,2.66
+2017,district,115,Elmshorn Schleswig-Holstein,2017-03,176700,3.2,2.4,3.9,2.43
+2017,district,119,Flensburg Schleswig-Holstein,2017-03,152100,2.9,1.8,4,2.43
+2017,district,123,Hamburg Hamburg,2017-03,936700,2.3,1.1,3.5,1.99
+2017,district,127,Heide Schleswig-Holstein,2017-03,76200,3,2,3.9,2.89
+2017,district,131,Kiel Schleswig-Holstein,2017-03,145700,2.1,0.9,3.2,1.85
+2017,district,135,Lübeck Schleswig-Holstein,2017-03,151000,2.6,1.5,3.8,2.25
+2017,district,139,Neumünster Schleswig-Holstein,2017-03,112200,3.3,2.3,4.2,3.03
+2017,district,211,Braunschweig-Goslar Niedersachsen,2017-03,240700,2.4,0.7,4.1,1.95
+2017,district,214,Bremen-Bremerhaven Bremen/Niedersachsen,2017-03,345000,2,1.1,2.9,2.00
+2017,district,221,Celle Niedersachsen,2017-03,100800,2.1,0.6,3.5,1.98
+2017,district,224,Emden-Leer Niedersachsen,2017-03,152400,3.3,1.5,5.1,2.30
+2017,district,231,Göttingen Niedersachsen,2017-03,170700,2.6,1.3,3.9,1.64
+2017,district,234,Hameln Niedersachsen,2017-03,115700,2.6,1.5,3.7,1.73
+2017,district,237,Hannover Niedersachsen,2017-03,492300,2.9,1.6,4.2,1.99
+2017,district,241,Helmstedt Niedersachsen,2017-03,182500,1.1,-1.4,3.6,0.60
+2017,district,244,Hildesheim Niedersachsen,2017-03,119300,3,1.9,4.1,2.60
+2017,district,251,Lüneburg-Uelzen Niedersachsen,2017-03,156900,3.6,2.2,5,3.95
+2017,district,257,Nordhorn Niedersachsen,2017-03,175700,3.8,2.3,5.2,3.41
+2017,district,261,Oldenburg-Wilhelmshaven Niedersachsen,2017-03,261300,3,1.7,4.3,2.30
+2017,district,264,Osnabrück Niedersachsen,2017-03,211700,3,1.7,4.3,2.79
+2017,district,267,Stade Niedersachsen,2017-03,158500,3.2,1.8,4.5,2.65
+2017,district,274,Vechta Niedersachsen,2017-03,128100,4.1,2.5,5.8,4.14
+2017,district,277,Nienburg-Verden Niedersachsen,2017-03,149600,3.4,2.2,4.7,3.01
+2017,district,311,Aachen-Düren Nordrhein-Westfalen,2017-03,354500,2.8,1.7,4,2.43
+2017,district,315,Bergisch Gladbach Nordrhein-Westfalen,2017-03,236800,2,1,3,1.44
+2017,district,317,Bielefeld Nordrhein-Westfalen,2017-03,316100,2.8,1.7,4,2.88
+2017,district,321,Bochum Nordrhein-Westfalen,2017-03,171900,1.8,1,2.6,1.86
+2017,district,323,Bonn Nordrhein-Westfalen,2017-03,323500,2.1,0.7,3.6,2.04
+2017,district,325,Brühl Nordrhein-Westfalen,2017-03,191200,2.7,1.5,4,2.30
+2017,district,327,Coesfeld Nordrhein-Westfalen,2017-03,205100,2.9,1.5,4.2,2.58
+2017,district,331,Detmold Nordrhein-Westfalen,2017-03,108600,1.7,0.6,2.9,1.84
+2017,district,333,Dortmund Nordrhein-Westfalen,2017-03,225700,3.1,1.7,4.4,3.59
+2017,district,337,Düsseldorf Nordrhein-Westfalen,2017-03,402500,2.7,1.7,3.6,2.01
+2017,district,341,Duisburg Nordrhein-Westfalen,2017-03,167400,2,0.8,3.2,2.63
+2017,district,343,Essen Nordrhein-Westfalen,2017-03,239500,2.2,1,3.5,1.13
+2017,district,345,Gelsenkirchen Nordrhein-Westfalen,2017-03,110900,2.3,1,3.6,1.44
+2017,district,347,Hagen Nordrhein-Westfalen,2017-03,173800,1.4,0.3,2.6,1.44
+2017,district,351,Hamm Nordrhein-Westfalen,2017-03,179700,2.6,1.1,4.1,2.78
+2017,district,353,Herford Nordrhein-Westfalen,2017-03,214800,2.1,1,3.1,1.86
+2017,district,355,Iserlohn Nordrhein-Westfalen,2017-03,158100,2,0.6,3.4,1.58
+2017,district,357,Köln Nordrhein-Westfalen,2017-03,540300,3.1,1.8,4.3,3.15
+2017,district,361,Krefeld Nordrhein-Westfalen,2017-03,174900,2.1,1.1,3.2,3.03
+2017,district,364,Mettmann Nordrhein-Westfalen,2017-03,181200,2.2,1.2,3.2,2.21
+2017,district,365,Mönchengladbach Nordrhein-Westfalen,2017-03,238600,2.3,1.1,3.5,1.63
+2017,district,367,Ahlen-Münster Nordrhein-Westfalen,2017-03,250100,2.7,1.4,4,2.24
+2017,district,371,Oberhausen Nordrhein-Westfalen,2017-03,123300,1.5,0.1,3,0.89
+2017,district,373,Paderborn Nordrhein-Westfalen,2017-03,158500,2.3,1.2,3.5,1.64
+2017,district,375,Recklinghausen Nordrhein-Westfalen,2017-03,160500,1.7,0.2,3.2,2.24
+2017,district,377,Rheine Nordrhein-Westfalen,2017-03,151600,3.6,2.5,4.8,3.03
+2017,district,381,Siegen Nordrhein-Westfalen,2017-03,168300,2.3,1.1,3.5,2.26
+2017,district,383,Meschede-Soest Nordrhein-Westfalen,2017-03,209400,2.3,1.1,3.6,2.01
+2017,district,387,Wesel Nordrhein-Westfalen,2017-03,226900,2.5,1.1,3.9,2.16
+2017,district,391,Solingen-Wuppertal Nordrhein-Westfalen,2017-03,216000,1.8,0.7,2.9,2.50
+2017,district,411,Bad Hersfeld-Fulda Hessen,2017-03,137500,3.1,1.8,4.4,1.96
+2017,district,415,Darmstadt Hessen,2017-03,269700,3.1,1.9,4.3,2.63
+2017,district,419,Frankfurt Hessen,2017-03,553800,2,0.7,3.3,2.37
+2017,district,427,Gießen Hessen,2017-03,207900,2.5,1.3,3.6,2.12
+2017,district,431,Hanau Hessen,2017-03,128900,3.6,2.6,4.8,4.03
+2017,district,433,Bad Homburg Hessen,2017-03,280900,2.5,1.5,3.5,3.17
+2017,district,435,Kassel Hessen,2017-03,207600,1.6,0,3.2,1.93
+2017,district,439,Korbach Hessen,2017-03,114000,2.4,1.1,3.7,2.11
+2017,district,443,Limburg-Wetzlar Hessen,2017-03,142700,1.6,0.5,2.7,1.68
+2017,district,447,Marburg Hessen,2017-03,89100,2.2,0.9,3.5,2.02
+2017,district,451,Offenbach Hessen,2017-03,165200,2.9,2.1,3.8,2.91
+2017,district,459,Wiesbaden Hessen,2017-03,174700,2.7,1.8,3.6,2.35
+2017,district,511,Bad Kreuznach Rheinland-Pfalz,2017-03,113900,2.5,1.3,3.6,2.37
+2017,district,515,Kaiserslautern-Pirmasens Rheinland-Pfalz,2017-03,161000,1.5,0.3,2.7,1.30
+2017,district,519,Koblenz-Mayen Rheinland-Pfalz,2017-03,189400,2.7,1.7,3.7,1.95
+2017,district,523,Ludwigshafen Rheinland-Pfalz,2017-03,172400,1.6,0.1,3.1,1.91
+2017,district,527,Mainz Rheinland-Pfalz,2017-03,224700,2.4,1.2,3.6,1.91
+2017,district,535,Montabaur Rheinland-Pfalz,2017-03,97300,2.5,1.2,3.6,2.16
+2017,district,543,Landau Rheinland-Pfalz,2017-03,142800,1.9,0.6,3.2,1.89
+2017,district,547,Neuwied Rheinland-Pfalz,2017-03,94300,2.1,1.3,3,2.86
+2017,district,555,Saarland Saarland,2017-03,380600,1.2,0.2,2.3,1.31
+2017,district,563,Trier Rheinland-Pfalz,2017-03,170500,2,0.8,3.2,1.52
+2017,district,611,Aalen Baden-Württemberg,2017-03,170900,2.2,0.9,3.5,2.11
+2017,district,614,Balingen Baden-Württemberg,2017-03,112500,2,1,3.2,1.60
+2017,district,617,Freiburg Baden-Württemberg,2017-03,248400,3.1,1.8,4.3,2.86
+2017,district,621,Göppingen Baden-Württemberg,2017-03,294100,2.6,1.4,3.7,2.82
+2017,district,624,Heidelberg Baden-Württemberg,2017-03,254200,2.8,1.7,3.9,2.52
+2017,district,627,Heilbronn Baden-Württemberg,2017-03,202400,3.1,1.9,4.4,2.87
+2017,district,631,Karlsruhe-Rastatt Baden-Württemberg,2017-03,440600,2,1,3.1,2.18
+2017,district,634,Konstanz-Ravensburg Baden-Württemberg,2017-03,298400,2.4,1,3.8,2.35
+2017,district,637,Lörrach Baden-Württemberg,2017-03,130700,2.4,1.3,3.6,1.91
+2017,district,641,Ludwigsburg Baden-Württemberg,2017-03,194400,2.5,1.1,3.9,1.85
+2017,district,644,Mannheim Baden-Württemberg,2017-03,183700,2.1,0.9,3.2,1.20
+2017,district,647,Nagold-Pforzheim Baden-Württemberg,2017-03,206000,2.3,1.3,3.4,2.48
+2017,district,651,Offenburg Baden-Württemberg,2017-03,172000,2.8,1.6,3.9,2.56
+2017,district,664,Reutlingen Baden-Württemberg,2017-03,187100,2.7,1.5,4,2.46
+2017,district,671,Waiblingen Baden-Württemberg,2017-03,143600,2.6,1.5,3.7,2.92
+2017,district,674,Schwäbisch Hall-Tauberbischofsheim Baden-Württemberg,2017-03,232300,2.7,1.5,3.8,2.50
+2017,district,677,Stuttgart Baden-Württemberg,2017-03,571800,2,0.8,3.1,2.17
+2017,district,684,Ulm Baden-Württemberg,2017-03,224000,2.9,1.9,3.9,2.68
+2017,district,687,Rottweil-Villingen-Schwenningen Baden-Württemberg,2017-03,201500,2.5,1.4,3.7,2.68
+2017,district,711,Ansbach-Weißenburg Bayern,2017-03,154000,2.1,0.8,3.3,2.47
+2017,district,715,Aschaffenburg Bayern,2017-03,135700,1.3,0.1,2.6,2.65
+2017,district,723,Bayreuth-Hof Bayern,2017-03,183900,1.2,0.1,2.3,2.34
+2017,district,727,Bamberg-Coburg Bayern,2017-03,233600,1.7,0.6,2.8,2.23
+2017,district,729,Fürth Bayern,2017-03,240500,2,0.7,3.2,1.95
+2017,district,735,Nürnberg Bayern,2017-03,365300,2,0.8,3.1,2.46
+2017,district,739,Regensburg Bayern,2017-03,246800,2.6,1.5,3.7,3.20
+2017,district,743,Schwandorf Bayern,2017-03,157000,1.8,0.4,3.1,2.80
+2017,district,747,Schweinfurt Bayern,2017-03,168400,1.7,0.4,3,2.08
+2017,district,751,Weiden Bayern,2017-03,80600,3,1.5,4.3,2.98
+2017,district,759,Würzburg Bayern,2017-03,200500,1.7,0.7,2.7,2.19
+2017,district,811,Augsburg Bayern,2017-03,245400,2.5,1.4,3.5,2.73
+2017,district,815,Deggendorf Bayern,2017-03,128000,2.8,1.6,4.1,2.81
+2017,district,819,Donauwörth Bayern,2017-03,203400,2.3,1,3.6,2.51
+2017,district,823,Freising Bayern,2017-03,200400,3.1,1.7,4.4,2.54
+2017,district,827,Ingolstadt Bayern,2017-03,212600,3,1.6,4.3,2.59
+2017,district,831,Kempten-Memmingen Bayern,2017-03,257700,2.3,1.2,3.3,2.41
+2017,district,835,Landshut-Pfarrkirchen Bayern,2017-03,171000,1.8,0.5,3.2,2.57
+2017,district,843,München Bayern,2017-03,1042800,3,1.7,4.2,3.09
+2017,district,847,Passau Bayern,2017-03,117700,2.8,1.9,3.7,3.14
+2017,district,855,Rosenheim Bayern,2017-03,183800,2.1,0.8,3.3,2.39
+2017,district,859,Traunstein Bayern,2017-03,182200,2.4,1.1,3.8,2.80
+2017,district,863,Weilheim Bayern,2017-03,205800,2.8,1.7,3.9,2.62
+2017,district,900,Berlin Berlin,2017-03,1370700,3.6,2.4,4.8,4.25
+2018,state,,Schleswig-Holstein,2018-03,964800,2.4,1.5,3.3,2.24
+2018,state,,Hamburg,2018-03,955300,2,0.8,3.1,2.40
+2018,state,,Niedersachsen,2018-03,2909100,2.5,1.3,3.6,2.20
+2018,state,,Bremen,2018-03,326100,1.8,1,2.6,1.81
+2018,state,,Nordrhein-Westfalen,2018-03,6727200,2.2,1.2,3.3,2.39
+2018,state,,Hessen,2018-03,2532900,2.3,1.5,3.1,2.56
+2018,state,,Rheinland-Pfalz,2018-03,1392500,2.1,1.1,3.2,1.96
+2018,state,,Baden-Württemberg,2018-03,4574400,2.5,1.5,3.4,2.37
+2018,state,,Bayern,2018-03,5457700,2.7,1.7,3.7,2.61
+2018,state,,Saarland,2018-03,385600,1.5,0.6,2.5,1.35
+2018,state,,Berlin,2018-03,1428900,3.6,2.5,4.6,3.71
+2018,state,,Brandenburg,2018-03,832300,1.8,0.6,3.1,1.95
+2018,state,,Mecklenburg-Vorpommern,2018-03,563400,1.9,0.7,3,1.44
+2018,state,,Sachsen,2018-03,1583000,2.2,1,3.3,1.72
+2018,state,,Sachsen-Anhalt,2018-03,793100,1.3,0.5,2.2,0.84
+2018,state,,Thüringen,2018-03,801600,1.3,0.3,2.4,0.56
+2018,district,30,Greifswald Mecklenburg-Vorpommern,2018-03,81700,2.3,0.7,3.9,1.10
+2018,district,31,Neubrandenburg Mecklenburg-Vorpommern,2018-03,92700,1.5,0.2,2.7,1.08
+2018,district,32,Rostock Mecklenburg-Vorpommern,2018-03,155300,2.5,1.5,3.5,2.00
+2018,district,33,Schwerin Mecklenburg-Vorpommern,2018-03,161800,1.3,0.2,2.4,1.17
+2018,district,34,Stralsund Mecklenburg-Vorpommern,2018-03,71900,1.7,0.3,3.2,1.67
+2018,district,35,Cottbus Brandenburg,2018-03,215800,1.9,0.6,3.2,1.48
+2018,district,36,Eberswalde Brandenburg,2018-03,87500,2.5,1.4,3.8,1.60
+2018,district,37,Frankfurt (Oder) Brandenburg,2018-03,132400,2.2,0.8,3.5,1.96
+2018,district,38,Neuruppin Brandenburg,2018-03,161200,1.7,-0.1,3.3,1.80
+2018,district,39,Potsdam Brandenburg,2018-03,235400,1.4,0.3,2.5,2.59
+2018,district,41,Bernburg Sachsen-Anhalt,2018-03,62900,1.4,0.2,2.7,0.32
+2018,district,42,Dessau-Roßlau-Wittenberg Sachsen-Anhalt,2018-03,131700,1.3,0,2.6,1.29
+2018,district,43,Halberstadt Sachsen-Anhalt,2018-03,73400,1.4,0.1,2.6,0.54
+2018,district,44,Halle Sachsen-Anhalt,2018-03,165000,1.1,0,2.2,0.73
+2018,district,45,Magdeburg Sachsen-Anhalt,2018-03,196900,1.2,0.1,2.2,0.81
+2018,district,46,Weißenfels Sachsen-Anhalt,2018-03,58500,2.7,1.5,3.9,1.71
+2018,district,47,Sangerhausen Sachsen-Anhalt,2018-03,41500,1.9,0.7,3.1,1.45
+2018,district,48,Stendal Sachsen-Anhalt,2018-03,63200,0.9,-0.5,2.5,0.00
+2018,district,71,Annaberg-Buchholz Sachsen,2018-03,115200,2,0.9,3,0.95
+2018,district,72,Bautzen Sachsen,2018-03,197000,2.4,1,3.8,1.57
+2018,district,73,Chemnitz Sachsen,2018-03,115700,1.6,0.7,2.6,1.12
+2018,district,74,Dresden Sachsen,2018-03,259800,2.9,1.8,4.1,2.69
+2018,district,75,Leipzig Sachsen,2018-03,263200,2.7,1.5,3.9,2.55
+2018,district,76,Oschatz Sachsen,2018-03,149100,2.2,0.8,3.6,1.95
+2018,district,77,Pirna Sachsen,2018-03,77700,2.2,0.6,3.6,1.93
+2018,district,78,Plauen Sachsen,2018-03,80900,2.1,1.2,2.8,1.48
+2018,district,79,Riesa Sachsen,2018-03,89100,1.3,0.4,2.4,0.90
+2018,district,80,Freiberg Sachsen,2018-03,110400,1.2,-0.2,2.4,0.09
+2018,district,92,Zwickau Sachsen,2018-03,124900,1.4,0.4,2.5,1.28
+2018,district,93,Erfurt Thüringen,2018-03,220900,0.7,-0.6,2,0.23
+2018,district,94,Altenburg-Gera Thüringen,2018-03,124200,1.1,0.1,2.2,0.56
+2018,district,95,Gotha Thüringen,2018-03,84800,1.8,0.4,3.2,2.48
+2018,district,96,Jena Thüringen,2018-03,118700,1.8,0.3,3.2,1.01
+2018,district,97,Nordhausen Thüringen,2018-03,86900,1.7,0.3,3.2,-0.12
+2018,district,98,Suhl Thüringen,2018-03,166100,1.6,0.5,2.8,0.06
+2018,district,111,Bad Oldesloe Schleswig-Holstein,2018-03,131200,2.4,1.4,3.4,1.98
+2018,district,115,Elmshorn Schleswig-Holstein,2018-03,181000,1.7,0.9,2.5,2.04
+2018,district,119,Flensburg Schleswig-Holstein,2018-03,155800,2.5,1.3,3.6,2.18
+2018,district,123,Hamburg Hamburg,2018-03,955300,2,0.8,3.1,2.40
+2018,district,127,Heide Schleswig-Holstein,2018-03,78400,2.4,1.5,3.3,2.04
+2018,district,131,Kiel Schleswig-Holstein,2018-03,148400,2.7,1.6,3.8,2.16
+2018,district,135,Lübeck Schleswig-Holstein,2018-03,154400,2.7,1.5,3.8,2.59
+2018,district,139,Neumünster Schleswig-Holstein,2018-03,115600,3,2.1,4,2.68
+2018,district,211,Braunschweig-Goslar Niedersachsen,2018-03,245400,1.7,0.1,3.3,1.71
+2018,district,214,Bremen-Bremerhaven Bremen/Niedersachsen,2018-03,351900,1.8,1,2.7,1.90
+2018,district,221,Celle Niedersachsen,2018-03,102800,2.4,1.1,3.8,2.14
+2018,district,224,Emden-Leer Niedersachsen,2018-03,155900,2.6,0.8,4.4,1.35
+2018,district,231,Göttingen Niedersachsen,2018-03,173500,1.8,0.5,3.2,1.15
+2018,district,234,Hameln Niedersachsen,2018-03,117700,2.2,1,3.3,2.04
+2018,district,237,Hannover Niedersachsen,2018-03,502100,2.3,0.9,3.6,2.15
+2018,district,241,Helmstedt Niedersachsen,2018-03,183600,1.4,-0.9,3.7,1.31
+2018,district,244,Hildesheim Niedersachsen,2018-03,122400,2.2,1.1,3.3,2.21
+2018,district,251,Lüneburg-Uelzen Niedersachsen,2018-03,163100,4,2.7,5.3,3.13
+2018,district,257,Nordhorn Niedersachsen,2018-03,181700,3.9,2.5,5.2,3.08
+2018,district,261,Oldenburg-Wilhelmshaven Niedersachsen,2018-03,267300,2.3,1,3.6,2.10
+2018,district,264,Osnabrück Niedersachsen,2018-03,217600,2.5,1.2,3.8,2.57
+2018,district,267,Stade Niedersachsen,2018-03,162700,2.3,0.9,3.6,2.21
+2018,district,274,Vechta Niedersachsen,2018-03,133400,3.7,2.2,5.2,3.30
+2018,district,277,Nienburg-Verden Niedersachsen,2018-03,154100,3,1.8,4.3,2.86
+2018,district,311,Aachen-Düren Nordrhein-Westfalen,2018-03,363100,2.3,1.2,3.4,2.70
+2018,district,315,Bergisch Gladbach Nordrhein-Westfalen,2018-03,240200,2,1,3.1,2.12
+2018,district,317,Bielefeld Nordrhein-Westfalen,2018-03,325200,2.8,1.7,3.9,3.35
+2018,district,321,Bochum Nordrhein-Westfalen,2018-03,175100,1.5,0.9,2.3,2.51
+2018,district,323,Bonn Nordrhein-Westfalen,2018-03,330100,2.3,1,3.7,2.33
+2018,district,325,Brühl Nordrhein-Westfalen,2018-03,195600,2.2,1,3.4,1.94
+2018,district,327,Coesfeld Nordrhein-Westfalen,2018-03,210400,2.8,1.5,4.1,2.76
+2018,district,331,Detmold Nordrhein-Westfalen,2018-03,110600,2.4,1.3,3.4,2.53
+2018,district,333,Dortmund Nordrhein-Westfalen,2018-03,233800,3.7,2.4,4.9,3.25
+2018,district,337,Düsseldorf Nordrhein-Westfalen,2018-03,410600,1.6,0.6,2.5,2.31
+2018,district,341,Duisburg Nordrhein-Westfalen,2018-03,171800,2.2,1.2,3.3,1.86
+2018,district,343,Essen Nordrhein-Westfalen,2018-03,242200,1.9,0.6,3.3,2.11
+2018,district,345,Gelsenkirchen Nordrhein-Westfalen,2018-03,112500,1.7,0.4,3,2.22
+2018,district,347,Hagen Nordrhein-Westfalen,2018-03,176300,1.6,0.6,2.7,1.93
+2018,district,351,Hamm Nordrhein-Westfalen,2018-03,184700,3.1,1.7,4.5,2.87
+2018,district,353,Herford Nordrhein-Westfalen,2018-03,218800,1.6,0.5,2.6,1.55
+2018,district,355,Iserlohn Nordrhein-Westfalen,2018-03,160600,2,0.7,3.4,2.18
+2018,district,357,Köln Nordrhein-Westfalen,2018-03,557300,2.7,1.5,3.9,2.71
+2018,district,361,Krefeld Nordrhein-Westfalen,2018-03,180200,1.8,0.8,2.7,2.61
+2018,district,364,Mettmann Nordrhein-Westfalen,2018-03,185200,1.5,0.5,2.4,2.27
+2018,district,365,Mönchengladbach Nordrhein-Westfalen,2018-03,242500,1.8,0.6,2.9,2.06
+2018,district,367,Ahlen-Münster Nordrhein-Westfalen,2018-03,255700,2.3,1.1,3.6,2.42
+2018,district,371,Oberhausen Nordrhein-Westfalen,2018-03,124400,0.7,-0.6,2.2,0.88
+2018,district,373,Paderborn Nordrhein-Westfalen,2018-03,161100,1.9,0.7,3,1.74
+2018,district,375,Recklinghausen Nordrhein-Westfalen,2018-03,164100,2.3,1,3.7,2.74
+2018,district,377,Rheine Nordrhein-Westfalen,2018-03,156200,2.9,1.7,4.1,2.62
+2018,district,381,Siegen Nordrhein-Westfalen,2018-03,172100,2.4,1.3,3.6,2.61
+2018,district,383,Meschede-Soest Nordrhein-Westfalen,2018-03,213600,2.3,1.1,3.6,2.25
+2018,district,387,Wesel Nordrhein-Westfalen,2018-03,231800,2.3,1,3.7,2.63
+2018,district,391,Solingen-Wuppertal Nordrhein-Westfalen,2018-03,221400,2,1,3,1.76
+2018,district,411,Bad Hersfeld-Fulda Hessen,2018-03,140200,1.9,0.6,3.3,1.85
+2018,district,415,Darmstadt Hessen,2018-03,276800,2.3,1.2,3.5,2.64
+2018,district,419,Frankfurt Hessen,2018-03,566900,2.4,1.2,3.5,3.51
+2018,district,427,Gießen Hessen,2018-03,212300,2,0.9,3.1,1.98
+2018,district,431,Hanau Hessen,2018-03,134100,3,1.9,4,2.31
+2018,district,433,Bad Homburg Hessen,2018-03,289800,2.6,1.7,3.5,2.83
+2018,district,435,Kassel Hessen,2018-03,211600,2,0.6,3.4,1.70
+2018,district,439,Korbach Hessen,2018-03,116400,2.7,1.4,4,2.23
+2018,district,443,Limburg-Wetzlar Hessen,2018-03,145100,2.6,1.5,3.7,2.69
+2018,district,447,Marburg Hessen,2018-03,90900,1.8,0.4,3,1.32
+2018,district,451,Offenbach Hessen,2018-03,170000,2.8,1.9,3.6,3.12
+2018,district,459,Wiesbaden Hessen,2018-03,178800,1.5,0.6,2.3,1.68
+2018,district,511,Bad Kreuznach Rheinland-Pfalz,2018-03,116600,2.1,0.9,3.2,1.97
+2018,district,515,Kaiserslautern-Pirmasens Rheinland-Pfalz,2018-03,163100,2.3,1.1,3.4,1.53
+2018,district,519,Koblenz-Mayen Rheinland-Pfalz,2018-03,193100,2.6,1.6,3.6,2.07
+2018,district,523,Ludwigshafen Rheinland-Pfalz,2018-03,175700,1.8,0.4,3.1,1.54
+2018,district,527,Mainz Rheinland-Pfalz,2018-03,229000,2.2,1,3.4,2.01
+2018,district,535,Montabaur Rheinland-Pfalz,2018-03,99400,2.2,1.1,3.3,2.01
+2018,district,543,Landau Rheinland-Pfalz,2018-03,145500,1.9,0.5,3.1,2.27
+2018,district,547,Neuwied Rheinland-Pfalz,2018-03,97000,2.6,1.8,3.3,3.40
+2018,district,555,Saarland Saarland,2018-03,385600,1.5,0.5,2.5,1.35
+2018,district,563,Trier Rheinland-Pfalz,2018-03,173100,1.9,0.8,3.1,1.50
+2018,district,611,Aalen Baden-Württemberg,2018-03,174500,2.2,1.1,3.4,2.35
+2018,district,614,Balingen Baden-Württemberg,2018-03,114300,2.2,1.1,3.2,2.10
+2018,district,617,Freiburg Baden-Württemberg,2018-03,255500,2.8,1.6,4,2.47
+2018,district,621,Göppingen Baden-Württemberg,2018-03,302400,2.6,1.5,3.6,2.18
+2018,district,624,Heidelberg Baden-Württemberg,2018-03,260600,2.3,1.2,3.4,2.19
+2018,district,627,Heilbronn Baden-Württemberg,2018-03,208200,3.2,1.9,4.4,2.79
+2018,district,631,Karlsruhe-Rastatt Baden-Württemberg,2018-03,450200,2,1.1,3,1.71
+2018,district,634,Konstanz-Ravensburg Baden-Württemberg,2018-03,305400,2.5,1.2,3.7,2.46
+2018,district,637,Lörrach Baden-Württemberg,2018-03,133200,2,0.9,3.2,1.58
+2018,district,641,Ludwigsburg Baden-Württemberg,2018-03,198000,2.4,1,3.7,2.83
+2018,district,644,Mannheim Baden-Württemberg,2018-03,185900,2,0.9,3.2,2.26
+2018,district,647,Nagold-Pforzheim Baden-Württemberg,2018-03,211100,2.5,1.4,3.5,2.32
+2018,district,651,Offenburg Baden-Württemberg,2018-03,176400,2.9,1.8,4.1,3.00
+2018,district,664,Reutlingen Baden-Württemberg,2018-03,191700,2.7,1.5,3.8,2.40
+2018,district,671,Waiblingen Baden-Württemberg,2018-03,147800,3,2,4.1,2.64
+2018,district,674,Schwäbisch Hall-Tauberbischofsheim Baden-Württemberg,2018-03,238100,2.6,1.4,3.7,2.44
+2018,district,677,Stuttgart Baden-Württemberg,2018-03,584200,2.2,1.2,3.3,2.57
+2018,district,684,Ulm Baden-Württemberg,2018-03,230000,2.3,1.3,3.2,2.09
+2018,district,687,Rottweil-Villingen-Schwenningen Baden-Württemberg,2018-03,206900,2.9,1.9,4,3.00
+2018,district,711,Ansbach-Weißenburg Bayern,2018-03,157800,2.6,1.5,3.7,2.41
+2018,district,715,Aschaffenburg Bayern,2018-03,139300,2.2,0.9,3.3,2.37
+2018,district,723,Bayreuth-Hof Bayern,2018-03,188200,2.3,1.3,3.3,1.75
+2018,district,727,Bamberg-Coburg Bayern,2018-03,238800,2.3,1.3,3.3,1.63
+2018,district,729,Fürth Bayern,2018-03,245200,2.4,1.2,3.5,2.16
+2018,district,735,Nürnberg Bayern,2018-03,374300,2.3,1.3,3.3,2.22
+2018,district,739,Regensburg Bayern,2018-03,254700,3.4,2.4,4.4,2.98
+2018,district,743,Schwandorf Bayern,2018-03,161400,2.9,1.7,4,2.23
+2018,district,747,Schweinfurt Bayern,2018-03,171900,2.2,0.9,3.3,2.56
+2018,district,751,Weiden Bayern,2018-03,83000,2.9,1.6,4.2,2.77
+2018,district,759,Würzburg Bayern,2018-03,204900,2.6,1.7,3.6,2.49
+2018,district,811,Augsburg Bayern,2018-03,252100,2.7,1.7,3.6,2.38
+2018,district,815,Deggendorf Bayern,2018-03,131600,2.7,1.4,3.8,2.20
+2018,district,819,Donauwörth Bayern,2018-03,208500,2.8,1.6,4,2.78
+2018,district,823,Freising Bayern,2018-03,205500,2.7,1.4,4,3.02
+2018,district,827,Ingolstadt Bayern,2018-03,218100,2.6,1.3,3.9,2.34
+2018,district,831,Kempten-Memmingen Bayern,2018-03,263900,2.8,1.8,3.8,3.18
+2018,district,835,Landshut-Pfarrkirchen Bayern,2018-03,175400,2.6,1.4,3.8,1.71
+2018,district,843,München Bayern,2018-03,1075000,2.8,1.7,4,3.18
+2018,district,847,Passau Bayern,2018-03,121400,3.5,2.6,4.4,3.21
+2018,district,855,Rosenheim Bayern,2018-03,188200,2.7,1.5,3.9,2.34
+2018,district,859,Traunstein Bayern,2018-03,187300,2.7,1.5,4,2.56
+2018,district,863,Weilheim Bayern,2018-03,211200,3,1.9,4.1,3.22
+2018,district,900,Berlin Berlin,2018-03,1428900,3.6,2.5,4.7,3.71
+2021,state,,Schleswig-Holstein,2020-09,1009800,1.1,0.2,2.1,1.77
+2021,state,,Hamburg,2020-09,1006500,0.9,-0.2,2,0.80
+2021,state,,Niedersachsen,2020-09,3043300,1.3,0,2.5,0.90
+2021,state,,Bremen,2020-09,335600,0.7,-0.5,1.9,0.66
+2021,state,,Nordrhein-Westfalen,2020-09,7029400,0.7,-0.3,1.7,1.39
+2021,state,,Hessen,2020-09,2645500,0.8,-0.1,1.7,0.81
+2021,state,,Rheinland-Pfalz,2020-09,1440700,1,0,2,1.19
+2021,state,,Baden-Württemberg,2020-09,4754800,1,-0.1,2.1,0.72
+2021,state,,Bayern,2020-09,5710800,1.1,0,2.3,0.82
+2021,state,,Saarland,2020-09,389200,0.4,-0.8,1.7,0.15
+2021,state,,Berlin,2020-09,1554900,1.7,0.6,2.9,2.10
+2021,state,,Brandenburg,2020-09,855500,0.8,-0.3,2,1.45
+2021,state,,Mecklenburg-Vorpommern,2020-09,576000,0.7,-0.4,1.8,0.24
+2021,state,,Sachsen,2020-09,1620900,0.6,-0.5,1.7,0.47
+2021,state,,Sachsen-Anhalt,2020-09,798200,0.2,-1,1.4,0.35
+2021,state,,Thüringen,2020-09,800900,0.7,-0.9,2.2,-0.36
+2021,district,30,Greifswald Mecklenburg-Vorpommern,2020-09,82300,0.5,-0.9,1.9,0.85
+2021,district,31,Neubrandenburg Mecklenburg-Vorpommern,2020-09,93100,0.1,-1.1,1.2,-0.32
+2021,district,32,Rostock Mecklenburg-Vorpommern,2020-09,162400,1.3,0.1,2.5,0.06
+2021,district,33,Schwerin Mecklenburg-Vorpommern,2020-09,164800,0.5,-0.7,1.6,0.24
+2021,district,34,Stralsund Mecklenburg-Vorpommern,2020-09,73400,1,-0.5,2.3,0.68
+2021,district,35,Cottbus Brandenburg,2020-09,217500,0.8,-0.7,2.3,1.38
+2021,district,36,Eberswalde Brandenburg,2020-09,90200,0.9,-0.4,2.2,1.55
+2021,district,37,Frankfurt (Oder) Brandenburg,2020-09,136100,0.3,-1.2,1.8,2.13
+2021,district,38,Neuruppin Brandenburg,2020-09,166800,0.6,-1,2.3,1.20
+2021,district,39,Potsdam Brandenburg,2020-09,244900,1.3,0.5,2.2,1.27
+2021,district,41,Bernburg Sachsen-Anhalt,2020-09,62600,-0.2,-1.4,1.1,-0.64
+2021,district,42,Dessau-Roßlau-Wittenberg Sachsen-Anhalt,2020-09,133100,-0.1,-1.3,1.2,-0.15
+2021,district,43,Halberstadt Sachsen-Anhalt,2020-09,72400,0,-1.5,1.5,-0.55
+2021,district,44,Halle Sachsen-Anhalt,2020-09,168900,0.8,-0.4,2,0.53
+2021,district,46,Weißenfels Sachsen-Anhalt,2020-09,58600,0.2,-1.2,1.5,2.90
+2021,district,47,Sangerhausen Sachsen-Anhalt,2020-09,41600,-0.2,-1.4,1,-1.44
+2021,district,71,Annaberg-Buchholz Sachsen,2020-09,114300,-0.5,-2.1,1,0.09
+2021,district,72,Bautzen Sachsen,2020-09,201200,0.2,-1,1.4,1.04
+2021,district,73,Chemnitz Sachsen,2020-09,117000,-0.1,-1.3,1.1,0.17
+2021,district,74,Dresden Sachsen,2020-09,273100,1.5,0.2,2.7,-0.15
+2021,district,75,Leipzig Sachsen,2020-09,276900,1.8,0.3,3.3,1.30
+2021,district,76,Oschatz Sachsen,2020-09,154200,0.7,-0.6,2.1,0.84
+2021,district,77,Pirna Sachsen,2020-09,80000,0.5,-1.1,2,0.25
+2021,district,78,Plauen Sachsen,2020-09,81300,-0.2,-1.8,1.4,0.00
+2021,district,79,Riesa Sachsen,2020-09,89400,0,-1.2,1.2,-0.11
+2021,district,80,Freiberg Sachsen,2020-09,109100,-0.2,-1.5,1.1,-0.82
+2021,district,92,Zwickau Sachsen,2020-09,124400,-0.1,-1.7,1.5,1.21
+2021,district,93,Erfurt Thüringen,2020-09,223300,1.2,0.1,2.2,0.76
+2021,district,94,Altenburg-Gera Thüringen,2020-09,124200,0.4,-1,1.9,-0.24
+2021,district,95,Gotha Thüringen,2020-09,85700,0.4,-1.3,2,0.00
+2021,district,96,Jena Thüringen,2020-09,120500,1,-0.4,2.5,-0.33
+2021,district,97,Nordhausen Thüringen,2020-09,84800,0.5,-1.5,2.5,-1.06
+2021,district,98,Suhl Thüringen,2020-09,162400,0.2,-1.6,2,-1.85
+2021,district,111,Bad Oldesloe Schleswig-Holstein,2020-09,137300,1.5,0.4,2.6,2.48
+2021,district,115,Elmshorn Schleswig-Holstein,2020-09,187400,0.8,-0.2,1.9,1.55
+2021,district,119,Flensburg Schleswig-Holstein,2020-09,162500,1.4,0.1,2.7,2.09
+2021,district,123,Hamburg Hamburg,2020-09,1006500,0.9,-0.1,1.9,0.80
+2021,district,127,Heide Schleswig-Holstein,2020-09,83600,1.7,0.4,2.9,0.84
+2021,district,131,Kiel Schleswig-Holstein,2020-09,154400,1,-0.2,2.2,1.88
+2021,district,135,Lübeck Schleswig-Holstein,2020-09,162600,1.2,-0.1,2.3,1.29
+2021,district,139,Neumünster Schleswig-Holstein,2020-09,122000,0.8,-0.2,1.9,2.05
+2021,district,211,Braunschweig-Goslar Niedersachsen,2020-09,252300,0.7,-0.7,2.1,0.12
+2021,district,214,Bremen-Bremerhaven Bremen/Niedersachsen,2020-09,363100,0.7,-0.4,1.8,0.72
+2021,district,221,Celle Niedersachsen,2020-09,106700,1,-0.4,2.4,0.37
+2021,district,224,Emden-Leer Niedersachsen,2020-09,158300,1.1,-0.8,3.1,0.44
+2021,district,231,Göttingen Niedersachsen,2020-09,177300,0.6,-0.7,1.9,0.79
+2021,district,234,Hameln Niedersachsen,2020-09,121800,0.9,-0.3,2.1,1.31
+2021,district,237,Hannover Niedersachsen,2020-09,522900,1.1,-0.1,2.3,0.88
+2021,district,241,Helmstedt Niedersachsen,2020-09,189000,1,-1.4,3.4,-0.95
+2021,district,244,Hildesheim Niedersachsen,2020-09,126800,0.5,-0.6,1.7,0.39
+2021,district,251,Lüneburg-Uelzen Niedersachsen,2020-09,173100,1.7,0.3,3.1,1.33
+2021,district,257,Nordhorn Niedersachsen,2020-09,195800,1.9,0.7,3.2,1.48
+2021,district,261,Oldenburg-Wilhelmshaven Niedersachsen,2020-09,282600,1.8,0.7,3,2.09
+2021,district,264,Osnabrück Niedersachsen,2020-09,230600,1.4,0.2,2.7,0.13
+2021,district,267,Stade Niedersachsen,2020-09,172500,1.6,0.2,3,1.16
+2021,district,274,Vechta Niedersachsen,2020-09,142800,2,0.7,3.2,2.31
+2021,district,277,Nienburg-Verden Niedersachsen,2020-09,163300,1.7,0.4,2.9,1.53
+2021,district,311,Aachen-Düren Nordrhein-Westfalen,2020-09,380300,0.5,-0.7,1.7,1.42
+2021,district,315,Bergisch Gladbach Nordrhein-Westfalen,2020-09,245600,0,-1.2,1.1,1.18
+2021,district,317,Bielefeld Nordrhein-Westfalen,2020-09,343800,0.8,-0.3,2,1.98
+2021,district,321,Bochum Nordrhein-Westfalen,2020-09,186200,0.6,-0.6,1.9,3.11
+2021,district,323,Bonn Nordrhein-Westfalen,2020-09,347000,1.2,-0.1,2.4,1.56
+2021,district,325,Brühl Nordrhein-Westfalen,2020-09,204900,0.8,-0.4,2,0.00
+2021,district,327,Coesfeld Nordrhein-Westfalen,2020-09,223100,1.2,-0.1,2.5,2.42
+2021,district,331,Detmold Nordrhein-Westfalen,2020-09,115900,0.3,-0.9,1.5,1.29
+2021,district,333,Dortmund Nordrhein-Westfalen,2020-09,248900,0,-1.1,1.2,1.65
+2021,district,337,Düsseldorf Nordrhein-Westfalen,2020-09,432800,1,-0.1,2,0.49
+2021,district,341,Duisburg Nordrhein-Westfalen,2020-09,176200,0.2,-0.8,1.3,0.91
+2021,district,343,Essen Nordrhein-Westfalen,2020-09,256600,1.6,0.4,2.8,1.21
+2021,district,345,Gelsenkirchen Nordrhein-Westfalen,2020-09,115400,0.8,-0.8,2.3,0.52
+2021,district,347,Hagen Nordrhein-Westfalen,2020-09,179800,-0.1,-1.4,1.1,1.00
+2021,district,351,Hamm Nordrhein-Westfalen,2020-09,193400,0.8,-0.5,2.1,1.55
+2021,district,353,Herford Nordrhein-Westfalen,2020-09,226300,0.6,-0.7,1.8,1.37
+2021,district,355,Iserlohn Nordrhein-Westfalen,2020-09,161500,0.3,-1.2,1.8,0.43
+2021,district,357,Köln Nordrhein-Westfalen,2020-09,583100,0.2,-1,1.4,1.71
+2021,district,361,Krefeld Nordrhein-Westfalen,2020-09,190900,1,0.1,2,0.00
+2021,district,364,Mettmann Nordrhein-Westfalen,2020-09,194800,0.5,-0.6,1.5,0.67
+2021,district,365,Mönchengladbach Nordrhein-Westfalen,2020-09,252700,0.6,-0.6,1.7,3.09
+2021,district,367,Ahlen-Münster Nordrhein-Westfalen,2020-09,270700,1.3,0.1,2.4,2.36
+2021,district,371,Oberhausen Nordrhein-Westfalen,2020-09,126400,0.9,-0.2,2.1,0.95
+2021,district,373,Paderborn Nordrhein-Westfalen,2020-09,165700,0.3,-0.9,1.4,2.05
+2021,district,375,Recklinghausen Nordrhein-Westfalen,2020-09,173100,0.7,-0.6,2,1.10
+2021,district,377,Rheine Nordrhein-Westfalen,2020-09,164200,0.9,-0.4,2.1,2.13
+2021,district,381,Siegen Nordrhein-Westfalen,2020-09,177300,0.6,-0.6,1.9,0.73
+2021,district,383,Meschede-Soest Nordrhein-Westfalen,2020-09,220500,0.5,-0.8,1.9,1.41
+2021,district,387,Wesel Nordrhein-Westfalen,2020-09,245400,1.5,0.3,2.8,0.94
+2021,district,391,Solingen-Wuppertal Nordrhein-Westfalen,2020-09,226900,0.9,-0.6,2.4,1.01
+2021,district,411,Bad Hersfeld-Fulda Hessen,2020-09,144900,1,-0.3,2.4,0.28
+2021,district,415,Darmstadt Hessen,2020-09,289000,0.6,-0.6,1.8,1.63
+2021,district,419,Frankfurt Hessen,2020-09,607400,0.5,-0.4,1.5,-0.40
+2021,district,427,Gießen Hessen,2020-09,222100,1,0,1.9,2.34
+2021,district,431,Hanau Hessen,2020-09,138700,1.3,-0.1,2.6,0.65
+2021,district,433,Bad Homburg Hessen,2020-09,301400,0.8,-0.1,1.7,0.53
+2021,district,435,Kassel Hessen,2020-09,216800,1.2,-0.5,2.8,1.25
+2021,district,439,Korbach Hessen,2020-09,120800,0.9,-0.3,2.2,1.57
+2021,district,443,Limburg-Wetzlar Hessen,2020-09,151000,0.9,-0.3,2.2,1.13
+2021,district,447,Marburg Hessen,2020-09,93100,1.1,-0.1,2.3,1.29
+2021,district,451,Offenbach Hessen,2020-09,175700,0.7,-0.2,1.7,0.34
+2021,district,459,Wiesbaden Hessen,2020-09,184600,0.8,-0.1,1.5,1.57
+2021,district,511,Bad Kreuznach Rheinland-Pfalz,2020-09,119500,0.5,-0.8,1.8,0.92
+2021,district,515,Kaiserslautern-Pirmasens Rheinland-Pfalz,2020-09,165700,0.2,-0.9,1.3,0.84
+2021,district,519,Koblenz-Mayen Rheinland-Pfalz,2020-09,201000,1.1,0,2.4,1.54
+2021,district,523,Ludwigshafen Rheinland-Pfalz,2020-09,181400,1.4,-0.1,2.8,1.27
+2021,district,527,Mainz Rheinland-Pfalz,2020-09,239400,1.5,0.5,2.5,2.30
+2021,district,535,Montabaur Rheinland-Pfalz,2020-09,102800,0.6,-0.6,1.8,1.07
+2021,district,543,Landau Rheinland-Pfalz,2020-09,151300,1.5,0.5,2.4,0.59
+2021,district,547,Neuwied Rheinland-Pfalz,2020-09,102200,0.6,-0.4,1.7,1.27
+2021,district,555,Saarland Saarland,2020-09,389200,0.4,-0.5,1.3,0.15
+2021,district,563,Trier Rheinland-Pfalz,2020-09,177400,0.9,-0.2,2,0.28
+2021,district,611,Aalen Baden-Württemberg,2020-09,181900,1.4,0.3,2.6,0.33
+2021,district,614,Balingen Baden-Württemberg,2020-09,119100,0.9,0,1.9,1.26
+2021,district,617,Freiburg Baden-Württemberg,2020-09,268800,1,0,2.1,1.79
+2021,district,621,Göppingen Baden-Württemberg,2020-09,309000,0.2,-0.9,1.3,-0.32
+2021,district,624,Heidelberg Baden-Württemberg,2020-09,271500,1.4,0.4,2.5,1.33
+2021,district,627,Heilbronn Baden-Württemberg,2020-09,218200,1.2,0.1,2.2,0.50
+2021,district,631,Karlsruhe-Rastatt Baden-Württemberg,2020-09,465400,1.4,0.4,2.4,0.64
+2021,district,634,Konstanz-Ravensburg Baden-Württemberg,2020-09,319500,1.2,0,2.3,1.13
+2021,district,637,Lörrach Baden-Württemberg,2020-09,134500,0.8,-0.4,2,-0.37
+2021,district,641,Ludwigsburg Baden-Württemberg,2020-09,208200,1.2,0,2.5,0.43
+2021,district,644,Mannheim Baden-Württemberg,2020-09,190500,0.5,-0.7,1.8,0.73
+2021,district,647,Nagold-Pforzheim Baden-Württemberg,2020-09,220200,1.1,-0.2,2.5,0.36
+2021,district,651,Offenburg Baden-Württemberg,2020-09,184500,1.1,-0.1,2.2,1.41
+2021,district,664,Reutlingen Baden-Württemberg,2020-09,201000,1.4,0.2,2.5,1.79
+2021,district,671,Waiblingen Baden-Württemberg,2020-09,152800,0.6,-0.5,1.8,0.07
+2021,district,674,Schwäbisch Hall-Tauberbischofsheim Baden-Württemberg,2020-09,247600,0.8,-0.5,2,0.81
+2021,district,677,Stuttgart Baden-Württemberg,2020-09,608400,0.6,-0.4,1.6,0.23
+2021,district,684,Ulm Baden-Württemberg,2020-09,240200,1.4,0.3,2.5,1.58
+2021,district,687,Rottweil-Villingen-Schwenningen Baden-Württemberg,2020-09,213500,0.8,-0.5,2.1,0.52
+2021,district,711,Ansbach-Weißenburg Bayern,2020-09,163400,1,-0.2,2.2,0.92
+2021,district,715,Aschaffenburg Bayern,2020-09,144700,0.6,-0.7,1.9,1.17
+2021,district,723,Bayreuth-Hof Bayern,2020-09,190400,0.4,-0.9,1.6,0.84
+2021,district,727,Bamberg-Coburg Bayern,2020-09,245400,0.9,-0.4,2.2,0.61
+2021,district,729,Fürth Bayern,2020-09,254700,1.6,0.4,2.7,0.90
+2021,district,735,Nürnberg Bayern,2020-09,384800,0.9,-0.2,2,0.29
+2021,district,739,Regensburg Bayern,2020-09,269000,1.6,0.5,2.8,0.52
+2021,district,743,Schwandorf Bayern,2020-09,167000,1,-0.4,2.3,1.44
+2021,district,747,Schweinfurt Bayern,2020-09,177300,1,-0.3,2.4,0.28
+2021,district,751,Weiden Bayern,2020-09,87100,1.4,0.1,2.6,1.15
+2021,district,759,Würzburg Bayern,2020-09,214900,1,0,2.1,1.02
+2021,district,811,Augsburg Bayern,2020-09,263200,1,-0.1,2.2,0.95
+2021,district,815,Deggendorf Bayern,2020-09,137700,1.4,0,2.8,0.87
+2021,district,819,Donauwörth Bayern,2020-09,218000,0.9,-0.4,2.2,0.64
+2021,district,823,Freising Bayern,2020-09,217100,1.7,0.6,2.7,-0.05
+2021,district,827,Ingolstadt Bayern,2020-09,225000,1,-0.5,2.4,-0.31
+2021,district,831,Kempten-Memmingen Bayern,2020-09,278700,1.1,0,2.3,1.08
+2021,district,835,Landshut-Pfarrkirchen Bayern,2020-09,180600,1,-0.3,2.3,1.55
+2021,district,843,München Bayern,2020-09,1144800,1.2,0.1,2.2,0.88
+2021,district,847,Passau Bayern,2020-09,127900,1.2,-0.2,2.4,1.25
+2021,district,855,Rosenheim Bayern,2020-09,196400,1.3,0,2.6,1.02
+2021,district,859,Traunstein Bayern,2020-09,197300,1.8,0.4,3.1,1.37
+2021,district,863,Weilheim Bayern,2020-09,225400,1.4,0.2,2.6,1.46
+2021,district,900,Berlin Berlin,2020-09,1554900,1.7,0.6,2.8,2.10
+2022,state,,Schleswig-Holstein,2022-03,1027700,1.8,0.9,2.7,1.74
+2022,state,,Hamburg,2022-03,1014600,1.7,0.8,2.7,2.73
+2022,state,,Niedersachsen,2022-03,3070600,1.6,0.6,2.7,1.59
+2022,state,,Bremen,2022-03,337800,1.5,0.7,2.3,1.81
+2022,state,,Nordrhein-Westfalen,2022-03,7127200,1.5,0.6,2.4,1.94
+2022,state,,Hessen,2022-03,2666900,1.7,0.9,2.5,1.85
+2022,state,,Rheinland-Pfalz,2022-03,1457900,1.4,0.5,2.4,1.61
+2022,state,,Baden-Württemberg,2022-03,4789200,1.5,0.6,2.3,1.62
+2022,state,,Bayern,2022-03,5757800,1.7,0.7,2.6,1.87
+2022,state,,Saarland,2022-03,389800,0.8,-0.1,1.7,0.74
+2022,state,,Berlin,2022-03,1587600,2.7,1.8,3.5,4.12
+2022,state,,Brandenburg,2022-03,867900,1,0,2.1,1.62
+2022,state,,Mecklenburg-Vorpommern,2022-03,577400,1.2,0.1,2.4,0.74
+2022,state,,Sachsen,2022-03,1628500,0.9,-0.1,2,0.95
+2022,state,,Sachsen-Anhalt,2022-03,801000,0.6,-0.2,1.3,0.45
+2022,state,,Thüringen,2022-03,798000,0.8,-0.2,1.7,0.78
+2022,district,30,Greifswald Mecklenburg-Vorpommern,2022-03,83000,1.3,-0.2,2.8,1.33
+2022,district,31,Neubrandenburg Mecklenburg-Vorpommern,2022-03,92800,0.6,-0.5,1.8,-0.22
+2022,district,32,Rostock Mecklenburg-Vorpommern,2022-03,162500,1.7,0.7,2.6,1.11
+2022,district,33,Schwerin Mecklenburg-Vorpommern,2022-03,165200,0.9,-0.1,1.9,0.00
+2022,district,34,Stralsund Mecklenburg-Vorpommern,2022-03,73900,1.8,0.1,3.2,2.17
+2022,district,35,Cottbus Brandenburg,2022-03,220500,0.2,-0.9,1.3,0.54
+2022,district,36,Eberswalde Brandenburg,2022-03,91600,1.2,0.1,2.3,0.87
+2022,district,37,Frankfurt (Oder) Brandenburg,2022-03,139000,1.9,0.6,3.2,4.53
+2022,district,38,Neuruppin Brandenburg,2022-03,168800,1.4,0,2.8,1.13
+2022,district,39,Potsdam Brandenburg,2022-03,248000,1,0.1,2,1.57
+2022,district,45,Sachsen-Anhalt Nord Sachsen-Anhalt,2022-03,262800,0.5,-0.5,1.4,0.30
+2022,district,71,Annaberg-Buchholz Sachsen,2022-03,114400,0.4,-0.6,1.5,0.00
+2022,district,72,Bautzen Sachsen,2022-03,203300,0.7,-0.5,2,-0.20
+2022,district,73,Chemnitz Sachsen,2022-03,117200,0.2,-0.6,1,0.68
+2022,district,74,Dresden Sachsen,2022-03,272700,1.1,0,2.2,1.80
+2022,district,75,Leipzig Sachsen,2022-03,280500,2,1,3,2.53
+2022,district,76,Oschatz Sachsen,2022-03,155500,1.3,0.1,2.5,1.61
+2022,district,77,Pirna Sachsen,2022-03,80200,0.6,-0.6,2,0.62
+2022,district,78,Plauen Sachsen,2022-03,81300,0.2,-0.6,1.1,-0.86
+2022,district,79,Riesa Sachsen,2022-03,89300,0.4,-0.6,1.5,0.45
+2022,district,80,Freiberg Sachsen,2022-03,108200,0.4,-0.8,1.6,0.00
+2022,district,92,Zwickau Sachsen,2022-03,125900,0.6,-0.3,1.5,0.32
+2022,district,111,Bad Oldesloe Schleswig-Holstein,2022-03,140700,2.1,1.2,3,1.56
+2022,district,115,Elmshorn Schleswig-Holstein,2022-03,190300,1.3,0.5,2,0.95
+2022,district,119,Flensburg Schleswig-Holstein,2022-03,165900,2,1,3.1,2.53
+2022,district,123,Hamburg Hamburg,2022-03,1014600,1.7,0.8,2.7,2.73
+2022,district,127,Heide Schleswig-Holstein,2022-03,84300,1.3,0.4,2.3,1.19
+2022,district,131,Kiel Schleswig-Holstein,2022-03,157300,2,1,3,1.91
+2022,district,135,Lübeck Schleswig-Holstein,2022-03,164700,1.6,0.5,2.9,1.82
+2022,district,139,Neumünster Schleswig-Holstein,2022-03,124500,2.2,1.4,3.1,2.17
+2022,district,211,Braunschweig-Goslar Niedersachsen,2022-03,252600,0.9,-0.4,2.2,0.79
+2022,district,214,Bremen-Bremerhaven Bremen/Niedersachsen,2022-03,365700,1.5,0.7,2.3,1.78
+2022,district,221,Celle Niedersachsen,2022-03,107100,0.8,-0.5,2.1,1.40
+2022,district,224,Emden-Leer Niedersachsen,2022-03,159000,1.2,-0.6,3,2.39
+2022,district,231,Göttingen Niedersachsen,2022-03,178700,2,0.8,3.1,1.51
+2022,district,234,Hameln Niedersachsen,2022-03,123400,2.3,1.1,3.3,1.05
+2022,district,237,Hannover Niedersachsen,2022-03,527500,1.6,0.5,2.7,1.95
+2022,district,241,Helmstedt Niedersachsen,2022-03,187200,0.5,-1.3,2.4,0.16
+2022,district,244,Hildesheim Niedersachsen,2022-03,127300,1.3,0.2,2.4,0.79
+2022,district,251,Lüneburg-Uelzen Niedersachsen,2022-03,175400,1.9,0.6,3.1,1.82
+2022,district,257,Nordhorn Niedersachsen,2022-03,198700,2.7,1.5,3.9,2.57
+2022,district,261,Oldenburg-Wilhelmshaven Niedersachsen,2022-03,288500,1.9,0.8,3,1.53
+2022,district,264,Osnabrück Niedersachsen,2022-03,230900,1.3,0.1,2.5,1.13
+2022,district,267,Stade Niedersachsen,2022-03,174500,1.7,0.5,2.9,1.95
+2022,district,274,Vechta Niedersachsen,2022-03,146100,2.7,1.4,4,2.53
+2022,district,277,Nienburg-Verden Niedersachsen,2022-03,165800,2.2,1.1,3.3,1.93
+2022,district,311,Aachen-Düren Nordrhein-Westfalen,2022-03,385700,1.9,0.9,3,1.94
+2022,district,315,Bergisch Gladbach Nordrhein-Westfalen,2022-03,248500,1.4,0.4,2.3,1.53
+2022,district,317,Bielefeld Nordrhein-Westfalen,2022-03,350600,2.2,1.3,3.1,1.74
+2022,district,321,Bochum Nordrhein-Westfalen,2022-03,192000,1.7,1.1,2.2,1.77
+2022,district,323,Bonn Nordrhein-Westfalen,2022-03,352400,1.9,0.9,3,2.13
+2022,district,325,Brühl Nordrhein-Westfalen,2022-03,204900,0.9,-0.2,2.1,1.90
+2022,district,327,Coesfeld Nordrhein-Westfalen,2022-03,228500,2.3,1.2,3.5,2.32
+2022,district,331,Detmold Nordrhein-Westfalen,2022-03,117400,1.4,0.4,2.4,1.62
+2022,district,333,Dortmund Nordrhein-Westfalen,2022-03,253000,2,0.9,3,2.73
+2022,district,337,Düsseldorf Nordrhein-Westfalen,2022-03,434900,1,0.2,1.7,2.39
+2022,district,341,Duisburg Nordrhein-Westfalen,2022-03,177800,1.1,0.2,2,0.90
+2022,district,343,Essen Nordrhein-Westfalen,2022-03,259700,0.3,-0.8,1.3,1.77
+2022,district,345,Gelsenkirchen Nordrhein-Westfalen,2022-03,116000,0.5,-0.6,1.6,1.47
+2022,district,347,Hagen Nordrhein-Westfalen,2022-03,181600,0.7,-0.3,1.7,0.61
+2022,district,351,Hamm Nordrhein-Westfalen,2022-03,196400,1.5,0.3,2.7,1.99
+2022,district,353,Herford Nordrhein-Westfalen,2022-03,229400,1.1,0.2,2,1.31
+2022,district,355,Iserlohn Nordrhein-Westfalen,2022-03,162200,0.7,-0.4,1.9,0.62
+2022,district,357,Köln Nordrhein-Westfalen,2022-03,593100,1.7,0.7,2.6,2.60
+2022,district,361,Krefeld Nordrhein-Westfalen,2022-03,190900,2.2,1.5,3,1.47
+2022,district,364,Mettmann Nordrhein-Westfalen,2022-03,196100,1.4,0.7,2.2,1.63
+2022,district,365,Mönchengladbach Nordrhein-Westfalen,2022-03,260500,1.6,0.7,2.6,1.88
+2022,district,367,Ahlen-Münster Nordrhein-Westfalen,2022-03,277100,2.1,1.2,3.1,2.60
+2022,district,371,Oberhausen Nordrhein-Westfalen,2022-03,127600,2,0.8,3.2,3.06
+2022,district,373,Paderborn Nordrhein-Westfalen,2022-03,169100,1.7,0.6,2.7,2.37
+2022,district,375,Recklinghausen Nordrhein-Westfalen,2022-03,175000,2.5,1.3,3.5,3.26
+2022,district,377,Rheine Nordrhein-Westfalen,2022-03,167700,1.9,0.8,3,1.85
+2022,district,381,Siegen Nordrhein-Westfalen,2022-03,178600,1.2,0.1,2.2,1.29
+2022,district,383,Meschede-Soest Nordrhein-Westfalen,2022-03,223600,1.7,0.6,2.8,1.74
+2022,district,387,Wesel Nordrhein-Westfalen,2022-03,247700,1,0,2.1,1.86
+2022,district,391,Solingen-Wuppertal Nordrhein-Westfalen,2022-03,229200,1.4,0.6,2.3,1.66
+2022,district,411,Bad Hersfeld-Fulda Hessen,2022-03,145300,1.7,0.5,2.9,1.72
+2022,district,415,Darmstadt Hessen,2022-03,293700,1.8,0.9,2.8,1.84
+2022,district,419,Frankfurt Hessen,2022-03,605000,1.4,0.5,2.3,1.97
+2022,district,427,Gießen Hessen,2022-03,227300,1.6,0.7,2.5,1.28
+2022,district,431,Hanau Hessen,2022-03,139600,1.7,0.6,2.8,1.65
+2022,district,433,Bad Homburg Hessen,2022-03,303000,1.9,1,2.8,1.72
+2022,district,435,Kassel Hessen,2022-03,219500,1.3,0,2.5,0.82
+2022,district,439,Korbach Hessen,2022-03,122700,1.9,0.7,3,1.96
+2022,district,443,Limburg-Wetzlar Hessen,2022-03,152700,1.4,0.5,2.3,1.51
+2022,district,447,Marburg Hessen,2022-03,94300,1.9,0.7,3,1.91
+2022,district,451,Offenbach Hessen,2022-03,176300,2.2,1.3,3,3.12
+2022,district,459,Wiesbaden Hessen,2022-03,187500,1.9,1.1,2.7,2.88
+2022,district,511,Bad Kreuznach Rheinland-Pfalz,2022-03,120600,1.4,0.3,2.5,2.07
+2022,district,515,Kaiserslautern-Pirmasens Rheinland-Pfalz,2022-03,167100,1.3,0.2,2.3,1.44
+2022,district,519,Koblenz-Mayen Rheinland-Pfalz,2022-03,204100,1.7,0.6,2.7,1.67
+2022,district,523,Ludwigshafen Rheinland-Pfalz,2022-03,183700,1.5,0.4,2.7,1.74
+2022,district,527,Mainz Rheinland-Pfalz,2022-03,244900,1.6,0.6,2.6,2.04
+2022,district,535,Montabaur Rheinland-Pfalz,2022-03,103900,1.5,0.5,2.6,1.83
+2022,district,543,Landau Rheinland-Pfalz,2022-03,152200,1.4,0.4,2.6,1.25
+2022,district,547,Neuwied Rheinland-Pfalz,2022-03,103500,1.5,0.8,2.3,1.35
+2022,district,555,Saarland Saarland,2022-03,389800,0.8,-0.1,1.7,0.74
+2022,district,563,Trier Rheinland-Pfalz,2022-03,177900,0.7,-0.3,1.9,1.01
+2022,district,611,Aalen Baden-Württemberg,2022-03,182500,1.2,0.2,2.1,1.81
+2022,district,614,Balingen Baden-Württemberg,2022-03,120600,2.2,1.2,3.1,1.58
+2022,district,617,Freiburg Baden-Württemberg,2022-03,273600,1.9,0.9,2.9,1.94
+2022,district,621,Göppingen Baden-Württemberg,2022-03,308000,1.4,0.4,2.4,1.17
+2022,district,624,Heidelberg Baden-Württemberg,2022-03,275100,1.6,0.8,2.5,2.00
+2022,district,627,Heilbronn Baden-Württemberg,2022-03,219300,1.9,0.9,3,2.01
+2022,district,631,Karlsruhe-Rastatt Baden-Württemberg,2022-03,468400,1.1,0.2,2,1.22
+2022,district,634,Konstanz-Ravensburg Baden-Württemberg,2022-03,323100,1.7,0.6,2.8,1.70
+2022,district,637,Lörrach Baden-Württemberg,2022-03,134000,1.2,0.1,2.2,0.67
+2022,district,641,Ludwigsburg Baden-Württemberg,2022-03,209100,1.3,0.2,2.3,1.20
+2022,district,644,Mannheim Baden-Württemberg,2022-03,191900,1.5,0.6,2.4,1.93
+2022,district,647,Nagold-Pforzheim Baden-Württemberg,2022-03,221000,1.6,0.6,2.5,1.36
+2022,district,651,Offenburg Baden-Württemberg,2022-03,187100,1.9,0.7,3,2.08
+2022,district,664,Reutlingen Baden-Württemberg,2022-03,204600,1.7,0.7,2.7,1.71
+2022,district,671,Waiblingen Baden-Württemberg,2022-03,152900,0.9,-0.1,1.9,0.92
+2022,district,674,Schwäbisch Hall-Tauberbischofsheim Baden-Württemberg,2022-03,249600,1.8,0.8,2.8,1.60
+2022,district,677,Stuttgart Baden-Württemberg,2022-03,609800,1,0.1,1.9,1.90
+2022,district,684,Ulm Baden-Württemberg,2022-03,244000,2.3,1.4,3.1,2.13
+2022,district,687,Rottweil-Villingen-Schwenningen Baden-Württemberg,2022-03,214600,1.2,0.2,2.2,1.21
+2022,district,711,Ansbach-Weißenburg Bayern,2022-03,164900,0.9,-0.1,2,1.27
+2022,district,715,Aschaffenburg Bayern,2022-03,146400,1.6,0.5,2.5,1.71
+2022,district,723,Bayreuth-Hof Bayern,2022-03,192000,1.3,0.3,2.3,2.14
+2022,district,727,Bamberg-Coburg Bayern,2022-03,246900,0.7,-0.2,1.6,0.24
+2022,district,729,Fürth Bayern,2022-03,257000,1.4,0.5,2.4,1.44
+2022,district,735,Nürnberg Bayern,2022-03,385900,1.3,0.3,2.3,1.55
+2022,district,739,Regensburg Bayern,2022-03,270400,1.6,0.6,2.6,1.63
+2022,district,743,Schwandorf Bayern,2022-03,169400,2.1,1.1,3.2,1.83
+2022,district,747,Schweinfurt Bayern,2022-03,177800,1.2,0.2,2.2,1.01
+2022,district,751,Weiden Bayern,2022-03,88100,1.6,0.5,2.7,2.16
+2022,district,759,Würzburg Bayern,2022-03,217100,1.4,0.6,2.3,1.38
+2022,district,811,Augsburg Bayern,2022-03,265700,1.7,0.9,2.6,1.69
+2022,district,815,Deggendorf Bayern,2022-03,138900,1.8,0.8,2.9,1.94
+2022,district,819,Donauwörth Bayern,2022-03,219400,1.5,0.5,2.6,1.41
+2022,district,823,Freising Bayern,2022-03,217000,0.9,-0.3,2,0.97
+2022,district,827,Ingolstadt Bayern,2022-03,224300,0.4,-0.8,1.6,0.62
+2022,district,831,Kempten-Memmingen Bayern,2022-03,281700,1.9,1,2.8,1.67
+2022,district,835,Landshut-Pfarrkirchen Bayern,2022-03,183400,2.2,1.1,3.4,2.84
+2022,district,843,München Bayern,2022-03,1154900,2.4,1.4,3.3,3.14
+2022,district,847,Passau Bayern,2022-03,129500,1.7,0.7,2.7,1.62
+2022,district,855,Rosenheim Bayern,2022-03,198400,1.7,0.7,2.8,1.46
+2022,district,859,Traunstein Bayern,2022-03,200000,2,0.9,3.1,2.20
+2022,district,863,Weilheim Bayern,2022-03,228700,2.1,1.1,3.1,2.27
+2022,district,900,Berlin Berlin,2022-03,1587600,2.7,1.8,3.6,4.12
+2023,state,,Schleswig-Holstein,2023-03,1045600,0.8,-0.5,2.1,0.76
+2023,state,,Hamburg,2023-03,1042300,1.9,0.6,3.1,2.35
+2023,state,,Niedersachsen,2023-03,3119500,0.8,-0.6,2.1,0.65
+2023,state,,Bremen,2023-03,343900,1.3,0.2,2.3,0.81
+2023,state,,Nordrhein-Westfalen,2023-03,7265600,1.1,-0.2,2.3,0.72
+2023,state,,Hessen,2023-03,2716300,1.2,0,2.3,1.11
+2023,state,,Rheinland-Pfalz,2023-03,1481400,0.7,-0.5,1.9,0.49
+2023,state,,Baden-Württemberg,2023-03,4866700,1,-0.1,2.2,1.07
+2023,state,,Bayern,2023-03,5865600,1.2,0,2.5,1.09
+2023,state,,Saarland,2023-03,392700,0.1,-0.8,1,0.20
+2023,state,,Berlin,2023-03,1653000,2,0.4,3.5,1.61
+2023,state,,Brandenburg,2023-03,882000,0.7,-0.6,2,0.08
+2023,state,,Mecklenburg-Vorpommern,2023-03,581700,-0.1,-1.2,1,-0.46
+2023,state,,Sachsen,2023-03,1644000,0.4,-0.8,1.5,0.14
+2023,state,,Sachsen-Anhalt,2023-03,804600,-0.2,-1.1,0.7,-0.43
+2023,state,,Thüringen,2023-03,804200,0,-1,1,-0.41
+2023,district,30,Greifswald Mecklenburg-Vorpommern,2023-03,84100,0.7,-1.4,2.7,0.12
+2023,district,31,Neubrandenburg Mecklenburg-Vorpommern,2023-03,92600,-0.5,-2.1,1,-0.43
+2023,district,32,Rostock Mecklenburg-Vorpommern,2023-03,164300,0.4,-1.1,1.9,0.67
+2023,district,33,Schwerin Mecklenburg-Vorpommern,2023-03,165200,-0.4,-1.9,1.2,-1.09
+2023,district,34,Stralsund Mecklenburg-Vorpommern,2023-03,75500,-0.8,-2.1,0.7,-2.25
+2023,district,35,Cottbus Brandenburg,2023-03,221700,0,-1.8,1.8,-0.54
+2023,district,36,Eberswalde Brandenburg,2023-03,92400,0.2,-1.9,2.4,-0.11
+2023,district,37,Frankfurt (Oder) Brandenburg,2023-03,145300,2.3,0.1,4.3,3.79
+2023,district,38,Neuruppin Brandenburg,2023-03,170700,0.1,-2,2.3,-1.29
+2023,district,39,Potsdam Brandenburg,2023-03,251900,0.9,-0.4,2.1,-0.48
+2023,district,42,Sachsen-Anhalt Ost Sachsen-Anhalt,2023-03,133100,-0.6,-2,0.8,-0.68
+2023,district,43,Sachsen-Anhalt West Sachsen-Anhalt,2023-03,134700,-0.7,-2.6,1,-0.45
+2023,district,44,Sachsen-Anhalt Süd Sachsen-Anhalt,2023-03,273200,0.2,-1.4,1.7,-0.59
+2023,district,45,Sachsen-Anhalt Nord Sachsen-Anhalt,2023-03,263600,-0.2,-1.6,1.4,-0.15
+2023,district,71,Annaberg-Buchholz Sachsen,2023-03,114400,-0.4,-1.7,0.8,-1.49
+2023,district,72,Bautzen Sachsen,2023-03,202900,-0.5,-2.5,1.4,-0.54
+2023,district,73,Chemnitz Sachsen,2023-03,118000,0.5,-0.6,1.5,0.34
+2023,district,74,Dresden Sachsen,2023-03,277600,1.1,-0.4,2.5,1.30
+2023,district,75,Leipzig Sachsen,2023-03,287600,1.5,0,2.9,1.53
+2023,district,76,Oschatz Sachsen,2023-03,158000,0.3,-1.5,2.1,-0.25
+2023,district,77,Pirna Sachsen,2023-03,80700,0,-1.7,1.6,-0.74
+2023,district,78,Plauen Sachsen,2023-03,80600,-0.4,-1.6,0.9,-0.62
+2023,district,79,Riesa Sachsen,2023-03,89700,0.1,-1.1,1.3,-0.89
+2023,district,80,Freiberg Sachsen,2023-03,108200,-0.8,-2.2,0.6,-1.02
+2023,district,92,Zwickau Sachsen,2023-03,126300,0.1,-1.3,1.5,0.08
+2023,district,93,Thüringen Mitte Thüringen,2023-03,278700,0.5,-1,2.1,-0.32
+2023,district,94,Thüringen Ost Thüringen,2023-03,246600,-0.1,-1.6,1.5,-0.24
+2023,district,97,Thüringen Nord Thüringen,2023-03,120000,-0.4,-2.5,1.7,0.00
+2023,district,98,Thüringen Südwest Thüringen,2023-03,158900,-0.6,-2.6,1.4,-1.13
+2023,district,111,Bad Oldesloe Schleswig-Holstein,2023-03,142900,0.2,-1.4,1.8,-0.14
+2023,district,115,Elmshorn Schleswig-Holstein,2023-03,192100,0,-1.4,1.4,0.94
+2023,district,119,Flensburg Schleswig-Holstein,2023-03,170100,1.2,-0.8,3.3,0.94
+2023,district,123,Hamburg Hamburg,2023-03,1042300,1.9,0.6,3.2,2.35
+2023,district,127,Heide Schleswig-Holstein,2023-03,85300,0.9,-0.9,2.8,1.41
+2023,district,131,Kiel Schleswig-Holstein,2023-03,160300,0.8,-0.6,2.3,0.69
+2023,district,135,Lübeck Schleswig-Holstein,2023-03,167700,1.2,-0.7,3,0.78
+2023,district,139,Neumünster Schleswig-Holstein,2023-03,127200,1.3,-0.7,3.4,0.86
+2023,district,211,Braunschweig-Goslar Niedersachsen,2023-03,254600,-0.2,-1.7,1.3,0.75
+2023,district,214,Bremen-Bremerhaven Bremen/Niedersachsen,2023-03,372200,1.3,0.1,2.6,0.81
+2023,district,221,Celle Niedersachsen,2023-03,108600,0,-1.7,1.7,0.46
+2023,district,224,Emden-Leer Niedersachsen,2023-03,162800,1.7,-0.2,3.6,1.04
+2023,district,231,Göttingen Niedersachsen,2023-03,181400,0.2,-1.3,1.7,-0.39
+2023,district,234,Hameln Niedersachsen,2023-03,124700,-0.3,-1.9,1.4,0.40
+2023,district,237,Hannover Niedersachsen,2023-03,537800,1.2,-0.2,2.6,1.04
+2023,district,241,Helmstedt Niedersachsen,2023-03,187500,0.4,-1.5,2.4,0.80
+2023,district,244,Hildesheim Niedersachsen,2023-03,128300,0.3,-1.6,2.2,0.31
+2023,district,251,Lüneburg-Uelzen Niedersachsen,2023-03,178600,1,-0.9,2.9,0.67
+2023,district,257,Nordhorn Niedersachsen,2023-03,203800,1.5,-0.8,3.8,1.28
+2023,district,261,Oldenburg-Wilhelmshaven Niedersachsen,2023-03,292900,0.7,-1.1,2.4,0.89
+2023,district,264,Osnabrück Niedersachsen,2023-03,233500,0,-1.8,1.8,-0.09
+2023,district,267,Stade Niedersachsen,2023-03,177900,1,-0.9,2.8,0.22
+2023,district,274,Vechta Niedersachsen,2023-03,149800,1.7,-0.5,3.7,0.73
+2023,district,277,Nienburg-Verden Niedersachsen,2023-03,169000,1.1,-0.8,3.1,0.59
+2023,district,311,Aachen-Düren Nordrhein-Westfalen,2023-03,393200,1.3,-0.4,3,0.69
+2023,district,315,Bergisch Gladbach Nordrhein-Westfalen,2023-03,252300,0.9,-0.4,2.3,0.24
+2023,district,317,Bielefeld Nordrhein-Westfalen,2023-03,356700,0.4,-1.3,2.2,-0.48
+2023,district,321,Bochum Nordrhein-Westfalen,2023-03,195400,0.6,-0.7,1.8,1.02
+2023,district,323,Bonn Nordrhein-Westfalen,2023-03,359900,1.2,-0.3,2.7,1.19
+2023,district,325,Brühl Nordrhein-Westfalen,2023-03,208800,1,-0.6,2.6,0.48
+2023,district,327,Coesfeld Nordrhein-Westfalen,2023-03,233800,1,-1.3,3.4,0.94
+2023,district,331,Detmold Nordrhein-Westfalen,2023-03,119300,0.3,-1.7,2.2,0.75
+2023,district,333,Dortmund Nordrhein-Westfalen,2023-03,259900,1.8,0.1,3.5,1.65
+2023,district,337,Düsseldorf Nordrhein-Westfalen,2023-03,445300,2.2,1.1,3.3,2.22
+2023,district,341,Duisburg Nordrhein-Westfalen,2023-03,179400,0.3,-0.9,1.5,-0.50
+2023,district,343,Essen Nordrhein-Westfalen,2023-03,264300,0.9,-0.6,2.5,1.51
+2023,district,345,Gelsenkirchen Nordrhein-Westfalen,2023-03,117700,0.8,-0.9,2.6,0.68
+2023,district,347,Hagen Nordrhein-Westfalen,2023-03,182700,0.5,-1,2.1,-1.04
+2023,district,351,Hamm Nordrhein-Westfalen,2023-03,200300,1.2,-0.4,2.7,0.25
+2023,district,353,Herford Nordrhein-Westfalen,2023-03,232400,1,-0.8,2.8,-0.39
+2023,district,355,Iserlohn Nordrhein-Westfalen,2023-03,163200,0.2,-1.4,1.8,-0.61
+2023,district,357,Köln Nordrhein-Westfalen,2023-03,608500,1.3,-0.1,2.7,1.45
+2023,district,361,Krefeld Nordrhein-Westfalen,2023-03,193700,1.1,-0.5,2.7,0.83
+2023,district,364,Mettmann Nordrhein-Westfalen,2023-03,199300,0.4,-0.9,1.7,-0.05
+2023,district,365,Mönchengladbach Nordrhein-Westfalen,2023-03,265400,1.8,0.1,3.5,0.87
+2023,district,367,Ahlen-Münster Nordrhein-Westfalen,2023-03,284300,1.5,-0.1,3.2,1.44
+2023,district,371,Oberhausen Nordrhein-Westfalen,2023-03,131500,1.7,0.3,3,1.75
+2023,district,373,Paderborn Nordrhein-Westfalen,2023-03,173100,1.3,-0.6,3.2,1.10
+2023,district,375,Recklinghausen Nordrhein-Westfalen,2023-03,180700,1.1,-0.8,3,0.61
+2023,district,377,Rheine Nordrhein-Westfalen,2023-03,170800,1.2,-1,3.4,0.94
+2023,district,381,Siegen Nordrhein-Westfalen,2023-03,180900,0.9,-0.6,2.4,0.50
+2023,district,383,Meschede-Soest Nordrhein-Westfalen,2023-03,227500,0.9,-1,2.8,0.26
+2023,district,387,Wesel Nordrhein-Westfalen,2023-03,252300,1,-1,3.1,0.32
+2023,district,391,Solingen-Wuppertal Nordrhein-Westfalen,2023-03,233000,0,-1.5,1.4,-0.13
+2023,district,411,Bad Hersfeld-Fulda Hessen,2023-03,147800,0.9,-0.7,2.5,0.81
+2023,district,415,Darmstadt Hessen,2023-03,299100,0.7,-0.8,2.2,0.07
+2023,district,419,Frankfurt Hessen,2023-03,616900,1.9,0.6,3.3,2.29
+2023,district,427,Gießen Hessen,2023-03,230200,0.8,-1,2.6,0.61
+2023,district,431,Hanau Hessen,2023-03,141900,0.6,-1.3,2.3,-0.28
+2023,district,433,Bad Homburg Hessen,2023-03,308200,1.2,-0.1,2.5,1.49
+2023,district,435,Kassel Hessen,2023-03,221300,0.5,-1.2,2.3,0.81
+2023,district,439,Korbach Hessen,2023-03,125100,1,-1.1,3.2,0.08
+2023,district,443,Limburg-Wetzlar Hessen,2023-03,155000,0.2,-1.4,1.7,0.26
+2023,district,447,Marburg Hessen,2023-03,96100,0.9,-0.5,2.3,0.83
+2023,district,451,Offenbach Hessen,2023-03,181800,2.1,0.9,3.4,2.20
+2023,district,459,Wiesbaden Hessen,2023-03,192900,1.1,-0.3,2.4,0.98
+2023,district,511,Bad Kreuznach Rheinland-Pfalz,2023-03,123100,0.9,-0.9,2.8,0.00
+2023,district,515,Kaiserslautern-Pirmasens Rheinland-Pfalz,2023-03,169500,1.2,-0.4,2.8,1.12
+2023,district,519,Koblenz-Mayen Rheinland-Pfalz,2023-03,207500,1,-0.6,2.6,0.63
+2023,district,523,Ludwigshafen Rheinland-Pfalz,2023-03,186900,0,-1.6,1.6,-0.27
+2023,district,527,Mainz Rheinland-Pfalz,2023-03,249900,1.2,-0.2,2.6,1.28
+2023,district,535,Montabaur Rheinland-Pfalz,2023-03,105800,0.9,-0.7,2.5,0.38
+2023,district,543,Landau Rheinland-Pfalz,2023-03,154100,0.5,-1.1,2.2,0.26
+2023,district,547,Neuwied Rheinland-Pfalz,2023-03,104900,0.7,-1,2.3,0.76
+2023,district,555,Saarland Saarland,2023-03,392700,0.1,-1.2,1.4,0.20
+2023,district,563,Trier Rheinland-Pfalz,2023-03,179700,0.2,-1.4,1.8,-0.17
+2023,district,611,Aalen Baden-Württemberg,2023-03,185800,1.2,-0.4,2.8,1.40
+2023,district,614,Balingen Baden-Württemberg,2023-03,122500,0,-1.6,1.6,-0.16
+2023,district,617,Freiburg Baden-Württemberg,2023-03,278900,1.2,-0.3,2.7,1.22
+2023,district,621,Göppingen Baden-Württemberg,2023-03,311600,0.5,-0.9,2,0.87
+2023,district,624,Heidelberg Baden-Württemberg,2023-03,280600,1.1,-0.3,2.4,0.93
+2023,district,627,Heilbronn Baden-Württemberg,2023-03,223700,1.7,0.1,3.4,1.52
+2023,district,631,Karlsruhe-Rastatt Baden-Württemberg,2023-03,474100,0.6,-0.4,1.7,0.19
+2023,district,634,Konstanz-Ravensburg Baden-Württemberg,2023-03,328600,1,-0.7,2.8,0.79
+2023,district,637,Lörrach Baden-Württemberg,2023-03,134900,0.4,-1.1,2,0.37
+2023,district,641,Ludwigsburg Baden-Württemberg,2023-03,211600,1.4,0,2.8,1.98
+2023,district,644,Mannheim Baden-Württemberg,2023-03,195600,1.3,0.2,2.5,1.94
+2023,district,647,Nagold-Pforzheim Baden-Württemberg,2023-03,224000,1.1,-0.3,2.5,0.63
+2023,district,651,Offenburg Baden-Württemberg,2023-03,191000,1,-0.7,2.6,2.36
+2023,district,664,Reutlingen Baden-Württemberg,2023-03,208100,0.9,-0.8,2.5,0.86
+2023,district,671,Waiblingen Baden-Württemberg,2023-03,154300,0.5,-1.4,2.3,-0.06
+2023,district,674,Schwäbisch Hall-Tauberbischofsheim Baden-Württemberg,2023-03,253600,0.9,-0.8,2.7,1.26
+2023,district,677,Stuttgart Baden-Württemberg,2023-03,621400,1.3,0,2.6,1.51
+2023,district,684,Ulm Baden-Württemberg,2023-03,249200,1.4,0,2.9,1.44
+2023,district,687,Rottweil-Villingen-Schwenningen Baden-Württemberg,2023-03,217200,1.2,-0.1,2.5,0.78
+2023,district,711,Ansbach-Weißenburg Bayern,2023-03,167000,1.1,-0.7,2.9,1.62
+2023,district,715,Aschaffenburg Bayern,2023-03,148900,1.3,0.1,2.6,0.34
+2023,district,723,Bayreuth-Hof Bayern,2023-03,196100,1.6,0.3,3,1.07
+2023,district,727,Bamberg-Coburg Bayern,2023-03,247500,0.2,-1.2,1.5,-0.44
+2023,district,729,Fürth Bayern,2023-03,260700,1.2,-0.2,2.5,0.19
+2023,district,735,Nürnberg Bayern,2023-03,391900,0.4,-1,1.8,0.51
+2023,district,739,Regensburg Bayern,2023-03,274800,1.4,-0.3,3,1.64
+2023,district,743,Schwandorf Bayern,2023-03,172500,0.9,-0.9,2.6,0.99
+2023,district,747,Schweinfurt Bayern,2023-03,179600,0.6,-1,2.1,0.33
+2023,district,751,Weiden Bayern,2023-03,90000,1.2,-0.6,2.9,0.33
+2023,district,759,Würzburg Bayern,2023-03,220100,0.6,-0.9,2,0.09
+2023,district,811,Augsburg Bayern,2023-03,270200,1.3,0,2.5,1.15
+2023,district,815,Deggendorf Bayern,2023-03,141600,1.2,-0.6,3,0.56
+2023,district,819,Donauwörth Bayern,2023-03,222500,0.8,-1.2,2.7,0.58
+2023,district,823,Freising Bayern,2023-03,219100,0.8,-1,2.5,1.69
+2023,district,827,Ingolstadt Bayern,2023-03,225700,0.5,-1.1,2,0.40
+2023,district,831,Kempten-Memmingen Bayern,2023-03,286400,1,-0.4,2.4,1.05
+2023,district,835,Landshut-Pfarrkirchen Bayern,2023-03,188600,1.5,0,3,0.90
+2023,district,843,München Bayern,2023-03,1191200,2.4,1,3.8,2.38
+2023,district,847,Passau Bayern,2023-03,131600,1,-0.7,2.6,0.61
+2023,district,855,Rosenheim Bayern,2023-03,201300,1,-0.5,2.5,0.75
+2023,district,859,Traunstein Bayern,2023-03,204400,0.9,-0.8,2.5,0.98
+2023,district,863,Weilheim Bayern,2023-03,233900,1.4,-0.3,3,1.11
+2023,district,900,Berlin Berlin,2023-03,1653000,2,0.2,3.7,1.61
+2024,state,,Schleswig-Holstein,2024-03,1053500,0.9,-0.4,2.1,0.67
+2024,state,,Hamburg,2024-03,1066800,1.5,0.2,2.7,0.93
+2024,state,,Niedersachsen,2024-03,3139800,0.7,-0.6,2,0.52
+2024,state,,Bremen,2024-03,346700,-0.1,-1.1,1,0.09
+2024,state,,Nordrhein-Westfalen,2024-03,7318000,0.8,-0.5,2,0.57
+2024,state,,Hessen,2024-03,2746400,0.7,-0.4,1.8,0.75
+2024,state,,Rheinland-Pfalz,2024-03,1488600,0.4,-0.8,1.6,0.08
+2024,state,,Baden-Württemberg,2024-03,4918700,0.8,-0.3,2,0.38
+2024,state,,Bayern,2024-03,5929400,1,-0.3,2.2,0.60
+2024,state,,Saarland,2024-03,393500,-0.1,-1,0.8,-0.43
+2024,state,,Berlin,2024-03,1679600,1.2,-0.4,2.7,0.45
+2024,state,,Brandenburg,2024-03,882700,0.2,-1.1,1.4,0.07
+2024,state,,Mecklenburg-Vorpommern,2024-03,579000,-0.3,-1.3,0.8,-0.59
+2024,state,,Sachsen,2024-03,1646300,0.3,-0.8,1.4,-0.15
+2024,state,,Sachsen-Anhalt,2024-03,801100,-0.2,-1.1,0.6,-0.50
+2024,state,,Thüringen,2024-03,800900,-0.4,-1.4,0.5,-0.87
+2024,district,30,Greifswald Mecklenburg-Vorpommern,2024-03,84200,0,-2,2,-0.48
+2024,district,31,Neubrandenburg Mecklenburg-Vorpommern,2024-03,92200,-0.8,-2.3,0.8,-1.30
+2024,district,32,Rostock Mecklenburg-Vorpommern,2024-03,165400,0.5,-0.9,2,0.48
+2024,district,33,Schwerin Mecklenburg-Vorpommern,2024-03,163400,-0.9,-2.3,0.7,-1.22
+2024,district,34,Stralsund Mecklenburg-Vorpommern,2024-03,73800,-0.4,-1.9,0.9,-0.81
+2024,district,35,Cottbus Brandenburg,2024-03,220500,-0.2,-1.8,1.5,0.14
+2024,district,36,Eberswalde Brandenburg,2024-03,92300,0.2,-1.7,2.3,0.65
+2024,district,37,Frankfurt (Oder) Brandenburg,2024-03,150800,1.9,-0.2,3.9,0.53
+2024,district,38,Neuruppin Brandenburg,2024-03,168500,-0.8,-2.8,1.2,-1.25
+2024,district,39,Potsdam Brandenburg,2024-03,250700,0.1,-1.2,1.3,0.40
+2024,district,42,Sachsen-Anhalt Ost Sachsen-Anhalt,2024-03,132200,-0.5,-1.8,0.9,-0.61
+2024,district,43,Sachsen-Anhalt West Sachsen-Anhalt,2024-03,134100,0.1,-1.7,1.9,-1.12
+2024,district,44,Sachsen-Anhalt Süd Sachsen-Anhalt,2024-03,271600,-0.4,-1.9,1,-0.63
+2024,district,45,Sachsen-Anhalt Nord Sachsen-Anhalt,2024-03,263200,0,-1.4,1.4,0.00
+2024,district,71,Annaberg-Buchholz Sachsen,2024-03,112700,-0.9,-2.1,0.4,-1.69
+2024,district,72,Bautzen Sachsen,2024-03,201800,-0.4,-2.3,1.5,-1.34
+2024,district,73,Chemnitz Sachsen,2024-03,118400,0.1,-1,1.1,-0.08
+2024,district,74,Dresden Sachsen,2024-03,281200,1.1,-0.3,2.5,0.57
+2024,district,75,Leipzig Sachsen,2024-03,292000,1.6,0.2,3,1.92
+2024,district,76,Oschatz Sachsen,2024-03,157600,0.2,-1.5,1.9,-0.06
+2024,district,77,Pirna Sachsen,2024-03,80100,0.2,-1.4,1.7,-0.50
+2024,district,78,Plauen Sachsen,2024-03,80100,0,-1.2,1.1,-0.50
+2024,district,79,Riesa Sachsen,2024-03,88900,0.1,-1,1.2,-0.45
+2024,district,80,Freiberg Sachsen,2024-03,107100,-0.6,-2,0.7,-1.68
+2024,district,92,Zwickau Sachsen,2024-03,126400,-0.5,-1.8,0.9,-1.50
+2024,district,93,Thüringen Mitte Thüringen,2024-03,277800,-0.5,-1.9,1,-0.22
+2024,district,94,Thüringen Ost Thüringen,2024-03,246000,-0.1,-1.5,1.3,-0.69
+2024,district,97,Thüringen Nord Thüringen,2024-03,120000,0.2,-1.8,2.1,-1.50
+2024,district,98,Thüringen Südwest Thüringen,2024-03,157100,-1.3,-3.2,0.6,-1.85
+2024,district,111,Bad Oldesloe Schleswig-Holstein,2024-03,142700,0.2,-1.3,1.8,-0.84
+2024,district,115,Elmshorn Schleswig-Holstein,2024-03,193900,1.4,0.2,2.7,1.24
+2024,district,119,Flensburg Schleswig-Holstein,2024-03,171700,0.3,-1.6,2.3,0.76
+2024,district,123,Hamburg Hamburg,2024-03,1066800,1.5,0.2,2.8,0.93
+2024,district,127,Heide Schleswig-Holstein,2024-03,86500,0.8,-1,2.5,0.58
+2024,district,131,Kiel Schleswig-Holstein,2024-03,161400,1.1,-0.3,2.5,0.56
+2024,district,135,Lübeck Schleswig-Holstein,2024-03,169000,0.8,-1,2.7,0.59
+2024,district,139,Neumünster Schleswig-Holstein,2024-03,128300,1.3,-0.6,3.3,1.71
+2024,district,211,Braunschweig-Goslar Niedersachsen,2024-03,256500,0.7,-0.8,2.1,0.66
+2024,district,214,Bremen-Bremerhaven Bremen/Niedersachsen,2024-03,375200,0.2,-1.1,1.4,0.19
+2024,district,221,Celle Niedersachsen,2024-03,109100,0.6,-0.9,2.3,0.27
+2024,district,224,Emden-Leer Niedersachsen,2024-03,164500,0.2,-1.8,2.1,-0.67
+2024,district,231,Göttingen Niedersachsen,2024-03,180700,-0.1,-1.4,1.4,-0.22
+2024,district,234,Hameln Niedersachsen,2024-03,125200,0.1,-1.5,1.6,-0.72
+2024,district,237,Hannover Niedersachsen,2024-03,543400,0.7,-0.7,2.1,0.61
+2024,district,241,Helmstedt Niedersachsen,2024-03,189000,0.9,-1,2.8,0.26
+2024,district,244,Hildesheim Niedersachsen,2024-03,128700,0.8,-0.9,2.5,0.70
+2024,district,251,Lüneburg-Uelzen Niedersachsen,2024-03,179800,0.3,-1.6,2.1,0.67
+2024,district,257,Nordhorn Niedersachsen,2024-03,206400,1,-1.3,3.1,1.02
+2024,district,261,Oldenburg-Wilhelmshaven Niedersachsen,2024-03,295500,1.6,-0.1,3.2,1.66
+2024,district,264,Osnabrück Niedersachsen,2024-03,233300,0.6,-1.1,2.3,0.30
+2024,district,267,Stade Niedersachsen,2024-03,178300,-0.1,-1.9,1.7,0.79
+2024,district,274,Vechta Niedersachsen,2024-03,150900,0.9,-1.2,2.9,0.33
+2024,district,277,Nienburg-Verden Niedersachsen,2024-03,170000,0.6,-1.2,2.5,0.41
+2024,district,311,Aachen-Düren Nordrhein-Westfalen,2024-03,395900,0.9,-0.7,2.6,0.61
+2024,district,315,Bergisch Gladbach Nordrhein-Westfalen,2024-03,252900,0.4,-0.9,1.7,-0.47
+2024,district,317,Bielefeld Nordrhein-Westfalen,2024-03,355000,-0.5,-2.3,1.2,-0.59
+2024,district,321,Bochum Nordrhein-Westfalen,2024-03,197400,1.4,0.2,2.6,1.67
+2024,district,323,Bonn Nordrhein-Westfalen,2024-03,364200,0.9,-0.5,2.4,1.26
+2024,district,325,Brühl Nordrhein-Westfalen,2024-03,209800,0.7,-0.9,2.2,-0.05
+2024,district,327,Coesfeld Nordrhein-Westfalen,2024-03,236000,0.9,-1.3,3.1,0.30
+2024,district,331,Detmold Nordrhein-Westfalen,2024-03,120200,0.9,-0.8,2.7,1.16
+2024,district,333,Dortmund Nordrhein-Westfalen,2024-03,264200,0.8,-0.8,2.5,0.68
+2024,district,337,Düsseldorf Nordrhein-Westfalen,2024-03,455200,1.4,0.2,2.5,0.90
+2024,district,341,Duisburg Nordrhein-Westfalen,2024-03,178500,0.6,-0.6,1.7,0.95
+2024,district,343,Essen Nordrhein-Westfalen,2024-03,268300,1.2,-0.3,2.7,0.93
+2024,district,345,Gelsenkirchen Nordrhein-Westfalen,2024-03,118500,0.8,-0.8,2.5,0.25
+2024,district,347,Hagen Nordrhein-Westfalen,2024-03,180800,-0.7,-2.3,0.8,-1.44
+2024,district,351,Hamm Nordrhein-Westfalen,2024-03,200800,0.4,-1.1,2,-0.30
+2024,district,353,Herford Nordrhein-Westfalen,2024-03,231500,-0.3,-2,1.5,0.22
+2024,district,355,Iserlohn Nordrhein-Westfalen,2024-03,162200,-0.7,-2.3,0.8,-1.42
+2024,district,357,Köln Nordrhein-Westfalen,2024-03,617300,1.9,0.5,3.3,1.98
+2024,district,361,Krefeld Nordrhein-Westfalen,2024-03,195300,0.9,-0.7,2.5,-0.26
+2024,district,364,Mettmann Nordrhein-Westfalen,2024-03,199200,0.4,-0.8,1.6,1.81
+2024,district,365,Mönchengladbach Nordrhein-Westfalen,2024-03,267700,0.3,-1.4,1.9,0.34
+2024,district,367,Ahlen-Münster Nordrhein-Westfalen,2024-03,288400,1.7,0.1,3.3,2.29
+2024,district,371,Oberhausen Nordrhein-Westfalen,2024-03,133800,1.2,-0.1,2.5,0.37
+2024,district,373,Paderborn Nordrhein-Westfalen,2024-03,175000,0.6,-1.3,2.4,0.86
+2024,district,375,Recklinghausen Nordrhein-Westfalen,2024-03,181800,0.7,-1.2,2.5,0.77
+2024,district,377,Rheine Nordrhein-Westfalen,2024-03,172400,1,-1,3.1,0.17
+2024,district,381,Siegen Nordrhein-Westfalen,2024-03,181800,0.4,-0.9,1.9,0.11
+2024,district,383,Meschede-Soest Nordrhein-Westfalen,2024-03,228100,0.5,-1.4,2.3,-0.09
+2024,district,387,Wesel Nordrhein-Westfalen,2024-03,253100,1.1,-0.9,3,0.87
+2024,district,391,Solingen-Wuppertal Nordrhein-Westfalen,2024-03,232700,0.3,-1,1.7,-0.56
+2024,district,411,Bad Hersfeld-Fulda Hessen,2024-03,149000,0.2,-1.3,1.7,0.13
+2024,district,415,Darmstadt Hessen,2024-03,299300,0.5,-0.9,1.9,-0.03
+2024,district,419,Frankfurt Hessen,2024-03,631000,1.3,-0.1,2.6,1.87
+2024,district,427,Gießen Hessen,2024-03,231600,0.4,-1.3,2.2,0.17
+2024,district,431,Hanau Hessen,2024-03,141500,0.1,-1.6,1.8,0.07
+2024,district,433,Bad Homburg Hessen,2024-03,312800,0.9,-0.4,2.1,0.29
+2024,district,435,Kassel Hessen,2024-03,223100,0.9,-0.9,2.5,0.81
+2024,district,439,Korbach Hessen,2024-03,125200,0.2,-1.9,2.2,-0.40
+2024,district,443,Limburg-Wetzlar Hessen,2024-03,155400,0.3,-1.1,1.7,-0.06
+2024,district,447,Marburg Hessen,2024-03,96900,0.7,-0.6,2.1,0.72
+2024,district,451,Offenbach Hessen,2024-03,185800,0.8,-0.5,2,2.05
+2024,district,459,Wiesbaden Hessen,2024-03,194800,0.7,-0.6,2,0.77
+2024,district,511,Bad Kreuznach Rheinland-Pfalz,2024-03,123100,-0.2,-2,1.5,-0.24
+2024,district,515,Kaiserslautern-Pirmasens Rheinland-Pfalz,2024-03,171400,0.1,-1.5,1.6,-0.76
+2024,district,519,Koblenz-Mayen Rheinland-Pfalz,2024-03,208800,0.7,-0.9,2.3,0.19
+2024,district,523,Ludwigshafen Rheinland-Pfalz,2024-03,186400,-0.3,-1.8,1.2,-0.86
+2024,district,527,Mainz Rheinland-Pfalz,2024-03,253100,1.5,0.1,2.9,1.46
+2024,district,535,Montabaur Rheinland-Pfalz,2024-03,106200,-0.1,-1.7,1.4,-0.09
+2024,district,543,Landau Rheinland-Pfalz,2024-03,154500,0.6,-0.9,2.2,-0.06
+2024,district,547,Neuwied Rheinland-Pfalz,2024-03,105700,0.9,-0.6,2.5,0.47
+2024,district,555,Saarland Saarland,2024-03,393500,-0.1,-1.3,1.1,-0.43
+2024,district,563,Trier Rheinland-Pfalz,2024-03,179400,-0.3,-1.8,1.2,0.00
+2024,district,611,Aalen Baden-Württemberg,2024-03,188400,0.8,-0.6,2.4,0.42
+2024,district,614,Balingen Baden-Württemberg,2024-03,122300,0,-1.6,1.6,-0.65
+2024,district,617,Freiburg Baden-Württemberg,2024-03,282300,1.4,-0.1,2.9,1.63
+2024,district,621,Göppingen Baden-Württemberg,2024-03,314300,0.5,-0.9,1.8,-0.03
+2024,district,624,Heidelberg Baden-Württemberg,2024-03,283200,1,-0.3,2.3,0.95
+2024,district,627,Heilbronn Baden-Württemberg,2024-03,227100,1,-0.7,2.6,0.88
+2024,district,631,Karlsruhe-Rastatt Baden-Württemberg,2024-03,475000,0.5,-0.5,1.5,0.29
+2024,district,634,Konstanz-Ravensburg Baden-Württemberg,2024-03,331200,1,-0.7,2.7,0.60
+2024,district,637,Lörrach Baden-Württemberg,2024-03,135400,0.3,-1.2,1.8,-0.07
+2024,district,641,Ludwigsburg Baden-Württemberg,2024-03,215800,2.3,0.9,3.7,0.88
+2024,district,644,Mannheim Baden-Württemberg,2024-03,199400,0.7,-0.5,1.8,0.55
+2024,district,647,Nagold-Pforzheim Baden-Württemberg,2024-03,225400,0.1,-1.2,1.5,-0.58
+2024,district,651,Offenburg Baden-Württemberg,2024-03,195500,1.1,-0.5,2.6,-1.64
+2024,district,664,Reutlingen Baden-Württemberg,2024-03,209900,0.9,-0.7,2.5,1.10
+2024,district,671,Waiblingen Baden-Württemberg,2024-03,154200,0.1,-1.6,1.8,0.58
+2024,district,674,Schwäbisch Hall-Tauberbischofsheim Baden-Württemberg,2024-03,256800,1.6,-0.1,3.3,0.51
+2024,district,677,Stuttgart Baden-Württemberg,2024-03,630800,0.7,-0.5,1.9,0.21
+2024,district,684,Ulm Baden-Württemberg,2024-03,252800,1.2,-0.3,2.6,0.91
+2024,district,687,Rottweil-Villingen-Schwenningen Baden-Württemberg,2024-03,218900,0.3,-1,1.6,-0.14
+2024,district,711,Ansbach-Weißenburg Bayern,2024-03,169700,0.7,-1,2.5,-0.18
+2024,district,715,Aschaffenburg Bayern,2024-03,149400,0.1,-1.2,1.3,-0.60
+2024,district,723,Bayreuth-Hof Bayern,2024-03,198200,0.8,-0.6,2.1,0.55
+2024,district,727,Bamberg-Coburg Bayern,2024-03,246400,0.4,-0.9,1.7,-0.24
+2024,district,729,Fürth Bayern,2024-03,261200,0.3,-1.1,1.6,0.04
+2024,district,735,Nürnberg Bayern,2024-03,393900,0.6,-0.7,2,0.36
+2024,district,739,Regensburg Bayern,2024-03,279300,1.7,0.1,3.3,1.72
+2024,district,743,Schwandorf Bayern,2024-03,174200,1.1,-0.6,2.8,-0.40
+2024,district,747,Schweinfurt Bayern,2024-03,180200,0.4,-1.1,1.9,-0.61
+2024,district,751,Weiden Bayern,2024-03,90300,0.2,-1.6,1.9,-1.33
+2024,district,759,Würzburg Bayern,2024-03,220300,0.5,-1,1.9,0.45
+2024,district,811,Augsburg Bayern,2024-03,273300,1.1,-0.1,2.3,1.06
+2024,district,815,Deggendorf Bayern,2024-03,142400,0.8,-0.9,2.5,-0.07
+2024,district,819,Donauwörth Bayern,2024-03,223800,0.6,-1.2,2.4,-0.31
+2024,district,823,Freising Bayern,2024-03,222800,1.8,0.1,3.4,1.21
+2024,district,827,Ingolstadt Bayern,2024-03,226600,0.5,-0.9,2,0.00
+2024,district,831,Kempten-Memmingen Bayern,2024-03,289400,1.5,0.1,2.8,1.04
+2024,district,835,Landshut-Pfarrkirchen Bayern,2024-03,190300,0.8,-0.6,2.4,0.16
+2024,district,843,München Bayern,2024-03,1219600,1.5,0,2.9,1.36
+2024,district,847,Passau Bayern,2024-03,132400,0.8,-0.8,2.3,-0.08
+2024,district,855,Rosenheim Bayern,2024-03,202800,0.6,-0.9,2,0.20
+2024,district,859,Traunstein Bayern,2024-03,206400,1.1,-0.5,2.7,0.68
+2024,district,863,Weilheim Bayern,2024-03,236500,1.2,-0.4,2.8,2.41
+2024,district,900,Berlin Berlin,2024-03,1679600,1.2,-0.5,2.9,0.45
+2025,state,,Schleswig-Holstein,2025-03,1060600,0.4,-0.8,1.7,0.23
+2025,state,,Hamburg,2025-03,1076700,0.5,-0.8,1.8,0.95
+2025,state,,Niedersachsen,2025-03,3156000,0.2,-1,1.5,0.25
+2025,state,,Bremen,2025-03,347000,0.2,-0.8,1.1,0.61
+2025,state,,Nordrhein-Westfalen,2025-03,7359800,0.3,-0.9,1.5,0.24
+2025,state,,Hessen,2025-03,2766900,0.4,-0.7,1.5,0.38
+2025,state,,Rheinland-Pfalz,2025-03,1489800,0,-1.2,1.1,0.11
+2025,state,,Baden-Württemberg,2025-03,4937500,0.2,-1,1.3,0.12
+2025,state,,Bayern,2025-03,5965100,0.3,-0.9,1.5,0.09
+2025,state,,Saarland,2025-03,391800,-0.9,-1.8,-0.1,-0.66
+2025,state,,Berlin,2025-03,1687100,0.2,-1.3,1.7,-0.24
+2025,state,,Brandenburg,2025-03,883300,0.1,-1.1,1.2,0.10
+2025,state,,Mecklenburg-Vorpommern,2025-03,575600,-0.3,-1.3,0.7,-0.02
+2025,state,,Sachsen,2025-03,1643800,-0.2,-1.3,0.8,-0.80
+2025,state,,Sachsen-Anhalt,2025-03,797100,-0.8,-1.6,0.1,-0.69
+2025,state,,Thüringen,2025-03,793900,-0.8,-1.7,0.1,-1.02
+2025,district,30,Greifswald Mecklenburg-Vorpommern,2025-03,83800,-0.4,-2.3,1.4,-1.07
+2025,district,31,Neubrandenburg Mecklenburg-Vorpommern,2025-03,91000,-1.3,-2.9,0.1,-1.54
+2025,district,32,Rostock Mecklenburg-Vorpommern,2025-03,166200,0.4,-1,1.7,1.14
+2025,district,33,Schwerin Mecklenburg-Vorpommern,2025-03,161400,-0.4,-1.9,1.1,0.43
+2025,district,34,Stralsund Mecklenburg-Vorpommern,2025-03,73200,-0.3,-1.6,1.1,-0.55
+2025,district,35,Cottbus Brandenburg,2025-03,220800,-0.3,-1.9,1.3,-0.23
+2025,district,36,Eberswalde Brandenburg,2025-03,92900,0.5,-1.3,2.5,0.65
+2025,district,37,Frankfurt (Oder) Brandenburg,2025-03,151600,-0.3,-2.2,1.8,-1.06
+2025,district,38,Neuruppin Brandenburg,2025-03,166400,-0.7,-2.8,1.3,-0.24
+2025,district,39,Potsdam Brandenburg,2025-03,251700,0.9,-0.3,2.1,1.11
+2025,district,42,Sachsen-Anhalt Ost Sachsen-Anhalt,2025-03,131400,-1.7,-3,-0.3,-1.45
+2025,district,43,Sachsen-Anhalt West Sachsen-Anhalt,2025-03,132600,-1.7,-3.5,-0.1,-1.73
+2025,district,44,Sachsen-Anhalt Süd Sachsen-Anhalt,2025-03,269900,-0.5,-1.9,0.9,-0.33
+2025,district,45,Sachsen-Anhalt Nord Sachsen-Anhalt,2025-03,263200,-0.1,-1.4,1.3,-0.15
+2025,district,71,Annaberg-Buchholz Sachsen,2025-03,110800,-1.4,-2.7,-0.1,-2.26
+2025,district,72,Bautzen Sachsen,2025-03,199100,-0.9,-2.7,0.9,-1.00
+2025,district,73,Chemnitz Sachsen,2025-03,118300,-0.7,-1.7,0.3,-0.59
+2025,district,74,Dresden Sachsen,2025-03,282800,0.2,-1.2,1.6,-0.28
+2025,district,75,Leipzig Sachsen,2025-03,297600,1.4,0,2.8,0.27
+2025,district,76,Oschatz Sachsen,2025-03,157500,0,-1.6,1.7,-1.02
+2025,district,77,Pirna Sachsen,2025-03,79700,-0.5,-2,1,-0.38
+2025,district,78,Plauen Sachsen,2025-03,79700,-0.8,-1.9,0.4,-1.38
+2025,district,79,Riesa Sachsen,2025-03,88500,0.1,-1,1.2,0.45
+2025,district,80,Freiberg Sachsen,2025-03,105300,-1.6,-2.9,-0.3,-1.42
+2025,district,92,Zwickau Sachsen,2025-03,124500,-1.6,-3,-0.3,-3.13
+2025,district,93,Thüringen Mitte Thüringen,2025-03,277200,0.2,-1.3,1.6,0.14
+2025,district,94,Thüringen Ost Thüringen,2025-03,244300,-1.1,-2.4,0.3,-1.06
+2025,district,97,Thüringen Nord Thüringen,2025-03,118200,-1.6,-3.5,0.3,-1.52
+2025,district,98,Thüringen Südwest Thüringen,2025-03,154200,-1.6,-3.4,0.4,-2.66
+2025,district,111,Bad Oldesloe Schleswig-Holstein,2025-03,141500,-0.1,-1.6,1.3,0.35
+2025,district,115,Elmshorn Schleswig-Holstein,2025-03,196300,0.4,-0.9,1.6,0.92
+2025,district,119,Flensburg Schleswig-Holstein,2025-03,173000,0.6,-1.3,2.4,-0.23
+2025,district,123,Hamburg Hamburg,2025-03,1076700,0.5,-0.8,1.8,0.95
+2025,district,127,Heide Schleswig-Holstein,2025-03,87000,0.6,-1.1,2.3,0.34
+2025,district,131,Kiel Schleswig-Holstein,2025-03,162300,0.3,-1,1.7,0.00
+2025,district,135,Lübeck Schleswig-Holstein,2025-03,170000,0.3,-1.5,2.1,0.47
+2025,district,139,Neumünster Schleswig-Holstein,2025-03,130500,1.1,-0.7,3.1,-0.46
+2025,district,211,Braunschweig-Goslar Niedersachsen,2025-03,258200,-0.2,-1.5,1.2,0.00
+2025,district,214,Bremen-Bremerhaven Bremen/Niedersachsen,2025-03,375900,0.3,-0.9,1.5,0.59
+2025,district,224,Emden-Leer Niedersachsen,2025-03,163400,0.1,-1.8,1.9,0.12
+2025,district,231,Göttingen Niedersachsen,2025-03,180300,0,-1.3,1.3,-0.17
+2025,district,234,Hameln Niedersachsen,2025-03,124300,0,-1.4,1.5,-1.77
+2025,district,237,Hannover Niedersachsen,2025-03,546700,0.3,-1,1.6,0.80
+2025,district,241,Helmstedt Niedersachsen,2025-03,189500,-1.1,-2.9,0.7,-2.69
+2025,district,244,Hildesheim Niedersachsen,2025-03,129600,-0.1,-1.8,1.6,-0.54
+2025,district,257,Nordhorn Niedersachsen,2025-03,208500,0.8,-1.2,2.9,1.01
+2025,district,261,Oldenburg-Wilhelmshaven Niedersachsen,2025-03,300400,1,-0.6,2.6,1.17
+2025,district,264,Osnabrück Niedersachsen,2025-03,234000,-0.2,-1.8,1.5,0.09
+2025,district,267,Stade Niedersachsen,2025-03,179700,0.8,-0.9,2.4,1.28
+2025,district,274,Vechta Niedersachsen,2025-03,151400,0.6,-1.4,2.6,1.39
+2025,district,277,Nienburg-Verden Niedersachsen,2025-03,170700,-0.4,-2.1,1.4,-0.18
+2025,district,311,Aachen-Düren Nordrhein-Westfalen,2025-03,398300,0.6,-1,2.1,0.30
+2025,district,315,Bergisch Gladbach Nordrhein-Westfalen,2025-03,251700,-0.3,-1.6,1,-0.40
+2025,district,317,Bielefeld Nordrhein-Westfalen,2025-03,352900,1,-0.6,2.7,1.45
+2025,district,321,Bochum Nordrhein-Westfalen,2025-03,200700,1.1,0,2.3,1.74
+2025,district,323,Bonn Nordrhein-Westfalen,2025-03,368800,0.7,-0.7,2.1,-0.22
+2025,district,325,Brühl Nordrhein-Westfalen,2025-03,209700,0.4,-1.1,2,0.19
+2025,district,327,Coesfeld Nordrhein-Westfalen,2025-03,236700,0.4,-1.7,2.6,0.89
+2025,district,333,Dortmund Nordrhein-Westfalen,2025-03,266000,0.5,-1.2,2.1,0.79
+2025,district,337,Düsseldorf Nordrhein-Westfalen,2025-03,459300,-0.6,-1.7,0.6,0.54
+2025,district,341,Duisburg Nordrhein-Westfalen,2025-03,180200,1.2,0.1,2.3,0.00
+2025,district,343,Essen Nordrhein-Westfalen,2025-03,270800,0,-1.4,1.5,0.89
+2025,district,345,Gelsenkirchen Nordrhein-Westfalen,2025-03,118800,0.2,-1.5,1.9,-0.67
+2025,district,347,Hagen Nordrhein-Westfalen,2025-03,178200,-0.6,-2.1,0.9,-0.90
+2025,district,351,Hamm Nordrhein-Westfalen,2025-03,200200,0.2,-1.2,1.7,0.05
+2025,district,353,Herford Nordrhein-Westfalen,2025-03,232000,0.3,-1.4,1.9,-0.09
+2025,district,355,Iserlohn Nordrhein-Westfalen,2025-03,159900,-0.7,-2.2,0.8,-0.88
+2025,district,357,Köln Nordrhein-Westfalen,2025-03,629500,0.5,-0.9,1.9,0.21
+2025,district,361,Krefeld Nordrhein-Westfalen,2025-03,194800,-0.4,-1.9,1.2,-0.56
+2025,district,364,Mettmann Nordrhein-Westfalen,2025-03,202800,0.9,-0.2,2,-2.22
+2025,district,365,Mönchengladbach Nordrhein-Westfalen,2025-03,268600,-0.4,-2,1.2,0.15
+2025,district,367,Ahlen-Münster Nordrhein-Westfalen,2025-03,295000,1.8,0.2,3.4,1.22
+2025,district,371,Oberhausen Nordrhein-Westfalen,2025-03,134300,1,-0.4,2.3,0.89
+2025,district,375,Recklinghausen Nordrhein-Westfalen,2025-03,183200,0.7,-1,2.4,0.71
+2025,district,377,Rheine Nordrhein-Westfalen,2025-03,172700,-0.5,-2.5,1.6,-0.35
+2025,district,381,Siegen Nordrhein-Westfalen,2025-03,182000,-0.1,-1.4,1.3,-0.22
+2025,district,383,Meschede-Soest Nordrhein-Westfalen,2025-03,227900,0.1,-1.7,1.8,-0.09
+2025,district,387,Wesel Nordrhein-Westfalen,2025-03,255300,0.6,-1.3,2.5,0.63
+2025,district,391,Solingen-Wuppertal Nordrhein-Westfalen,2025-03,231400,-0.4,-1.7,0.9,-0.35
+2025,district,411,Bad Hersfeld-Fulda Hessen,2025-03,149200,0,-1.4,1.5,-0.47
+2025,district,415,Darmstadt Hessen,2025-03,299200,0.1,-1.3,1.5,0.10
+2025,district,419,Frankfurt Hessen,2025-03,642800,0.8,-0.5,2.2,1.15
+2025,district,427,Gießen Hessen,2025-03,232000,0.2,-1.5,1.8,0.52
+2025,district,431,Hanau Hessen,2025-03,141600,0.1,-1.4,1.8,0.21
+2025,district,433,Bad Homburg Hessen,2025-03,313700,0.3,-1,1.5,0.00
+2025,district,435,Kassel Hessen,2025-03,224900,-0.1,-1.7,1.5,-0.40
+2025,district,439,Korbach Hessen,2025-03,124700,-0.1,-2.1,1.8,0.16
+2025,district,443,Limburg-Wetzlar Hessen,2025-03,155300,-0.5,-1.8,1,-0.71
+2025,district,447,Marburg Hessen,2025-03,97600,0.5,-0.8,1.8,0.51
+2025,district,451,Offenbach Hessen,2025-03,189600,1.3,0.1,2.5,0.79
+2025,district,459,Wiesbaden Hessen,2025-03,196300,0.8,-0.4,2.1,0.97
+2025,district,511,Bad Kreuznach Rheinland-Pfalz,2025-03,122800,-1,-2.7,0.7,-0.90
+2025,district,515,Kaiserslautern-Pirmasens Rheinland-Pfalz,2025-03,170100,-0.4,-1.9,1.1,-0.35
+2025,district,519,Koblenz-Mayen Rheinland-Pfalz,2025-03,209200,0.2,-1.3,1.7,0.29
+2025,district,523,Ludwigshafen Rheinland-Pfalz,2025-03,184800,-0.7,-2.2,0.7,0.22
+2025,district,527,Mainz Rheinland-Pfalz,2025-03,256800,0.6,-0.8,1.9,1.25
+2025,district,543,Landau Rheinland-Pfalz,2025-03,154400,0,-1.6,1.5,-0.65
+2025,district,555,Saarland Saarland,2025-03,391800,-0.9,-2.1,0.2,-0.66
+2025,district,563,Trier Rheinland-Pfalz,2025-03,179400,-0.1,-1.6,1.3,-0.11
+2025,district,611,Aalen Baden-Württemberg,2025-03,189200,0.2,-1.3,1.6,-0.16
+2025,district,617,Freiburg Baden-Württemberg,2025-03,286900,1.2,-0.3,2.6,0.98
+2025,district,621,Göppingen Baden-Württemberg,2025-03,314200,-0.3,-1.6,1,-0.32
+2025,district,624,Heidelberg Baden-Württemberg,2025-03,285900,0.5,-0.8,1.8,0.73
+2025,district,627,Heilbronn Baden-Württemberg,2025-03,229100,0.6,-0.9,2.1,0.48
+2025,district,631,Karlsruhe-Rastatt Baden-Württemberg,2025-03,476400,0.4,-0.5,1.4,0.86
+2025,district,634,Konstanz-Ravensburg Baden-Württemberg,2025-03,333200,0.2,-1.4,1.8,0.39
+2025,district,637,Lörrach Baden-Württemberg,2025-03,135300,-0.2,-1.6,1.2,-0.67
+2025,district,641,Ludwigsburg Baden-Württemberg,2025-03,217700,0.1,-1.3,1.6,-0.64
+2025,district,644,Mannheim Baden-Württemberg,2025-03,200500,0.1,-1,1.2,0.40
+2025,district,647,Nagold-Pforzheim Baden-Württemberg,2025-03,224100,-0.5,-1.7,0.8,-0.89
+2025,district,651,Offenburg Baden-Württemberg,2025-03,192300,0,-1.6,1.6,0.62
+2025,district,671,Waiblingen Baden-Württemberg,2025-03,155100,0.2,-1.4,1.8,-0.13
+2025,district,674,Schwäbisch Hall-Tauberbischofsheim Baden-Württemberg,2025-03,258100,0,-1.7,1.6,-0.15
+2025,district,677,Stuttgart Baden-Württemberg,2025-03,632100,-0.3,-1.5,0.9,-0.35
+2025,district,684,Ulm Baden-Württemberg,2025-03,255100,0.8,-0.6,2.2,1.02
+2025,district,687,Rottweil-Villingen-Schwenningen Baden-Württemberg,2025-03,218600,-0.6,-1.8,0.6,-0.73
+2025,district,711,Ansbach-Weißenburg Bayern,2025-03,169400,0,-1.7,1.7,-0.12
+2025,district,715,Aschaffenburg Bayern,2025-03,148500,-0.7,-2,0.5,-1.28
+2025,district,723,Bayreuth-Hof Bayern,2025-03,199300,0.4,-1,1.7,-0.35
+2025,district,727,Bamberg-Coburg Bayern,2025-03,245800,-0.4,-1.7,0.9,-0.57
+2025,district,729,Fürth Bayern,2025-03,261300,-0.2,-1.4,1.1,0.11
+2025,district,735,Nürnberg Bayern,2025-03,395300,-0.1,-1.3,1.2,0.15
+2025,district,739,Regensburg Bayern,2025-03,284100,1.3,-0.2,2.9,0.84
+2025,district,743,Schwandorf Bayern,2025-03,173500,-0.5,-2.1,1.2,-0.29
+2025,district,747,Schweinfurt Bayern,2025-03,179100,-0.2,-1.7,1.2,-0.73
+2025,district,751,Weiden Bayern,2025-03,89100,-0.3,-2,1.2,-1.12
+2025,district,759,Würzburg Bayern,2025-03,221300,0.8,-0.5,2.2,0.45
+2025,district,811,Augsburg Bayern,2025-03,276200,0.3,-0.9,1.5,0.00
+2025,district,815,Deggendorf Bayern,2025-03,142300,0.4,-1.3,2,0.07
+2025,district,819,Donauwörth Bayern,2025-03,223100,-0.7,-2.4,1,-0.54
+2025,district,823,Freising Bayern,2025-03,225500,1.2,-0.4,2.8,1.37
+2025,district,827,Ingolstadt Bayern,2025-03,226600,0,-1.4,1.5,-0.35
+2025,district,831,Kempten-Memmingen Bayern,2025-03,292400,0.7,-0.6,2.1,0.38
+2025,district,835,Landshut-Pfarrkirchen Bayern,2025-03,190600,-0.7,-2.2,0.7,-1.00
+2025,district,843,München Bayern,2025-03,1236200,0.6,-0.8,2,0.33
+2025,district,847,Passau Bayern,2025-03,132300,-0.3,-1.8,1.3,-0.60
+2025,district,855,Rosenheim Bayern,2025-03,203200,0.5,-0.9,1.9,0.64
+2025,district,859,Traunstein Bayern,2025-03,207800,0.4,-1.2,2,0.38
+2025,district,863,Weilheim Bayern,2025-03,242200,1.7,0.2,3.2,0.83
+2025,district,900,Berlin Berlin,2025-03,1687100,0.2,-1.4,1.9,-0.24
