@@ -4,3 +4,7 @@ target/
 __pycache__/
 *.log
 .env*
+
+# IMF files: fetched for own use, see backtests/imf-forecasts/fetch.py
+backtests/imf-forecasts/data/
+backtests/imf-forecasts/data-world/

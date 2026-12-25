@@ -22,3 +22,14 @@ node tools/find.mjs minimum wage          # search the notes (add --place DE, --
 node tools/build-index.mjs                # rebuild the index after adding or changing a note
 node tools/check-links.mjs                # do all source links still answer?
 ```
+
+## Data and credits
+
+- Eurostat: jobs by region and occupation, use of AI and other technologies, population, unemployment (`backtests/*/data`,
+  `predictions/data`), free to reuse with credit.
+- International Monetary Fund, World Economic Outlook Database, editions April 2008 to April 2025, through DBnomics. The raw files
+  are not included; `python3 backtests/imf-forecasts/fetch.py` reads them. The results in `accuracy.csv` and `policy_effect.csv` are
+  our own calculations.
+- The research notes describe other people's work in our own words. Every note names and links its source.
+- The German household test and the engine sketch use the tax code of a neighbouring project that is not part of this repository.
+
