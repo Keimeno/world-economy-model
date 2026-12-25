@@ -1,0 +1,72 @@
+figure,unit,min,max,about
+pension_value,euros a month per point,20,400,pension value from 1 July (aktueller Rentenwert)
+pension_value_formula,euros a month per point,20,400,value by the formula before any guarantee or floor
+pension_value_floor,euros a month per point,20,400,value needed for the guaranteed level (AR 48)
+pension_value_without_floor,euros a month per point,20,400,comparison value without the floor (table B 3.6)
+pension_increase,share,-0.05,0.12,rise of the pension value on 1 July
+catch_up_factor,factor,0.8,1,cuts still to be made up (Ausgleichsbedarf)
+pay_last,euros a year,20000,200000,"gross pay per employee, year before the regulation (BE t-1)"
+pay_before_last_now,euros a year,20000,200000,"same, two years before, in the state of the data of the regulation (BE** t-2)"
+pay_before_last_then,euros a year,20000,200000,"same, two years before, as used in the regulation of the year before (BE* t-2)"
+pay_third_last_then,euros a year,20000,200000,"same, three years before, as used in the regulation of the year before (BE* t-3)"
+insured_pay_before_last,euros a year,15000,200000,"insured pay per employee, two years before (bBE t-2)"
+insured_pay_third_last,euros a year,15000,200000,"insured pay per employee, three years before (bBE t-3)"
+pay_before_last_adjusted,euros a year,20000,200000,"pay two years before, corrected by insured pay (BE t-2)"
+pay_factor,factor,0.9,1.15,factor for pay
+rate_factor,factor,0.9,1.1,factor for the contribution rate and private saving
+ageing_factor,factor,0.9,1.1,ageing factor (Nachhaltigkeitsfaktor)
+contribution_rate,share,0.1,0.4,contribution rate of the general pension insurance
+saving_share,share,0,0.04,share for private saving in the formula (Altersvorsorgeanteil)
+pensioners_per_contributor,share,0.3,1.2,Rentnerquotient
+equivalent_pensioners,thousand persons,5000,30000,Äquivalenzrentner
+equivalent_contributors,thousand persons,10000,45000,Äquivalenzbeitragszahler
+pension_volume,million euros,100000,1500000,total pensions used for the ratio
+contribution_volume,million euros,80000,1500000,total contributions used for the ratio
+standard_pension_year,euros a year,10000,60000,yearly pension with 45 points used for the ratio
+average_pay,euros a year,20000,200000,"average pay of the insured (Durchschnittsentgelt, Anlage 1)"
+net_average_pay,euros a year,15000,200000,verfügbares Durchschnittsentgelt
+net_share_pay,share,0.6,0.95,what is left of average pay after employee contributions
+net_share_pension,share,0.7,1,what is left of the standard pension after the pensioner's contributions
+social_contribution_employee,share,0.1,0.3,employee's part of all social contributions
+level_before_tax,share,0.35,0.65,pension level before tax (Sicherungsniveau vor Steuern)
+income_compulsory,million euros,80000,1500000,compulsory contributions including marginal jobs
+income_unemployed,million euros,500,60000,contributions for the unemployed
+income_children,million euros,3000,100000,federal contributions for raising children
+income_other_contributions,million euros,100,60000,other contributions
+income_contributions,million euros,100000,1800000,all contributions
+income_federal,million euros,20000,600000,general and additional federal subsidies together
+income_federal_general,million euros,20000,500000,"general subsidy, section 213 (2)"
+income_federal_additional,million euros,5000,100000,"additional subsidy, section 213 (3)"
+income_federal_raised,million euros,2000,100000,"raised amount, section 213 (4)"
+income_floor_refund,million euros,0,200000,federal refund for the guaranteed level
+income_mothers_refund,million euros,0,50000,federal refund for the third step of mothers' pensions
+income_other_refunds,million euros,0,20000,other refunds from public money
+income_from_miners,million euros,0,5000,refund from the miners' insurance
+income_interest,million euros,-500,10000,income from assets
+income_other,million euros,0,10000,other income
+income_total,million euros,100000,2500000,all income
+spending_pensions,million euros,100000,2200000,pensions
+spending_health,million euros,5000,250000,subsidies to pensioners' health insurance
+spending_care,million euros,0,20000,subsidies to pensioners' care insurance (until 2004)
+spending_rehab,million euros,3000,50000,rehabilitation
+spending_to_miners,million euros,1000,60000,refund to the miners' insurance
+spending_miners_balance,million euros,0,30000,Wanderungsausgleich
+spending_klg,million euros,0,5000,payments to mothers born before 1921
+spending_refunds,million euros,0,1000,contributions paid back
+spending_admin,million euros,1000,30000,administration
+spending_other,million euros,0,5000,other spending
+spending_total,million euros,100000,2500000,all spending
+balance,million euros,-80000,80000,income minus spending
+reserve,million euros,0,300000,reserve at the end of the year (Nachhaltigkeitsrücklage)
+month_own_spending,million euros,8000,200000,one month of own spending
+reserve_months,months,0,3,reserve in months of own spending
+pay_growth,share,-0.05,0.12,growth of gross pay per employee
+insured_pay_growth,share,-0.05,0.12,growth of insured pay per employee
+employees_growth,share,-0.08,0.08,growth of the number of employees
+insured_employees_growth,share,-0.08,0.08,growth of the number of employees without civil servants
+unemployed,thousand persons,500,8000,registered unemployed
+ceiling,euros a year,40000,400000,income limit for contributions (Beitragsbemessungsgrenze)
+life_expectancy_65_men,years,14,28,assumed further life expectancy at 65 at the end of the report's horizon
+life_expectancy_65_women,years,17,31,same for women
+net_migration_assumed,persons,-200000,1000000,assumed yearly net migration in the long run
+employees_level,thousand persons,25000,50000,employees in the long-run assumption
