@@ -14,7 +14,7 @@ const real = load();
 function planted(file, from, to) {
   const dir = mkdtempSync(join(tmpdir(), "timeline-"));
   try {
-    for (const d of ["events", "places", "rates"]) cpSync(join(REAL, d), join(dir, d), { recursive: true });
+    for (const d of ["events", "places", "rates", "lists"]) cpSync(join(REAL, d), join(dir, d), { recursive: true });
     cpSync(join(REAL, "levers.csv"), join(dir, "levers.csv"));
     const text = readFileSync(join(dir, file), "utf8");
     assert.ok(from instanceof RegExp ? from.test(text) : text.includes(from), `the test looks for "${from}", which is no longer in ${file}`);
@@ -54,6 +54,8 @@ const MISTAKES = [
   ["checked without a day", WAGE, /^checked: .*$/m, "checked:", /need the day of the check/],
   ["range upside down", WAGE, "| none | 8.50 |", "| none | 9 to 8 |", /low to high/],
   ["unknown member of a group", "places/DE.csv", "DE-BE DE-BB DE-MV", "DE-BE DE-XX DE-MV", /unknown member/],
+  ["currency where none belongs", "events/DE/2006-05-vat-19-percent.md", "| 0.16 | 0.19 | share | 2007-01-01 |  |  |  | law |", "| 0.16 | 0.19 USD | share | 2007-01-01 |  |  |  | law |", /the lever counts in share/],
+  ["list row with an unknown place", "lists/wars.csv", ",war,BO,", ",war,XX,", /unknown place "XX"/],
   ["unknown parent", "places/DE.csv", "DE-BE,Berlin,region,DE,", "DE-BE,Berlin,region,XX,", /unknown parent/],
 ];
 for (const [name, file, from, to, says] of MISTAKES) test(`finds: ${name}`, () => {
@@ -99,6 +101,8 @@ test("the legal value of a day, as known then", () => {
   assert.deepEqual([v("east_special_grants", "DE-SN", "2010-06-01"), v("east_special_grants", "DE-BY", "2010-06-01")], ["8.743091", undefined]); // only in the former GDR
   assert.equal(v("pension_value_east", "DE", "2026-12-01"), "none"); // gone for good, not back to the value before
   assert.equal(v("pension_level_floor", "DE", "2027-01-01", "2024"), undefined);
+  assert.deepEqual([v("policy_rate", "DE", "1992-08-01"), v("policy_rate", "DE", "2023-10-01")], ["0.097", "0.045"]); // its own central bank first, then the rate of the EU
+  assert.equal(valueAt(real, "minimum_wage", "US-06037", "2015-06-01").unit, "USD an hour"); // Los Angeles County: the national rate, in dollars
 });
 test("lists events at the same time, also across levels of places", () => {
   const near = sameTime(real), has = (a, b) => near.some((n) => n.event === a && n.other === b);

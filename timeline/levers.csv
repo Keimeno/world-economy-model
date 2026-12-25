@@ -169,3 +169,7 @@ health_insurance_tax_subsidy,health and care,billion euros a year,0,1000,,federa
 health_insurance_duty,health and care,yes or no,0,1,,everybody living in the country must have health insurance
 health_same_rate_for_all_funds,health and care,yes or no,0,1,,one contribution rate for all public health insurers instead of a rate of each fund
 medicine_copayment_most,health and care,euros per item,0,1000,,highest amount a patient pays for one prescribed medicine
+policy_rate,banks and money,share,-0.1,10000,,main interest rate of the central bank
+corporate_tax_rate_all_levels,business tax,share,0,1,,"tax on company profits, all levels of government together"
+top_income_tax_rate_all_levels,income tax,share,0,1,,"highest income tax rate, all levels of government together"
+minimum_wage_month,work,euros a month,0,20000,,"lowest legal pay for a month of full-time work, own currency where there is no euro"

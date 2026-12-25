@@ -59,7 +59,7 @@ Dates are `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if the source says no more.
 | Column | Meaning |
 | --- | --- |
 | `lever`, `unit` | exactly as in `levers.csv` |
-| `from`, `to` | `from` is what would have held without this decision, even if people never saw that value; say so in the text. Numbers; shares as 0.19; `none` if there was no rule. Yes or no is 1 or 0. Amounts from before the euro stay as in the law, `630 DM`; the build converts them. `55 to 65` if the law itself sets a range |
+| `from`, `to` | `from` is what would have held without this decision, even if people never saw that value; say so in the text. Numbers; shares as 0.19; `none` if there was no rule. Yes or no is 1 or 0. Amounts from before the euro stay as in the law, `630 DM`; the build converts them. Outside the euro area amounts keep the currency of the law, `7.25 USD`, and are never converted. `55 to 65` if the law itself sets a range |
 | `starts`, `full from` | first day somebody is affected, and the day the last group has the new value. For an age that rises by year of birth: when the first group reaches the old age, and when the last group reaches the new one |
 | `ends` | only if the law itself set an end. If a court or a later law ends it, that is an event of its own |
 | `moves` | for money only: `by decision`, `with prices`, `with pay`, `with pensions`, `not at all`, `not given` |
@@ -93,7 +93,13 @@ with `none`.
 `node tools/timeline.mjs value vat_standard_rate DE 2020-10-01` gives the rate of a day, with a second date as it was known then. `history DE` shows all rates over time; a number
 that stands still for decades there usually means that later changes are missing.
 
+## Lists
+
+Long lists from one source, one row each, no file of their own: `lists/wars.csv` (armed conflicts since 1946), `lists/elections.csv` and `lists/governments.csv` (37 countries since 1945). They and the
+rates named `world-...` are made by `tools/lists-world.py` and `tools/rates-world.py`: change the script, not the file. An event worth telling still gets its own entry.
+
 ## Places
 
 `places/<country>.csv` is made by a script from official lists (`tools/places/de.py`). States use ISO codes (`DE-BE`), smaller places the key of their own statistics office (`DE-11000`).
-Eurostat's codes stand next to them. `DE-EAST` is the area of the former GDR; use it when a rule holds only there. `<country>-changes.csv` lists mergers and moved borders with their date.
+Eurostat's codes stand next to them. `DE-EAST` is the area of the former GDR; use it when a rule holds only there. Other countries come from `tools/places/world.py`: Europe with Eurostat's codes, the US with states and counties, other OECD countries with the OECD's regions, the rest with its
+first level. They have no border history yet. `<country>-changes.csv` lists mergers and moved borders with their date.

@@ -3,6 +3,7 @@
 //   node tools/timeline.mjs build                           writes timeline/built/ (only if the check finds no errors)
 //   node tools/timeline.mjs value <lever> <place> <day> [known by]   the legal value on that day, as decided by the other day
 //   node tools/timeline.mjs history <place> [years ...]             all legal values of a place at a few points in time
+//   node tools/timeline.mjs country <place>                        what is there about a country: events, lists, latest rates
 //   node tools/timeline.mjs question <event id> [YYYY]      turns an event into an engine question, printed as JSON
 // The event files are the only source: never edit timeline/built/ by hand. Format: timeline/HOW-TO-ADD.md
 import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
@@ -26,7 +27,9 @@ const isDate = (d) => /^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/.test
 const first = (d) => d.padEnd(10, "-01-01".slice(d.length === 4 ? 0 : 3)), last = (d) => (d.length === 10 ? d : d.length === 7 ? `${d}-31` : `${d}-12-31`);
 const isNumber = (v) => /^-?\d+(\.\d+)?$/.test(v);
 /** Amounts from before the euro are written as in the law ("630 DM") and converted here, once, at the official rate. */
-export const inEuros = (v) => (/ DM$/.test(v) ? String(+(parseFloat(v) / 1.95583).toFixed(2)) : v);
+export const inEuros = (v) => (/ DM$/.test(v) ? String(+(parseFloat(v) / 1.95583).toFixed(2)) : v.replace(/ [A-Z]{3}$/, ""));
+/** Outside the euro area amounts stay in the currency of the law ("7.25 USD"). They are never converted here; the currency goes with the value. */
+const currencyOf = (v) => / ([A-Z]{3})$/.exec(v)?.[1] ?? "";
 const months = (a, b) => (Number(b.slice(0, 4)) - Number(a.slice(0, 4))) * 12 + Number(b.slice(5, 7)) - Number(a.slice(5, 7));
 const read = (f) => (existsSync(f) ? readCsv(readFileSync(f, "utf8")) : []);
 const files = (d, end) => (existsSync(d) ? readdirSync(d).filter((f) => f.endsWith(end)).sort().map((f) => join(d, f)) : []);
@@ -54,7 +57,9 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
   const spread = (c) => [c, ...(places.get(c)?.members ?? "").split(" ").filter(Boolean)]; // a group such as the former GDR stands for its states
   const overlap = (a, b) => a.flatMap(spread).some((x) => b.flatMap(spread).some((y) => up(x).includes(y) || up(y).includes(x)));
   const values = []; // every dated legal value, from events and from imported lists
-  const checkValue = (bad, l, raw, name) => { const v = / DM$/.test(raw) && l.unit.includes("euros") ? inEuros(raw) : raw; const parts = v.split(" to "); if (v !== "none" && !(parts.length <= 2 && parts.every((x) => isNumber(x) && +x >= +l.min && +x <= +l.max) && +parts[0] <= +parts.at(-1))) bad(`${name} "${v}" must be a number from ${l.min} to ${l.max} (${l.unit}), "low to high" if the law sets a range, or "none"`); };
+  const checkValue = (bad, l, raw, name) => {
+    if (currencyOf(raw)) { if (!l.unit.includes("euros")) bad(`${name} "${raw}": a currency, but the lever counts in ${l.unit}`); else if (!isNumber(inEuros(raw)) || +inEuros(raw) < 0) bad(`${name} "${raw}" must be a number and a currency`); return; } // limits are in euros
+    const v = / DM$/.test(raw) && l.unit.includes("euros") ? inEuros(raw) : raw; const parts = v.split(" to "); if (v !== "none" && !(parts.length <= 2 && parts.every((x) => isNumber(x) && +x >= +l.min && +x <= +l.max) && +parts[0] <= +parts.at(-1))) bad(`${name} "${v}" must be a number from ${l.min} to ${l.max} (${l.unit}), "low to high" if the law sets a range, or "none"`); };
   const same = (a, b) => a === b || (isNumber(a) && isNumber(b) && +a === +b);
   const inOrder = (bad, a, b, text) => { if (a && b && first(a) > last(b)) bad(text); };
 
@@ -109,7 +114,7 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
       inOrder(bad, c.starts, c["full from"], `${at}: complete before it starts`); inOrder(bad, c.starts, c.ends, `${at}: ends before it starts`);
       if (/euro|dollar|pound|money/.test(l.unit) ? !MOVES.includes(c.moves) : c.moves) bad(/euro|dollar|pound|money/.test(l.unit) ? `${at}: "moves" must say how the amount goes on (${MOVES.join(", ")})` : `${at}: "moves" is only for amounts of money`);
       cite(c.source, at);
-      values.push({ ...c, value: inEuros(c.to), original: c.to === inEuros(c.to) ? "" : c.to, decided: m.decided, replaces: list(m.replaces), event: id, status: m.status, url: sources.get(c.source.split(/,\s*/)[0])?.url ?? "" });
+      values.push({ ...c, value: inEuros(c.to), original: c.to === inEuros(c.to) ? "" : c.to, currency: currencyOf(c.to), decided: m.decided, replaces: list(m.replaces), event: id, status: m.status, url: sources.get(c.source.split(/,\s*/)[0])?.url ?? "" });
     }
     for (const e of t["Expected at the time"]) {
       const at = `expectation of ${e.who}`;
@@ -140,7 +145,16 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
     if (!isDate(r.starts)) bad(`${at}: starts must be a date`);
     if (r.decided && !isDate(r.decided)) bad(`${at}: decided must be a date or empty`);
     if (!/^https?:\/\//.test(r.url ?? "")) bad(`${at}: no link to the source`);
-    values.push({ ...r, value: inEuros(r.value), original: r.value === inEuros(r.value) ? "" : r.value, "full from": "", event: "", status: "checked", list: basename(f) });
+    values.push({ ...r, value: inEuros(r.value), original: r.value === inEuros(r.value) ? "" : r.value, currency: currencyOf(r.value), "full from": "", event: "", status: "checked", list: basename(f) });
+  }
+  const lists = []; // long lists from one source: elections, governments, wars. One row each, no file of their own
+  for (const f of files(join(dir, "lists"), ".csv")) for (const [i, r] of read(f).entries()) {
+    const bad = say(errors, f), at = `row ${i + 2}`;
+    for (const c of r.places.split(" ")) if (!places.has(c)) bad(`${at}: unknown place "${c}"`);
+    if (![...KINDS, "government"].includes(r.kind)) bad(`${at}: unknown kind "${r.kind}"`);
+    if (!isDate(r.starts) || (r.ends && !isDate(r.ends))) bad(`${at}: starts and ends must be dates`); else inOrder(bad, r.starts, r.ends, `${at}: ends before it starts`);
+    if (!r.what || !/^https?:\/\//.test(r.url ?? "")) bad(`${at}: needs a text and a link`);
+    lists.push({ ...r, places: r.places.split(" "), list: basename(f) });
   }
   // Two values for the same day: the later decision replaces the earlier one, even if that one never applied. Otherwise it is an error.
   const seen = new Map();
@@ -157,7 +171,7 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
     for (const k of ["part_of", "reacts_to", "clouded_by", "replaces"]) for (const x of list(e[k])) if (!ids.has(x)) say(errors, e.file)(`${k}: no event "${x}"`);
     for (const o of events) if (o.id < e.id && Math.abs(months(first(o.effective), first(e.effective))) <= 2 && overlap(o.places, e.places) && e.changes.some((c) => o.changes.some((d) => d.lever === c.lever && d.place === c.place))) say(warnings, e.file)(`may be the same event as ${o.id}`);
   }
-  return { errors, warnings, places, levers, events, values, overlap };
+  return { errors, warnings, places, levers, events, values, lists, overlap };
 }
 const noteIds = new Map();
 function noteSet(dir) { // ids of all research notes, read once
@@ -176,7 +190,7 @@ export function build(data, out = join(ROOT, "timeline/built")) {
   const byDate = [...data.events].sort((a, b) => first(a.effective).localeCompare(first(b.effective)) || a.id.localeCompare(b.id));
   const put = (name, head, rows) => writeFileSync(join(out, name), csv([head, ...rows]));
   put("events.csv", ["id", "effective", "announced", "decided", "ended", "kind", "areas", "decided_by", "places", "title", "status", "research", "path"], byDate.map((e) => [e.id, e.effective, e.announced, e.decided, e.ended, e.kind, e.areas.join("; "), e.decided_by, e.places.join("; "), e.title, e.status, e.research.join("; "), e.path]));
-  put("rates.csv", ["lever", "place", "starts", "full_from", "ends", "from", "value", "original", "unit", "moves", "decided", "replaced_before_start", "event", "status", "url"], [...data.values].sort((a, b) => `${a.lever} ${a.place} ${first(a.starts)}`.localeCompare(`${b.lever} ${b.place} ${first(b.starts)}`)).map((v) => [v.lever, v.place, v.starts, v["full from"], v.ends, inEuros(v.from ?? ""), v.value, v.original, v.unit, v.moves ?? "", v.decided, v.replaced ?? "", v.event, v.status, v.url]));
+  put("rates.csv", ["lever", "place", "starts", "full_from", "ends", "from", "value", "original", "unit", "moves", "decided", "replaced_before_start", "event", "status", "url"], data.values.filter((v) => !v.list?.startsWith("world-")).sort((a, b) => `${a.lever} ${a.place} ${first(a.starts)}`.localeCompare(`${b.lever} ${b.place} ${first(b.starts)}`)).map((v) => [v.lever, v.place, v.starts, v["full from"], v.ends, inEuros(v.from ?? ""), v.value, v.original, v.unit, v.moves ?? "", v.decided, v.replaced ?? "", v.event, v.status, v.url]));
   put("expected.csv", ["event", ...COLS["Expected at the time"].slice(0, -1), "status", "url"], byDate.flatMap((e) => e.expected.map((x) => [e.id, ...COLS["Expected at the time"].slice(0, -1).map((c) => x[c]), e.status, e.sources.find((s) => s.key === x.source.split(/,\s*/)[0])?.url])));
   const near = sameTime(data);
   put("same-time.csv", ["event", "other", "months", "clouds", "same_area"], near.map((n) => [n.event, n.other, n.months, n.clouds, n.area]));
@@ -197,7 +211,7 @@ export function valueAt(data, lever, place, day, known = "9999") {
   const gone = (v) => mine.some((w) => w.replaces?.includes(v.event) && made(w) > made(v) && first(v.starts) > made(w));
   const v = mine.filter((v) => first(v.starts) <= day && (!v.ends || last(v.ends) >= day) && !gone(v))
     .sort((a, b) => up.indexOf(a.place) - up.indexOf(b.place) || first(b.starts).localeCompare(first(a.starts)) || made(b).localeCompare(made(a)))[0];
-  return v ? { value: v.value, unit: v.unit, since: v.starts, partly: Boolean(v["full from"] && first(v["full from"]) > day), from: v.event || v.list, url: v.url } : null;
+  return v ? { value: v.value, unit: v.currency ? v.unit.replace("euros", v.currency) : v.unit, since: v.starts, partly: Boolean(v["full from"] && first(v["full from"]) > day), from: v.event || v.list, url: v.url } : null;
 }
 
 /** The engine question "what did this law change?", with every value the event brings by the end of the given year. */
@@ -216,7 +230,15 @@ export function question(data, id, year) {
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const [cmd, arg, year] = process.argv.slice(2), data = load();
-  if (cmd === "history") { // all legal values of a place at a few points in time: the quickest way to see a series that stopped being kept up
+  if (cmd === "country") {
+    const p = data.places.get(arg), at = "2026-12-25", inside = [...data.places.values()].filter((x) => x.code.startsWith(`${arg}-`) && !x.to), n = (l) => inside.filter((x) => x.level === l).length;
+    if (!p) console.log(`no place "${arg}"`); else {
+      console.log(`${p.name}: ${n("region")} regions, ${n("district")} districts`);
+      const ev = data.events.filter((e) => e.places.some((x) => x === arg || x.startsWith(`${arg}-`))); console.log(`\n${ev.length} events with their own entry`); ev.sort((a, b) => a.effective.localeCompare(b.effective)).slice(-15).forEach((e) => console.log(`  ${e.effective.padEnd(10)} ${e.title}`));
+      const li = data.lists.filter((x) => x.places.includes(arg)); for (const k of new Set(li.map((x) => x.kind))) { const mine = li.filter((x) => x.kind === k).sort((a, b) => a.starts.localeCompare(b.starts)); console.log(`\n${mine.length} from lists: ${k}`); mine.slice(-4).forEach((x) => console.log(`  ${x.starts} ${x.ends ? `to ${x.ends} ` : ""}${x.what}`)); }
+      console.log("\nrates today"); for (const l of data.levers.keys()) { const v = valueAt(data, l, arg, at); if (v && v.value !== "none") console.log(`  ${l.padEnd(38)} ${v.value} ${v.unit}, since ${v.since}`); }
+    }
+  } else if (cmd === "history") { // all legal values of a place at a few points in time: the quickest way to see a series that stopped being kept up
     const days = (year ? process.argv.slice(4) : ["1990", "2000", "2005", "2010", "2015", "2020", "2026"]).map((y) => first(`${y}-07-01`)), used = [...data.levers.keys()].filter((l) => days.some((d) => valueAt(data, l, arg, d)));
     console.log("on 1 July".padEnd(40) + days.map((d) => d.slice(0, 4).padStart(10)).join(""));
     for (const l of used) console.log(l.padEnd(40) + days.map((d) => { const v = valueAt(data, l, arg, d); return (v ? v.value.slice(0, 8) + (v.partly ? "~" : "") : "-").padStart(10); }).join(""));
@@ -228,7 +250,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   } else {
     const wanted = process.argv.slice(3), mine = (x) => !arg || cmd !== "check" || (/\.(md|csv)$/.test(arg) ? wanted.some((a) => resolve(ROOT, "timeline", x.file) === resolve(a)) : x.file.startsWith(`events/${arg}/`) || x.file.startsWith(`places/${arg}`) || x.file.includes(`${arg}-`));
     const e = data.errors.filter(mine), w = data.warnings.filter(mine);
-    console.log(`${data.events.length} events, ${data.places.size} places, ${data.levers.size} levers, ${data.values.length} dated rates: ${e.length} errors, ${w.length} warnings`);
+    console.log(`${data.events.length} events, ${data.places.size} places, ${data.levers.size} levers, ${data.values.length} dated rates, ${data.lists.length} rows in lists: ${e.length} errors, ${w.length} warnings`);
     for (const x of e) console.log(`  ERROR ${x.file}: ${x.text}`);
     for (const x of w) console.log(`  look at ${x.file}: ${x.text}`);
     if (cmd === "build" && !data.errors.length) console.log(`written to timeline/built/, ${build(data)} pairs of events at the same time`);

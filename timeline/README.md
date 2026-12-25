@@ -38,8 +38,26 @@ limit of the solidarity surcharge between 1995 and 2020. Events without an entry
 2006, health financing 2010 and 2014, care reforms of 2014 and 2015, stimulus of June 2020 beyond the VAT cut, court rulings on basic payments (2010, 2019), climate law and ruling of 2021, laws of the states apart
 from their rates, and the outside shocks themselves (war in Ukraine, pandemic, Fukushima). Before 1990 only pensions and rates are covered.
 
+## The world: what is there
+
+| Layer | Coverage | Made by |
+| --- | --- | --- |
+| Places | 250 countries, 228 with regions, 51 with districts or counties: 9,141 places | script |
+| Figures | 217 countries by year since 1960 (30 measures), districts in 36 European countries, 3,144 US counties, regions of 20 more countries | script ([data](../data/README.md)) |
+| Central bank rates | 49 countries since 1946, to the day | script |
+| Company tax, highest income tax | 145 countries since 2000 | script |
+| Minimum wage | 35 countries | script |
+| Armed conflicts | 628 in 120 countries, 1946 to 2025 | script |
+| Elections and governments | 37 countries, 1945 to 2023 | script |
+| **Events with their own entry** | **Germany only**, plus two of the EU and one of Russia | agents, with a second reader |
+
+`node tools/timeline.mjs country JP` shows everything there is about a country.
+
+**What the scripts cannot give:** what was decided, why, and what people expected. That needs sources read one by one, as for Germany. Years in the rate lists are when a new rate was first seen, not the day of the decision.
+Official data have gaps of their own: Romania 2011 and Portugal 2022 do not match their regions by 6% and 2%, Norway's and Denmark's oil belongs to no region.
+
 ## Order
 
 1. **Trial:** ten German events. Done.
 2. **All of Germany,** in parallel, with second readers. Done on 25 December 2026, with the gaps above.
-3. **The world,** once Germany is verified: per country first the place list, then rates, then events. How: [PARALLEL.md](PARALLEL.md).
+3. **The world.** Places, figures, rates and lists: done on 25 December 2026. Events: still to come, country by country. How: [PARALLEL.md](PARALLEL.md).
