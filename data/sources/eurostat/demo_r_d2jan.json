@@ -1,0 +1,42 @@
+{
+  "title": "People by single year of age, by state since 1990",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/demo_r_d2jan?format=TSV&compressed=true",
+  "page": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_d2jan",
+  "reader": "eurostat-tsv",
+  "place_codes": "eurostat",
+  "skip_codes": "^[A-Z]{2}[A-Z0-9]{2}$",
+  "skip_reason": "groups of districts between state and district, made for statistics only",
+  "better_code": {
+    "DE": {
+      "code": "DE_TOT",
+      "plain_from": 1991
+    }
+  },
+  "better_code_reason": "before 1991 the plain code DE counts only West Germany, a jump of 17 million people; DE_TOT includes the East. Plain DE is used only from 1991, where DE_TOT is missing",
+  "measures": [
+    {
+      "name": "people_by_year_of_age",
+      "unit": "people",
+      "about": "people on 1 January; Y_OPEN is everybody older than the last single year, which is 89 for states in most years and 99 for the country, so it does not add up",
+      "where": {
+        "unit": "NR",
+        "sex": [
+          "M",
+          "F"
+        ],
+        "age": "!TOTAL,UNK"
+      },
+      "split": [
+        "age",
+        "sex"
+      ],
+      "adds": true,
+      "adds_not": [
+        "Y_OPEN"
+      ]
+    }
+  ],
+  "licence": "Eurostat: free with credit, commercial use included, except rows for countries outside the EU, EFTA and the candidates",
+  "credit": "Eurostat, demo_r_d2jan",
+  "revised": "Eurostat overwrites this table and keeps no old versions, so our dated copies are the only record"
+}

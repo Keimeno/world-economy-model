@@ -1,0 +1,23 @@
+{
+  "title": "Consumer prices by country",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/prc_hicp_aind?format=TSV&compressed=true",
+  "page": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind",
+  "reader": "eurostat-tsv",
+  "place_codes": "eurostat",
+  "skip_codes": "^[A-Z]{2}[A-Z0-9]{2}$",
+  "skip_reason": "groups of districts between state and district, made for statistics only",
+  "measures": [
+    {
+      "name": "consumer_prices",
+      "unit": "index",
+      "about": "harmonised consumer price index, yearly average; see the page for the base year",
+      "where": {
+        "unit": "INX_A_AVG",
+        "coicop": "CP00"
+      }
+    }
+  ],
+  "licence": "Eurostat: free with credit, commercial use included, except rows for countries outside the EU, EFTA and the candidates",
+  "credit": "Eurostat, prc_hicp_aind",
+  "revised": "Eurostat overwrites this table and keeps no old versions, so our dated copies are the only record"
+}

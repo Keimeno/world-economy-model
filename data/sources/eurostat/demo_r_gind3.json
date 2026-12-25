@@ -1,0 +1,67 @@
+{
+  "title": "Population change by district: births, deaths, migration",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/demo_r_gind3?format=TSV&compressed=true",
+  "page": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_gind3",
+  "reader": "eurostat-tsv",
+  "place_codes": "eurostat",
+  "skip_codes": "^[A-Z]{2}[A-Z0-9]{2}$",
+  "skip_reason": "groups of districts between state and district, made for statistics only",
+  "adds_up": {
+    "total": "population_change",
+    "parts": [
+      "births",
+      "-deaths",
+      "net_migration"
+    ]
+  },
+  "measures": [
+    {
+      "name": "population",
+      "unit": "people",
+      "about": "people on 1 January",
+      "where": {
+        "indic_de": "JAN"
+      },
+      "adds": true
+    },
+    {
+      "name": "births",
+      "unit": "people",
+      "about": "children born alive in the year",
+      "where": {
+        "indic_de": "LBIRTH"
+      },
+      "adds": true
+    },
+    {
+      "name": "deaths",
+      "unit": "people",
+      "about": "deaths in the year",
+      "where": {
+        "indic_de": "DEATH"
+      },
+      "adds": true
+    },
+    {
+      "name": "net_migration",
+      "unit": "people",
+      "about": "people moving in minus moving out, plus corrections by the office",
+      "where": {
+        "indic_de": "CNMIGRAT"
+      },
+      "adds": true
+    },
+    {
+      "name": "population_change",
+      "unit": "people",
+      "about": "change from 1 January to 1 January",
+      "where": {
+        "indic_de": "GROW"
+      },
+      "adds": true
+    }
+  ],
+  "licence": "Eurostat: free with credit, commercial use included, except rows for countries outside the EU, EFTA and the candidates",
+  "credit": "Eurostat, demo_r_gind3",
+  "revised": "Eurostat overwrites this table and keeps no old versions, so our dated copies are the only record"
+}

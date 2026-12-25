@@ -1,0 +1,25 @@
+{
+  "title": "Employment rate by country",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/lfsi_emp_a?format=TSV&compressed=true",
+  "page": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a",
+  "reader": "eurostat-tsv",
+  "place_codes": "eurostat",
+  "skip_codes": "^[A-Z]{2}[A-Z0-9]{2}$",
+  "skip_reason": "groups of districts between state and district, made for statistics only",
+  "measures": [
+    {
+      "name": "employment_rate",
+      "unit": "% of people aged 20 to 64",
+      "about": "people with at least one hour of paid work in the week of the survey",
+      "where": {
+        "indic_em": "EMP_LFS",
+        "sex": "T",
+        "age": "Y20-64",
+        "unit": "PC_POP"
+      }
+    }
+  ],
+  "licence": "Eurostat: free with credit, commercial use included, except rows for countries outside the EU, EFTA and the candidates",
+  "credit": "Eurostat, lfsi_emp_a",
+  "revised": "Eurostat overwrites this table and keeps no old versions, so our dated copies are the only record"
+}

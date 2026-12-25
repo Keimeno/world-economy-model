@@ -1,0 +1,25 @@
+{
+  "title": "Unemployment rate by state, from surveys",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/lfst_r_lfu3rt?format=TSV&compressed=true",
+  "page": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfu3rt",
+  "reader": "eurostat-tsv",
+  "place_codes": "eurostat",
+  "skip_codes": "^[A-Z]{2}[A-Z0-9]{2}$",
+  "skip_reason": "groups of districts between state and district, made for statistics only",
+  "measures": [
+    {
+      "name": "unemployment_rate",
+      "unit": "% of the labour force",
+      "about": "people aged 15 to 74 without work who are looking for it, by survey; lower than the German register",
+      "where": {
+        "unit": "PC",
+        "sex": "T",
+        "age": "Y15-74",
+        "isced11": "TOTAL"
+      }
+    }
+  ],
+  "licence": "Eurostat: free with credit, commercial use included, except rows for countries outside the EU, EFTA and the candidates",
+  "credit": "Eurostat, lfst_r_lfu3rt",
+  "revised": "Eurostat overwrites this table and keeps no old versions, so our dated copies are the only record"
+}

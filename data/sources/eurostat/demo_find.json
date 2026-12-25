@@ -1,0 +1,29 @@
+{
+  "title": "Births per woman by country",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/demo_find?format=TSV&compressed=true",
+  "page": "https://ec.europa.eu/eurostat/databrowser/view/demo_find",
+  "reader": "eurostat-tsv",
+  "place_codes": "eurostat",
+  "skip_codes": "^[A-Z]{2}[A-Z0-9]{2}$",
+  "skip_reason": "groups of districts between state and district, made for statistics only",
+  "better_code": {
+    "DE": {
+      "code": "DE_TOT",
+      "plain_from": 1991
+    }
+  },
+  "better_code_reason": "before 1991 the plain code DE counts only West Germany, a jump of 17 million people; DE_TOT includes the East. Plain DE is used only from 1991, where DE_TOT is missing",
+  "measures": [
+    {
+      "name": "births_per_woman",
+      "unit": "children",
+      "about": "children per woman at the birth rates of the year",
+      "where": {
+        "indic_de": "TOTFERRT"
+      }
+    }
+  ],
+  "licence": "Eurostat: free with credit, commercial use included, except rows for countries outside the EU, EFTA and the candidates",
+  "credit": "Eurostat, demo_find",
+  "revised": "Eurostat overwrites this table and keeps no old versions, so our dated copies are the only record"
+}

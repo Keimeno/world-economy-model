@@ -1,0 +1,31 @@
+{
+  "title": "Economic output by district",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nama_10r_3gdp?format=TSV&compressed=true",
+  "page": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3gdp",
+  "reader": "eurostat-tsv",
+  "place_codes": "eurostat",
+  "skip_codes": "^[A-Z]{2}[A-Z0-9]{2}$",
+  "skip_reason": "groups of districts between state and district, made for statistics only",
+  "measures": [
+    {
+      "name": "gdp",
+      "unit": "million euros, prices of the year",
+      "about": "gross domestic product",
+      "where": {
+        "unit": "MIO_EUR"
+      },
+      "adds": true
+    },
+    {
+      "name": "gdp_per_person",
+      "unit": "euros a year, prices of the year",
+      "about": "output where people work, divided by those who live there",
+      "where": {
+        "unit": "EUR_HAB"
+      }
+    }
+  ],
+  "licence": "Eurostat: free with credit, commercial use included, except rows for countries outside the EU, EFTA and the candidates",
+  "credit": "Eurostat, nama_10r_3gdp",
+  "revised": "Eurostat overwrites this table and keeps no old versions, so our dated copies are the only record"
+}

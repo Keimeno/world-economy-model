@@ -8,3 +8,7 @@ __pycache__/
 # IMF files: fetched for own use, see backtests/imf-forecasts/fetch.py
 backtests/imf-forecasts/data/
 backtests/imf-forecasts/data-world/
+
+# Dated copies of official tables and the database built from them. data/copies.csv (in git) lists every copy with its checksum
+data/raw/
+data/model.db*

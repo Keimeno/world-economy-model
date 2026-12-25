@@ -1,0 +1,24 @@
+{
+  "title": "Household income by state",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nama_10r_2hhinc?format=TSV&compressed=true",
+  "page": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2hhinc",
+  "reader": "eurostat-tsv",
+  "place_codes": "eurostat",
+  "skip_codes": "^[A-Z]{2}[A-Z0-9]{2}$",
+  "skip_reason": "groups of districts between state and district, made for statistics only",
+  "measures": [
+    {
+      "name": "income_per_person",
+      "unit": "euros a year, prices of the year",
+      "about": "income after taxes and transfers, per person",
+      "where": {
+        "unit": "EUR_HAB",
+        "direct": "BAL",
+        "na_item": "B6N"
+      }
+    }
+  ],
+  "licence": "Eurostat: free with credit, commercial use included, except rows for countries outside the EU, EFTA and the candidates",
+  "credit": "Eurostat, nama_10r_2hhinc",
+  "revised": "Eurostat overwrites this table and keeps no old versions, so our dated copies are the only record"
+}
