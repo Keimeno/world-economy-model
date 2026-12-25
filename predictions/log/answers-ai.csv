@@ -1,0 +1,253 @@
+question,by,made,low,middle,high,model,why
+diesel-AT-2027-01-18,AI,2026-12-25,1775,1870,1985,claude-opus-5-6,middle of 3 runs
+diesel-AT-2027-01-18,AI run 1,2026-12-25,1785,1870,1965,claude-opus-5-6,Slack diesel market offset by end of small December tax cut
+diesel-AT-2027-01-18,AI run 2,2026-12-25,1765,1865,1985,claude-opus-5-6,Wholesale diesel fell late December; small fuel tax cut of 1.5 cents ends
+diesel-AT-2027-01-18,AI run 3,2026-12-25,1775,1870,1985,claude-opus-5-6,Gasoil fell to 972 dollars; pump lags; small fuel tax cut ends
+diesel-DE-2027-01-18,AI,2026-12-25,2110,2210,2310,claude-opus-5-6,middle of 3 runs
+diesel-DE-2027-01-18,AI run 1,2026-12-25,2110,2210,2310,claude-opus-5-6,Fuel tax cut worth 17 cents ends 31 December; margins ease slightly
+diesel-DE-2027-01-18,AI run 2,2026-12-25,2110,2230,2365,claude-opus-5-6,Tax rebate of 16.7 cents ends; higher climate quota; partly offset by cheaper wholesale
+diesel-DE-2027-01-18,AI run 3,2026-12-25,2055,2175,2290,claude-opus-5-6,Tax rebate of 16.7 cents ends; higher quota; cap and falling gasoil dampen
+diesel-ES-2027-01-18,AI,2026-12-25,1470,1565,1665,claude-opus-5-6,middle of 3 runs
+diesel-ES-2027-01-18,AI run 1,2026-12-25,1505,1580,1665,claude-opus-5-6,20 cent tax rebate extended through January; prices still drifting down
+diesel-ES-2027-01-18,AI run 2,2026-12-25,1470,1565,1675,claude-opus-5-6,Tax cut of 20 cents extended through January; pump prices still catching down
+diesel-ES-2027-01-18,AI run 3,2026-12-25,1465,1560,1665,claude-opus-5-6,20 cent tax cut kept through January; lagged wholesale fall still feeding through
+diesel-FR-2027-01-18,AI,2026-12-25,1775,1865,1970,claude-opus-5-6,middle of 3 runs
+diesel-FR-2027-01-18,AI run 1,2026-12-25,1785,1865,1960,claude-opus-5-6,Cheap strategic stock sales run until 31 January
+diesel-FR-2027-01-18,AI run 2,2026-12-25,1755,1855,1970,claude-opus-5-6,Strategic stock release still running; wholesale prices easing
+diesel-FR-2027-01-18,AI run 3,2026-12-25,1775,1870,1980,claude-opus-5-6,Cheap state stock sales run until 31 January; wholesale slightly lower
+diesel-IT-2027-01-18,AI,2026-12-25,1990,2085,2185,claude-opus-5-6,middle of 3 runs
+diesel-IT-2027-01-18,AI run 1,2026-12-25,2005,2085,2160,claude-opus-5-6,No tax change; pump prices lag the wholesale fall
+diesel-IT-2027-01-18,AI run 2,2026-12-25,1990,2085,2195,claude-opus-5-6,Italian pump prices lag wholesale and still have room to fall
+diesel-IT-2027-01-18,AI run 3,2026-12-25,1990,2080,2185,claude-opus-5-6,Full excise; pump margins still above normal and slowly shrinking
+diesel-NL-2027-01-18,AI,2026-12-25,1915,2030,2150,claude-opus-5-6,middle of 3 runs
+diesel-NL-2027-01-18,AI run 1,2026-12-25,1940,2030,2130,claude-opus-5-6,Diesel excise discount extended; wholesale roughly flat
+diesel-NL-2027-01-18,AI run 2,2026-12-25,1905,2020,2150,claude-opus-5-6,Excise discount extended for 2027; follows wholesale slightly lower
+diesel-NL-2027-01-18,AI run 3,2026-12-25,1915,2035,2165,claude-opus-5-6,Excise discount extended; list prices already followed wholesale down
+diesel-PL-2027-01-18,AI,2026-12-25,1430,1515,1740,claude-opus-5-6,middle of 3 runs
+diesel-PL-2027-01-18,AI run 1,2026-12-25,1440,1525,1750,claude-opus-5-6,Tax package probably extended on 29 December; expiry adds up to 300
+diesel-PL-2027-01-18,AI run 2,2026-12-25,1400,1495,1660,claude-opus-5-6,Tax package probably extended; decision due 29 December leaves upside risk
+diesel-PL-2027-01-18,AI run 3,2026-12-25,1430,1515,1740,claude-opus-5-6,Lower VAT probably extended into January; decision only on 29 December
+diesel-AT-2027-03-22,AI,2026-12-25,1650,1825,2070,claude-opus-5-6,middle of 3 runs
+diesel-AT-2027-03-22,AI run 1,2026-12-25,1675,1840,2070,claude-opus-5-6,Backwardated diesel market with upside war risk
+diesel-AT-2027-03-22,AI run 2,2026-12-25,1650,1825,2080,claude-opus-5-6,Forward prices slope down; margins normalise; Hormuz risk stays
+diesel-AT-2027-03-22,AI run 3,2026-12-25,1650,1825,2050,claude-opus-5-6,Forward curve slightly lower; margins normalise; wide oil risk
+diesel-DE-2027-03-22,AI,2026-12-25,1975,2160,2400,claude-opus-5-6,middle of 3 runs
+diesel-DE-2027-03-22,AI run 1,2026-12-25,1975,2160,2400,claude-opus-5-6,Full energy tax back; cracks expected to ease
+diesel-DE-2027-03-22,AI run 2,2026-12-25,1990,2185,2440,claude-opus-5-6,Rebate gone and quota higher; falling wholesale and elevated margins shrink
+diesel-DE-2027-03-22,AI run 3,2026-12-25,1890,2085,2310,claude-opus-5-6,Normal tax back; cap until April; wholesale drifting lower
+diesel-ES-2027-03-22,AI,2026-12-25,1460,1660,1880,claude-opus-5-6,middle of 3 runs
+diesel-ES-2027-03-22,AI run 1,2026-12-25,1500,1680,1880,claude-opus-5-6,Rebate likely partly or fully withdrawn after January
+diesel-ES-2027-03-22,AI run 2,2026-12-25,1460,1660,1905,claude-opus-5-6,Tax cut of 24 cents with VAT may lapse by March; cheaper market
+diesel-ES-2027-03-22,AI run 3,2026-12-25,1430,1630,1830,claude-opus-5-6,Tax cut likely gone by March but not certain; wholesale lower
+diesel-FR-2027-03-22,AI,2026-12-25,1735,1920,2145,claude-opus-5-6,middle of 3 runs
+diesel-FR-2027-03-22,AI run 1,2026-12-25,1755,1920,2145,claude-opus-5-6,Stock release effect of 12 to 14 cents mostly gone
+diesel-FR-2027-03-22,AI run 2,2026-12-25,1735,1920,2160,claude-opus-5-6,Stock release ends February and adds 12 to 14 cents; market eases
+diesel-FR-2027-03-22,AI run 3,2026-12-25,1710,1890,2110,claude-opus-5-6,Stock sales end adds 12 to 14 cents; partly passed by March
+diesel-IT-2027-03-22,AI,2026-12-25,1855,2025,2260,claude-opus-5-6,middle of 3 runs
+diesel-IT-2027-03-22,AI run 1,2026-12-25,1875,2035,2260,claude-opus-5-6,Slow pass-through of lower wholesale prices; excise unchanged
+diesel-IT-2027-03-22,AI run 2,2026-12-25,1855,2025,2265,claude-opus-5-6,Slow downward pass through; no tax change expected
+diesel-IT-2027-03-22,AI run 3,2026-12-25,1825,2005,2230,claude-opus-5-6,Margins normalise with full excise; oil slightly lower
+diesel-NL-2027-03-22,AI,2026-12-25,1820,2005,2240,claude-opus-5-6,middle of 3 runs
+diesel-NL-2027-03-22,AI run 1,2026-12-25,1825,2005,2240,claude-opus-5-6,Follows wholesale closely; slightly lower diesel margins
+diesel-NL-2027-03-22,AI run 2,2026-12-25,1785,1980,2230,claude-opus-5-6,Stable excise; easing crude and diesel margins; wide geopolitical risk
+diesel-NL-2027-03-22,AI run 3,2026-12-25,1820,2010,2250,claude-opus-5-6,Excise flat; wholesale slightly lower; list price reacts fast
+diesel-PL-2027-03-22,AI,2026-12-25,1410,1630,1850,claude-opus-5-6,middle of 3 runs
+diesel-PL-2027-03-22,AI run 1,2026-12-25,1440,1650,1880,claude-opus-5-6,Tax cuts likely expire by spring; lower wholesale offsets part
+diesel-PL-2027-03-22,AI run 2,2026-12-25,1370,1540,1810,claude-opus-5-6,Roughly 40 percent chance tax package has ended by March
+diesel-PL-2027-03-22,AI run 3,2026-12-25,1410,1630,1850,claude-opus-5-6,VAT cut may have ended by March; two possible price levels
+diesel-AT-2027-12-20,AI,2026-12-25,1510,1735,2030,claude-opus-5-6,middle of 3 runs
+diesel-AT-2027-12-20,AI run 1,2026-12-25,1525,1740,2030,claude-opus-5-6,Oil near 77 dollars and diesel margins normalising
+diesel-AT-2027-12-20,AI run 2,2026-12-25,1510,1735,2070,claude-opus-5-6,Brent near 78 dollars and lower diesel margins by late 2027
+diesel-AT-2027-12-20,AI run 3,2026-12-25,1475,1710,2010,claude-opus-5-6,Brent near 77 to 80 expected late 2027; diesel margin easing
+diesel-DE-2027-12-20,AI,2026-12-25,1760,1990,2300,claude-opus-5-6,middle of 3 runs
+diesel-DE-2027-12-20,AI run 1,2026-12-25,1760,1990,2300,claude-opus-5-6,Oil surplus lowers price; full tax and biofuel quota costs
+diesel-DE-2027-12-20,AI run 2,2026-12-25,1820,2070,2410,claude-opus-5-6,Higher taxes than December 2026 offset by cheaper oil and margins
+diesel-DE-2027-12-20,AI run 3,2026-12-25,1695,1940,2260,claude-opus-5-6,Oil and margins lower; no rebate; climate quota cost stays
+diesel-ES-2027-12-20,AI,2026-12-25,1400,1630,1910,claude-opus-5-6,middle of 3 runs
+diesel-ES-2027-12-20,AI run 1,2026-12-25,1420,1630,1910,claude-opus-5-6,Rebate gone but wholesale lower
+diesel-ES-2027-12-20,AI run 2,2026-12-25,1400,1650,1960,claude-opus-5-6,Tax cut gone but market price well lower
+diesel-ES-2027-12-20,AI run 3,2026-12-25,1335,1570,1860,claude-opus-5-6,Normal taxes back with cheaper wholesale diesel
+diesel-FR-2027-12-20,AI,2026-12-25,1570,1810,2110,claude-opus-5-6,middle of 3 runs
+diesel-FR-2027-12-20,AI run 1,2026-12-25,1610,1820,2110,claude-opus-5-6,Lower wholesale; stock release subsidy gone
+diesel-FR-2027-12-20,AI run 2,2026-12-25,1565,1795,2130,claude-opus-5-6,No stock release discount; cheaper oil by late 2027
+diesel-FR-2027-12-20,AI run 3,2026-12-25,1570,1810,2110,claude-opus-5-6,Unchanged excise; cheaper oil offsets end of stock sales
+diesel-IT-2027-12-20,AI,2026-12-25,1665,1910,2220,claude-opus-5-6,middle of 3 runs
+diesel-IT-2027-12-20,AI run 1,2026-12-25,1720,1925,2220,claude-opus-5-6,Excise unchanged; oil and cracks lower
+diesel-IT-2027-12-20,AI run 2,2026-12-25,1665,1910,2240,claude-opus-5-6,Cheaper oil with sticky Italian margins; excise unchanged
+diesel-IT-2027-12-20,AI run 3,2026-12-25,1630,1865,2170,claude-opus-5-6,Full excise; cheaper oil and normal margins expected
+diesel-NL-2027-12-20,AI,2026-12-25,1700,1935,2230,claude-opus-5-6,middle of 3 runs
+diesel-NL-2027-12-20,AI run 1,2026-12-25,1720,1935,2230,claude-opus-5-6,Discounted excise through 2027; oil lower
+diesel-NL-2027-12-20,AI run 2,2026-12-25,1635,1875,2195,claude-opus-5-6,Excise discount runs through 2027; cheaper oil
+diesel-NL-2027-12-20,AI run 3,2026-12-25,1700,1945,2260,claude-opus-5-6,Discount runs through 2027; cheaper wholesale expected
+diesel-PL-2027-12-20,AI,2026-12-25,1340,1575,1850,claude-opus-5-6,middle of 3 runs
+diesel-PL-2027-12-20,AI run 1,2026-12-25,1410,1620,1890,claude-opus-5-6,VAT back to 23 percent offsets lower wholesale
+diesel-PL-2027-12-20,AI run 2,2026-12-25,1310,1575,1850,claude-opus-5-6,Tax package probably ended by then; cheaper oil offsets much
+diesel-PL-2027-12-20,AI run 3,2026-12-25,1340,1575,1850,claude-opus-5-6,Normal VAT likely; cheaper wholesale; relief possible if prices spike
+inflation-AT-2026-12,AI,2026-12-25,2.65,2.95,3.3,claude-opus-5-6,middle of 3 runs
+inflation-AT-2026-12,AI run 1,2026-12-25,2.65,2.95,3.22,claude-opus-5-6,Consensus near 3.0; fuel down but base effect up
+inflation-AT-2026-12,AI run 2,2026-12-25,2.60,2.95,3.30,claude-opus-5-6,Fuel fell in December; neutral base; housing energy firm
+inflation-AT-2026-12,AI run 3,2026-12-25,2.70,3.00,3.30,claude-opus-5-6,Cheaper fuel against a favourable base effect
+inflation-DE-2026-12,AI,2026-12-25,2.48,2.75,3.05,claude-opus-5-6,middle of 3 runs
+inflation-DE-2026-12,AI run 1,2026-12-25,2.48,2.75,3.02,claude-opus-5-6,Weak December 2025 base offsets falling fuel prices
+inflation-DE-2026-12,AI run 2,2026-12-25,2.40,2.72,3.05,claude-opus-5-6,Weak base month pushes up; cheaper fuel and heating oil pull down
+inflation-DE-2026-12,AI run 3,2026-12-25,2.50,2.77,3.05,claude-opus-5-6,Weak December 2025 base lifts the rate; fuel cheaper; consensus 2.8
+inflation-ES-2026-12,AI,2026-12-25,3.5,3.82,4.12,claude-opus-5-6,middle of 3 runs
+inflation-ES-2026-12,AI run 1,2026-12-25,3.58,3.87,4.12,claude-opus-5-6,Consensus 3.9; fuel prices fell sharply in December
+inflation-ES-2026-12,AI run 2,2026-12-25,3.45,3.80,4.10,claude-opus-5-6,Consensus 3.9; diesel down about ten percent in the month
+inflation-ES-2026-12,AI run 3,2026-12-25,3.50,3.82,4.15,claude-opus-5-6,Fuel fell about ten percent; consensus 3.9
+inflation-FR-2026-12,AI,2026-12-25,2.7,2.95,3.25,claude-opus-5-6,middle of 3 runs
+inflation-FR-2026-12,AI run 1,2026-12-25,2.70,2.95,3.20,claude-opus-5-6,Diesel down nine percent on month; small base effect
+inflation-FR-2026-12,AI run 2,2026-12-25,2.62,2.95,3.25,claude-opus-5-6,Diesel down nine percent on stock release; services steady
+inflation-FR-2026-12,AI run 3,2026-12-25,2.72,2.99,3.27,claude-opus-5-6,Diesel drop offsets low base; Insee sees about 3 percent
+inflation-IT-2026-12,AI,2026-12-25,5.1,5.44,5.75,claude-opus-5-6,middle of 3 runs
+inflation-IT-2026-12,AI run 1,2026-12-25,5.12,5.45,5.75,claude-opus-5-6,Consensus 5.5; energy inflation still above 30 percent
+inflation-IT-2026-12,AI run 2,2026-12-25,4.90,5.40,5.80,claude-opus-5-6,Energy still up 30 percent; gas prices easing in December
+inflation-IT-2026-12,AI run 3,2026-12-25,5.10,5.44,5.75,claude-opus-5-6,Energy still up over 30 percent; consensus 5.5
+inflation-NL-2026-12,AI,2026-12-25,2.45,2.78,3.1,claude-opus-5-6,middle of 3 runs
+inflation-NL-2026-12,AI run 1,2026-12-25,2.45,2.78,3.10,claude-opus-5-6,Fuel falls and slightly higher base
+inflation-NL-2026-12,AI run 2,2026-12-25,2.25,2.68,3.05,claude-opus-5-6,Fuel fell sharply; slightly higher base
+inflation-NL-2026-12,AI run 3,2026-12-25,2.50,2.81,3.12,claude-opus-5-6,Motor fuel cheaper; national rate expected to ease slightly
+inflation-PL-2026-12,AI,2026-12-25,3.32,3.58,3.85,claude-opus-5-6,middle of 3 runs
+inflation-PL-2026-12,AI run 1,2026-12-25,3.32,3.60,3.88,claude-opus-5-6,National consensus unchanged at 3.1; harmonised rate runs higher
+inflation-PL-2026-12,AI run 2,2026-12-25,3.20,3.55,3.85,claude-opus-5-6,National consensus flat at 3.1; index gap persists; fuel cheaper
+inflation-PL-2026-12,AI run 3,2026-12-25,3.32,3.58,3.83,claude-opus-5-6,National rate expected flat; fuel cheaper in December
+inflation-AT-2027-02,AI,2026-12-25,2.6,3.2,3.8,claude-opus-5-6,middle of 3 runs
+inflation-AT-2027-02,AI run 1,2026-12-25,2.60,3.20,3.80,claude-opus-5-6,Low base from early 2026; gas costs passing through
+inflation-AT-2027-02,AI run 2,2026-12-25,2.45,3.00,3.60,claude-opus-5-6,Household power and gas tariffs rise; electricity tax cut ends; fuel eases
+inflation-AT-2027-02,AI run 3,2026-12-25,2.75,3.25,3.80,claude-opus-5-6,Household gas and power tariffs rise; electricity tax cut ends
+inflation-DE-2027-02,AI,2026-12-25,2.75,3.25,3.8,claude-opus-5-6,middle of 3 runs
+inflation-DE-2027-02,AI run 1,2026-12-25,3.05,3.52,3.98,claude-opus-5-6,End of fuel tax cut adds half a point; gas tariffs rise
+inflation-DE-2027-02,AI run 2,2026-12-25,2.75,3.25,3.80,claude-opus-5-6,Fuel rebate ends; gas tariffs rise; 2026 grid fee relief leaves base
+inflation-DE-2027-02,AI run 3,2026-12-25,2.70,3.15,3.62,claude-opus-5-6,Rebate ends; gas tariffs rise; Bundesbank sees 3.2 in 2027
+inflation-ES-2027-02,AI,2026-12-25,3.1,3.82,4.5,claude-opus-5-6,middle of 3 runs
+inflation-ES-2027-02,AI run 1,2026-12-25,3.10,3.85,4.60,claude-opus-5-6,Low February base and electricity up; core easing
+inflation-ES-2027-02,AI run 2,2026-12-25,2.80,3.50,4.15,claude-opus-5-6,Fuel effect halves; low electricity base; tax cuts may lapse
+inflation-ES-2027-02,AI run 3,2026-12-25,3.15,3.82,4.50,claude-opus-5-6,Low base from early 2026; fuel tax decision for February open
+inflation-FR-2027-02,AI,2026-12-25,2.5,3.1,3.55,claude-opus-5-6,middle of 3 runs
+inflation-FR-2027-02,AI run 1,2026-12-25,2.50,3.10,3.65,claude-opus-5-6,Electricity tariffs held stable; stock release ending; pre-shock base
+inflation-FR-2027-02,AI run 2,2026-12-25,2.00,2.60,3.20,claude-opus-5-6,Fuel effect fades; regulated electricity stable; core rising slowly
+inflation-FR-2027-02,AI run 3,2026-12-25,2.60,3.10,3.55,claude-opus-5-6,Insee expects about 3 percent until February; energy passes through
+inflation-IT-2027-02,AI,2026-12-25,3.8,4.65,5.35,claude-opus-5-6,middle of 3 runs
+inflation-IT-2027-02,AI run 1,2026-12-25,3.80,4.75,5.55,claude-opus-5-6,Gas price fall feeds quickly into indexed bills
+inflation-IT-2027-02,AI run 2,2026-12-25,3.55,4.35,5.10,claude-opus-5-6,Higher base and falling gas prices; energy still well above year before
+inflation-IT-2027-02,AI run 3,2026-12-25,3.85,4.65,5.35,claude-opus-5-6,Gas price down a quarter; energy base still helps the rate
+inflation-NL-2027-02,AI,2026-12-25,2.3,2.9,3.5,claude-opus-5-6,middle of 3 runs
+inflation-NL-2027-02,AI run 1,2026-12-25,2.25,2.90,3.55,claude-opus-5-6,Lower base from January but diesel effect fading
+inflation-NL-2027-02,AI run 2,2026-12-25,2.30,2.90,3.50,claude-opus-5-6,New energy contracts dearer in January; fuel effect fades
+inflation-NL-2027-02,AI run 3,2026-12-25,2.40,2.92,3.45,claude-opus-5-6,Energy contracts dearer; motor fuel effect fades
+inflation-PL-2027-02,AI,2026-12-25,2.95,3.62,4.3,claude-opus-5-6,middle of 3 runs
+inflation-PL-2027-02,AI run 1,2026-12-25,2.95,3.65,4.55,claude-opus-5-6,Hinges on when fuel VAT returns to 23 percent
+inflation-PL-2027-02,AI run 2,2026-12-25,2.55,3.20,4.15,claude-opus-5-6,Smaller fuel effect; chance VAT cut ends and adds one point
+inflation-PL-2027-02,AI run 3,2026-12-25,3.05,3.62,4.30,claude-opus-5-6,Flat base; ending fuel VAT cut would add under one point
+inflation-AT-2027-11,AI,2026-12-25,1.5,2.2,3.1,claude-opus-5-6,middle of 3 runs
+inflation-AT-2027-11,AI run 1,2026-12-25,1.50,2.35,3.20,claude-opus-5-6,Central bank sees 2.7 for 2027; energy turning negative
+inflation-AT-2027-11,AI run 2,2026-12-25,1.35,2.20,3.10,claude-opus-5-6,Institutes expect 2.4 to 2.6 for 2027; energy base turns negative
+inflation-AT-2027-11,AI run 3,2026-12-25,1.50,2.20,3.00,claude-opus-5-6,Energy turns negative; services still sticky
+inflation-DE-2027-11,AI,2026-12-25,1.8,2.65,3.5,claude-opus-5-6,middle of 3 runs
+inflation-DE-2027-11,AI run 1,2026-12-25,2.05,2.80,3.60,claude-opus-5-6,Core near 3 and tax cut in base; fuel falling
+inflation-DE-2027-11,AI run 2,2026-12-25,1.80,2.65,3.50,claude-opus-5-6,Core near 3 percent; rebate gone from comparison; energy falling
+inflation-DE-2027-11,AI run 3,2026-12-25,1.75,2.45,3.15,claude-opus-5-6,Fuel below year before; core near 3 percent
+inflation-ES-2027-11,AI,2026-12-25,1.35,2.4,3.4,claude-opus-5-6,middle of 3 runs
+inflation-ES-2027-11,AI run 1,2026-12-25,1.50,2.40,3.40,claude-opus-5-6,High 2026 energy base; core about 2.5
+inflation-ES-2027-11,AI run 2,2026-12-25,1.35,2.40,3.40,claude-opus-5-6,High energy base; tax cuts gone; core about 2.7
+inflation-ES-2027-11,AI run 3,2026-12-25,1.10,1.95,2.90,claude-opus-5-6,Large energy base effect; core about 2.7 percent
+inflation-FR-2027-11,AI,2026-12-25,1.1,2,2.95,claude-opus-5-6,middle of 3 runs
+inflation-FR-2027-11,AI run 1,2026-12-25,1.30,2.10,3.00,claude-opus-5-6,Energy base effect negative; core rising with delay
+inflation-FR-2027-11,AI run 2,2026-12-25,1.10,2.00,2.95,claude-opus-5-6,Strong fuel and gas base effects; core pass through
+inflation-FR-2027-11,AI run 3,2026-12-25,1.10,1.90,2.70,claude-opus-5-6,Energy falls against high base; core slowly higher
+inflation-IT-2027-11,AI,2026-12-25,-0.1,1.2,2.6,claude-opus-5-6,middle of 3 runs
+inflation-IT-2027-11,AI run 1,2026-12-25,-0.10,1.20,2.60,claude-opus-5-6,Huge energy base unwinds; core about 2
+inflation-IT-2027-11,AI run 2,2026-12-25,-0.10,1.20,2.60,claude-opus-5-6,Energy up a third in 2026 now reverses; core near two
+inflation-IT-2027-11,AI run 3,2026-12-25,-0.40,0.95,2.30,claude-opus-5-6,Very high energy base of autumn 2026 drops out
+inflation-NL-2027-11,AI,2026-12-25,1.5,2.4,3.3,claude-opus-5-6,middle of 3 runs
+inflation-NL-2027-11,AI run 1,2026-12-25,1.55,2.40,3.30,claude-opus-5-6,Energy turns negative while services stay firm
+inflation-NL-2027-11,AI run 2,2026-12-25,1.50,2.40,3.30,claude-opus-5-6,Energy base effects; services and rents keep core firm
+inflation-NL-2027-11,AI run 3,2026-12-25,1.40,2.20,3.00,claude-opus-5-6,Energy eases; services and rents keep rate above 2
+inflation-PL-2027-11,AI,2026-12-25,1.9,2.9,4.1,claude-opus-5-6,middle of 3 runs
+inflation-PL-2027-11,AI run 1,2026-12-25,2.15,3.05,4.10,claude-opus-5-6,Returned fuel taxes offset lower oil and disinflation
+inflation-PL-2027-11,AI run 2,2026-12-25,1.80,2.90,4.10,claude-opus-5-6,Tax package end adds; cheaper energy and moderate core subtract
+inflation-PL-2027-11,AI run 3,2026-12-25,1.90,2.80,3.80,claude-opus-5-6,Fuel effect small or negative; harmonised rate runs above national
+unemployment-AT-2026-12,AI,2026-12-25,6.15,6.5,6.9,claude-opus-5-6,middle of 3 runs
+unemployment-AT-2026-12,AI run 1,2026-12-25,6.15,6.50,6.85,claude-opus-5-6,Noisy monthly series on an upward trend
+unemployment-AT-2026-12,AI run 2,2026-12-25,6.2,6.6,6.9,claude-opus-5-6,Rising trend but noisy series with revisions
+unemployment-AT-2026-12,AI run 3,2026-12-25,6.1,6.5,6.9,claude-opus-5-6,Upward trend but noisy monthly series with revisions
+unemployment-DE-2026-12,AI,2026-12-25,4,4.1,4.2,claude-opus-5-6,middle of 3 runs
+unemployment-DE-2026-12,AI run 1,2026-12-25,4.00,4.10,4.20,claude-opus-5-6,Very smooth series; labour market flat to weak
+unemployment-DE-2026-12,AI run 2,2026-12-25,4.0,4.1,4.2,claude-opus-5-6,Very smooth series creeping up slowly
+unemployment-DE-2026-12,AI run 3,2026-12-25,4.0,4.1,4.2,claude-opus-5-6,Very slow series; last two months at 4.1
+unemployment-ES-2026-12,AI,2026-12-25,10,10.2,10.4,claude-opus-5-6,middle of 3 runs
+unemployment-ES-2026-12,AI run 1,2026-12-25,10.00,10.25,10.45,claude-opus-5-6,Stable near 10.3; fourth quarter survey may revise
+unemployment-ES-2026-12,AI run 2,2026-12-25,10.0,10.2,10.4,claude-opus-5-6,Flat around 10.2 to 10.3; quarterly revision possible
+unemployment-ES-2026-12,AI run 3,2026-12-25,9.9,10.2,10.4,claude-opus-5-6,Flat all year; fourth quarter survey may revise slightly down
+unemployment-FR-2026-12,AI,2026-12-25,8.1,8.3,8.5,claude-opus-5-6,middle of 3 runs
+unemployment-FR-2026-12,AI run 1,2026-12-25,8.10,8.30,8.50,claude-opus-5-6,Flat; central bank sees peak of 8.4 in 2027
+unemployment-FR-2026-12,AI run 2,2026-12-25,8.1,8.3,8.5,claude-opus-5-6,Flat since spring; central bank sees peak at 8.4
+unemployment-FR-2026-12,AI run 3,2026-12-25,8.1,8.3,8.5,claude-opus-5-6,Stable around 8.3; Insee expects slight rise
+unemployment-IT-2026-12,AI,2026-12-25,6.1,6.45,6.7,claude-opus-5-6,middle of 3 runs
+unemployment-IT-2026-12,AI run 1,2026-12-25,6.15,6.45,6.70,claude-opus-5-6,Rising since summer; participation up
+unemployment-IT-2026-12,AI run 2,2026-12-25,6.1,6.4,6.7,claude-opus-5-6,Recent rise; central bank average implies some easing; noisy
+unemployment-IT-2026-12,AI run 3,2026-12-25,6.1,6.5,6.8,claude-opus-5-6,Rising since May; monthly noise and revisions
+unemployment-NL-2027-01,AI,2026-12-25,4,4.2,4.3,claude-opus-5-6,middle of 3 runs
+unemployment-NL-2027-01,AI run 1,2026-12-25,4.00,4.18,4.35,claude-opus-5-6,November jump partly noise but trend is up
+unemployment-NL-2027-01,AI run 2,2026-12-25,4.0,4.2,4.3,claude-opus-5-6,November jump to 4.2 with falling paid employment; some may reverse
+unemployment-NL-2027-01,AI run 3,2026-12-25,4.0,4.2,4.3,claude-opus-5-6,Jump to 4.2 in November may partly reverse
+unemployment-PL-2026-12,AI,2026-12-25,3.45,3.6,3.8,claude-opus-5-6,middle of 3 runs
+unemployment-PL-2026-12,AI run 1,2026-12-25,3.45,3.60,3.75,claude-opus-5-6,Slow upward trend has levelled off
+unemployment-PL-2026-12,AI run 2,2026-12-25,3.5,3.6,3.8,claude-opus-5-6,Upward drift has flattened at 3.6
+unemployment-PL-2026-12,AI run 3,2026-12-25,3.4,3.6,3.8,claude-opus-5-6,Flat at 3.6 since August after slow rise
+unemployment-AT-2027-02,AI,2026-12-25,6,6.5,7,claude-opus-5-6,middle of 3 runs
+unemployment-AT-2027-02,AI run 1,2026-12-25,6.00,6.50,6.95,claude-opus-5-6,Weak labour market; survey noise large
+unemployment-AT-2027-02,AI run 2,2026-12-25,6.1,6.6,7.0,claude-opus-5-6,No labour market recovery expected before 2028; noisy
+unemployment-AT-2027-02,AI run 3,2026-12-25,6.0,6.5,7.0,claude-opus-5-6,Weak labour market; noisy series
+unemployment-DE-2027-02,AI,2026-12-25,4,4.1,4.3,claude-opus-5-6,middle of 3 runs
+unemployment-DE-2027-02,AI run 1,2026-12-25,3.95,4.12,4.30,claude-opus-5-6,Slow drift; recovery not yet in jobs
+unemployment-DE-2027-02,AI run 2,2026-12-25,4.0,4.1,4.3,claude-opus-5-6,Slow upward creep; recovery reaches jobs late
+unemployment-DE-2027-02,AI run 3,2026-12-25,4.0,4.1,4.3,claude-opus-5-6,Slow upward drift; recovery not yet in jobs
+unemployment-ES-2027-02,AI,2026-12-25,9.8,10.2,10.5,claude-opus-5-6,middle of 3 runs
+unemployment-ES-2027-02,AI run 1,2026-12-25,9.90,10.20,10.50,claude-opus-5-6,Labour force growth keeps rate above 10
+unemployment-ES-2027-02,AI run 2,2026-12-25,9.8,10.2,10.5,claude-opus-5-6,Job growth matched by labour force growth
+unemployment-ES-2027-02,AI run 3,2026-12-25,9.8,10.2,10.5,claude-opus-5-6,Hiring slower; rate broadly flat
+unemployment-FR-2027-02,AI,2026-12-25,8.05,8.35,8.6,claude-opus-5-6,middle of 3 runs
+unemployment-FR-2027-02,AI run 1,2026-12-25,8.05,8.35,8.60,claude-opus-5-6,Weak growth points to slight rise
+unemployment-FR-2027-02,AI run 2,2026-12-25,8.0,8.3,8.6,claude-opus-5-6,Central bank projects peak of 8.4 in 2027
+unemployment-FR-2027-02,AI run 3,2026-12-25,8.1,8.4,8.7,claude-opus-5-6,Insee sees 8.5 by June 2027
+unemployment-IT-2027-02,AI,2026-12-25,5.95,6.4,6.8,claude-opus-5-6,middle of 3 runs
+unemployment-IT-2027-02,AI run 1,2026-12-25,5.95,6.45,6.85,claude-opus-5-6,Recent rise may partly reverse
+unemployment-IT-2027-02,AI run 2,2026-12-25,5.8,6.3,6.8,claude-opus-5-6,Partial return toward projected 6.1 average; noisy
+unemployment-IT-2027-02,AI run 3,2026-12-25,6.0,6.4,6.8,claude-opus-5-6,Recent rise likely levels off; Bank of Italy sees 6.1 average
+unemployment-NL-2027-03,AI,2026-12-25,3.98,4.2,4.4,claude-opus-5-6,middle of 3 runs
+unemployment-NL-2027-03,AI run 1,2026-12-25,3.98,4.22,4.45,claude-opus-5-6,Employment falling slightly; gradual rise
+unemployment-NL-2027-03,AI run 2,2026-12-25,3.9,4.2,4.4,claude-opus-5-6,Employment weakening gradually
+unemployment-NL-2027-03,AI run 3,2026-12-25,4.0,4.2,4.4,claude-opus-5-6,Slow upward trend; benefit recipients rising
+unemployment-PL-2027-02,AI,2026-12-25,3.4,3.62,3.9,claude-opus-5-6,middle of 3 runs
+unemployment-PL-2027-02,AI run 1,2026-12-25,3.40,3.62,3.90,claude-opus-5-6,Gradual cooling of labour market
+unemployment-PL-2027-02,AI run 2,2026-12-25,3.4,3.7,3.9,claude-opus-5-6,Slight upward drift; possible revisions
+unemployment-PL-2027-02,AI run 3,2026-12-25,3.4,3.6,3.9,claude-opus-5-6,Slow upward drift in 2026 now flat
+unemployment-AT-2027-11,AI,2026-12-25,5.7,6.3,7.05,claude-opus-5-6,middle of 3 runs
+unemployment-AT-2027-11,AI run 1,2026-12-25,5.60,6.30,7.05,claude-opus-5-6,Modest recovery in 2027 lowers rate slightly
+unemployment-AT-2027-11,AI run 2,2026-12-25,5.8,6.5,7.1,claude-opus-5-6,Institutes see only marginal improvement in 2027
+unemployment-AT-2027-11,AI run 3,2026-12-25,5.7,6.3,7.0,claude-opus-5-6,Modest recovery expected; level uncertain
+unemployment-DE-2027-11,AI,2026-12-25,3.8,4.1,4.5,claude-opus-5-6,middle of 3 runs
+unemployment-DE-2027-11,AI run 1,2026-12-25,3.75,4.10,4.50,claude-opus-5-6,Clear improvement expected only from 2028
+unemployment-DE-2027-11,AI run 2,2026-12-25,3.9,4.2,4.5,claude-opus-5-6,Unemployment seen falling clearly only from 2028
+unemployment-DE-2027-11,AI run 3,2026-12-25,3.8,4.1,4.4,claude-opus-5-6,Bundesbank sees clear fall only from 2028
+unemployment-ES-2027-11,AI,2026-12-25,9.4,10,10.6,claude-opus-5-6,middle of 3 runs
+unemployment-ES-2027-11,AI run 1,2026-12-25,9.45,10.05,10.65,claude-opus-5-6,Central bank sees 10.1 average for 2027
+unemployment-ES-2027-11,AI run 2,2026-12-25,9.4,10.0,10.6,claude-opus-5-6,Slow decline; central bank sees at least 10 on average
+unemployment-ES-2027-11,AI run 3,2026-12-25,9.3,9.9,10.6,claude-opus-5-6,Slow decline as growth cools
+unemployment-FR-2027-11,AI,2026-12-25,7.9,8.4,8.85,claude-opus-5-6,middle of 3 runs
+unemployment-FR-2027-11,AI run 1,2026-12-25,7.90,8.40,8.85,claude-opus-5-6,Central bank expects 2027 peak near 8.4
+unemployment-FR-2027-11,AI run 2,2026-12-25,7.8,8.3,8.8,claude-opus-5-6,Near projected plateau of about 8.4
+unemployment-FR-2027-11,AI run 3,2026-12-25,7.9,8.4,8.9,claude-opus-5-6,Bank of France sees 2027 peak at 8.4
+unemployment-IT-2027-11,AI,2026-12-25,5.6,6.2,6.9,claude-opus-5-6,middle of 3 runs
+unemployment-IT-2027-11,AI run 1,2026-12-25,5.60,6.25,6.90,claude-opus-5-6,Central bank expects a slow fall toward 6
+unemployment-IT-2027-11,AI run 2,2026-12-25,5.5,6.2,6.9,claude-opus-5-6,Central bank 6.1 for 2027; recent level higher
+unemployment-IT-2027-11,AI run 3,2026-12-25,5.6,6.2,6.8,claude-opus-5-6,Bank of Italy sees about 6 percent in 2027
+unemployment-NL-2027-12,AI,2026-12-25,3.85,4.3,4.7,claude-opus-5-6,middle of 3 runs
+unemployment-NL-2027-12,AI run 1,2026-12-25,3.85,4.30,4.75,claude-opus-5-6,Cooling labour market; slow upward trend
+unemployment-NL-2027-12,AI run 2,2026-12-25,3.8,4.3,4.7,claude-opus-5-6,Gradual rise as labour market cools
+unemployment-NL-2027-12,AI run 3,2026-12-25,3.9,4.3,4.7,claude-opus-5-6,Gradual loosening of tight labour market
+unemployment-PL-2027-11,AI,2026-12-25,3.1,3.6,4.1,claude-opus-5-6,middle of 3 runs
+unemployment-PL-2027-11,AI run 1,2026-12-25,3.15,3.60,4.10,claude-opus-5-6,Growth supports jobs; recent rise lingers
+unemployment-PL-2027-11,AI run 2,2026-12-25,3.1,3.6,4.1,claude-opus-5-6,Growth stabilises unemployment; year ahead uncertainty
+unemployment-PL-2027-11,AI run 3,2026-12-25,3.1,3.6,4.0,claude-opus-5-6,Shrinking labour force offsets weaker hiring

@@ -13,3 +13,9 @@ Three agents get this text, each on its own, on the day the questions are writte
 > Write your answers to `answers.csv` in your folder with the header `id,low,middle,high,why`, one row per question, "why" in at most 15 words without commas. Then check that all 63 ids are there and that low <= middle <= high.
 
 The three answers are joined by taking the middle one of each number. All single answers are kept.
+
+## Notes on the runs
+
+**25 December 2026**, three runs of claude-opus-5-6. All three used their 15 searches and also opened single web pages directly, two of them about 35, which the text did not limit. They read public forecasts (ECB,
+Bundesbank, Banque de France, US energy agency and others) and the market consensus for the December inflation figures. Two report that the notes loaded at their start mention that earlier predictions exist in this
+project, without numbers. None opened another file. So "AI" here means: a language model with web access and today's forecasts of others, not a language model alone.

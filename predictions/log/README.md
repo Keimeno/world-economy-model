@@ -28,6 +28,19 @@ How our model did on 2022 to 2026, simple rule = 1, smaller is better:
 - **Consumer prices:** last year's price jumps drop out of the yearly rate on known dates. That is worth about 20%.
 - **Ranges were too narrow in 2022 to 2026** for prices and diesel (45 to 68% inside instead of 80%), because that time had larger shocks than the years before. Today's ranges include those years.
 
+## First round, 25 December 2026: where the three disagree
+
+| Germany | Simple rule | Our model | AI |
+| --- | --- | --- | --- |
+| Diesel on 18 January 2027, euros per litre | 2.08 | 2.25 | 2.21 |
+| Diesel on 20 December 2027 | 2.08 | 2.24 | 1.99 |
+| Inflation in February 2027 | 2.7% | 2.8% | 3.3% |
+| Inflation in November 2027 | 2.7% | 2.0% | 2.7% |
+
+- **The AI is much surer of itself.** A year ahead its ranges for inflation and unemployment are about 0.4 times as wide as those of the simple rule. Either it knows more, or it will be punished for it.
+- **It sees what our rules cannot:** the end of the fuel tax cut also raises inflation in January, a higher climate quota makes diesel dearer, Poland decides on its tax cut on 29 December. The first of these our
+  model could learn from the timeline.
+
 ## Every month
 
 ```bash
