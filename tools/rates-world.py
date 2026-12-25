@@ -75,12 +75,12 @@ with zipfile.ZipFile(RAW / "bis-policy-rates.zip") as z, z.open(z.namelist()[0])
             continue
         code = r[4][:2]
         if code == "XM":
-            code = "EU"  # euro area: our list has no place of its own for it
+            code = "EURO"
         if code in places:
             rate.setdefault(("policy_rate", code), {})[r[5]] = num(float(r[6]) / 100)
         elif code != "DE":
             lost.add(r[4])
-# Every row ends where the next begins, and the last one where the series stops: after that a euro country has the rate of the EU.
+# Every row ends where the next begins, and the last one where the series stops: after that a euro country has the rate of the euro area.
 newest, n = max(max(p) for p in rate.values()), 0
 with open(OUT / "world-interest-rates.csv", "w", newline="", encoding="utf8") as f:
     w = csv.writer(f, lineterminator="\n")

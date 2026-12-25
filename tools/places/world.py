@@ -61,7 +61,9 @@ for r in nuts + extra:
         continue
     europe.append(dict(code=f"{iso}-{r['code']}", name=r["name"], level="region" if r["level"] == "2" else "district", parent=iso if r["level"] == "2" else f"{iso}-{r['code'][:4]}", eurostat=r["code"]))
 
-countries = [dict(code="world", name="World", level="world"), dict(code="EU", name="European Union", level="group", parent="world")]
+countries = [dict(code="world", name="World", level="world"), dict(code="EU", name="European Union", level="group", parent="world"),
+             # who shares the euro in 2026; earlier years had fewer members, which the list cannot show yet
+             dict(code="EURO", name="Euro area", level="group", parent="EU", members="AT BE BG CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL PT SI SK")]
 for line in open(RAW / "geonames-countries.txt", encoding="utf8"):
     c = line.rstrip("\n").split("\t")
     if not line.startswith("#") and c[0] not in ("DE", "AN", "CS"):

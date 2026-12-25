@@ -1,6 +1,7 @@
 code,name,level,parent,from,to,eurostat,members,oecd,currency
 world,World,world,,,,,,,
 EU,European Union,group,world,,,,,,
+EURO,Euro area,group,EU,,,,AT BE BG CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL PT SI SK,,
 AD,Andorra,country,world,,,,,AND,EUR
 AE,United Arab Emirates,country,world,,,,,ARE,AED
 AF,Afghanistan,country,world,,,,,AFG,AFN

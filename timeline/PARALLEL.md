@@ -25,6 +25,20 @@ One agent writes an area, another one, who wrote none of it, checks it. Nobody d
 | Law in force, with its history in the footnotes | `https://www.gesetze-im-internet.de/<law>/__<section>.html` |
 | Finding paper numbers | web search limited to bundestag.de, bundesrat.de, and the ministry |
 
+## Where international sources are
+
+| What | Where |
+| --- | --- |
+| EU laws as passed | `https://publications.europa.eu/resource/celex/32003L0087` (number: 3, year, L for directive, R for regulation, D for decision, four digits). EUR-Lex itself often refuses |
+| Reasons and forecasts of EU laws | impact assessments and proposals: the same address with a number starting with 5, for example `52013PC0027` |
+| ECB decisions and forecasts | `https://www.ecb.europa.eu/press/pr/date/<year>/html/...`, staff projections under `/press/projections/` |
+| Euro rescue | `https://www.esm.europa.eu/assistance/<country>`, IMF country reports |
+| Forecasts before and after a shock | IMF World Economic Outlook, European Commission forecasts, OECD Economic Outlook, by edition |
+| Oil prices | `https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RWTC&f=A` |
+| US decisions | federalreserve.gov, congress.gov, cbo.gov (cost estimates before the vote) |
+
+Places: `EU` for all members, `EURO` for the euro area, `world` for everybody. The folder is who decided: `events/EU/`, `events/US/`, `events/world/` for a shock nobody decided.
+
 ## Writer
 
 1. Start from the list in your task. It comes from memory: check every item, drop what turns out too small, add what is missing and matters more. Aim for the number given; good entries count more than many.
