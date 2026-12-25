@@ -1,0 +1,11 @@
+id,made,what,place,year,unit,last_value,last_year,middle,low,high,no_change_rule,rule,tested_on,source,out_by,outcome
+ai-firms-eu,2026-12-25,firms with 10 or more staff using AI,EU,2027,%,32.5,2026,48,40,56,32.5,"middle of three rules: same gain again 45.0, same step on the S-curve 48.2, what leading countries did next 50.5","33 countries for 2025 and 12 for 2026",Eurostat isoc_eb_ain2,2027-12,
+ai-firms-de,2026-12-25,firms with 10 or more staff using AI,DE,2027,%,37.0,2026,50,42,58,37.0,"the same three rules: 48.0, 49.6, 55.4","the same",Destatis and Eurostat isoc_eb_ain2,2027-12,
+ai-people-eu,2026-12-25,people aged 16 to 74 using generative AI,EU,2027,%,47.9,2026,63,56,70,47.9,"the same three rules: 63.0, 63.4, 63.8","not testable yet (two years of data); range borrowed from the firms",Eurostat isoc_ai_iaiu,2027-12,
+ai-people-de,2026-12-25,people aged 16 to 74 using generative AI,DE,2027,%,41.9,2026,52,45,59,41.9,"the same three rules: 51.5, 52.2, 58.6","not testable yet",Eurostat isoc_ai_iaiu,2027-12,
+ai-work-eu,2026-12-25,people aged 16 to 74 using generative AI for work,EU,2027,%,22.6,2026,32,26,38,22.6,"the same three rules: 29.9, 31.9, 32.0","not testable yet",Eurostat isoc_ai_iaiu,2027-12,
+jobs-clerks-eu,2026-12-25,general office clerks and typists (ISCO 41),EU,2027,million people,8.15,2025,8.1,7.6,8.5,8.15,"half the group's own growth of three years, half that of all jobs","152 cases, EU, two years ahead, 2014-2017",Eurostat lfsa_egai2d,2028-05,
+jobs-it-eu,2026-12-25,IT professionals (ISCO 25),EU,2027,million people,5.49,2025,5.9,5.5,6.2,5.49,"the same","the same",Eurostat lfsa_egai2d,2028-05,
+unemployment-eu,2026-12-25,unemployment rate aged 15 to 74,EU,2027,%,6.0,2025,6.0,4.3,7.7,6.0,no change,"15 two-year steps since 2009",Eurostat une_rt_a,2028-05,
+young-ratio-eu,2026-12-25,unemployment of the 15 to 24s divided by that of the 25 to 74s,EU,2027,times,2.98,2025,2.98,2.81,3.15,2.98,no change,"15 two-year steps since 2009",Eurostat une_rt_a,2028-05,
+young-ratio-de,2026-12-25,unemployment of the 15 to 24s divided by that of the 25 to 74s,DE,2027,times,2.03,2025,2.03,1.79,2.27,2.03,no change,"15 two-year steps since 2009",Eurostat une_rt_a,2028-05,
