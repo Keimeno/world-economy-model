@@ -1,7 +1,7 @@
 # Backtests
 
 First checks, made on 25 December 2026, before any engine exists. They ask what there is to beat, how far down anyone can
-see, and which parts already work. All data is public and was read without a key (IMF figures: free with credit, commercial
+see, and which parts already work. The list of all experiments, done and next, is in [EXPERIMENTS.md](../EXPERIMENTS.md). All data is public and was read without a key (IMF figures: free with credit, commercial
 reuse needs permission). Every script runs with plain Python or Node.
 
 ## 1. How good are the best forecasts? (`imf-forecasts/`)
@@ -109,6 +109,17 @@ a few euros. The missing piece is benefits (basic income support, housing benefi
 Not covered: children, pensioners, the self-employed, wealth, and how many households of each kind there are. For Die Linke
 and BSW, ZEW leaves one corner of the tax curve open; we used the one that fits, so those two prove nothing. This is
 arithmetic on rules, not a forecast: nobody works more or less, and nothing is said about growth or jobs.
+
+## 7. AI's spread, population and tuning (`ai-spread/`, `population/`, `tuning/`)
+
+- **AI:** at the end of 2023, with the figures of 2021 and 2023, every rule gives about 9% of EU firms for 2026. One year later the
+  S-curve gives 33.0%. It came 32.5%. Across 12 places the average miss was 4.5 points.
+- **Population:** letting every age group grow older as in the five years before misses people aged 65 to 84 by 4% after ten
+  years and 10% after twenty, the working age by 4% and 7%, children by 8% and 18% (49 countries, starting years from 1970).
+- **Tuning:** the best mix of IMF, last year and average for 2008 to 2014 was up to 3% better there. On 2015 to 2022 the same mix was
+  better in one of six cases, equal in one and worse in four.
+
+What it means: spread and ageing can be calculated, beginnings and migration cannot, and turning weights brings nothing.
 
 ## Limits of these checks
 
