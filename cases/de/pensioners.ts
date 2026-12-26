@@ -105,7 +105,8 @@ export function countedAlike(history: History, from: number, to: number): People
   return { place: real.place, from, men: rows.map((r) => r.men), women: rows.map((r) => r.women) };
 }
 
-const LAST_COUNT = 2025;
+/** The last 1 January that is counted. */
+const LAST_COUNT = 2026;
 
 /** Real people as long as they are counted, then the forecast of the people block. */
 export function realPeople(history: History, from: number, to: number): People {

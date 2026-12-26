@@ -47,7 +47,7 @@ test("one start in 2005, real people and laws: the index follows the official on
     percent(extraVolume(world, c.start + c.ahead, Infinity)), percent(growth("simple", i)),
     percent(c.own / c.came - 1), percent(c.simple / c.came - 1)])));
   cases.forEach((c, i) => assert.ok(Math.abs(growth("own", i) - growth("came", i)) < 0.0125, `${c.start + c.ahead}`));
-  assert.ok(Math.abs(cases.at(-1)!.own / cases.at(-1)!.came - 1) < 0.07);
+  assert.ok(Math.abs(cases.at(-1)!.own / cases.at(-1)!.came - 1) < 0.08);
 });
 
 test("later laws handed in means the later retirement age too", () => {

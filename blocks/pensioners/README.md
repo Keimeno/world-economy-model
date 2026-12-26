@@ -35,7 +35,7 @@ What is weak:
 - **Later laws are not foreseeable.** With only what was known then, the miss after 3 and 5 years is 1.2% and 1.6%, mostly because of the laws of 2014 and 2019. The starts of 2009 to 2013 all fell short after 5 years.
 - **The people block has too many older people in Germany** (+3.6% volume after 10 years with the laws handed in). With only what was known then, the missing laws pull the other way, so the miss of 2.0% is partly luck.
   That error belongs to the people block (see its README) and must be repaired there, not here.
-- Left alone from 2005 on, the index slowly runs too high: 6.6% after 20 years. A new profile every year avoids that.
+- Left alone from 2005 on, the index slowly runs too high: 7.6% after 20 years. A new profile every year avoids that.
 - For the starts of 2005 to 2012 there was no table by age yet (see below), so 8 of the 10 starts test a simpler profile than the one used today. The profile from tables is tested on 2013 and 2014 only.
 - The ten starts overlap and share the same laws and the same census, so they are far fewer than ten independent tests.
 - **Starts from 2015 on have not been scored.** They are locked (BUILD.md).
@@ -97,10 +97,11 @@ Profile of 2004, real people, all laws handed in. The official figure is the num
 | 2022 | 1.1% | 0.9% | 0.2% | 1.2% | 6.6% | 12.7% |
 | 2023 | 0.5% | 1.0% | 0.1% | 1.2% | 7.1% | 13.6% |
 | 2024 | 1.2% | 1.5% | 0.5% | 1.9% | 7.4% | 14.3% |
-| 2025 | 1.3% | 0.6% | 0.5% | 1.2% | 6.6% | 14.2% |
+| 2025 | 1.3% | 1.5% | 0.5% | 2.1% | 7.6% | 15.3% |
 
 - The three jumps are laws: mothers' pensions and the pension at 63 after 45 years (2014 and 2015), mothers' pensions again (2019). Bills put them at 1.8%, 1.9% and 1.4%.
 - 2021 (basic pension supplement) and 2024 and 2025 (supplement for disability pensions) are smaller steps of 0.5% each. In 2021 the official figure grew by 0.6% and the block by 1.3%. Why was not looked into.
+- 2025 ends with the people counted on 1 January 2026. Before 25 December 2026 a forecast stood in for them, without the correction for the census of 2023: that showed 0.6% growth and a gap of 6.6%, both too low.
 - In 2006 the block is 0.9 points too high. That one year is the largest yearly miss.
 - From 2024 on the regulations no longer print equivalent pensioners. 2024 and 2025 are worked out the same way: all pensions divided by twelve months of a pension with 45 points. For 2023 this gives 16,352 thousand, printed are 16,376.
 
