@@ -1,12 +1,13 @@
 // Party programmes as two blind readers turned them into changes. Joins the readings and hands them to the calculators that exist: money of the state
 // (tax-money.ts), households, pensions. Rules, fixed beforehand: questions/programmes/RULES.md.
 import { readFileSync } from "node:fs";
-import { join, readRows, type Dropped, type Joined, type Point, type Verdict } from "../../packages/questions/readings.ts";
+import { ends, join, readRows, type Dropped, type Joined, type Point, type Verdict } from "../../packages/questions/readings.ts";
 import { readTable, type CheckedChange } from "../../packages/questions/index.ts";
 import type { Sources } from "./forecast.ts";
 import { householdOf, monthOf, plannedRules, type Home } from "./households.ts";
 import { LEVERS } from "./levers/index.ts";
 import type { Setting } from "./levers/types.ts";
+import { COUNTED_LEVERS, openSources as openTaxSources, taxMoney, taxpayersOf, type Taxpayers } from "./tax-money.ts";
 import { middleDraw, uncertainInputs } from "./uncertain.ts";
 import { modelFor, settingOn } from "./what-if.ts";
 
@@ -164,3 +165,60 @@ export function pensionsAt(sources: Sources, programme: Programme, points: Point
 export type Pensions = { readonly rateOfFiveYears: number; readonly level: number; readonly federal: number };
 type PensionChange = { readonly lever: string; readonly from: number | "none"; readonly to: number | Record<Point, number>; readonly unit: string;
   readonly starts: string; readonly moves: string };
+
+// --- Money of the state ---
+
+/** Whose taxpayers, and by which law everything is compared. Institutes that compare with another year are met with that year (rule 11). */
+export type Base = { readonly law: number; readonly people: Taxpayers };
+export const moneyBase = (year: number): Base => ({ law: year, people: taxpayersOf(openTaxSources(), year) });
+/** Million euros a year, plus is more money for the state. */
+export type StateMoney = { readonly parts: Readonly<Record<string, number>>; readonly total: number };
+
+const CURVE = ["basic_allowance", "lowest_income_tax_rate", "second_zone_from", "second_zone_rate", "top_rate_from", "top_rate", "highest_rate_from",
+  "highest_rate", "extra_rate_from", "extra_rate"];
+const SURCHARGE = ["solidarity_rate", "solidarity_free_tax"], CHILDREN = ["child_tax_allowance", "child_benefit_each_child"];
+/** What an institute may have counted. Fixed before their numbers were opened. */
+export const SETS: Readonly<Record<string, readonly string[]>> = {
+  "curve": CURVE,
+  "surcharge": SURCHARGE,
+  "curve and surcharge": [...CURVE, ...SURCHARGE],
+  "children": CHILDREN,
+  "curve, surcharge, children": [...CURVE, ...SURCHARGE, ...CHILDREN],
+  "curve, surcharge, children, single parents": [...CURVE, ...SURCHARGE, ...CHILDREN, "single_parent_tax_relief"],
+  "everything we count": COUNTED_LEVERS,
+};
+
+/** The levers of a set that the programme moves and that open tables carry by income (rules 13 and 20). */
+export const countedFor = ({ party, changes }: Programme, set: readonly string[] = COUNTED_LEVERS): string[] =>
+  changes.map(({ lever }) => lever).filter((lever) => set.includes(lever) && COUNTED_LEVERS.includes(lever) && !isReplaced(party, lever));
+
+/** `literal`: with 0.167 as it stands instead of a straight line (rule 19). */
+export function stateMoney(programme: Programme, points: Points, { law, people }: Base, only = countedFor(programme), literal = false): StateMoney {
+  const start = settingOn(`${law}-12-31`), today = (lever: string) => Number(LEVERS.get(lever)!.now(start, `${law}-01-01`));
+  const changes = [...valuesAt(programme, points, today, literal)].filter(([lever]) => only.includes(lever)).map(([lever, to]) => ({ lever, to }));
+  const { parts, total } = taxMoney(changes, { law, people });
+  return { total, parts: Object.fromEntries(parts.map(({ part, total: money }) => [part, money])) };
+}
+
+/** Rule 14: what the calculator misses on average on laws it had not seen. */
+export const OWN_MISS = 0.025;
+/** Rule 22: changes that the test did not hold, and by how much they may be too large here. */
+const TOP = ["top_rate", "highest_rate", "highest_rate_from", "extra_rate_from", "extra_rate", "solidarity_rate"], TOO_LARGE = 0.25;
+
+export type MoneyRange = {
+  /** Every change at the reading that costs the state most, in the middle, and at the one that costs it least (rule 12). */
+  readonly least: number; readonly middle: number; readonly most: number;
+  /** The range that is marked (rule 15). */
+  readonly marked: readonly [number, number];
+  /** For information: with what rates at the top and the surcharge bring made up to a quarter smaller (rule 22). */
+  readonly known: readonly [number, number];
+};
+export function moneyRange(programme: Programme, base: Base, only = countedFor(programme)): MoneyRange {
+  const vague = programme.changes.filter(({ lever, low, high }) => only.includes(lever) && low !== high).map(({ lever }) => lever);
+  const total = (points: Points, levers = only) => stateMoney(programme, points, base, levers).total;
+  const { least, middle, most } = ends(vague, total), rest = only.filter((lever) => !TOP.includes(lever));
+  const smaller = (points: Points) => { const all = total(points); return all - TOO_LARGE * (all - total(points, rest)); };
+  const marked = [least.worth - OWN_MISS * Math.abs(least.worth), most.worth + OWN_MISS * Math.abs(most.worth)] as const;
+  return { least: least.worth, middle, most: most.worth, marked,
+    known: [Math.min(marked[0], smaller(least.points)), Math.max(marked[1], smaller(most.points), smaller(least.points))] };
+}

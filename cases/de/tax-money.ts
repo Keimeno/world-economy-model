@@ -10,8 +10,7 @@ import type { Ledger } from "../../packages/records/index.ts";
 import { cornersOf, incomeTax, solidaritySurcharge } from "../../rules/de/tax/tariff.ts";
 import { plannedBenefits } from "./levers/benefits.ts";
 import { LEVERS } from "./levers/index.ts";
-import type { PensionLever as NotedLever } from "./levers/steps.ts";
-import { plannedLaw, taxLever } from "./levers/tax.ts";
+import { plannedLaw } from "./levers/tax.ts";
 import type { Change, Setting } from "./levers/types.ts";
 import {
   childrenWithBenefit, classesOf, expensesOf, growthBetween, moneyLawOf, openGrowth, openTaxFacts, otherTaxesWithSurcharge, TABLES,
@@ -226,8 +225,6 @@ export function moneyBetween(people: Taxpayers, before: MoneyLaw, after: MoneyLa
 /** One change. The fields of a question that are missing here do not matter: everything counts in full and for the whole year. */
 export type LawChange = { readonly lever: string; readonly to: Value };
 
-/** Levers of the curve that no question could move so far, because only this calculator needs them. */
-const HERE: Readonly<Record<string, NotedLever>> = { lowest_income_tax_rate: taxLever("entryRate") };
 const SECOND_STEP: Readonly<Record<string, string>> = { extra_rate_from_2: "extra_rate_from", extra_rate_2: "extra_rate" };
 const COUNTED: Readonly<Record<string, PartName>> = {
   basic_allowance: "curve", lowest_income_tax_rate: "curve", second_zone_from: "curve", second_zone_rate: "curve", top_rate_from: "curve", top_rate: "curve",
@@ -284,7 +281,7 @@ export function taxMoney(changes: readonly LawChange[], { law: lawOf, incomes = 
 export function lawWith(changes: readonly LawChange[], year: number): MoneyLaw {
   const day = `${year}-01-01`, start = settingOn(`${year}-12-31`), first = changes.filter(({ lever }) => !(lever in SECOND_STEP));
   const apply = (setting: Setting, list: readonly LawChange[]) => list.reduce((soFar, { lever, to }) => {
-    const known = HERE[lever] ?? LEVERS.get(lever);
+    const known = LEVERS.get(lever);
     if (!known) throw new Error(`no lever is called "${lever}"`);
     const change: Change = { lever, place: "DE", from: known.now(soFar, day), to, starts: day, fullFrom: day };
     return known.apply(soFar, change);
