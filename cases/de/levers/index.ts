@@ -1,5 +1,14 @@
 // All levers of the German calculator, under their names in timeline/levers*.csv. A lever that is not in this list is refused.
 import { basicAllowance } from "./basic_allowance.ts";
+import { basicIncomeSupportSingle } from "./basic_income_support_single.ts";
+import { basicSupportChild14To17 } from "./basic_support_child_14_to_17.ts";
+import { basicSupportChild6To13 } from "./basic_support_child_6_to_13.ts";
+import { basicSupportChildUnder6 } from "./basic_support_child_under_6.ts";
+import { basicSupportFloorSingle } from "./basic_support_floor_single.ts";
+import { basicSupportPartner } from "./basic_support_partner.ts";
+import { basicSupportPayKept } from "./basic_support_pay_kept.ts";
+import { childBenefitEachChild } from "./child_benefit_each_child.ts";
+import { childTaxAllowance } from "./child_tax_allowance.ts";
 import { earlyFullPensionAge } from "./early_full_pension_age.ts";
 import { earlyFullPensionYearsBeforeRegular } from "./early_full_pension_years_before_regular.ts";
 import { earlyPensionDeductionMonth } from "./early_pension_deduction_month.ts";
@@ -8,6 +17,7 @@ import { extraRate } from "./extra_rate.ts";
 import { extraRateFrom } from "./extra_rate_from.ts";
 import { highestRate } from "./highest_rate.ts";
 import { highestRateFrom } from "./highest_rate_from.ts";
+import { housingBenefitExists } from "./housing_benefit_exists.ts";
 import { netMigration } from "./net_migration.ts";
 import { paymentPerPerson } from "./payment_per_person.ts";
 import { pensionContributionRateCap } from "./pension_contribution_rate_cap.ts";
@@ -25,8 +35,10 @@ import { retirementAgeFollowsLife } from "./retirement_age_follows_life.ts";
 import { secondZoneFrom } from "./second_zone_from.ts";
 import { secondZoneRate } from "./second_zone_rate.ts";
 import { shareAtWork60To66 } from "./share_at_work_60_to_66.ts";
+import { singleParentTaxRelief } from "./single_parent_tax_relief.ts";
 import { solidarityFreeTax } from "./solidarity_free_tax.ts";
 import { solidarityRate } from "./solidarity_rate.ts";
+import { taxSplitWeightChild } from "./tax_split_weight_child.ts";
 import { topRate } from "./top_rate.ts";
 import { topRateFrom } from "./top_rate_from.ts";
 import { workExpenses } from "./work_expenses.ts";
@@ -64,4 +76,16 @@ export const LEVERS: ReadonlyMap<string, PensionLever> = new Map(Object.entries(
   solidarity_free_tax: solidarityFreeTax,
   work_expenses: workExpenses,
   payment_per_person: paymentPerPerson,
+  basic_income_support_single: basicIncomeSupportSingle,
+  basic_support_child_14_to_17: basicSupportChild14To17,
+  basic_support_child_6_to_13: basicSupportChild6To13,
+  basic_support_child_under_6: basicSupportChildUnder6,
+  basic_support_floor_single: basicSupportFloorSingle,
+  basic_support_partner: basicSupportPartner,
+  basic_support_pay_kept: basicSupportPayKept,
+  child_benefit_each_child: childBenefitEachChild,
+  child_tax_allowance: childTaxAllowance,
+  housing_benefit_exists: housingBenefitExists,
+  single_parent_tax_relief: singleParentTaxRelief,
+  tax_split_weight_child: taxSplitWeightChild,
 }));

@@ -1,4 +1,4 @@
-# What would the tax plans of Die Linke for the election of 2025, as ZEW turned them into numbers, change for typical households?
+# What would the tax and benefit plans of Die Linke for the election of 2025, as ZEW turned them into numbers, change for typical households?
 
 Question DE-programme-2025-die-linke. Income after tax and contributions of households of employees without children, by the law of 2024 as it was known on 2024-12-20
 and with the changes. **These are differences between two calculations with the same pay, not forecasts.** Grade: **fair** (reasons below).
@@ -6,6 +6,13 @@ and with the changes. **These are differences between two calculations with the 
 | What changes | From | To | Unit | Starts | Ends | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | basic allowance | 11,784 | 16,800 | euros a year, how it goes on is not given | 2025-01-01 | for good | zew |
+| basic income support single | 563 | 813 | euros a month, how it goes on is not given | 2025-01-01 | for good | zew |
+| basic support child 14 to 17 | 471 | 573 | euros a month, how it goes on is not given | 2025-01-01 | for good | assumption: ZEW takes over the rates of Der Paritätische without printing the amount; looked up in that paper, page 9, figure 1 |
+| basic support child 6 to 13 | 390 | 479 | euros a month, how it goes on is not given | 2025-01-01 | for good | assumption: ZEW takes over the rates of Der Paritätische without printing the amount; looked up in that paper, page 9, figure 1 |
+| basic support child under 6 | 357 | 402 | euros a month, how it goes on is not given | 2025-01-01 | for good | assumption: ZEW takes over the rates of Der Paritätische without printing the amount; looked up in that paper, page 9, figure 1 |
+| basic support floor single | no rule | 1,400 | euros a month, how it goes on is not given | 2025-01-01 | for good | zew |
+| basic support partner | 506 | 732 | euros a month, how it goes on is not given | 2025-01-01 | for good | assumption: ZEW takes over the rates of Der Paritätische without printing the amount; looked up in that paper, page 9, figure 1 |
+| child benefit each child | 250 | 379 | euros a month, how it goes on is not given | 2025-01-01 | for good | zew |
 | extra rate | no rule | 0.15 | share | 2025-01-01 | for good | zew |
 | extra rate from | no rule | 1,000,000 | euros a year, how it goes on is not given | 2025-01-01 | for good | zew |
 | highest rate | 0.45 | 0.6 | share | 2025-01-01 | for good | zew |
@@ -33,26 +40,33 @@ and with the changes. **These are differences between two calculations with the 
 - Pay, contributions and every amount that the question does not name stay as in the year whose law is the starting point, later too.
 - Nobody works more or less, marries, moves or earns other pay because of the tax.
 - The other corners of the tax curve stay where they are unless the question moves them.
+- All benefits that are due are applied for and paid for the whole year. Savings are not looked at.
+- The standard need also sets how much housing benefit counts of a pension, and the extra need of single parents.
+- The amounts for children of other ages have levers of their own.
+- The floor and the standard need with rent are compared, and the higher one counts. For more people the floor grows by the OECD scale: half for everybody else from 14 years on, 0.3 for younger children.
+- More child benefit lowers the advance on maintenance for single parents by as much, as section 2 (2) UhVorschG orders, so they may gain nothing.
+- The highest child supplement stays as it is.
 - The extra step holds until the highest rate begins, or for good if it lies above that.
 - Everybody gets the payment per person in full, and it is not taxed.
 - The rate rises to the top rate in a straight line, so another top rate also changes the tax below it.
 
 ## Not counted
 
-- Benefits: basic support, housing benefit, child supplement, child benefit, and tax credits in their place. They change when tax or pay changes, above all at low pay, so lower pay is not shown.
-- Children, lone parents, couples with two earners, pensioners, civil servants and the self-employed.
+- Benefits: they are worked out, but no household on this page gets any. For low pay, children, single parents, two earners or a pension ask for one household: node views/household.ts '<household>' <question file>. All 25 households of the ZEW study are in views/HOUSEHOLDS.md.
+- Civil servants, the self-employed, people without work who get unemployment benefit, parental benefit, student aid, and savings that shut out a benefit.
 - Taxes on interest, wealth, inheritance and consumption, church tax, and the minimum wage.
-- Who pays for the change, and how work, pay and prices react to it.
+- Who pays for the change, and how work, pay, rents and prices react to it.
 
 ## Grade
 
 | Part | Mark | Why |
 | --- | --- | --- |
 | data | good | Every amount of the law with its official source. |
-| checks | good | The law gives official examples to the euro. For these households six of the seven programmes of 2025 come out within 46 euros a year of what ZEW printed. For the seventh ZEW also raises basic support, which is missing here, and leaves one corner of the curve open. |
+| checks | fair | The law gives official examples to the euro. For the seven programmes of 2025 we compared 175 results with those of ZEW: 128 lie within 25 euros a year. One of five household types passes, couples without children, and only with two readings of ours. |
 | replays | fair | Nothing is forecast here, so nothing can be replayed. How people react to a tax has not been tested. |
-| fit | fair | Tax and contributions of employees without children are complete, benefits are missing. Our own assumption: second zone from. |
+| fit | fair | Tax, contributions and the main benefits are complete. How people react is missing. Our own assumption: basic support child 14 to 17, basic support child 6 to 13, basic support child under 6, basic support partner, second zone from. |
 
 ## Sources
 
 - zew: [Stichnoth and Hebsaker, Reformvorschläge der Parteien zur Bundestagswahl 2025, ZEW, page 11 of the PDF (printed 10); a rise is added to the amount of 2024](https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf), 2025-01-17
+- paritaet: [Der Paritätische, Regelbedarfe 2024: Fortschreibung der Paritätischen Regelbedarfsforderung, page 9, figure 1](https://www.der-paritaetische.de/fileadmin/user_upload/Seiten/Presse/docs/expertise_regelsatzberechnung-2023.pdf), 2023

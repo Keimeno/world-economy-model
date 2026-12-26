@@ -2673,6 +2673,73 @@
   "path": "macro-models/seven-models-one-stimulus.md"
  },
  {
+  "id": "shocks-bundesbank-model-elasticities",
+  "title": "The Bundesbank prints what foreign demand and oil prices do to German output, pay, jobs and prices in its own model",
+  "topic": "macro-models",
+  "questions": [
+   "build",
+   "accuracy"
+  ],
+  "level": [
+   "country"
+  ],
+  "places": [
+   "DE"
+  ],
+  "kind": "estimate",
+  "result": "Foreign demand that is 1% higher for good raises German output by 0.42%, employment by 0.10% and pay per employee by 0.17% in the first year; oil that is 10% dearer raises consumer prices by 0.19% and lowers output by 0.04%.",
+  "meaning": "Use these tables to turn a published path of output into pay and jobs for the pension calculator, only for small shocks to demand or oil, and never for missing goods.",
+  "trust": "B",
+  "trust_why": "The central bank's own forecasting model with all numbers printed, but average links of the past, some judgement, and no ranges.",
+  "read": "part",
+  "source": "Haertel, Hamburg and Kusin, The macroeconometric model of the Bundesbank revisited, Deutsche Bundesbank Technical Paper 01/2022",
+  "year": "2022",
+  "url": "https://www.bundesbank.de/resource/blob/888376/7495ae46eccc5fa1dcdfe29a461e0833/mL/2022-01-technical-paper-data.pdf",
+  "checked": "2026-12-26",
+  "tags": [
+   "germany",
+   "exports",
+   "oil",
+   "wages",
+   "employment"
+  ],
+  "path": "macro-models/shocks-bundesbank-model-elasticities.md"
+ },
+ {
+  "id": "shocks-us-growth-moves-rich-countries",
+  "title": "One point less growth in the United States goes with 0.8 points less in other rich countries a year later",
+  "topic": "macro-models",
+  "questions": [
+   "accuracy",
+   "build"
+  ],
+  "level": [
+   "country",
+   "world"
+  ],
+  "places": [
+   "world",
+   "US"
+  ],
+  "kind": "estimate",
+  "result": "In a statistical model a rise of US growth by 1 percentage point lifts growth in other advanced economies by 0.8 points and in poorer ones by 0.6 points after one year.",
+  "meaning": "Use 0.8 only as a check on the size of an American recession abroad, since it also holds shocks that hit all countries at once, and direct sales explain much less.",
+  "trust": "B",
+  "trust_why": "Open method and a known institution, but links of the past and not cause and effect; no figure for Germany.",
+  "read": "part",
+  "source": "Kose, Lakatos, Ohnsorge and Stocker, The Global Role of the U.S. Economy, World Bank Policy Research Working Paper 7962",
+  "year": "2017",
+  "url": "https://documents.worldbank.org/curated/en/649771486479478785/pdf/WPS7962.pdf",
+  "checked": "2026-12-26",
+  "tags": [
+   "recession",
+   "spillovers",
+   "trade",
+   "us"
+  ],
+  "path": "macro-models/shocks-us-growth-moves-rich-countries.md"
+ },
+ {
   "id": "trade-war-model-test",
   "title": "A trade model can fail to match the data and still be right about what a tariff did",
   "topic": "macro-models",
@@ -4307,6 +4374,46 @@
   "path": "ai-growth/ai-growth-expert-survey-fri.md"
  },
  {
+  "id": "ai-growth-may-miss-poor-countries",
+  "title": "A growth model finds that poor countries may miss AI's gains and some workers there may lose outright",
+  "topic": "ai-growth",
+  "questions": [
+   "ai"
+  ],
+  "level": [
+   "world",
+   "country",
+   "person"
+  ],
+  "places": [
+   "world"
+  ],
+  "kind": "model",
+  "result": "In a model with one rich and one poor economy that trade AI services the poor one gains less, and in some runs part of its workers end up worse off than without AI; the abstract gives no figure.",
+  "meaning": "Trade in services has to be a channel of its own for poorer countries, and our results for them must be able to turn negative.",
+  "trust": "C",
+  "trust_why": "Early working paper by known development economists, of which we could read the abstract only.",
+  "read": "abstract",
+  "source": "Björkegren, Lagakos and VanVuren, Will AI Growth Reach the Developing World?, NBER Working Paper 36035",
+  "year": "2026",
+  "url": "https://www.nber.org/papers/w36035",
+  "checked": "2026-12-26",
+  "tags": [
+   "ai",
+   "developing-countries",
+   "trade",
+   "services",
+   "workers"
+  ],
+  "scope": "one rich and one poor economy",
+  "detail": "two economies, several kinds of work",
+  "open": "no",
+  "language": "not given",
+  "licence": "not given",
+  "tested": "not given",
+  "path": "ai-growth/ai-growth-may-miss-poor-countries.md"
+ },
+ {
   "id": "ai-investment-share-of-us-growth",
   "title": "The AI building boom added about half a point to US growth in 2025 once imports are taken out",
   "topic": "ai-growth",
@@ -4410,6 +4517,50 @@
    "ai-company"
   ],
   "path": "ai-growth/ai-three-scenarios-to-2030.md"
+ },
+ {
+  "id": "bis-ageing-meets-automation",
+  "title": "AI and robots help least where the workforce is oldest",
+  "topic": "ai-growth",
+  "questions": [
+   "ai",
+   "build"
+  ],
+  "level": [
+   "world",
+   "country",
+   "sector"
+  ],
+  "places": [
+   "world"
+  ],
+  "kind": "dataset",
+  "result": "Across 135 economies the industries with the oldest workers, farming and health care, are among the least open to AI and robots, while the most open ones, factories and finance, have younger staff.",
+  "meaning": "Do not let AI replace retiring workers one for one; tie it to the industry, and keep care and health as work that people do.",
+  "trust": "B",
+  "trust_why": "Central bank staff with published data and a simple index; it shows where machines could act, not what they do.",
+  "read": "full",
+  "source": "Aldasoro, Doerr and Rees, Old workers, young machines - can AI and automation offset population ageing?, BIS Bulletin 135",
+  "year": "2026",
+  "url": "https://www.bis.org/publications/bulletin-135-old-workers-young-machines-can-ai-and-automation-offset-population-ageing.pdf",
+  "checked": "2026-12-26",
+  "tags": [
+   "ai",
+   "robots",
+   "ageing",
+   "pensions",
+   "industries",
+   "health-care"
+  ],
+  "coverage": "135 economies",
+  "detail": "country and industry",
+  "span": "2010 to 2024",
+  "updated": "September 2026",
+  "vintages": "no",
+  "licence": "short excerpts with the source named",
+  "access": "file",
+  "key": "no",
+  "path": "ai-growth/bis-ageing-meets-automation.md"
  },
  {
   "id": "cbo-ai-in-official-baseline",
@@ -4694,6 +4845,42 @@
   "path": "ai-growth/goldman-ai-7-percent-world-gdp.md"
  },
  {
+  "id": "iab-ai-scenario-germany",
+  "title": "A German scenario with AI ends with more output and about as many jobs as without it",
+  "topic": "ai-growth",
+  "questions": [
+   "ai",
+   "build",
+   "scale"
+  ],
+  "level": [
+   "country",
+   "sector"
+  ],
+  "places": [
+   "DE"
+  ],
+  "kind": "scenario",
+  "result": "Output grows 0.8 points a year faster over 15 years and ends 11.3% higher; jobs are about 100,000 lower after five years, 80,000 lower after ten and level with the path without AI after 15.",
+  "meaning": "Use it as the German case with much growth and new work, and show next to it what is left of the jobs without the new business it assumes.",
+  "trust": "B",
+  "trust_why": "Public research institutes with a stated model of industries and jobs, but productivity gains and new demand are put in by hand and only one path is shown.",
+  "read": "part",
+  "source": "Zika, Hassemer, Hummel, Krebs, Maier, Mönnig, Schneemann, Weber and Zenk, Künstliche Intelligenz - Potenzielle Effekte für den deutschen Arbeitsmarkt, IAB-Forschungsbericht 23/2025",
+  "year": "2025",
+  "url": "https://doku.iab.de/forschungsbericht/2025/fb2325.pdf",
+  "checked": "2026-12-26",
+  "tags": [
+   "ai",
+   "germany",
+   "jobs",
+   "industries",
+   "public-debt",
+   "new-work"
+  ],
+  "path": "ai-growth/iab-ai-scenario-germany.md"
+ },
+ {
   "id": "imf-2026-ai-boom-and-bust-scenarios",
   "title": "The IMF's 2026 scenarios put AI between 0.6% more and 1.1% less world GDP by the end of the decade",
   "topic": "ai-growth",
@@ -4731,6 +4918,40 @@
    "downside"
   ],
   "path": "ai-growth/imf-2026-ai-boom-and-bust-scenarios.md"
+ },
+ {
+  "id": "imf-ai-divergence-asia",
+  "title": "While they wait for AI, poorer Asian countries could grow more slowly than without it",
+  "topic": "ai-growth",
+  "questions": [
+   "ai",
+   "build"
+  ],
+  "level": [
+   "world",
+   "country"
+  ],
+  "places": [
+   "world"
+  ],
+  "kind": "scenario",
+  "result": "As reported, AI adds 0.5 to 1 point a year in rich Asian economies and 0.2 to 0.8 in poorer ones in the long run, but before they take it up the poorer ones grow 0.5 to 0.6 points a year less than without AI.",
+  "meaning": "Allow a negative start for countries that adopt late, because capital moves to the early ones and gets dearer; do not assume that waiting costs nothing.",
+  "trust": "C",
+  "trust_why": "IMF staff model, but we could read only its abstract and a news report, because the IMF's site refused our reader.",
+  "read": "snippet",
+  "source": "Che, Xin and Yoshida, AI and Economic Divergence in Asia, IMF Working Paper 2026/166 (abstract at IDEAS, figures from Anadolu Agency of 12 October 2026)",
+  "year": "2026",
+  "url": "https://ideas.repec.org/p/imf/imfwpa/2026-166.html",
+  "checked": "2026-12-26",
+  "tags": [
+   "ai",
+   "developing-countries",
+   "asia",
+   "capital",
+   "interest-rates"
+  ],
+  "path": "ai-growth/imf-ai-divergence-asia.md"
  },
  {
   "id": "imf-ai-europe-wages-and-rules",
@@ -5111,6 +5332,41 @@
   "path": "ai-growth/robots-cost-limit-physical-work.md"
  },
  {
+  "id": "us-budget-four-ai-scenarios",
+  "title": "Twice the AI growth does not help the US budget more if all of it goes to owners of capital",
+  "topic": "ai-growth",
+  "questions": [
+   "ai",
+   "build"
+  ],
+  "level": [
+   "country",
+   "household"
+  ],
+  "places": [
+   "US"
+  ],
+  "kind": "scenario",
+  "result": "With growth from AI of 0.5 points a year in productivity US debt is 39 to 49% of GDP lower after 30 years; with 1 point, 6% fewer workers and all gains going to capital it is also 49%.",
+  "meaning": "Let the state's income depend on who gets the extra money, not only on growth, and keep a case with permanent loss of work next to the others.",
+  "trust": "B",
+  "trust_why": "Three experienced budget economists with a transparent sum on official projections; the scenarios are set by hand and say so.",
+  "read": "part",
+  "source": "Dynan, Elmendorf and Sheiner, How Might Fiscal Policy Respond to the Rise of Artificial Intelligence?, Brookings and NBER Working Paper 35437",
+  "year": "2026",
+  "url": "https://www.brookings.edu/wp-content/uploads/2026/11/202608_DynanElmendorfSheiner.pdf",
+  "checked": "2026-12-26",
+  "tags": [
+   "ai",
+   "budget",
+   "debt",
+   "jobs",
+   "capital-income",
+   "scenarios"
+  ],
+  "path": "ai-growth/us-budget-four-ai-scenarios.md"
+ },
+ {
   "id": "weak-links-slow-ai-growth-jones",
   "title": "Tasks still done by people hold growth back: 15% more income by 2050, even if AI ends in an explosion",
   "topic": "ai-growth",
@@ -5434,6 +5690,41 @@
    "experiment"
   ],
   "path": "ai-jobs/customer-support-experiment.md"
+ },
+ {
+  "id": "denmark-early-adopters-hire-less",
+  "title": "Danish firms that took up AI early have 11% fewer staff than their own path, and the country as a whole shows nothing",
+  "topic": "ai-jobs",
+  "questions": [
+   "ai",
+   "build"
+  ],
+  "level": [
+   "firm",
+   "country"
+  ],
+  "places": [
+   "DK"
+  ],
+  "kind": "estimate",
+  "result": "Firms that first used AI in 2023 were 6% below their earlier path after two years and about 11% by late 2025, compared with firms without AI; only firms with fewer than 100 staff fell behind, and pay did not move.",
+  "meaning": "Let AI act through fewer hires in small firms and exposed jobs, and do not add it up to the country, where nothing is visible so far.",
+  "trust": "B",
+  "trust_why": "Official survey joined with monthly pay records by a central bank, but firms chose AI themselves and the authors claim no cause.",
+  "read": "part",
+  "source": "Bonin, Darougheh and Kuchler, AI Adoption and Firm Size - Employment Effects in Monthly Administrative Data, Danmarks Nationalbank Working Paper 223",
+  "year": "2026",
+  "url": "https://www.nationalbanken.dk/media/m2rn4owp/ai-adoption-and-firm-size-employment-effects-in-monthly-administrative-data.pdf",
+  "checked": "2026-12-26",
+  "tags": [
+   "ai",
+   "firms",
+   "hiring",
+   "denmark",
+   "small-firms",
+   "pay"
+  ],
+  "path": "ai-jobs/denmark-early-adopters-hire-less.md"
  },
  {
   "id": "denmark-no-pay-effect",
@@ -6048,6 +6339,40 @@
   "path": "ai-jobs/occupation-mix-us.md"
  },
  {
+  "id": "poor-countries-disruption-before-gains",
+  "title": "In poorer countries the jobs AI could replace are online already, the jobs it could help often are not",
+  "topic": "ai-jobs",
+  "questions": [
+   "ai",
+   "scale"
+  ],
+  "level": [
+   "world",
+   "country"
+  ],
+  "places": [
+   "world"
+  ],
+  "kind": "estimate",
+  "result": "About 32% of jobs in high-income and 15% in low-income countries are exposed to generative AI; 66.9 million of 441.8 million jobs it could help (15.1%) have no internet.",
+  "meaning": "For poorer countries let losses come early and gains late, and scale gains by internet access and not by the job title alone.",
+  "trust": "B",
+  "trust_why": "ILO and World Bank authors with survey data from 135 countries; it measures what AI could reach, not what it does.",
+  "read": "part",
+  "source": "Gmyrek, Viollaz and Winkler, Disruption without Dividend?, ILO Working Paper 166",
+  "year": "2026",
+  "url": "https://webapps.ilo.org/static/english/intserv/working-papers/wp166/index.html",
+  "checked": "2026-12-26",
+  "tags": [
+   "ai",
+   "developing-countries",
+   "exposure",
+   "internet",
+   "jobs"
+  ],
+  "path": "ai-jobs/poor-countries-disruption-before-gains.md"
+ },
+ {
   "id": "remote-work-or-ai",
   "title": "In four English-speaking countries remote work predicts the fall in junior hiring better than AI exposure",
   "topic": "ai-jobs",
@@ -6225,6 +6550,72 @@
    "europe"
   ],
   "path": "ai-jobs/routine-work-computers-europe.md"
+ },
+ {
+  "id": "software-developers-still-growing",
+  "title": "Three years after ChatGPT the United States has more software developers, not fewer",
+  "topic": "ai-jobs",
+  "questions": [
+   "ai"
+  ],
+  "level": [
+   "country",
+   "sector"
+  ],
+  "places": [
+   "US"
+  ],
+  "kind": "estimate",
+  "result": "US software developers numbered 2.5 million in February 2026, over 400,000 more than when ChatGPT came out, while output per developer grew 6.0% a year from 2022 to 2025 after 3.9% before.",
+  "meaning": "Give each kind of work a response of demand to lower prices; for software it has so far been stronger than the saving of work.",
+  "trust": "C",
+  "trust_why": "Short report by a known researcher on official figures; he calls the evidence preliminary, and nothing shows what would have happened without AI.",
+  "read": "full",
+  "source": "James Bessen, Why AI hasn't killed software developer jobs, Technology and Policy Research Initiative, Boston University",
+  "year": "2026",
+  "url": "https://sites.bu.edu/tpri/files/2026/04/TPRI_Report_SW_developers.pdf",
+  "checked": "2026-12-26",
+  "tags": [
+   "ai",
+   "software",
+   "developers",
+   "demand",
+   "productivity"
+  ],
+  "path": "ai-jobs/software-developers-still-growing.md"
+ },
+ {
+  "id": "us-ai-indicators-december-2026",
+  "title": "In late 2026 jobs of the youngest US workers shrink, more in exposed work than elsewhere",
+  "topic": "ai-jobs",
+  "questions": [
+   "ai",
+   "data"
+  ],
+  "level": [
+   "country",
+   "person"
+  ],
+  "places": [
+   "US"
+  ],
+  "kind": "estimate",
+  "result": "In November 2026 jobs of 22- to 25-year-olds were 4.2% below a year before in the work most exposed to AI and 1.3% below in the least exposed.",
+  "meaning": "Use it as the newest monthly sign of the narrower door for beginners, always as a difference between exposed and other work.",
+  "trust": "B",
+  "trust_why": "University group on the records of the largest US payroll firm; a sample of firms, and no other causes are taken out here.",
+  "read": "full",
+  "source": "Stanford Digital Economy Lab, The AI Economic Indicators, monthly update December 2026",
+  "year": "2026",
+  "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf",
+  "checked": "2026-12-26",
+  "tags": [
+   "ai",
+   "young-workers",
+   "payroll",
+   "adoption"
+  ],
+  "path": "ai-jobs/us-ai-indicators-december-2026.md"
  },
  {
   "id": "us-job-projections-checked",
@@ -9035,6 +9426,38 @@
   "path": "policy-trade-energy-housing/school-quality-and-growth.md"
  },
  {
+  "id": "shocks-suez-closure-small-loss",
+  "title": "A closed Red Sea costs rich countries little output, because ships can go around Africa",
+  "topic": "policy-trade-energy-housing",
+  "questions": [
+   "accuracy"
+  ],
+  "level": [
+   "world"
+  ],
+  "places": [
+   "world",
+   "EU"
+  ],
+  "kind": "estimate",
+  "result": "A model from London puts the loss at 2.5% of world trade and 0.5% of world output just after a closure of the Suez Canal, a French study finds world real income only mildly lower for good, and the ECB reckoned in 2024 with 0.25 points more inflation in the euro area in each of two years.",
+  "meaning": "Give a closed Red Sea a small effect on output and prices and most of the loss to Egypt; treat routes without a way around, such as Hormuz, differently.",
+  "trust": "B",
+  "trust_why": "Two trade models and one central bank agree on a small effect; one of the papers is read as a magazine article and one as its summary page.",
+  "read": "part",
+  "source": "Maurer and others, article on maritime chokepoints, CentrePiece volume 31 issue 3, Centre for Economic Performance",
+  "year": "2026",
+  "url": "https://cep.lse.ac.uk/pubs/download/cp745.pdf",
+  "checked": "2026-12-26",
+  "tags": [
+   "trade",
+   "shipping",
+   "suez",
+   "inflation"
+  ],
+  "path": "policy-trade-energy-housing/shocks-suez-closure-small-loss.md"
+ },
+ {
   "id": "tariff-pass-through-consumer-prices",
   "title": "About a quarter of a tariff rise reaches US shop prices within a year, a third of it through goods made at home",
   "topic": "policy-trade-energy-housing",
@@ -9838,6 +10261,38 @@
    "evaluation-disagreement"
   ],
   "path": "past-events/seattle-minimum-wage-2015.md"
+ },
+ {
+  "id": "shocks-hormuz-closed-2026-germany",
+  "title": "With the Strait of Hormuz closed for much of 2026 German output did better than feared and prices did worse",
+  "topic": "past-events",
+  "questions": [
+   "accuracy"
+  ],
+  "level": [
+   "country"
+  ],
+  "places": [
+   "DE"
+  ],
+  "kind": "backtest",
+  "result": "The Bundesbank expected 0.6% growth and 2.2% inflation for 2026 before the war in Iran, 0.5% growth in June, and in December put the year at 1.0% and 2.7%, with 3.2% inflation for 2027 instead of 2.1%.",
+  "meaning": "For an energy shock show prices first and output second, and give a range for output that includes no visible loss.",
+  "trust": "B",
+  "trust_why": "Three forecasts of the same central bank read in the original; the year is not over and other things changed as well.",
+  "read": "part",
+  "source": "Deutsche Bundesbank, Forecast for Germany, Monthly Reports December 2025, June 2026 and December 2026",
+  "year": "2026",
+  "url": "https://publikationen.bundesbank.de/content/1019420.md",
+  "checked": "2026-12-26",
+  "tags": [
+   "energy",
+   "oil",
+   "war",
+   "germany",
+   "inflation"
+  ],
+  "path": "past-events/shocks-hormuz-closed-2026-germany.md"
  },
  {
   "id": "spain-minimum-wage-2019",

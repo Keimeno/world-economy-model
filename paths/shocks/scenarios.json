@@ -1,0 +1,810 @@
+{
+  "about": "Five shocks from outside and what they could do to Germany. Data for views/answers/germany-us-slump-war-trade-route.md. Read on 26 December 2026.",
+  "checked": "By a second agent on 26 December 2026. What it changed stands at the end of the page.",
+  "form": {
+    "estimates": "low, middle and high in the unit named; low is the smallest harm",
+    "paths": "levels against the path without the shock, as shares (-0.01 is 1% lower), one number for each year from the first on; the last one stays. foreignDemand instead of output where a study speaks of trade. No prices: worked out with the tools, unless pricesUnknown. Where a source gives growth, the gaps in growth are added up, which can be 0.1 points off"
+  },
+  "noProbabilities": "Nobody can say how likely any of these is. Low, middle and high are sizes of harm, not chances.",
+  "dearerAlready": {
+    "what": "growth of consumer prices in Germany in 2026, 2027 and 2028, %",
+    "who": "Bundesbank, December 2025 and December 2026, table 1.1",
+    "before": [2.2, 2.1, 1.9],
+    "now": [2.7, 3.2, 2.6],
+    "url": ["https://publikationen.bundesbank.de/content/973884.md", "https://publikationen.bundesbank.de/content/1019420.md"]
+  },
+  "tools": {
+    "source": "https://www.bundesbank.de/resource/blob/888376/7495ae46eccc5fa1dcdfe29a461e0833/mL/2022-01-technical-paper-data.pdf",
+    "who": "Bundesbank, technical paper 01/2022, the bank's own model of Germany (BbkM-DE)",
+    "warning": "Meant for small, lasting shocks. The paper says itself that very large ones may work differently (page 56 of the file).",
+    "foreignDemand": {
+      "what": "foreign demand for German goods 1% lower, for good",
+      "page": "58, table 1, signs turned",
+      "output": [-0.42, -0.43, -0.4, -0.38],
+      "prices": [0, -0.05, -0.12, -0.21],
+      "jobs": [-0.1, -0.13, -0.17, -0.16],
+      "pay": [-0.17, -0.39, -0.61, -0.89],
+      "unemploymentRate": [0.09, 0.11, 0.13, 0.11]
+    },
+    "oilPrice": {
+      "what": "oil 10% dearer, for good, starting from 85 euros a barrel",
+      "page": "60, table 3",
+      "output": [-0.04, -0.1, -0.13, -0.16],
+      "prices": [0.19, 0.33, 0.38, 0.41],
+      "jobs": [0.01, 0, -0.04, -0.06],
+      "pay": [0, 0.06, 0.14, 0.13],
+      "unemploymentRate": [-0.01, -0.01, 0.03, 0.04]
+    }
+  },
+  "switches": [
+    {
+      "id": "us-slump-deep",
+      "name": "A deep US downturn like 2008-09",
+      "ties": [
+        {
+          "what": "goods sold to the United States",
+          "value": 147049.3,
+          "unit": "million euros",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["United States", "goods sold to"]
+        },
+        {
+          "what": "goods sold to the United States",
+          "value": 3.246,
+          "unit": "% of GDP",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["United States", "goods sold to"]
+        },
+        {
+          "what": "goods sold to the United States",
+          "value": 9.4,
+          "unit": "% of all German exports",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["United States", "goods sold to"]
+        },
+        {
+          "what": "goods bought from the United States",
+          "value": 2.083,
+          "unit": "% of GDP",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["United States", "goods bought from"]
+        },
+        {
+          "what": "oil, gas and coal from the United States",
+          "value": 10.15,
+          "unit": "% of all energy used in Germany",
+          "year": 2024,
+          "who": "Eurostat",
+          "page": "nrg_ti_gas and others",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gas/default/table",
+          "row": ["United States", "oil, gas and coal together bought from"]
+        },
+        {
+          "what": "people who work for the American market, directly or indirectly",
+          "value": 1.2,
+          "unit": "million people",
+          "year": 2023,
+          "who": "Prognos",
+          "page": "web page",
+          "url": "https://www.prognos.com/en/news/usa-china-german-economy"
+        }
+      ],
+      "past": [
+        {
+          "case": "Germany in 2009",
+          "outcome": "growth of output",
+          "unit": "%",
+          "said": [
+            ["European Commission, before the crash", "2008-04", 1.5, "72", "https://ec.europa.eu/economy_finance/publications/pages/publication12530_en.pdf"],
+            ["joint forecast of the institutes", "2009-04-23", -6.0, "39", "https://gemeinschaftsdiagnose.de/wp-content/uploads/2018/10/GD_2009-1.pdf"]
+          ],
+          "came": -5.55,
+          "source": "https://api.worldbank.org/v2/country/DEU;USA/indicator/NY.GDP.MKTP.KD.ZG"
+        },
+        {
+          "case": "Germany in 2009",
+          "outcome": "rise of consumer prices",
+          "unit": "%",
+          "said": [
+            [
+              "European Commission, before the crash (harmonised index of consumer prices)",
+              "2008-04",
+              1.8,
+              "72",
+              "https://ec.europa.eu/economy_finance/publications/pages/publication12530_en.pdf"
+            ],
+            ["joint forecast of the institutes", "2009-04-23", 0.4, "39", "https://gemeinschaftsdiagnose.de/wp-content/uploads/2018/10/GD_2009-1.pdf"]
+          ],
+          "came": 0.31,
+          "source": "https://api.worldbank.org/v2/country/DEU;USA/indicator/FP.CPI.TOTL.ZG"
+        },
+        {
+          "case": "Germany in 2010",
+          "outcome": "registered unemployed against 2008",
+          "unit": "thousand",
+          "said": [["joint forecast of the institutes", "2009-04-23", 1420, "39", "https://gemeinschaftsdiagnose.de/wp-content/uploads/2018/10/GD_2009-1.pdf"]],
+          "came": null,
+          "source": "The rate by the international count was 7.5% in 2008 and 7.0% in 2010: https://api.worldbank.org/v2/country/DEU;USA/indicator/SL.UEM.TOTL.ZS"
+        }
+      ],
+      "estimates": [
+        {
+          "who": "joint forecast of the institutes",
+          "published": "2009-04-23",
+          "place": "Germany",
+          "outcome": "growth of output",
+          "when": "2009",
+          "low": null,
+          "middle": -6.0,
+          "high": null,
+          "unit": "%",
+          "page": "39",
+          "url": "https://gemeinschaftsdiagnose.de/wp-content/uploads/2018/10/GD_2009-1.pdf",
+          "note": "1.5 was expected a year before"
+        },
+        {
+          "who": "World Bank (Kose and others)",
+          "published": "2017-02",
+          "place": "advanced economies without the United States",
+          "outcome": "output for each point of lower US growth",
+          "when": "after one year",
+          "low": null,
+          "middle": -0.8,
+          "high": null,
+          "unit": "%",
+          "page": "17",
+          "url": "https://documents.worldbank.org/curated/en/649771486479478785/pdf/WPS7962.pdf",
+          "note": "what usually went together; holds shared causes too"
+        }
+      ],
+      "paths": {
+        "low": {
+          "who": "what came: pay of 2009 to 2012 as it came, and no job lost (in truth there were more jobs)",
+          "output": [-0.0705],
+          "prices": [-0.0149],
+          "payAndJobs": "came"
+        },
+        "middle": {
+          "who": "pay and jobs: average of the forecasts of April 2009, government and institutes; output: both said -6.0%; prices: the institutes",
+          "output": [-0.075],
+          "prices": [-0.014],
+          "payAndJobs": "average"
+        },
+        "high": {"who": "the institutes' forecast of 23 April 2009 alone", "output": [-0.075], "prices": [-0.014], "payAndJobs": "institutes"}
+      }
+    },
+    {
+      "id": "us-recession",
+      "name": "An ordinary US recession",
+      "ties": [
+        {
+          "what": "goods sold to the United States",
+          "value": 147049.3,
+          "unit": "million euros",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["United States", "goods sold to"]
+        },
+        {
+          "what": "goods sold to the United States",
+          "value": 3.246,
+          "unit": "% of GDP",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["United States", "goods sold to"]
+        },
+        {
+          "what": "goods sold to the United States",
+          "value": 9.4,
+          "unit": "% of all German exports",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["United States", "goods sold to"]
+        },
+        {
+          "what": "goods bought from the United States",
+          "value": 2.083,
+          "unit": "% of GDP",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["United States", "goods bought from"]
+        },
+        {
+          "what": "oil, gas and coal from the United States",
+          "value": 10.15,
+          "unit": "% of all energy used in Germany",
+          "year": 2024,
+          "who": "Eurostat",
+          "page": "nrg_ti_gas and others",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gas/default/table",
+          "row": ["United States", "oil, gas and coal together bought from"]
+        },
+        {
+          "what": "people who work for the American market, directly or indirectly",
+          "value": 1.2,
+          "unit": "million people",
+          "year": 2023,
+          "who": "Prognos",
+          "page": "web page",
+          "url": "https://www.prognos.com/en/news/usa-china-german-economy"
+        }
+      ],
+      "past": [
+        {
+          "case": "Germany after the US recession of 2001",
+          "outcome": "growth of output in 2001 and 2002, on average a year",
+          "unit": "%",
+          "said": [["average of the ten years before", null, 2.03, "", "https://api.worldbank.org/v2/country/DEU;USA/indicator/NY.GDP.MKTP.KD.ZG"]],
+          "came": 0.7,
+          "source": "https://api.worldbank.org/v2/country/DEU;USA/indicator/NY.GDP.MKTP.KD.ZG"
+        },
+        {
+          "case": "Germany after the US recession of 2001",
+          "outcome": "unemployment rate (international count)",
+          "unit": "%",
+          "said": [["level of 2001", null, 7.77, "", "https://api.worldbank.org/v2/country/DEU;USA/indicator/SL.UEM.TOTL.ZS"]],
+          "came": 9.78,
+          "source": "2003: https://api.worldbank.org/v2/country/DEU;USA/indicator/SL.UEM.TOTL.ZS"
+        }
+      ],
+      "estimates": [
+        {
+          "who": "Bundesbank, risk case (US tariffs in full, falling markets, US output falls considerably)",
+          "published": "2025-06",
+          "place": "Germany",
+          "outcome": "output against the main forecast",
+          "when": "after three years",
+          "low": null,
+          "middle": -1.6,
+          "high": null,
+          "unit": "%",
+          "page": "web page, box",
+          "url": "https://publikationen.bundesbank.de/content/958718.md",
+          "note": "growth lower by 0.5, 0.9 and 0.2 points"
+        },
+        {
+          "who": "IMF, end of the AI boom, shares fall 20%",
+          "published": "2026-10",
+          "place": "United States",
+          "outcome": "output against the main forecast",
+          "when": "2028",
+          "low": null,
+          "middle": -1.8,
+          "high": null,
+          "unit": "%",
+          "page": "28 and 30, box 1.2",
+          "url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+          "note": "read for experiments/shocks-across-borders; the site refused us today; no figure for Germany"
+        },
+        {
+          "who": "World Bank (Kose and others)",
+          "published": "2017-02",
+          "place": "advanced economies without the United States",
+          "outcome": "output for each point of lower US growth",
+          "when": "after one year",
+          "low": null,
+          "middle": -0.8,
+          "high": null,
+          "unit": "%",
+          "page": "17",
+          "url": "https://documents.worldbank.org/curated/en/649771486479478785/pdf/WPS7962.pdf",
+          "note": "with the IMF's 1.8 this gives 1.4"
+        }
+      ],
+      "paths": {
+        "low": {
+          "who": "only the direct sales: US imports as far below their usual growth as in 2001 and 2002, times America's share of German exports",
+          "foreignDemand": [-0.0102, -0.0146]
+        },
+        "middle": {"who": "Bundesbank, risk case of June 2025", "output": [-0.005, -0.014, -0.016]},
+        "high": {"who": "what came in 2001 and 2002 against the ten years before; holds Germany's own weakness of those years", "output": [-0.0038, -0.026]}
+      }
+    },
+    {
+      "id": "china-taiwan",
+      "name": "A war over Taiwan, or no more trade with China",
+      "ties": [
+        {
+          "what": "goods sold to China",
+          "value": 5.19,
+          "unit": "% of all German exports",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["China", "goods sold to"]
+        },
+        {
+          "what": "goods sold to China",
+          "value": 1.794,
+          "unit": "% of GDP",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["China", "goods sold to"]
+        },
+        {
+          "what": "goods bought from China",
+          "value": 3.782,
+          "unit": "% of GDP",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["China", "goods bought from"]
+        },
+        {
+          "what": "goods bought from China",
+          "value": 12.58,
+          "unit": "% of all German imports",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["China", "goods bought from"]
+        },
+        {
+          "what": "chips bought from Taiwan",
+          "value": 20.93,
+          "unit": "% of German imports of these goods (18.4 billion dollars)",
+          "year": 2024,
+          "who": "CEPII, BACI 202601",
+          "page": "HS 8542",
+          "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+          "row": ["Taiwan", "chips (integrated circuits) bought from"]
+        },
+        {
+          "what": "chips bought from China",
+          "value": 11.2,
+          "unit": "% of German imports of these goods (18.4 billion dollars)",
+          "year": 2024,
+          "who": "CEPII, BACI 202601",
+          "page": "HS 8542",
+          "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+          "row": ["China", "chips (integrated circuits) bought from"]
+        },
+        {
+          "what": "people who work for the Chinese market, directly or indirectly",
+          "value": 0.8,
+          "unit": "million people",
+          "year": 2023,
+          "who": "Prognos",
+          "page": "web page",
+          "url": "https://www.prognos.com/en/news/usa-china-german-economy"
+        },
+        {
+          "what": "imports by sea that pass the Taiwan Strait",
+          "value": 7.1,
+          "unit": "% of all German imports by sea",
+          "year": 2023,
+          "who": "ifo Institute for the economics ministry",
+          "page": "web page",
+          "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2025/08/20250820-neue-ifo-studie-zeigt-bedeutung-offener-seehandelsrouten-auf.html"
+        }
+      ],
+      "past": [
+        {
+          "case": "Germany without Russian gas, 2022-23",
+          "outcome": "output in the first year against gas still flowing",
+          "unit": "%",
+          "said": [
+            ["Bachmann and others", "2022-03", "-3 to -0.5", "note", "research/past-events/germany-without-russian-gas-2022.md"],
+            ["Bundesbank", "2022-04", -5.1, "note", "research/past-events/germany-without-russian-gas-2022.md"],
+            ["Prognos, for a business association", "2022", -12.7, "note", "research/past-events/germany-without-russian-gas-2022.md"]
+          ],
+          "came": "-4.1 to 0",
+          "source": "disputed; both ends in research/past-events/germany-without-russian-gas-2022.md"
+        }
+      ],
+      "estimates": [
+        {
+          "who": "Kiel Institute, no trade with China from one day to the next",
+          "published": "2024-01",
+          "place": "Germany",
+          "outcome": "real spending of the whole country",
+          "when": "first year",
+          "low": -3,
+          "middle": -4,
+          "high": null,
+          "unit": "%",
+          "page": "5 and 12",
+          "url": "https://www.ifw-kiel.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/e5e08d26-9dee-46a4-bfdd-cb72960ea6de-KPB170_EN.pdf",
+          "note": "5% in the first months; 6.5% if falling demand is added (page 15)"
+        },
+        {
+          "who": "Kiel Institute, no trade with China from one day to the next",
+          "published": "2024-01",
+          "place": "Germany",
+          "outcome": "real spending of the whole country",
+          "when": "for good",
+          "low": -1.3,
+          "middle": -1.5,
+          "high": null,
+          "unit": "%",
+          "page": "5 and 12",
+          "url": "https://www.ifw-kiel.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/e5e08d26-9dee-46a4-bfdd-cb72960ea6de-KPB170_EN.pdf",
+          "note": ""
+        },
+        {
+          "who": "authors from central banks of the Eurosystem",
+          "published": "2024",
+          "place": "European Union",
+          "outcome": "output, West and East trade less (low: as much as in the mid-1990s) or stop trading (high)",
+          "when": "against the old state",
+          "low": -2.4,
+          "middle": null,
+          "high": -9.5,
+          "unit": "%",
+          "page": "41 of the file",
+          "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op365~362d801aee.en.pdf",
+          "note": "the East is more than China; not the view of the ECB; the three cases are on page 38 of the file"
+        },
+        {
+          "who": "authors from central banks of the Eurosystem",
+          "published": "2024",
+          "place": "world",
+          "outcome": "rise of consumer prices",
+          "when": "first year",
+          "low": 0.6,
+          "middle": null,
+          "high": 4,
+          "unit": "points",
+          "page": "43 of the file",
+          "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op365~362d801aee.en.pdf",
+          "note": "low: trade as in the mid-1990s; high: none at all; no figure for Germany or the euro area in the text"
+        },
+        {
+          "who": "Bloomberg Economics (private)",
+          "published": "2026-02-12",
+          "place": "European Union",
+          "outcome": "output, war over Taiwan",
+          "when": "first year",
+          "low": null,
+          "middle": null,
+          "high": -10.9,
+          "unit": "%",
+          "page": "web page, reprint",
+          "url": "https://www.insurancejournal.com/news/international/2026/02/12/857770.htm",
+          "note": "war between the United States and China"
+        },
+        {
+          "who": "Bloomberg Economics (private)",
+          "published": "2026-02-12",
+          "place": "world",
+          "outcome": "output, Taiwan blockaded for a year",
+          "when": "first year",
+          "low": null,
+          "middle": -5.3,
+          "high": null,
+          "unit": "%",
+          "page": "web page, reprint",
+          "url": "https://www.insurancejournal.com/news/international/2026/02/12/857770.htm",
+          "note": ""
+        }
+      ],
+      "paths": {
+        "low": {
+          "who": "Kiel Institute, lower figures; a straight line from the first year to the lasting loss, reached in the fourth year (the line is ours)",
+          "output": [-0.03, -0.0243, -0.0187, -0.013],
+          "pricesUnknown": true
+        },
+        "middle": {"who": "Kiel Institute, higher figures; the same line", "output": [-0.04, -0.0317, -0.0233, -0.015], "pricesUnknown": true},
+        "high": {
+          "who": "Bloomberg Economics for the EU, first year; it fades like the Kiel figures (ours)",
+          "output": [-0.109, -0.0863, -0.0636, -0.0409],
+          "pricesUnknown": true
+        }
+      }
+    },
+    {
+      "id": "hormuz",
+      "name": "The Strait of Hormuz closed for many more months",
+      "ties": [
+        {
+          "what": "oil and oil products from the Gulf states",
+          "value": 1.17,
+          "unit": "% of all energy used in Germany",
+          "year": 2024,
+          "who": "Eurostat",
+          "page": "nrg_ti_oil",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gas/default/table",
+          "row": ["Gulf states", "oil and oil products bought from"]
+        },
+        {
+          "what": "oil, gas and coal from abroad",
+          "value": 76.69,
+          "unit": "% of all energy used in Germany",
+          "year": 2024,
+          "who": "Eurostat",
+          "page": "nrg_ti_gas and others",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gas/default/table",
+          "row": ["all countries", "oil, gas and coal together bought from"]
+        },
+        {
+          "what": "goods sold to the Gulf states",
+          "value": 0.547,
+          "unit": "% of GDP",
+          "year": 2025,
+          "who": "Federal Statistical Office; GDP: Eurostat",
+          "page": "sheet 51000-02",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Publikationen/Downloads-Aussenhandel/statistischer-bericht-aussenhandel-rangfolgen-5510007.html",
+          "row": ["Gulf states", "goods sold to"]
+        }
+      ],
+      "past": [
+        {
+          "case": "Germany in 2026, the strait closed for most of the year",
+          "outcome": "growth of output, without the effect of holidays",
+          "unit": "%",
+          "said": [
+            ["Bundesbank, before the war", "2025-12", 0.6, "web page, table 1.1", "https://publikationen.bundesbank.de/content/973884.md"],
+            ["Bundesbank", "2026-06", 0.5, "web page, table 1.3a", "https://publikationen.bundesbank.de/content/1019420.md"]
+          ],
+          "came": 1.0,
+          "source": "Bundesbank, December 2026, the year is not quite over: https://publikationen.bundesbank.de/content/1019420.md"
+        },
+        {
+          "case": "Germany in 2026, the strait closed for most of the year",
+          "outcome": "rise of consumer prices",
+          "unit": "%",
+          "said": [
+            ["Bundesbank, before the war", "2025-12", 2.2, "web page, table 1.1", "https://publikationen.bundesbank.de/content/973884.md"],
+            ["Bundesbank", "2026-06", 2.9, "web page, table 1.3b", "https://publikationen.bundesbank.de/content/1019420.md"]
+          ],
+          "came": 2.7,
+          "source": "Bundesbank, December 2026: https://publikationen.bundesbank.de/content/1019420.md"
+        },
+        {
+          "case": "Germany in 2027",
+          "outcome": "rise of consumer prices",
+          "unit": "%",
+          "said": [
+            ["Bundesbank, before the war", "2025-12", 2.1, "web page, table 1.1", "https://publikationen.bundesbank.de/content/973884.md"],
+            ["Bundesbank", "2026-12", 3.2, "web page, table 1.1", "https://publikationen.bundesbank.de/content/1019420.md"]
+          ],
+          "came": null,
+          "source": "not over"
+        },
+        {
+          "case": "Germany in 2028",
+          "outcome": "rise of consumer prices",
+          "unit": "%",
+          "said": [
+            ["Bundesbank, before the war", "2025-12", 1.9, "web page, table 1.1", "https://publikationen.bundesbank.de/content/973884.md"],
+            ["Bundesbank", "2026-12", 2.6, "web page, table 1.1", "https://publikationen.bundesbank.de/content/1019420.md"]
+          ],
+          "came": null,
+          "source": "not over"
+        }
+      ],
+      "estimates": [
+        {
+          "who": "Eurosystem staff, adverse and severe case from early 2027 on",
+          "published": "2026-12-17",
+          "place": "euro area",
+          "outcome": "growth of output against the main forecast",
+          "when": "2027",
+          "low": -0.4,
+          "middle": null,
+          "high": -0.9,
+          "unit": "points",
+          "page": "38, table B",
+          "url": "https://www.banque-france.fr/system/files/2026-12/ecb.projections202612_eurosystemstaff.en_.pdf",
+          "note": "oil at 98 and 129 dollars on average in 2027"
+        },
+        {
+          "who": "Eurosystem staff, adverse and severe case from early 2027 on",
+          "published": "2026-12-17",
+          "place": "euro area",
+          "outcome": "rise of consumer prices against the main forecast",
+          "when": "2027",
+          "low": 0.6,
+          "middle": null,
+          "high": 2.4,
+          "unit": "points",
+          "page": "38, table B",
+          "url": "https://www.banque-france.fr/system/files/2026-12/ecb.projections202612_eurosystemstaff.en_.pdf",
+          "note": ""
+        },
+        {
+          "who": "Bundesbank, severe case",
+          "published": "2026-06",
+          "place": "Germany",
+          "outcome": "output against the main forecast",
+          "when": "end of 2028",
+          "low": null,
+          "middle": null,
+          "high": -2.0,
+          "unit": "%",
+          "page": "web page, box",
+          "url": "https://publikationen.bundesbank.de/content/999218.md",
+          "note": "growth lower by 0.3, 1.2 and 0.5 points"
+        },
+        {
+          "who": "Bundesbank, severe case",
+          "published": "2026-06",
+          "place": "Germany",
+          "outcome": "rise of consumer prices against the main forecast",
+          "when": "2027",
+          "low": null,
+          "middle": null,
+          "high": 2.5,
+          "unit": "points",
+          "page": "web page, box",
+          "url": "https://publikationen.bundesbank.de/content/999218.md",
+          "note": "just under 1 point in 2026, 2 points in 2028"
+        },
+        {
+          "who": "German Council of Economic Experts, oil at 120 dollars for half a year",
+          "published": "2026-05",
+          "place": "Germany",
+          "outcome": "growth of output against the main forecast",
+          "when": "2026 and 2027, each",
+          "low": null,
+          "middle": -0.3,
+          "high": null,
+          "unit": "points",
+          "page": "1 and 52",
+          "url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/fg2026/FG2026_Chapter_1.pdf",
+          "note": ""
+        },
+        {
+          "who": "Kiel Institute, strait closed",
+          "published": "2026-03",
+          "place": "European Union",
+          "outcome": "real income",
+          "when": "short run",
+          "low": -0.36,
+          "middle": -0.4,
+          "high": -0.76,
+          "unit": "%",
+          "page": "8, table 1",
+          "url": "https://hdl.handle.net/10419/339604",
+          "note": "trade model without uncertainty"
+        }
+      ],
+      "paths": {
+        "low": {"who": "Eurosystem staff, adverse case of December 2026 (euro area)", "output": [-0.004, -0.005, -0.004], "prices": [0.006, 0.011, 0.012]},
+        "middle": {"who": "Eurosystem staff, severe case of December 2026 (euro area)", "output": [-0.009, -0.011, -0.008], "prices": [0.024, 0.045, 0.049]},
+        "high": {"who": "Bundesbank, severe case of June 2026 (Germany), moved to 2027; part of its prices has already come, see the page", "output": [-0.003, -0.015, -0.02], "prices": [0.01, 0.035, 0.055]}
+      }
+    },
+    {
+      "id": "red-sea",
+      "name": "The Red Sea and the Suez Canal closed",
+      "ties": [
+        {
+          "what": "imports by sea that pass the Red Sea",
+          "value": 10,
+          "unit": "% of all German imports by sea, just under",
+          "year": 2023,
+          "who": "ifo Institute for the economics ministry",
+          "page": "web page",
+          "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2025/08/20250820-neue-ifo-studie-zeigt-bedeutung-offener-seehandelsrouten-auf.html"
+        }
+      ],
+      "past": [
+        {
+          "case": "Euro area in 2024, most container ships went around Africa",
+          "outcome": "growth of output",
+          "unit": "%",
+          "said": [
+            [
+              "ECB staff, one case counted on a short disturbance",
+              "2024-03",
+              0.6,
+              "part 3, table 1",
+              "https://www.ecb.europa.eu/press/projections/html/ecb.projections202403_ecbstaff~f2f2d34d5a.en.html"
+            ]
+          ],
+          "came": 0.9,
+          "source": "ECB, December 2025, table 1: https://www.ecb.europa.eu/press/projections/html/ecb.projections202512_eurosystemstaff~12ead61977.en.html"
+        },
+        {
+          "case": "Euro area in 2024, most container ships went around Africa",
+          "outcome": "rise of consumer prices",
+          "unit": "%",
+          "said": [
+            [
+              "ECB staff",
+              "2024-03",
+              2.3,
+              "part 3, table 1",
+              "https://www.ecb.europa.eu/press/projections/html/ecb.projections202403_ecbstaff~f2f2d34d5a.en.html"
+            ]
+          ],
+          "came": 2.4,
+          "source": "the same table"
+        }
+      ],
+      "estimates": [
+        {
+          "who": "ECB staff, closed for longer",
+          "published": "2024-03",
+          "place": "euro area",
+          "outcome": "growth of exports against the main forecast",
+          "when": "2024 and 2025",
+          "low": null,
+          "middle": "-1.3 and -0.8",
+          "high": null,
+          "unit": "points",
+          "page": "part 8, box 3",
+          "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202403_ecbstaff~f2f2d34d5a.en.html",
+          "note": "no figure for output"
+        },
+        {
+          "who": "ECB staff, closed for longer",
+          "published": "2024-03",
+          "place": "euro area",
+          "outcome": "rise of consumer prices against the main forecast",
+          "when": "2024 and 2025, each",
+          "low": null,
+          "middle": 0.25,
+          "high": null,
+          "unit": "points",
+          "page": "part 8, box 3",
+          "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202403_ecbstaff~f2f2d34d5a.en.html",
+          "note": "text: around 0.25"
+        },
+        {
+          "who": "Maurer and others (London School of Economics)",
+          "published": "2026",
+          "place": "world",
+          "outcome": "trade, and output",
+          "when": "just after the closure",
+          "low": null,
+          "middle": null,
+          "high": "-2.5 and -0.5",
+          "unit": "%",
+          "page": "2, table 1",
+          "url": "https://cep.lse.ac.uk/pubs/download/cp745.pdf",
+          "note": "no figure for Germany"
+        },
+        {
+          "who": "Brockhaus, Hinz and Serfaty (Banque de France)",
+          "published": "2026",
+          "place": "world",
+          "outcome": "real income",
+          "when": "for good",
+          "low": "only mildly lower",
+          "middle": null,
+          "high": null,
+          "unit": "",
+          "page": "web page",
+          "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/navigating-shocks-ripple-effects-shipping-route-closures",
+          "note": "large trading economies each lose less than 0.02%; trade by sea recovered within months; Egypt loses most"
+        }
+      ],
+      "paths": {
+        "low": {"who": "Brockhaus, Hinz and Serfaty: hardly anything for output; counted here as nothing", "output": [0], "prices": [0]},
+        "middle": {
+          "who": "ECB staff, case of March 2024, exports turned into foreign demand (euro area)",
+          "foreignDemand": [-0.0121, -0.0204],
+          "prices": [0.0025, 0.005]
+        },
+        "high": {"who": "Maurer and others: world trade 2.5% lower, for good (their own output: world -0.5%); prices as in the middle", "foreignDemand": [-0.025], "prices": [0.0025, 0.005]}
+      }
+    }
+  ]
+}

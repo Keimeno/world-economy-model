@@ -1,0 +1,675 @@
+{
+  "about": "Five AI scenarios from published studies. Switches for what-if questions, not forecasts. Read README.md in this folder first.",
+  "as_of": "2026-12-26",
+  "checked": "By a second agent on 2026-12-26. What it changed stands at the end of README.md.",
+  "rules": [
+    "Never as a forecast and never with a probability.",
+    "Every figure is a difference to the same place without AI. If your path without AI already contains some AI, add only the rest.",
+    "Use one block at a time. Do not mix figures of two studies into one scenario without saying so.",
+    "Low and high are what the study shows at its edges. They are not the 10% and 90% points of STANDARDS.md, section 2, rule 6.",
+    "Where a figure is empty, the user has to assume something and say what. Do not fill it with zero.",
+    "The figures for the United States are not figures for Germany."
+  ],
+  "sorted": "By extra growth in Europe and the United States, and the two large ones by what happens to work. The sorting and the names are ours. Studies call their cases by other names.",
+  "measures": {
+    "extra_growth": {
+      "unit": "percentage points a year",
+      "about": "extra growth of output; per person or per worker unless the note says otherwise. Productivity from the same labour and machines (IMF Europe, ECB) is a smaller number than output for the same AI: in Acemoglu's study 0.66% and 1.16% after ten years (pages 6 and 36)"
+    },
+    "output_level": {
+      "unit": "%",
+      "about": "output compared with no AI, at the end of 'until'"
+    },
+    "work_done_by_machines": {
+      "unit": "% of tasks",
+      "about": "paid work AI does instead of people"
+    },
+    "work_with_ai": {
+      "unit": "% of tasks",
+      "about": "paid work done with AI, by people or instead of them"
+    },
+    "people_at_work": {
+      "unit": "%",
+      "about": "people at work compared with no AI"
+    },
+    "people_at_work_number": {
+      "unit": "people",
+      "about": "people at work compared with no AI, as a number"
+    },
+    "jobs_office": {
+      "unit": "%",
+      "about": "jobs in knowledge and office work since mid-2026: managers, professions, engineers and software, sales, clerks; 62% of US jobs"
+    },
+    "pay": {
+      "unit": "%",
+      "about": "average pay after prices, compared with no AI"
+    },
+    "pay_office": {
+      "unit": "%",
+      "about": "the same in knowledge and office work"
+    },
+    "pay_other": {
+      "unit": "%",
+      "about": "the same in all other work"
+    },
+    "pay_total": {
+      "unit": "%",
+      "about": "all pay of all people at work together: what contributions and taxes on pay are taken from"
+    },
+    "capital_income": {
+      "unit": "%",
+      "about": "all income from owning things: profits, interest, rents"
+    },
+    "labour_share": {
+      "unit": "percentage points",
+      "about": "pay as a share of all income, compared with no AI"
+    },
+    "state_debt": {
+      "unit": "%",
+      "about": "public debt compared with no AI"
+    }
+  },
+  "how": {
+    "published": "stands in the source",
+    "read off a chart": "measured on a chart of the source, so slightly rough",
+    "worked out": "simple arithmetic on figures of the source, given in 'from'",
+    "by definition": "set by us because the scenario means just that"
+  },
+  "studies": {
+    "humlum": {
+      "title": "Still waters, rapid currents",
+      "authors": "Humlum and Vestergaard",
+      "year": 2026,
+      "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+      "note": "research/ai-jobs/denmark-no-pay-effect.md",
+      "kind": "measured",
+      "peer_reviewed": false,
+      "interest": "none known",
+      "assumes": [
+        "Users and people like them who do not use chatbots would have moved alike without them."
+      ],
+      "leaves_out": [
+        "Everything after December 2024.",
+        "What AI does to people through prices, new firms and other workplaces."
+      ]
+    },
+    "acemoglu": {
+      "title": "The Simple Macroeconomics of AI",
+      "authors": "Acemoglu",
+      "year": 2025,
+      "url": "https://shapingwork.mit.edu/wp-content/uploads/2024/05/Acemoglu_Macroeconomics-of-AI_May-2024.pdf",
+      "note": "research/ai-growth/acemoglu-ai-small-productivity-gain.md",
+      "kind": "calculated",
+      "peer_reviewed": true,
+      "interest": "none known",
+      "edition": "Published in Economic Policy 40(121); pages are those of the PDF of May 2024.",
+      "assumes": [
+        "AI can do 20% of work, weighted by pay.",
+        "Using it pays on 23% of that within ten years.",
+        "It saves 27% of labour cost there."
+      ],
+      "leaves_out": [
+        "New products and new kinds of work.",
+        "Faster research.",
+        "Cheaper computing.",
+        "Unemployment."
+      ]
+    },
+    "imf_europe": {
+      "title": "Artificial Intelligence and Productivity in Europe",
+      "authors": "Misch, Park, Pizzinelli and Sher (IMF Working Paper 25/67)",
+      "year": 2025,
+      "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025067-print-pdf.pdf",
+      "note": "research/ai-growth/imf-ai-europe-wages-and-rules.md",
+      "kind": "calculated",
+      "peer_reviewed": false,
+      "interest": "none known",
+      "assumes": [
+        "The sum of Acemoglu, with use of AI by country: 18% of firms on average, 8% in Bulgaria, 29% in Switzerland.",
+        "High pay makes firms use more AI."
+      ],
+      "leaves_out": [
+        "New products and larger changes, so the authors stop after five years.",
+        "Jobs and labour's share."
+      ]
+    },
+    "imf_world": {
+      "title": "The Global Impact of AI: Mind the Gap",
+      "authors": "Cerutti and others (IMF Working Paper 25/76)",
+      "year": 2025,
+      "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025076-print-pdf.pdf",
+      "note": "research/ai-growth/imf-ai-widens-gap-between-countries.md",
+      "kind": "calculated",
+      "peer_reviewed": false,
+      "interest": "none known",
+      "assumes": [
+        "A small and a large push for the United States, 1.5% and 4.3% more productivity in ten years, taken from other studies.",
+        "Other countries get less, by their kinds of jobs, their readiness and their access to AI."
+      ],
+      "leaves_out": [
+        "Unemployment.",
+        "Pay gaps within countries."
+      ]
+    },
+    "ecb": {
+      "title": "Speech of 23 March 2026 with ECB staff scenarios",
+      "authors": "Lane, European Central Bank",
+      "year": 2026,
+      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp260323_1~1e06784a89.en.html",
+      "note": "research/ai-growth/ecb-ai-adoption-speed-doubles-gain.md",
+      "kind": "calculated",
+      "peer_reviewed": false,
+      "interest": "none known",
+      "assumes": [
+        "AI can touch 40 to 60% of the economy.",
+        "It saves 40% on a task done with it.",
+        "40% of employees use it after ten years (slow) or after three (fast)."
+      ],
+      "leaves_out": [
+        "Jobs, pay and labour's share.",
+        "Extra investment."
+      ]
+    },
+    "oecd": {
+      "title": "AI Meets Trade",
+      "authors": "Filippucci, Gal, Laengle, Schief and Yildirim (OECD AI Papers 57)",
+      "year": 2026,
+      "url": "https://growthlab.hks.harvard.edu/wp-content/uploads/2026/08/2026-03-glwp-272-AI-meets-trade.pdf",
+      "note": "research/ai-growth/oecd-ai-gains-depend-on-adoption-and-trade.md",
+      "kind": "calculated",
+      "peer_reviewed": false,
+      "interest": "none known",
+      "assumes": [
+        "AI saves 30% on a task.",
+        "Firms take it up like electricity (+23 points in ten years, slow), like computers (+40, medium) or like mobile phones (+60, fast).",
+        "The same share of people is at work with and without AI."
+      ],
+      "leaves_out": [
+        "Unemployment.",
+        "Robots.",
+        "Budgets of governments.",
+        "Low-income countries; the poorest here are India and Indonesia."
+      ]
+    },
+    "korinek": {
+      "title": "Economic Scenarios for Transformative AI",
+      "authors": "Korinek, Jones, Sacher, Cotter and McCrory (The Anthropic Institute Working Paper 2026-02)",
+      "year": 2026,
+      "url": "https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md",
+      "note": "research/ai-growth/ai-three-scenarios-to-2030.md",
+      "kind": "calculated",
+      "peer_reviewed": false,
+      "interest": "Published by a company that sells AI.",
+      "edition": "A web text without pages; the tables have numbers.",
+      "assumes": [
+        "How much work AI reaches, how much of it is handed over and what it saves are set by hand for each case.",
+        "Replaced office workers have to find another occupation, which takes about 3 months (modest, as in normal times), 6 (substantial) or 13 (extreme), worked out from table 1.",
+        "The number of people who want to work stays as without AI."
+      ],
+      "leaves_out": [
+        "Robots and physical work.",
+        "Slumps, prices and foreign trade.",
+        "Taxes and governments."
+      ]
+    },
+    "iab": {
+      "title": "Künstliche Intelligenz: Potenzielle Effekte für den deutschen Arbeitsmarkt",
+      "authors": "Zika and others (IAB-Forschungsbericht 23/2025)",
+      "year": 2025,
+      "url": "https://doku.iab.de/forschungsbericht/2025/fb2325.pdf",
+      "note": "research/ai-growth/iab-ai-scenario-germany.md",
+      "kind": "calculated",
+      "peer_reviewed": false,
+      "interest": "none known",
+      "assumes": [
+        "Output per worker rises by 5 to 20% in 15 years, depending on the industry, 10% overall.",
+        "New business brings up to 25% more demand in the fastest industries.",
+        "Data centres are built and firms invest ahead.",
+        "AI works as well abroad as at home."
+      ],
+      "leaves_out": [
+        "Pay and labour's share.",
+        "Whether people can move from lost jobs to new ones.",
+        "Any case but this one."
+      ]
+    },
+    "world_bank": {
+      "title": "World Development Report 2026, overview",
+      "authors": "World Bank",
+      "year": 2026,
+      "url": "https://documents1.worldbank.org/curated/en/099090426145529770/pdf/P512385-5636baf0-fd26-410d-90c1-cf08125fe298.pdf",
+      "note": "research/ai-growth/world-bank-ai-developing-countries.md",
+      "kind": "calculated",
+      "peer_reviewed": false,
+      "interest": "none known",
+      "assumes": [
+        "The sum of Acemoglu and others, with the most favourable inputs.",
+        "Use of AI goes on as now, wider in rich countries."
+      ],
+      "leaves_out": [
+        "A middle figure: the overview gives only the most optimistic case.",
+        "What follows for jobs in total."
+      ]
+    },
+    "dynan": {
+      "title": "How Might Fiscal Policy Respond to the Rise of Artificial Intelligence?",
+      "authors": "Dynan, Elmendorf and Sheiner (NBER Working Paper 35437)",
+      "year": 2026,
+      "url": "https://www.brookings.edu/wp-content/uploads/2026/11/202608_DynanElmendorfSheiner.pdf",
+      "note": "research/ai-growth/us-budget-four-ai-scenarios.md",
+      "kind": "calculated",
+      "peer_reviewed": false,
+      "interest": "none known",
+      "assumes": [
+        "Productivity grows 1 point a year faster than in the official US projection, for 30 years.",
+        "6% of workers are lost for good, slowly.",
+        "Machines make up for their work, so output does not suffer.",
+        "All extra income goes to owners of capital."
+      ],
+      "leaves_out": [
+        "How the losses are spread over occupations.",
+        "What lower spending of households does to the economy."
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "id": "nothing-new",
+      "name": "Nothing new",
+      "in_one_line": "AI changes the way people work but not output, jobs or pay of a whole country.",
+      "sorted_here_because": "Every figure is zero. It is the line the other four are compared with.",
+      "blocks": [
+        {
+          "group": "germany_or_europe",
+          "place": "Germany and Europe",
+          "study": "humlum",
+          "case": "What was measured in Denmark until the end of 2024",
+          "until": "2030",
+          "values": {
+            "extra_growth": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "work_done_by_machines": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "people_at_work": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "pay": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "labour_share": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." }
+          },
+          "empty": {},
+          "beyond": "The study says nothing about the future. It finds no difference in pay and hours between users and others and rules out more than 2% either way (page 1 of the web text).",
+          "care": "Measured between people and workplaces in one country. That a whole country then sees nothing is our definition, not their result."
+        },
+        {
+          "group": "rich_countries",
+          "place": "United States and other rich countries",
+          "study": "dynan",
+          "case": "A case the authors name and do not calculate (page 5)",
+          "until": "2030",
+          "values": {
+            "extra_growth": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "work_done_by_machines": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "people_at_work": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "pay": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "labour_share": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." }
+          },
+          "empty": {},
+          "beyond": "They give two reasons why it could come: resistance slows AI down, or other sources of growth weaken as AI adds. Output per person has grown at a fairly steady rate for 150 years, whatever was invented (page 5)."
+        },
+        {
+          "group": "poorer_countries",
+          "place": "Poorer countries",
+          "study": "oecd",
+          "case": "Close to its case B1 for rich countries: AI is used abroad and not at home",
+          "until": "2030",
+          "values": {
+            "extra_growth": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "work_done_by_machines": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "people_at_work": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "pay": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." },
+            "labour_share": { "low": 0, "middle": 0, "high": 0, "how": "by definition", "from": "The comparison itself: nothing is added." }
+          },
+          "empty": {},
+          "beyond": "A country that does not use AI gains about 0.03 points a year from the others (median of the OECD countries, page 40). An IMF model, known to us only from a news report, has poorer Asian countries growing 0.5 to 0.6 points a year more slowly while they wait."
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "name": "Small",
+      "in_one_line": "AI does a few percent of the work and saves about a quarter of its cost.",
+      "sorted_here_because": "Less than about a quarter of a point of extra growth a year.",
+      "blocks": [
+        {
+          "group": "germany_or_europe",
+          "place": "31 European countries",
+          "study": "imf_europe",
+          "case": "Preferred case",
+          "until": "five years",
+          "values": {
+            "extra_growth": { "low": 0.1, "middle": 0.2, "high": 0.4, "how": "worked out", "from": "1.1% in total over five years on average; under 0.5% in Romania and about 2% in Luxembourg; each divided by five", "note": "Output from the same labour and machines, not output per person. Low and high are countries, not doubt. We noted no figure for Germany." }
+          },
+          "empty": {
+            "work_done_by_machines": "The paper gives 18% of firms as users, not a share of work.",
+            "people_at_work": "Not in the paper. To assume: jobs as without AI, as the sum silently does.",
+            "pay": "Not in the paper. To assume: pay grows with output per hour, which needs an unchanged labour's share.",
+            "labour_share": "Not in the paper. To assume: Acemoglu's fall of 0.31 points in ten years for the United States."
+          },
+          "beyond": "The authors stop after five years on purpose. If AI is rented and not built in-house, gains could be about four times larger."
+        },
+        {
+          "group": "rich_countries",
+          "place": "United States",
+          "study": "acemoglu",
+          "case": "Main result and its variants",
+          "until": "ten years from 2024",
+          "values": {
+            "extra_growth": { "low": 0.09, "middle": 0.12, "high": 0.16, "how": "worked out", "from": "Output 0.93%, 1.16% or 1.56% higher after ten years (pages 6 and 36), divided by ten" },
+            "output_level": { "low": 0.93, "middle": 1.16, "high": 1.56, "how": "published", "from": "pages 6 and 36", "note": "After ten years, not in 2030." },
+            "work_done_by_machines": { "low": null, "middle": 4.6, "high": null, "how": "published", "from": "20% x 23%, page 27", "note": "After ten years, tasks weighted by pay." },
+            "pay": { "low": 0.8, "middle": null, "high": 1, "how": "published", "from": "table 1, page 41, average worker", "note": "After ten years. Low counts hard tasks separately." },
+            "labour_share": { "low": null, "middle": -0.3, "high": null, "how": "published", "from": "page 42: capital's share rises by 0.31 points", "note": "After ten years." }
+          },
+          "empty": {
+            "people_at_work": "Not calculated. The paper looks at pay. To assume: jobs as without AI."
+          },
+          "beyond": "He expects new products and new kinds of work to matter later and gives no figure. Pay by education rises by 0.4% (college) to 1.3% (no high school) in ten years (table 1, column 7)."
+        },
+        {
+          "group": "poorer_countries",
+          "place": "Low-income countries and emerging markets",
+          "study": "imf_world",
+          "case": "Small push",
+          "until": "ten years",
+          "values": {
+            "extra_growth": { "low": 0.09, "middle": null, "high": 0.1, "how": "worked out", "from": "Output 0.9% higher after ten years in low-income countries and about 1% in emerging markets, divided by ten", "note": "Low is low-income countries, high emerging markets. Same case: EU with Switzerland 0.15, United States 0.18, China 0.12." },
+            "output_level": { "low": 0.9, "middle": null, "high": 1, "how": "published", "from": "results section; the page is not in our note and the IMF's site refused us on 26 December 2026", "note": "After ten years." }
+          },
+          "empty": {
+            "work_done_by_machines": "The paper gives exposed jobs (26% in poor, 42% in emerging countries), not work done.",
+            "people_at_work": "The model has no unemployment.",
+            "pay": "Not noted.",
+            "labour_share": "Not noted."
+          },
+          "beyond": "Better readiness helps a little and does not close the gap."
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "in_one_line": "AI spreads like earlier technologies or somewhat faster and helps about as often as it replaces.",
+      "sorted_here_because": "About a quarter to half a point of extra growth a year in Europe and the United States.",
+      "blocks": [
+        {
+          "group": "germany_or_europe",
+          "place": "Euro area",
+          "study": "ecb",
+          "case": "Four staff scenarios",
+          "until": "ten years",
+          "values": {
+            "extra_growth": { "low": 0.2, "middle": 0.3, "high": 0.4, "how": "published", "from": "page 7 of the web text and chart 9", "note": "Output from the same labour and machines, not output per person. Low is slow use; middle and high are the two ends the ECB gives for fast use. Close to it: 0.34 for Germany on the slow path of the OECD (read off figure 8, page 31)." }
+          },
+          "empty": {
+            "work_done_by_machines": "Not given as one figure. 40% of employees using it is not 40% of the work.",
+            "people_at_work": "The speech calls the evidence on jobs inconclusive. To assume: jobs as without AI.",
+            "pay": "Not given. To assume: pay follows output per hour, which needs an unchanged labour's share.",
+            "labour_share": "Not given. To assume: the fall of 0.6 points by 2030 in the United States block."
+          },
+          "beyond": "Ten years. The push fades when nearly everybody uses AI, unless AI also speeds up research."
+        },
+        {
+          "group": "rich_countries",
+          "place": "United States",
+          "study": "korinek",
+          "case": "Modest",
+          "until": "January 2030",
+          "values": {
+            "extra_growth": { "low": null, "middle": 0.4, "high": null, "how": "worked out", "from": "growth of 2.4% against 2.0% in the year to 2030, table 3, panel A" },
+            "output_level": { "low": null, "middle": 1.6, "high": null, "how": "published", "from": "table 3, panel A" },
+            "work_with_ai": { "low": null, "middle": 4, "high": null, "how": "published", "from": "section 4.1: 0.20 x 0.20" },
+            "work_done_by_machines": { "low": null, "middle": 2, "high": null, "how": "worked out", "from": "half of the 4%, table 1, panel C" },
+            "people_at_work": { "low": null, "middle": -0.1, "high": null, "how": "worked out", "from": "unemployment 3.9% against 3.8%, table 3, panel C" },
+            "pay": { "low": null, "middle": 0.7, "high": null, "how": "published", "from": "table 3, panel B" },
+            "pay_office": { "low": null, "middle": 0.4, "high": null, "how": "published", "from": "table 3, panel B" },
+            "pay_other": { "low": null, "middle": 1.1, "high": null, "how": "published", "from": "table 3, panel B" },
+            "pay_total": { "low": null, "middle": 0.6, "high": null, "how": "published", "from": "table 3, panel B, labour income" },
+            "capital_income": { "low": null, "middle": 3.1, "high": null, "how": "published", "from": "table 3, panel B" },
+            "jobs_office": { "low": null, "middle": -0.5, "high": null, "how": "published", "from": "table 3, panel C" },
+            "labour_share": { "low": null, "middle": -0.6, "high": null, "how": "worked out", "from": "59.4% against 60.0%, table 3, panel B" }
+          },
+          "empty": {},
+          "beyond": "Nothing. The model ends in 2030, and nearly all differences between its cases come after 2027."
+        },
+        {
+          "group": "poorer_countries",
+          "place": "Six large emerging economies",
+          "study": "oecd",
+          "case": "Slow path",
+          "until": "ten years",
+          "values": {
+            "extra_growth": { "low": 0.02, "middle": null, "high": 0.38, "how": "read off a chart", "from": "figure 8, page 31, give or take 0.01", "note": "Income per person. Low is Indonesia, high China. The paper gives no average for poorer countries. Its text rounds Indonesia and South Africa together to 0.05 at the low end; the bars are at 0.02 and 0.04." }
+          },
+          "by_country": {
+            "ID": 0.02,
+            "MX": 0.03,
+            "ZA": 0.04,
+            "BR": 0.08,
+            "IN": 0.35,
+            "CN": 0.38,
+            "DE for comparison": 0.34,
+            "US for comparison": 0.39
+          },
+          "empty": {
+            "work_done_by_machines": "Not given as one figure.",
+            "people_at_work": "Held fixed by assumption.",
+            "pay": "Not given.",
+            "labour_share": "Not given."
+          },
+          "beyond": "Ten years. The figures for India and China suppose that firms there use AI half as much again as in the United States, as some surveys say; with the lower estimate they would gain less."
+        }
+      ]
+    },
+    {
+      "id": "large-new-work",
+      "name": "Large, with new work for people",
+      "in_one_line": "AI spreads fast, and new business and other occupations take up most of the people it replaces.",
+      "sorted_here_because": "Far more than half a point of extra growth a year, and jobs in total fall by less than 1%.",
+      "blocks": [
+        {
+          "group": "germany_or_europe",
+          "place": "Germany",
+          "study": "iab",
+          "case": "The only case of the study",
+          "until": "five years; the study names no calendar years",
+          "values": {
+            "extra_growth": { "low": null, "middle": 0.8, "high": null, "how": "published", "from": "page 27, average of 15 years", "note": "Growth of total output. The number of jobs hardly changes, so output per job grows about as much faster. The first five years are faster: 5.7% in five years is about 1.1 a year." },
+            "output_level": { "low": null, "middle": 5.7, "high": null, "how": "read off a chart", "from": "figure 8, page 26, value added after five years" },
+            "people_at_work_number": { "low": null, "middle": -100000, "high": null, "how": "published", "from": "page 30, after five years", "note": "Almost 100,000. Plus 50,000 in the first year, minus 80,000 after ten, level after 15." },
+            "state_debt": { "low": null, "middle": -4.6, "high": null, "how": "read off a chart", "from": "figure 8, page 26, after five years", "note": "In percent of the debt without AI. After 15 years -28.9." }
+          },
+          "empty": {
+            "work_done_by_machines": "Not given. The study puts in 10% more output per worker after 15 years.",
+            "people_at_work": "Given as a number of people, see people_at_work_number. Divide it by the jobs in your own path without AI.",
+            "pay": "Not given. To assume: how much of the extra output per worker goes into pay.",
+            "labour_share": "Not given. To assume: unchanged, or the fall in the United States block."
+          },
+          "beyond": "After 15 years output is 11.3% higher (page 23) and jobs are level (page 29): 790,000 lost and 790,000 new. IT services +110,000, business services with call centres and typing pools -120,000 (page 32).",
+          "care": "In size this is no more than what the OECD's medium path gives Germany (0.83; fast path 1.09, read off figure 8, page 31). Studies differ in what they call large."
+        },
+        {
+          "group": "rich_countries",
+          "place": "United States",
+          "study": "korinek",
+          "case": "Substantial",
+          "until": "January 2030",
+          "values": {
+            "extra_growth": { "low": null, "middle": 3.4, "high": null, "how": "worked out", "from": "growth of 5.4% against 2.0% in the year to 2030, table 3, panel A", "note": "One year near the end of a steep climb, not an average." },
+            "output_level": { "low": 6.4, "middle": 8.3, "high": 10, "how": "published", "from": "tables 3 and 5", "note": "Low: capital is scarce. High: as much as firms want." },
+            "work_with_ai": { "low": null, "middle": 12, "high": null, "how": "worked out", "from": "0.30 x 0.40, table 1, panel B" },
+            "work_done_by_machines": { "low": null, "middle": 9, "high": null, "how": "worked out", "from": "three quarters of the 12%, table 1, panel C" },
+            "people_at_work": { "low": -1.5, "middle": -0.8, "high": null, "how": "worked out", "from": "unemployment 4.6% (middle) and 5.2% (low) against 3.8%, tables 3 and 6", "note": "Low: pay in office jobs hardly gives way." },
+            "pay": { "low": -1.6, "middle": 2.1, "high": 5.6, "how": "published", "from": "tables 3 and 5", "note": "Low: capital is scarce." },
+            "pay_office": { "low": null, "middle": -0.3, "high": null, "how": "published", "from": "table 3, panel B" },
+            "pay_other": { "low": null, "middle": 5.9, "high": null, "how": "published", "from": "table 3, panel B" },
+            "pay_total": { "low": null, "middle": 1.4, "high": null, "how": "published", "from": "table 3, panel B, labour income" },
+            "capital_income": { "low": null, "middle": 18.9, "high": null, "how": "published", "from": "table 3, panel B" },
+            "jobs_office": { "low": null, "middle": -3.9, "high": null, "how": "published", "from": "table 3, panel C" },
+            "labour_share": { "low": -4.9, "middle": -3.9, "high": -3, "how": "worked out", "from": "55.1%, 56.1% and 57.0% against 60.0%, tables 3 and 5" }
+          },
+          "empty": {},
+          "beyond": "Nothing. The model ends in 2030.",
+          "care": "One new task for people comes for every four that AI takes. Most people find work in other occupations, not in new ones."
+        },
+        {
+          "group": "poorer_countries",
+          "place": "Developing countries",
+          "study": "world_bank",
+          "case": "Most optimistic",
+          "until": "the 2020s",
+          "values": {
+            "extra_growth": { "low": null, "middle": null, "high": 0.8, "how": "worked out", "from": "possible growth of 4.9% instead of 4.1% a year, page 40", "note": "An upper limit, for total output and not per person. Rich countries in the same case: 2.4 points." }
+          },
+          "empty": {
+            "work_done_by_machines": "Not given. 4.5% of jobs could be automated and 16.2% helped (page 37): what is possible, not what happens.",
+            "people_at_work": "Not given.",
+            "pay": "Not given.",
+            "labour_share": "Not given."
+          },
+          "beyond": "Nothing in the overview. By country, medium path of the OECD in points of income per person a year: Indonesia 0.09, Mexico 0.10, South Africa 0.15, Brazil 0.26, India 0.77, China 0.81 (read off figure 8, page 31)."
+        }
+      ]
+    },
+    {
+      "id": "large-lost-work",
+      "name": "Large, with work lost",
+      "in_one_line": "AI takes over much of office work faster than people find something else.",
+      "sorted_here_because": "Far more than half a point of extra growth a year, and 6 to 8% fewer people at work in the American studies.",
+      "blocks": [
+        {
+          "group": "germany_or_europe",
+          "place": "Germany",
+          "study": "iab",
+          "case": "Our reading of one chart: the same study without the jobs from new business",
+          "until": "five years; the study names no calendar years",
+          "values": {
+            "people_at_work_number": { "low": null, "middle": -580000, "high": null, "how": "worked out", "from": "figure 12, page 31: -100,000 in all, less 480,000 from new business, give or take 15,000", "note": "After 15 years -780,000. A sum of parts and not a run of the model. The authors only say that jobs would do clearly worse." }
+          },
+          "empty": {
+            "extra_growth": "No study calculates this case for Germany or Europe. Growth would be below the 0.8 of the scenario with new work, because the new business is missing. To assume: a share of it.",
+            "work_done_by_machines": "No study gives this figure.",
+            "people_at_work": "Given as a number of people. The loss is far smaller than in the United States block, so the two may not be mixed.",
+            "pay": "No study. To assume: how far pay in office jobs falls, how fast people change occupation, and how readily money is invested. These three decide it in the United States block.",
+            "labour_share": "No study. To assume: the fall in the United States block."
+          },
+          "beyond": "Nothing.",
+          "care": "There is no German or European study of AI with great losses of work. Whoever uses the American figures for Germany has to say so. Protection against dismissal, retraining and pay agreements differ."
+        },
+        {
+          "group": "rich_countries",
+          "place": "United States, fast",
+          "study": "korinek",
+          "case": "Extreme",
+          "until": "January 2030",
+          "values": {
+            "extra_growth": { "low": null, "middle": 13.4, "high": null, "how": "worked out", "from": "growth of 15.4% against 2.0% in the year to 2030, table 3, panel A", "note": "The authors call it unprecedented. One year at the end of a steep climb, not an average." },
+            "output_level": { "low": 21.3, "middle": 32.4, "high": 43.3, "how": "published", "from": "tables 3 and 5", "note": "Low: capital is scarce. High: as much as firms want." },
+            "work_with_ai": { "low": null, "middle": 30, "high": null, "how": "published", "from": "section 4.3: 0.50 x 0.60" },
+            "work_done_by_machines": { "low": null, "middle": 27, "high": null, "how": "worked out", "from": "90% of the 30%, table 1, panel C" },
+            "people_at_work": { "low": -11.9, "middle": -8.4, "high": 0.7, "how": "worked out", "from": "unemployment 11.9% (middle), 15.2% (low) and 3.1% (high) against 3.8%, tables 3 and 6", "note": "High: pay in office jobs falls freely, by 42%, and nearly everybody finds work." },
+            "pay": { "low": -9.2, "middle": 9.7, "high": 30.1, "how": "published", "from": "tables 3 and 5", "note": "Average of those at work. Low: capital is scarce." },
+            "pay_office": { "low": null, "middle": -11.5, "high": null, "how": "published", "from": "table 3, panel B" },
+            "pay_other": { "low": null, "middle": 33.6, "high": null, "how": "published", "from": "table 3, panel B" },
+            "pay_total": { "low": null, "middle": 0.5, "high": null, "how": "published", "from": "table 3, panel B, labour income" },
+            "capital_income": { "low": null, "middle": 81.4, "high": null, "how": "published", "from": "table 3, panel B" },
+            "jobs_office": { "low": null, "middle": -21.5, "high": null, "how": "published", "from": "table 3, panel C" },
+            "labour_share": { "low": -18.8, "middle": -14.8, "high": -10.9, "how": "worked out", "from": "41.2%, 45.2% and 49.1% against 60.0%, tables 3 and 5" }
+          },
+          "empty": {},
+          "beyond": "Nothing. All pay together is about what it would have been without AI (+0.5%), all capital income is 81% higher."
+        },
+        {
+          "group": "rich_countries",
+          "place": "United States, slow and lasting",
+          "study": "dynan",
+          "case": "Scenario 4",
+          "until": "ten years; people at work after 30",
+          "values": {
+            "extra_growth": { "low": null, "middle": 0.9, "high": null, "how": "worked out", "from": "output about 9% higher after ten years, page 21, divided by ten" },
+            "output_level": { "low": null, "middle": 9, "high": null, "how": "published", "from": "page 21, after ten years" },
+            "people_at_work": { "low": null, "middle": -6, "high": null, "how": "published", "from": "table 1, page 5, after 30 years" },
+            "pay": { "low": null, "middle": 0, "high": null, "how": "published", "from": "page 21: living standards of those who keep their jobs stay as they were" }
+          },
+          "empty": {
+            "work_done_by_machines": "Not given.",
+            "labour_share": "No figure. All extra income goes to capital, and after 30 years the shares of pay and capital nearly change places (page 25)."
+          },
+          "beyond": "After 30 years output is 35% higher, unemployment 2 points higher, 4 points fewer adults take part in work (page 21), and debt is 49% of GDP lower (page 23), no better than in a case with half the growth and nobody losing work."
+        },
+        {
+          "group": "poorer_countries",
+          "place": "Poorer countries",
+          "study": null,
+          "case": "No study with figures",
+          "until": "2030",
+          "values": {},
+          "empty": {
+            "extra_growth": "No study gives this figure.",
+            "work_done_by_machines": "No study gives this figure.",
+            "people_at_work": "No study. To assume: how much office work done for customers abroad moves back or disappears, and whether farming and trade take people up.",
+            "pay": "No study gives this figure.",
+            "labour_share": "No study gives this figure."
+          },
+          "beyond": "A growth model finds that some workers in poor countries may end worse off than without AI (NBER Working Paper 36035, abstract; no figure). With half the access to AI, emerging and poor countries lose about 1 point of output after ten years in the large case of the IMF."
+        }
+      ]
+    }
+  ],
+  "beside": [
+    {
+      "for": "state income",
+      "place": "United States",
+      "say": "If growth reaches 3.3% a year and labour's share falls to 52%, federal revenue in 2030 is up to 3.7% higher. With labour's share unchanged it would be nearly twice as much.",
+      "from": "Budget Lab at Yale, pages 1 and 5",
+      "note": "research/ai-growth/ai-and-tax-revenue-yale.md"
+    },
+    {
+      "for": "pensions",
+      "place": "135 economies",
+      "say": "The industries with the oldest workers, farming and health care, are among the least open to AI and robots.",
+      "from": "BIS Bulletin 135, pages 3 and 6",
+      "note": "research/ai-growth/bis-ageing-meets-automation.md"
+    },
+    {
+      "for": "software",
+      "place": "United States",
+      "say": "2.5 million software developers in February 2026, over 400,000 more than in late 2022.",
+      "from": "Bessen, page 2",
+      "note": "research/ai-jobs/software-developers-still-growing.md"
+    },
+    {
+      "for": "office work",
+      "place": "Denmark",
+      "say": "Firms that first used AI in 2023 have 25% fewer people than on their own path in exposed jobs and 7% fewer in others by late 2025. Whole country: nothing visible.",
+      "from": "Danmarks Nationalbank Working Paper 223, pages 3 and 5",
+      "note": "research/ai-jobs/denmark-early-adopters-hire-less.md"
+    },
+    {
+      "for": "poorer countries",
+      "place": "world",
+      "say": "On one large online platform, work given to developing countries fell by 39% in 2025. Other studies find more such work or no effect.",
+      "from": "World Development Report 2026, page 40",
+      "note": "research/ai-growth/world-bank-ai-developing-countries.md"
+    },
+    {
+      "for": "poorer countries",
+      "place": "world",
+      "say": "About 32% of jobs in high-income and 15% in low-income countries are exposed to generative AI.",
+      "from": "ILO Working Paper 166, part 2 of the web text",
+      "note": "research/ai-jobs/poor-countries-disruption-before-gains.md"
+    },
+    {
+      "for": "slumps",
+      "place": "world",
+      "say": "If the gains fail to appear and share prices fall, world output is 1.1% lower by 2028. None of the five scenarios contains this.",
+      "from": "IMF outlook 2026",
+      "note": "research/ai-growth/imf-2026-ai-boom-and-bust-scenarios.md"
+    }
+  ]
+}

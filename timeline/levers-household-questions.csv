@@ -2,3 +2,13 @@ lever,area,unit,min,max,block,about
 extra_rate_from,income tax,euros a year,20000,1000000,,"where one more step above the start of the top rate begins; none if there is no such step"
 extra_rate,income tax,share,0,1,,"how much that step adds to the rate before it, until the next rate begins"
 payment_per_person,benefits,euros a year,0,50000,,"the same payment to everybody, free of tax"
+basic_support_partner,benefits,euros a month,0,5000,,"means-tested basic payment without rent, each partner of a couple"
+basic_support_child_14_to_17,benefits,euros a month,0,5000,,"means-tested basic payment without rent, child of 14 to 17"
+basic_support_child_6_to_13,benefits,euros a month,0,5000,,"means-tested basic payment without rent, child of 6 to 13"
+basic_support_child_under_6,benefits,euros a month,0,5000,,"means-tested basic payment without rent, child under 6"
+basic_support_pay_kept,benefits,share,0,1,,"share of all pay that people on basic support keep, from the first euro and without an upper end; none if the law has bands or amounts instead"
+basic_support_floor_single,benefits,euros a month,0,10000,,"least amount of basic support for one adult, rent and heating included; other households by the OECD scale; none if there is no such floor"
+housing_benefit_exists,benefits,yes or no,0,1,,people with low income get a payment towards their rent that is not part of basic support
+child_benefit_each_child,family policy,euros a month,0,2000,,"child benefit for each child, where every child gets the same"
+single_parent_tax_relief,income tax,euros a year,0,50000,,"income free of tax for a single parent with one child, on top of other allowances"
+tax_split_weight_child,income tax,share,0,1,,"how much of a person each child counts when the income of a family is divided for the tax: 0 not at all, 1 like an adult"

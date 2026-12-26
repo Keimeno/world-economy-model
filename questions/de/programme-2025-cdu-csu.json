@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "DE-programme-2025-cdu-csu",
-  "question": "What would the tax plans of CDU/CSU for the election of 2025, as ZEW turned them into numbers, change for typical households?",
+  "question": "What would the tax and benefit plans of CDU/CSU for the election of 2025, as ZEW turned them into numbers, change for typical households?",
   "made": "2026-12-26",
   "place": "DE",
   "known": "2024-12-20",
@@ -11,7 +11,10 @@
     { "lever": "second_zone_rate", "place": "DE", "from": 0.2397, "to": 0.21, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
     { "lever": "top_rate_from", "place": "DE", "from": 66760, "to": 80000, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "with prices", "source": "zew" },
     { "lever": "highest_rate_from", "place": "DE", "from": 277825, "to": 295328, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "with prices", "source": "zew" },
-    { "lever": "solidarity_rate", "place": "DE", "from": 0.055, "to": 0, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" }
+    { "lever": "solidarity_rate", "place": "DE", "from": 0.055, "to": 0, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "child_benefit_each_child", "place": "DE", "from": 250, "to": 260, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "child_tax_allowance", "place": "DE", "from": 9540, "to": 11000, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW does not say whether the amount is for both parents; read as both parents together, with the part for care and education, and half of it for a single parent" },
+    { "lever": "single_parent_tax_relief", "place": "DE", "from": 4260, "to": 4500, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" }
   ],
   "sources": {
     "zew": {

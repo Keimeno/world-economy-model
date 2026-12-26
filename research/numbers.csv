@@ -608,6 +608,9 @@ share of tasks AI reaches,14,%,,,US,mid-2026,"22 in knowledge work, 1 elsewhere"
 share of reachable work done with AI,10,%,,,US,mid-2026,adjusted down from 18% of firms using AI,C,ai-three-scenarios-to-2030,https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
 elasticity between tasks,0.5,elasticity,,,US,model input,tasks need each other,C,ai-three-scenarios-to-2030,https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
 capital supply elasticity,3,elasticity,1,unlimited,US,model input,,C,ai-three-scenarios-to-2030,https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+"workers aged 55 and over, health and social work",25,%,,,world,2024,18 in 2010,B,bis-ageing-meets-automation,https://www.bis.org/publications/bulletin-135-old-workers-young-machines-can-ai-and-automation-offset-population-ageing.pdf
+"workers aged 55 and over, farming",33,%,,,world,2024,24 in 2010,B,bis-ageing-meets-automation,https://www.bis.org/publications/bulletin-135-old-workers-young-machines-can-ai-and-automation-offset-population-ageing.pdf
+"people aged 65 and over, rich countries",28,%,,,world,2050,over 20 today,B,bis-ageing-meets-automation,https://www.bis.org/publications/bulletin-135-old-workers-young-machines-can-ai-and-automation-offset-population-ageing.pdf
 potential productivity growth (TFP),1.1,% per year,,,US,2026-2036,includes the AI push,B,cbo-ai-in-official-baseline,https://www.slideshare.net/slideshow/understanding-productivity-growth-in-cbo-s-economic-forecast/288856715
 potential productivity growth (TFP),1.0,% per year,,,US,2008-2025,,B,cbo-ai-in-official-baseline,https://www.slideshare.net/slideshow/understanding-productivity-growth-in-cbo-s-economic-forecast/288856715
 potential GDP growth,1.9,% per year,,,US,2026-2036,,B,cbo-ai-in-official-baseline,https://www.slideshare.net/slideshow/understanding-productivity-growth-in-cbo-s-economic-forecast/288856715
@@ -646,6 +649,10 @@ work AI could automate,18,% of tasks,,,world,2023,,C,goldman-ai-7-percent-world-
 "work AI could automate, legal jobs",44,% of tasks,,,US,2023,,C,goldman-ai-7-percent-world-gdp,https://ansa.it/documents/1680080409454%5Fert.pdf
 "work AI could automate, construction",6,% of tasks,,,US,2023,,C,goldman-ai-7-percent-world-gdp,https://ansa.it/documents/1680080409454%5Fert.pdf
 delay between invention and productivity boom,20,years,,,US,electric motors and computers,about 20,C,goldman-ai-7-percent-world-gdp,https://ansa.it/documents/1680080409454%5Fert.pdf
+jobs that new business stands for,480000,people,,,DE,after 5 years,"read off figure 12, page 31",B,iab-ai-scenario-germany,https://doku.iab.de/forschungsbericht/2025/fb2325.pdf
+jobs that new business stands for,780000,people,,,DE,after 15 years,"read off figure 12, page 31",B,iab-ai-scenario-germany,https://doku.iab.de/forschungsbericht/2025/fb2325.pdf
+gain in output per worker put into the model,10,%,5,20,DE,within 15 years,low and high are the slowest and fastest industries,B,iab-ai-scenario-germany,https://doku.iab.de/forschungsbericht/2025/fb2325.pdf
+extra demand put into the model,25,%,,,DE,within 15 years,"upper limit, fastest industries",B,iab-ai-scenario-germany,https://doku.iab.de/forschungsbericht/2025/fb2325.pdf
 jobs exposed and helped by AI,27,% of jobs,,,rich countries,2024,,B,imf-ai-labour-share-and-incomes,https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf
 jobs exposed and at risk from AI,33,% of jobs,,,rich countries,2024,,B,imf-ai-labour-share-and-incomes,https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf
 jobs exposed and helped by AI,16,% of jobs,,,emerging markets,2024,,B,imf-ai-labour-share-and-incomes,https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf
@@ -704,6 +711,8 @@ work where robots are cheaper than people,0.3,%,,,US,2026,,C,robots-cost-limit-p
 fall in robot prices,3,% per year,,,US,since the 1990s,,C,robots-cost-limit-physical-work,https://www.anthropic.com/research/what-work-can-robots-do
 year when robots are cheaper for half of physical work,2085,year,2050,,US,projection,2050 in the fast case,C,robots-cost-limit-physical-work,https://www.anthropic.com/research/what-work-can-robots-do
 working time neither robots nor language models can reach,20,%,,,US,2026,about one fifth,C,robots-cost-limit-physical-work,https://www.anthropic.com/research/what-work-can-robots-do
+tax on extra capital income,15,%,,,US,next decades,"the authors' assumption, page 23",B,us-budget-four-ai-scenarios,https://www.brookings.edu/wp-content/uploads/2026/11/202608_DynanElmendorfSheiner.pdf
+tax on extra income of the richest fifth,25.9,%,,,US,next decades,"average rate, page 23",B,us-budget-four-ai-scenarios,https://www.brookings.edu/wp-content/uploads/2026/11/202608_DynanElmendorfSheiner.pdf
 machines improve faster than people,4.9,percentage points per year,,,US,1950-2023,private business; 10.7 in the computer industry,B,weak-links-slow-ai-growth-jones,https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf
 elasticity between tasks,0.2,elasticity,0.2,0.5,US,1950-2023,,B,weak-links-slow-ai-growth-jones,https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf
 share of business income paid for computers,3.0,%,,,US,2023,down from 4.3 around 2000,B,weak-links-slow-ai-growth-jones,https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf
@@ -733,6 +742,7 @@ firms where staff use AI for tasks,23,% of firms,,,US,Nov 2025-Jan 2026,41 weigh
 AI-using firms that cut jobs because of AI,2.0,% of AI-using firms,,,US,Nov 2025-Jan 2026,2.4 weighted by staff,A,ai-use-us-firms,https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf
 AI-using firms that added jobs because of AI,2.3,% of AI-using firms,,,US,Nov 2025-Jan 2026,3.7 weighted by staff,A,ai-use-us-firms,https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf
 AI-using firms where AI replaced equipment or software,16,% of AI-using firms,,,US,Nov 2025-Jan 2026,,A,ai-use-us-firms,https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf
+"firms using AI, firms asked in the survey",43,%,,,DK,2025,15 in 2023,B,denmark-early-adopters-hire-less,https://www.nationalbanken.dk/media/m2rn4owp/ai-adoption-and-firm-size-employment-effects-in-monthly-administrative-data.pdf
 workers whose employer encourages chatbots,43,% of workers,,,DK,late 2024,11 exposed occupations; 6% are forbidden to use them,B,denmark-no-pay-effect,https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/
 used chatbots where employer encourages use and gives tools and training,93,% of workers,,,DK,late 2024,28% use them daily,B,denmark-no-pay-effect,https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/
 used chatbots where employer has no policy,41,% of workers,,,DK,late 2024,,B,denmark-no-pay-effect,https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/
@@ -779,11 +789,18 @@ job mix change in the internet era,7,% of workers who would need to switch,,,US,
 extra job mix change since ChatGPT against the internet era,1,percentage points,,,US,Nov 2022-Jul 2025,same number of months after the start,B,occupation-mix-us,https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs
 workers in the most exposed group of jobs,18,% of workers,,,US,2023-2025,flat over the period,B,occupation-mix-us,https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs
 tasks exposed to AI in the last job of the unemployed,,% of tasks,25,35,US,2023-2025,no upward trend,B,occupation-mix-us,https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs
+"jobs exposed to generative AI, high-income countries",32,% of employment,,,world,2026,about; an earlier ILO paper says 34,B,poor-countries-disruption-before-gains,https://webapps.ilo.org/static/english/intserv/working-papers/wp166/index.html
+"jobs exposed to generative AI, low-income countries",15,% of employment,,,world,2026,about; an earlier ILO paper says 11,B,poor-countries-disruption-before-gains,https://webapps.ilo.org/static/english/intserv/working-papers/wp166/index.html
+jobs AI could help but without internet,15.1,% of these jobs,,,world,2026,66.9 of 441.8 million,B,poor-countries-disruption-before-gains,https://webapps.ilo.org/static/english/intserv/working-papers/wp166/index.html
 link between remote work potential and AI exposure,0.77,rank correlation,,,US,2024,across occupations,B,remote-work-or-ai,https://cep.lse.ac.uk/pubs/download/dp2193.pdf
 occupations losing a quarter or more per decade,15.1,% of occupations,,,US,1999-2018,they held 9.0% of jobs,A,risky-jobs-kept-growing,https://www.bls.gov/opub/mlr/2022/article/growth-trends-for-selected-occupations-considered-at-risk-from-automation.htm
 average growth of an occupation per decade,8.6,%,,,US,1999-2018,669 occupations,A,risky-jobs-kept-growing,https://www.bls.gov/opub/mlr/2022/article/growth-trends-for-selected-occupations-considered-at-risk-from-automation.htm
 factory jobs lost to robots,275000,jobs,,,DE,1994-2014,23% of the total decline of 1.2 million,B,robots-germany,https://doku.iab.de/discussionpapers/2017/dp3017.pdf
 robots per thousand workers,7.6,robots,,,DE,2014,"US 1.6, Europe 2.7",B,robots-germany,https://doku.iab.de/discussionpapers/2017/dp3017.pdf
+software developers,2.5,million people,,,US,2026-02,over 0.4 more than in late 2022,C,software-developers-still-growing,https://sites.bu.edu/tpri/files/2026/04/TPRI_Report_SW_developers.pdf
+growth of software output per developer,6.0,% per year,,,US,2022-2025,3.9 from 2003 to 2022,C,software-developers-still-growing,https://sites.bu.edu/tpri/files/2026/04/TPRI_Report_SW_developers.pdf
+"jobs aged 22 to 25, most exposed work, change on a year",-4.2,%,,,US,2026-11,-1.3 in the least exposed work,B,us-ai-indicators-december-2026,https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf
+employed adults who use generative AI for work,40.5,%,,,US,2026-08,"45.2 in May 2026, 37 a year before",B,us-ai-indicators-december-2026,https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf
 direction of change right,86,% of occupation groups,,,US,2014-2024,,A,us-job-projections-checked,https://www.bls.gov/emp/evaluations/2014-2024-occupational.htm
 direction of change right,77,% of occupation groups,,,US,2012-2022,,A,us-job-projections-checked,https://www.bls.gov/emp/evaluations/2014-2024-occupational.htm
 direction of change right,78,% of occupations,,,US,2008-2018,same value for 2006-2016,A,us-job-projections-checked,https://www.bls.gov/emp/evaluations/2014-2024-occupational.htm

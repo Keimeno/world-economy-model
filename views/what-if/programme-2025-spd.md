@@ -1,4 +1,4 @@
-# What would the tax plans of SPD for the election of 2025, as ZEW turned them into numbers, change for typical households?
+# What would the tax and benefit plans of SPD for the election of 2025, as ZEW turned them into numbers, change for typical households?
 
 Question DE-programme-2025-spd. Income after tax and contributions of households of employees without children, by the law of 2024 as it was known on 2024-12-20
 and with the changes. **These are differences between two calculations with the same pay, not forecasts.** Grade: **fair** (reasons below).
@@ -38,19 +38,19 @@ and with the changes. **These are differences between two calculations with the 
 
 ## Not counted
 
-- Benefits: basic support, housing benefit, child supplement, child benefit, and tax credits in their place. They change when tax or pay changes, above all at low pay, so lower pay is not shown.
-- Children, lone parents, couples with two earners, pensioners, civil servants and the self-employed.
+- Benefits: they are worked out, but no household on this page gets any. For low pay, children, single parents, two earners or a pension ask for one household: node views/household.ts '<household>' <question file>. All 25 households of the ZEW study are in views/HOUSEHOLDS.md.
+- Civil servants, the self-employed, people without work who get unemployment benefit, parental benefit, student aid, and savings that shut out a benefit.
 - Taxes on interest, wealth, inheritance and consumption, church tax, and the minimum wage.
-- Who pays for the change, and how work, pay and prices react to it.
+- Who pays for the change, and how work, pay, rents and prices react to it.
 
 ## Grade
 
 | Part | Mark | Why |
 | --- | --- | --- |
 | data | good | Every amount of the law with its official source. |
-| checks | good | The law gives official examples to the euro. For these households six of the seven programmes of 2025 come out within 46 euros a year of what ZEW printed. For the seventh ZEW also raises basic support, which is missing here, and leaves one corner of the curve open. |
+| checks | fair | The law gives official examples to the euro. For the seven programmes of 2025 we compared 175 results with those of ZEW: 128 lie within 25 euros a year. One of five household types passes, couples without children, and only with two readings of ours. |
 | replays | fair | Nothing is forecast here, so nothing can be replayed. How people react to a tax has not been tested. |
-| fit | fair | Tax and contributions of employees without children are complete, benefits are missing. |
+| fit | fair | Tax, contributions and the main benefits are complete. How people react is missing. |
 
 ## Sources
 

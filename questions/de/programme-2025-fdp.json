@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "DE-programme-2025-fdp",
-  "question": "What would the tax plans of FDP for the election of 2025, as ZEW turned them into numbers, change for typical households?",
+  "question": "What would the tax and benefit plans of FDP for the election of 2025, as ZEW turned them into numbers, change for typical households?",
   "made": "2026-12-26",
   "place": "DE",
   "known": "2024-12-20",
@@ -13,13 +13,25 @@
     { "lever": "top_rate_from", "place": "DE", "from": 66760, "to": 96600, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "with prices", "source": "zew" },
     { "lever": "highest_rate_from", "place": "DE", "from": 277825, "to": 295328, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "with prices", "source": "zew" },
     { "lever": "solidarity_rate", "place": "DE", "from": 0.055, "to": 0, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
-    { "lever": "payment_per_person", "place": "DE", "from": "none", "to": 136, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" }
+    { "lever": "payment_per_person", "place": "DE", "from": "none", "to": 136, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "housing_benefit_exists", "place": "DE", "from": 1, "to": 0, "unit": "yes or no", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "basic_support_pay_kept", "place": "DE", "from": "none", "to": 0.25, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "basic_income_support_single", "place": "DE", "from": 563, "to": 537, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW takes over the 14th report on the subsistence minimum without printing the amount; looked up there, page 5" },
+    { "lever": "basic_support_partner", "place": "DE", "from": 506, "to": 483, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW takes over the 14th report on the subsistence minimum without printing the amount; looked up there, page 5" },
+    { "lever": "basic_support_child_14_to_17", "place": "DE", "from": 471, "to": 450, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW takes over the 14th report on the subsistence minimum without printing the amount; looked up there, page 7" },
+    { "lever": "basic_support_child_6_to_13", "place": "DE", "from": 390, "to": 372, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW takes over the 14th report on the subsistence minimum without printing the amount; looked up there, page 7" },
+    { "lever": "basic_support_child_under_6", "place": "DE", "from": 357, "to": 341, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW takes over the 14th report on the subsistence minimum without printing the amount; looked up there, page 7" }
   ],
   "sources": {
     "zew": {
       "what": "Stichnoth and Hebsaker, Reformvorschläge der Parteien zur Bundestagswahl 2025, ZEW, page 9 of the PDF (printed 8); a rise is added to the amount of 2024",
       "published": "2025-01-17",
       "url": "https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf"
+    },
+    "existence-14": {
+      "what": "14th report on the subsistence minimum, Bundestag printed paper 20/4443, pages 5 and 7",
+      "published": "2022-11-02",
+      "url": "https://dserver.bundestag.de/btd/20/044/2004443.pdf"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "DE-programme-2025-die-linke",
-  "question": "What would the tax plans of Die Linke for the election of 2025, as ZEW turned them into numbers, change for typical households?",
+  "question": "What would the tax and benefit plans of Die Linke for the election of 2025, as ZEW turned them into numbers, change for typical households?",
   "made": "2026-12-26",
   "place": "DE",
   "known": "2024-12-20",
@@ -15,13 +15,25 @@
     { "lever": "highest_rate", "place": "DE", "from": 0.45, "to": 0.6, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
     { "lever": "extra_rate_from", "place": "DE", "from": "none", "to": 1000000, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
     { "lever": "extra_rate", "place": "DE", "from": "none", "to": 0.15, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
-    { "lever": "payment_per_person", "place": "DE", "from": "none", "to": 320, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" }
+    { "lever": "payment_per_person", "place": "DE", "from": "none", "to": 320, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "child_benefit_each_child", "place": "DE", "from": 250, "to": 379, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "basic_income_support_single", "place": "DE", "from": 563, "to": 813, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "basic_support_partner", "place": "DE", "from": 506, "to": 732, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW takes over the rates of Der Paritätische without printing the amount; looked up in that paper, page 9, figure 1" },
+    { "lever": "basic_support_child_14_to_17", "place": "DE", "from": 471, "to": 573, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW takes over the rates of Der Paritätische without printing the amount; looked up in that paper, page 9, figure 1" },
+    { "lever": "basic_support_child_6_to_13", "place": "DE", "from": 390, "to": 479, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW takes over the rates of Der Paritätische without printing the amount; looked up in that paper, page 9, figure 1" },
+    { "lever": "basic_support_child_under_6", "place": "DE", "from": 357, "to": 402, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "assumption: ZEW takes over the rates of Der Paritätische without printing the amount; looked up in that paper, page 9, figure 1" },
+    { "lever": "basic_support_floor_single", "place": "DE", "from": "none", "to": 1400, "unit": "euros a month", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" }
   ],
   "sources": {
     "zew": {
       "what": "Stichnoth and Hebsaker, Reformvorschläge der Parteien zur Bundestagswahl 2025, ZEW, page 11 of the PDF (printed 10); a rise is added to the amount of 2024",
       "published": "2025-01-17",
       "url": "https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf"
+    },
+    "paritaet": {
+      "what": "Der Paritätische, Regelbedarfe 2024: Fortschreibung der Paritätischen Regelbedarfsforderung, page 9, figure 1",
+      "published": "2023",
+      "url": "https://www.der-paritaetische.de/fileadmin/user_upload/Seiten/Presse/docs/expertise_regelsatzberechnung-2023.pdf"
     }
   }
 }

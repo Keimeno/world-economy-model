@@ -1,22 +1,22 @@
 <!-- Built by tools/build-index.mjs. Do not edit: change the notes and build again. -->
 # Research index
 
-418 notes, each on one source: what was found, what it means for our engine, and how far to trust it.
+431 notes, each on one source: what was found, what it means for our engine, and how far to trust it.
 Start with [WHAT-IT-MEANS.md](WHAT-IT-MEANS.md) for the short version. How to add a note: [HOW-TO-ADD.md](HOW-TO-ADD.md).
 
 ## Tables for code
 
 | File | Rows | What is in it |
 | --- | --- | --- |
-| [effects.csv](effects.csv) | 1023 | Policy lever, change, outcome, size of the effect with its range. In a backtest leave out every row with a `source_year` after the event |
-| [predicted-vs-actual.csv](predicted-vs-actual.csv) | 285 | What was predicted for an event and what happened |
-| [numbers.csv](numbers.csv) | 1212 | Every other key figure |
-| [datasets.csv](datasets.csv) | 43 | Data sources: coverage, detail, licence, access |
-| [models.csv](models.csv) | 40 | Existing models: scope, open or closed, tested or not |
-| [sources.csv](sources.csv) | 418 | Every source with its link |
-| [index.json](index.json) | 418 | All notes without their text |
+| [effects.csv](effects.csv) | 1049 | Policy lever, change, outcome, size of the effect with its range. In a backtest leave out every row with a `source_year` after the event |
+| [predicted-vs-actual.csv](predicted-vs-actual.csv) | 286 | What was predicted for an event and what happened |
+| [numbers.csv](numbers.csv) | 1229 | Every other key figure |
+| [datasets.csv](datasets.csv) | 44 | Data sources: coverage, detail, licence, access |
+| [models.csv](models.csv) | 41 | Existing models: scope, open or closed, tested or not |
+| [sources.csv](sources.csv) | 431 | Every source with its link |
+| [index.json](index.json) | 431 | All notes without their text |
 
-Effect sizes by area: who governs (275), AI (159), income tax (77), trade and tariffs (71), public spending and budgets (47), energy and climate (41), migration (30), interest rates, banks and money (29), business tax (28), minimum wage (27), robots and computers (27), housing and rents (26), unemployment benefits and cash (26), public investment (25), VAT and consumption taxes (20), places and firms (18), wealth, inheritance and property tax (18), family policy (16), rules and regulation (15), education and research (13), exchange rate (10), pensions and working time (10), job schemes and training (7), sanctions and bans (5), other (3).
+Effect sizes by area: who governs (275), AI (179), income tax (77), trade and tariffs (71), public spending and budgets (47), energy and climate (43), migration (30), interest rates, banks and money (29), business tax (28), minimum wage (27), robots and computers (27), housing and rents (26), unemployment benefits and cash (26), public investment (25), VAT and consumption taxes (20), places and firms (18), wealth, inheritance and property tax (18), family policy (16), rules and regulation (15), education and research (13), exchange rate (10), pensions and working time (10), job schemes and training (7), other (7), sanctions and bans (5).
 Look one up with `node tools/find.mjs --effects "minimum wage"`.
 
 ## By topic
@@ -25,13 +25,13 @@ Look one up with `node tools/find.mjs --effects "minimum wage"`.
 | --- | --- | --- |
 | [How good forecasts have been](forecast-record/_index.md) | 23 | [summary](forecast-record/_summary.md) |
 | [Scoring party programmes and governments](party-platforms/_index.md) | 31 | [summary](party-platforms/_summary.md) |
-| [Models of whole economies](macro-models/_index.md) | 24 | [summary](macro-models/_summary.md) |
+| [Models of whole economies](macro-models/_index.md) | 26 | [summary](macro-models/_summary.md) |
 | [Agent-based and household models](agent-and-household-models/_index.md) | 30 | [summary](agent-and-household-models/_summary.md) |
-| [AI and growth: scenarios and limits](ai-growth/_index.md) | 31 | [summary](ai-growth/_summary.md) |
-| [AI and jobs: what has been measured](ai-jobs/_index.md) | 33 | [summary](ai-jobs/_summary.md) |
+| [AI and growth: scenarios and limits](ai-growth/_index.md) | 36 | [summary](ai-growth/_summary.md) |
+| [AI and jobs: what has been measured](ai-jobs/_index.md) | 37 | [summary](ai-jobs/_summary.md) |
 | [Effect sizes: taxes, spending, work, pensions](policy-tax-work/_index.md) | 43 | [summary](policy-tax-work/_summary.md) |
-| [Effect sizes: trade, energy, housing, migration, money](policy-trade-energy-housing/_index.md) | 42 | [summary](policy-trade-energy-housing/_summary.md) |
-| [Past events: predicted against actual](past-events/_index.md) | 28 | [summary](past-events/_summary.md) |
+| [Effect sizes: trade, energy, housing, migration, money](policy-trade-energy-housing/_index.md) | 43 | [summary](policy-trade-energy-housing/_summary.md) |
+| [Past events: predicted against actual](past-events/_index.md) | 29 | [summary](past-events/_summary.md) |
 | [Regions, cities and districts](local-effects/_index.md) | 29 | [summary](local-effects/_summary.md) |
 | [Language models in forecasting and simulation](language-models/_index.md) | 33 | [summary](language-models/_summary.md) |
 | [Data we could use](data-sources/_index.md) | 40 | [summary](data-sources/_summary.md) |
@@ -55,21 +55,21 @@ Look one up with `node tools/find.mjs --effects "minimum wage"`.
 
 ### What happens to the economy and to jobs as AI grows?
 
-87 notes, mostly in [AI and jobs: what has been measured](ai-jobs/_index.md), [AI and growth: scenarios and limits](ai-growth/_index.md). To start with:
+96 notes, mostly in [AI and jobs: what has been measured](ai-jobs/_index.md), [AI and growth: scenarios and limits](ai-growth/_index.md). To start with:
 
 - [AI use in EU firms jumped from 20% to 32.5% in one year, with 47 points between first and last country](ai-jobs/ai-use-eu-firms.md) _(A, 2026)_
 - [By late 2026 AI shows up clearly in US investment and some prices, but hardly in productivity or jobs](ai-growth/ai-effect-on-us-economy-so-far-fed.md) _(B, 2026)_
 - [US official job projections get the direction right four times in five but barely beat assuming that nothing shifts](ai-jobs/us-job-projections-checked.md) _(A, 2026)_
-- [The same task formula with other published inputs gives ten times the AI gain](ai-growth/aghion-bunel-ai-growth-range.md) _(B, 2024)_
+- [AI and robots help least where the workforce is oldest](ai-growth/bis-ageing-meets-automation.md) _(B, 2026)_
 - [18% of US firms used AI around the turn of 2026, 32% weighted by staff, and only 2% of users cut jobs over it](ai-jobs/ai-use-us-firms.md) _(A, 2026)_
-- [Electric power raised factory productivity only 40 years after the first power station](ai-growth/electricity-took-40-years.md) _(B, 1990)_
+- [The same task formula with other published inputs gives ten times the AI gain](ai-growth/aghion-bunel-ai-growth-range.md) _(B, 2024)_
 - [US places hit by Chinese imports regained their jobs after 2010, the workers who were hit did not regain their pay](ai-jobs/china-shock-places-and-people.md) _(A, 2025)_
-- [Half a point more growth from AI slows the rise of US debt but does not stop it](ai-growth/ai-and-government-debt-furman.md) _(B, 2026)_
+- [Electric power raised factory productivity only 40 years after the first power station](ai-growth/electricity-took-40-years.md) _(B, 1990)_
 - [Five years after losing a steady job people earn about 10% less in Denmark and Sweden, about 30% less in Southern Europe](ai-jobs/job-loss-costs-by-country.md) _(A, 2023)_
 
 ### How close can predictions get?
 
-251 notes, mostly in [Past events: predicted against actual](past-events/_index.md), [How good forecasts have been](forecast-record/_index.md), [Models of whole economies](macro-models/_index.md). To start with:
+255 notes, mostly in [Past events: predicted against actual](past-events/_index.md), [How good forecasts have been](forecast-record/_index.md), [Models of whole economies](macro-models/_index.md). To start with:
 
 - [The US business tax cut of 2017 raised investment by about 11%, but pay by about $750 a year instead of the promised $4,000 to $9,000](past-events/us-tax-reform-2017.md) _(A, 2024)_
 - [Growth forecasts are close to right on average in normal years and 4 to 7 points too high in recession years](forecast-record/recessions-missed.md) _(A, 2014)_
@@ -83,7 +83,7 @@ Look one up with `node tools/find.mjs --effects "minimum wage"`.
 
 ### How fine can it go: world, country, region, household?
 
-129 notes, mostly in [Regions, cities and districts](local-effects/_index.md), [Agent-based and household models](agent-and-household-models/_index.md). To start with:
+131 notes, mostly in [Regions, cities and districts](local-effects/_index.md), [Agent-based and household models](agent-and-household-models/_index.md). To start with:
 
 - [Places hit by Chinese imports had not recovered nine years after the shock peaked](local-effects/china-shock-losses-last.md) _(A, 2021)_
 - [Comparable household files exist for 52 countries, but commercial use is forbidden](agent-and-household-models/lis-household-files.md) _(A, 2026)_
@@ -97,7 +97,7 @@ Look one up with `node tools/find.mjs --effects "minimum wage"`.
 
 ### How do we build it, and how fast can it run?
 
-176 notes, mostly in [Models of whole economies](macro-models/_index.md), [Agent-based and household models](agent-and-household-models/_index.md), [Lessons from other fields](other-fields/_index.md). To start with:
+183 notes, mostly in [Models of whole economies](macro-models/_index.md), [Agent-based and household models](agent-and-household-models/_index.md), [Lessons from other fields](other-fields/_index.md). To start with:
 
 - [Theory-based models forecast the US economy as well as the Fed's staff, and both are poor beyond the current quarter](macro-models/dsge-models-vs-simple-forecasts.md) _(A, 2010)_
 - [The same small model runs up to 160 times slower in plain Python than in compiled code](agent-and-household-models/agent-framework-speeds.md) _(B, 2026)_
@@ -111,7 +111,7 @@ Look one up with `node tools/find.mjs --effects "minimum wage"`.
 
 ### Which data do we need?
 
-86 notes, mostly in [Data we could use](data-sources/_index.md). To start with:
+87 notes, mostly in [Data we could use](data-sources/_index.md). To start with:
 
 - [Official surveys put AI use at a third of EU firms and a fifth of US firms](data-sources/ai-adoption-surveys.md) _(A, 2026)_
 - [The BIS fills the gaps on credit, house prices and central bank rates](data-sources/bis-statistics.md) _(A, 2026)_
