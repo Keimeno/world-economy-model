@@ -17,7 +17,11 @@ do it, and what will happen to Germany and its people?
 - **Is it enough?** After 45 years at average pay the pension is about as high as the poverty threshold for one person living alone, and 320 to 730 euros a month short of 70% of the last net pay:
   [typical lives](views/PENSION-LIVES.md).
 - **How sure is it?** Our middle is not better than the government's. Both were too pessimistic for twenty years: rates came out lower, pensions higher.
-- **Still open:** what would change it, one lever at a time, and the same people under the rules of other countries.
+- **What would change it?** [Nineteen questions](views/WHAT-IF.md), each against today's law. The labour ministry's draft of November 2026 lowers the contribution rate by about 0.4 points in 2040 and 1.0 in 2060. A level of
+  48% for good costs the federal budget about 18 billion euros a year in 2040. No single lever that we tried holds the rate at today's 18.6%.
+- **What do others do?** [Six systems, the same lives](views/COUNTRIES.md): somebody born in 1980 with average pay gets a first pension of about 41% of the last pay in Germany, 58% in France, 71% in Denmark (at 71 and a half),
+  72% in Sweden, 75% in Austria and 81% in the Netherlands. Part of that is funded and paid for with higher contributions.
+- **Still open:** private savings in the typical lives, and why the Council of Economic Experts has about 0.2 points more in 2040 than we can explain.
 
 ### Broken into parts we can calculate
 
@@ -57,13 +61,13 @@ So the pressure is real and mostly known. **In past forecasts for Germany the la
 | 2 | Work: who works, how much, at what pay | paths from outside: official, low, high | built |
 | 3 | Pension rules: points, pension value, sustainability factor, floor, subsidy | exact, it is law | built, right to the cent since 2005 |
 | 4 | Money: contributions in, pensions out, reserve, federal money | exact bookkeeping | built |
-| 5 | Lives: pension, tax, health contributions and savings of typical people | exact rules | built for statutory pension, contributions and tax; savings missing |
-| 6 | Other countries' rules on the same people | exact rules, simplified | OECD figures; rules to add |
+| 5 | Lives: pension, tax, health contributions and savings of typical people | exact rules | built for statutory pension, contributions, tax and benefits; savings missing |
+| 6 | Other countries' rules on the same people | exact rules, simplified | built for Austria, the Netherlands, France, Sweden and Denmark |
 
 **Countries to compare:** Austria (nearly everybody in one system), Sweden (accounts that adjust by themselves), the Netherlands
 (large funded part), Denmark (retirement age follows life expectancy), France, the United States and Japan, which is older.
 
-**How we know it works** (state of 26 December 2026: 1 passed for the pension value, 2 open, 3 made)
+**How we know it works** (state of 26 December 2026: 1 passed for the pension value, 2 passed for four of five countries, 3 made)
 
 1. **The law part against every year.** Fed with the real pay, jobs and people, it has to give the yearly rise of the pension value since 2005 within 0.1 points, and the
    contribution rate in the years in which no law fixed it. A [first try](backtests/design-checks/pension_formula.py) with two inputs, average pay and contribution rate, is
@@ -75,9 +79,18 @@ So the pressure is real and mostly known. **In past forecasts for Germany the la
 Foreseeing the 18.6% of 2025 proves nothing: it is one number, and the law had fixed its minimum. How far the government's yearly reports and our people forecast were off is
 shown, without a pass mark.
 
+## The other questions, answered on 26 December 2026
+
+2. **What does a party's programme change for my household, and for the state?** [Seven programmes of 2025](views/PROGRAMMES.md), read by two blind readers each, for eight households, the income tax and pensions. Where a programme names its
+   numbers, we come within 5% of the institutes. Where it gives only a direction, the text leaves most of it open. For one household by the reading of ZEW: [households](views/HOUSEHOLDS.md).
+3. **What does AI do to jobs, pay and the state's income, to software engineers and office workers, and to poorer and richer countries?** Scenarios from published studies: [short answers](views/answers/README.md).
+4. **What happens to Germany when the US economy falls, a war starts or a trade route closes?** [Scenarios](views/answers/germany-us-slump-war-trade-route.md).
+5. **How do pensions, AI and migration work together: do robots pay the pensions?** [Not by themselves](views/answers/do-robots-pay-the-pensions.md).
+
+None of the answers 3 to 5 is a forecast. Our own tests found no effect of technology or of a foreign shock that helps to say beforehand what will happen ([experiments](experiments/README.md)).
+
 ## Next in line
 
-2. What does a party's programme change for my household? Germany first.
-3. What does AI do to jobs, pay and the state's income, by country?
-4. What happens to Germany when the US economy falls, a war starts or a trade route closes?
-5. How do pensions, AI and migration work together: do robots pay the pensions?
+6. The same programmes read by people instead of language models.
+7. What does a new law of 2027 change, as soon as it is published: pensions, taxes, benefits.
+8. Which prediction was right? The pension value of July 2027 is known by May 2027.

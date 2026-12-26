@@ -1,0 +1,170 @@
+institute,party,part,change,what_is_in_it,behaviour,law_compared,incomes_of,doc,page,adds_up,quote,note
+zew,afd,total,-97,basic allowance; work expenses; child allowance; end of the surcharge; saver allowance; split among all family members,none,2024,2024,zew-2025,56,total,table,"number stands in a chart (figure 42) and is read twice; the chart draws relief to the right, sign turned by us; contents from page 10; changes of benefits that follow from the tax are inside; only income tax, surcharge, children and saver allowance are in it"
+zew,bsw,total,4,income tax curve; income from capital by the curve; minimum wage; wealth tax,none,2024,2024,zew-2025,56,total,table,"number stands in a chart (figure 42) and is read twice; the chart draws relief to the right, sign turned by us; contents from page 12; changes of benefits that follow from the tax are inside; the press release says ""almost four"""
+zew,cdu-csu,total,-47,income tax curve; end of the surcharge; single parents; child allowance and child benefit,none,2024,2024,zew-2025,56,total,table,"number stands in a chart (figure 42) and is read twice; the chart draws relief to the right, sign turned by us; contents from page 7; changes of benefits that follow from the tax are inside; nothing else is in it, so this total is income tax with surcharge and children"
+zew,die-linke,total,46,income tax curve; income from capital by the curve; wealth tax; basic support; child benefit; climate payment,none,2024,2024,zew-2025,56,total,table,"number stands in a chart (figure 42) and is read twice; the chart draws relief to the right, sign turned by us; contents from page 11; changes of benefits that follow from the tax are inside; 108 of it is a wealth tax sum taken over from the party (page 11)"
+zew,die-linke,wealth tax,108,wealth tax as the party describes it,none,,,zew-2025,11,no,mit 108 Mrd. Euro an. Wir übernehmen diese Schätzung,"estimate of the party, not of ZEW; inside the total of 46"
+zew,fdp,total,-116,income tax curve; end of the surcharge; saver allowance; end of housing benefit; basic support; climate payment,none,2024,2024,zew-2025,56,total,table,"number stands in a chart (figure 42) and is read twice; the chart draws relief to the right, sign turned by us; contents from page 9; changes of benefits that follow from the tax are inside"
+zew,gruene,total,4,income tax curve with surcharge; work expenses; income from capital by the curve; tax credit and basic support; tax on billionaires; minimum wage; climate payment,none,2024,2024,zew-2025,56,total,table,"number stands in a chart (figure 42) and is read twice; the chart draws relief to the right, sign turned by us; contents from page 8; changes of benefits that follow from the tax are inside; the press release says ""over four"""
+zew,gruene,wealth tax,6,worldwide tax on billionaires,none,,,zew-2025,8,no,Aufkommensschätzung von 6 Mrd. Euro pro Jahr,"figure from a newspaper, not from ZEW; inside the total of 4"
+zew,spd,total,1,income tax curve; allowance of the surcharge; income from capital by the curve; wealth tax; minimum wage; climate payment,none,2024,2024,zew-2025,56,total,table,"number stands in a chart (figure 42) and is read twice; the chart draws relief to the right, sign turned by us; contents from page 6; changes of benefits that follow from the tax are inside; the press release says ""over one"""
+ifo,afd,total,-154.6,"all modelled proposals on taxes, contributions and benefits together; which ones is only in the paper",none,,,ifo-press-punk,page 2 of the article,total,"Bei der AfD wären es 154,6 Milliarden Euro","the ifo paper itself could not be opened; the article names zeit.de, partner of ifo, as source; web.de prints ""almost 155"""
+ifo,afd,total,-144,"all modelled proposals on taxes, contributions and benefits together; which ones is only in the paper",working hours,,,afd-letter,3,no,Gesamtbetrag von rd. 144 Mrd. Euro mit Anpassung,the ifo paper itself could not be opened; quoted by the party; the copy of the ifo chart on page 17 shows about -145
+ifo,bsw,total,-199,"all modelled proposals on taxes, contributions and benefits together; which ones is only in the paper",none,,,ifo-press-web,1,total,knapp 199 Milliarden Euro beim BSW,"the ifo paper itself could not be opened; ""almost"" 199"
+ifo,cdu-csu,total,-96.7,"all modelled proposals on taxes, contributions and benefits together; which ones is only in the paper",none,,,ifo-press-punk,page 2 of the article,total,"und bei der CDU 96,7 Milliarden Euro",the ifo paper itself could not be opened; the press release of ifo prints 97 (ifo-release)
+ifo,die-linke,total,,"all modelled proposals on taxes, contributions and benefits together; which ones is only in the paper",none,,,ifo-press-web,1,total,Das führt zu deutlichen Mehreinnahmen des Staates,the ifo paper itself could not be opened; no number found in print; the copy of the ifo chart shows about +49 before reactions and next to nothing after (chart-read.csv)
+ifo,fdp,total,-141.7,"all modelled proposals on taxes, contributions and benefits together; which ones is only in the paper",none,,,ifo-press-punk,page 2 of the article,total,"bei der FDP 141,7 Milliarden Euro",the ifo paper itself could not be opened; the press release of ifo prints 142 (ifo-release)
+ifo,gruene,total,-2.5,"all modelled proposals on taxes, contributions and benefits together; which ones is only in the paper",none,,,ifo-press-web,1,total,"von 2,5 Milliarden Euro bei den Grünen",the ifo paper itself could not be opened
+ifo,spd,total,-8.4,"all modelled proposals on taxes, contributions and benefits together; which ones is only in the paper",none,,,ifo-press-web,1,total,"von 8,4 Milliarden Euro jährlich bei der SPD",the ifo paper itself could not be opened
+diw,afd,total,-181.2,all tax proposals and the few benefits and contributions listed in the rows of this party,none,2025,2025,diw-2025,2,total,table,"same number in diw-2025-table, sheet AfD, row 26"
+diw,afd,comes back after reactions,32.1,part of the total that DIW expects to come back,"working hours, spending, saving, investment, tax planning",2025,2025,diw-2025,2,no,table,"money for the state on top of the total; ""rather uncertain"", ""a rough orientation"" (page 3)"
+diw,afd,solidarity surcharge,-12.5,surcharge abolished,none,2025,2025,diw-2025-table,"sheet AfD, row 9",yes,table,"second round as printed: -30% of it; DIW does not say what it counts, but only the surcharge on all taxes is that large: 13.0 in 2025, of which persons pay 7.8 on income tax (bmf-2026, pages 12 and 66)"
+diw,afd,income tax curve,-24.0,basic allowance 15000 euros,none,2025,2025,diw-2025-table,"sheet AfD, row 10",yes,table,second round as printed: -25% of it; only the basic allowance is named; other points of the curve are not mentioned
+diw,afd,bracket creep,-5.5,"curve, allowances and deductions follow prices automatically",none,2025,2025,diw-2025-table,"sheet AfD, row 11",yes,table,second round as printed: -20% of it
+diw,afd,split among family members,-21.0,unlimited,none,2025,2025,diw-2025-table,"sheet AfD, row 12",yes,table,second round as printed: -15% of it; the cell holds -21.021
+diw,afd,company taxes: rate,-21.6,tax rate of corporations 24%,none,2025,2025,diw-2025-table,"sheet AfD, row 13",yes,table,second round as printed: -40% of it
+diw,afd,capital income,-1.5,saver allowance 2000 instead of 1000 euros,none,2025,2025,diw-2025-table,"sheet AfD, row 14",yes,table,second round as printed: -10% of it
+diw,afd,simpler tax law,-10.0,not described further,none,2025,2025,diw-2025-table,"sheet AfD, row 15",yes,table,second round as printed: -30% of it
+diw,afd,property transfer tax,-6.5,none for own homes,none,2025,2025,diw-2025-table,"sheet AfD, row 16",yes,table,second round as printed: -10% of it
+diw,afd,property tax,-16.2,abolished,none,2025,2025,diw-2025-table,"sheet AfD, row 17",yes,table,second round as printed: -10% of it; the cell holds -16.196
+diw,afd,local surcharge on income and corporation tax,16.2,replaces the property tax,none,2025,2025,diw-2025-table,"sheet AfD, row 18",yes,table,second round as printed: -30% of it; the cell holds 16.196
+diw,afd,inheritance tax,-10.1,abolished,none,2025,2025,diw-2025-table,"sheet AfD, row 19",yes,table,second round as printed: -20% of it
+diw,afd,broadcasting fee,-9.0,abolished,none,2025,2025,diw-2025-table,"sheet AfD, row 20",yes,table,second round as printed: -10% of it
+diw,afd,value added tax,-4.3,7% on meals in restaurants,none,2025,2025,diw-2025-table,"sheet AfD, row 21",yes,table,second round as printed: -10% of it; the cell holds -4.286
+diw,afd,carbon price,-22.1,"abolished, European and national",none,2025,2025,diw-2025-table,"sheet AfD, row 22",yes,table,second round as printed: -10% of it
+diw,afd,energy and electricity tax,-20.5,both at the EU minimum,none,2025,2025,diw-2025-table,"sheet AfD, row 23",yes,table,second round as printed: -10% of it; the cell holds -20.469
+diw,afd,payment for newborns,-12.6,"20000 euros, set against pension contributions",none,2025,2025,diw-2025-table,"sheet AfD, row 24",yes,table,second round as printed: -10% of it
+diw,cdu-csu,total,-110.6,all tax proposals and the few benefits and contributions listed in the rows of this party,none,2025,2025,diw-2025,2,total,table,"same number in diw-2025-table, sheet Union, row 24"
+diw,cdu-csu,comes back after reactions,31.3,part of the total that DIW expects to come back,"working hours, spending, saving, investment, tax planning",2025,2025,diw-2025,2,no,table,"money for the state on top of the total; ""rather uncertain"", ""a rough orientation"" (page 3)"
+diw,cdu-csu,solidarity surcharge,-12.5,surcharge abolished,none,2025,2025,diw-2025-table,"sheet Union, row 9",yes,table,"second round as printed: -30% of it; DIW does not say what it counts, but only the surcharge on all taxes is that large: 13.0 in 2025, of which persons pay 7.8 on income tax (bmf-2026, pages 12 and 66)"
+diw,cdu-csu,income tax curve,-37.5,rate at the start of the second zone 20%; top rate from 80000 euros,none,2025,2025,diw-2025-table,"sheet Union, row 10",yes,table,second round as printed: -30% of it; ZEW quotes 21% from an earlier version of the same author
+diw,cdu-csu,bracket creep,-5.5,"curve, allowances and deductions follow prices automatically",none,2025,2025,diw-2025-table,"sheet Union, row 11",yes,table,second round as printed: -20% of it
+diw,cdu-csu,company taxes: rate,-18.0,tax rate of corporations 25%,none,2025,2025,diw-2025-table,"sheet Union, row 12",yes,table,second round as printed: -40% of it
+diw,cdu-csu,company taxes: rules,-7.0,easier write-offs and use of losses,none,2025,2025,diw-2025-table,"sheet Union, row 13",yes,table,second round as printed: -50% of it
+diw,cdu-csu,commuter allowance,-2.3,0.10 euros more for each kilometre,none,2025,2025,diw-2025-table,"sheet Union, row 14",yes,table,second round as printed: -15% of it
+diw,cdu-csu,inheritance tax,-1.2,personal allowances 50% higher,none,2025,2025,diw-2025-table,"sheet Union, row 15",yes,table,second round as printed: -5% of it
+diw,cdu-csu,property transfer tax,-4.5,"allowance for the first home, 250000 euros an adult, 150000 a child",none,2025,2025,diw-2025-table,"sheet Union, row 16",yes,table,second round as printed: -10% of it
+diw,cdu-csu,value added tax,-4.3,7% on meals in restaurants,none,2025,2025,diw-2025-table,"sheet Union, row 17",yes,table,second round as printed: -10% of it; the cell holds -4.286
+diw,cdu-csu,electricity tax and grid fees,-11.5,both lowered,none,2025,2025,diw-2025-table,"sheet Union, row 18",yes,table,second round as printed: -15% of it
+diw,cdu-csu,child care and household services,-2.0,higher deductions,none,2025,2025,diw-2025-table,"sheet Union, row 19",yes,table,second round as printed: -15% of it
+diw,cdu-csu,overtime,-0.9,extra pay for overtime of full-time workers free of tax,none,2025,2025,diw-2025-table,"sheet Union, row 20",yes,table,second round as printed: -25% of it
+diw,cdu-csu,work past the pension age,-2.2,2000 euros of pay a month free of tax,none,2025,2025,diw-2025-table,"sheet Union, row 21",yes,table,second round as printed: -40% of it
+diw,cdu-csu,savings for children,-1.2,10 euros a month paid in for children from 6 to 18,none,2025,2025,diw-2025-table,"sheet Union, row 22",yes,table,second round as printed: -5% of it
+diw,fdp,total,-188.3,all tax proposals and the few benefits and contributions listed in the rows of this party,none,2025,2025,diw-2025,2,total,table,"same number in diw-2025-table, sheet FDP, row 23"
+diw,fdp,comes back after reactions,49.0,part of the total that DIW expects to come back,"working hours, spending, saving, investment, tax planning",2025,2025,diw-2025,2,no,table,"money for the state on top of the total; ""rather uncertain"", ""a rough orientation"" (page 3)"
+diw,fdp,solidarity surcharge,-12.5,surcharge abolished,none,2025,2025,diw-2025-table,"sheet FDP, row 9",yes,table,"second round as printed: -30% of it; DIW does not say what it counts, but only the surcharge on all taxes is that large: 13.0 in 2025, of which persons pay 7.8 on income tax (bmf-2026, pages 12 and 66)"
+diw,fdp,income tax curve,-92.0,"as printed: rate at the start of the second zone 21%, top rate from 80000 euros",none,2025,2025,diw-2025-table,"sheet FDP, row 10",yes,table,"second round as printed: -25% of it; the words are those of the CDU/CSU sheet and fit neither the amount nor the programme (top rate from 96600), so probably a copying error of DIW"
+diw,fdp,bracket creep,-5.5,"curve, allowances and deductions follow prices automatically",none,2025,2025,diw-2025-table,"sheet FDP, row 11",yes,table,second round as printed: -20% of it
+diw,fdp,company taxes: rate,-21.6,tax rate of corporations 24%,none,2025,2025,diw-2025-table,"sheet FDP, row 12",yes,table,second round as printed: -40% of it
+diw,fdp,company taxes: rules,-16.0,easier write-offs and use of losses; interest on own capital,none,2025,2025,diw-2025-table,"sheet FDP, row 13",yes,table,second round as printed: -50% of it
+diw,fdp,capital income,-1.5,gains from shares free of tax again after a holding period,none,2025,2025,diw-2025-table,"sheet FDP, row 14",yes,table,second round as printed: -10% of it
+diw,fdp,rental income,-1.5,simpler rules for renting out,none,2025,2025,diw-2025-table,"sheet FDP, row 15",yes,table,second round as printed: -10% of it
+diw,fdp,property transfer tax,-6.0,allowance of 500000 euros for a home,none,2025,2025,diw-2025-table,"sheet FDP, row 16",yes,table,second round as printed: -10% of it
+diw,fdp,value added tax,-4.3,7% on meals in restaurants,none,2025,2025,diw-2025-table,"sheet FDP, row 17",yes,table,second round as printed: -10% of it; the cell holds -4.286
+diw,fdp,electricity tax and grid fees,-5.5,electricity tax at the EU minimum,none,2025,2025,diw-2025-table,"sheet FDP, row 18",yes,table,second round as printed: -15% of it
+diw,fdp,climate payment,-11.4,136 euros a year for everybody,none,2025,2025,diw-2025-table,"sheet FDP, row 19",yes,table,second round as printed: -10% of it; the cell holds -11.442
+diw,fdp,car tax,-9.6,abolished,none,2025,2025,diw-2025-table,"sheet FDP, row 20",yes,table,second round as printed: -10% of it
+diw,fdp,overtime,-0.9,extra pay for overtime of full-time workers free of tax,none,2025,2025,diw-2025-table,"sheet FDP, row 21",yes,table,second round as printed: -25% of it
+diw,gruene,total,-39.4,all tax proposals and the few benefits and contributions listed in the rows of this party,none,2025,2025,diw-2025,2,total,table,"same number in diw-2025-table, sheet Gruene, row 31"
+diw,gruene,comes back after reactions,20.4,part of the total that DIW expects to come back,"working hours, spending, saving, investment, tax planning",2025,2025,diw-2025,2,no,table,"money for the state on top of the total; ""rather uncertain"", ""a rough orientation"" (page 3)"
+diw,gruene,solidarity surcharge,-1.7,surcharge built into the income tax curve,none,2025,2025,diw-2025-table,"sheet Gruene, row 9",yes,table,second round as printed: -30% of it; on income tax only; the part on corporation tax is a row of its own
+diw,gruene,income tax curve,-10.0,"basic allowance 1200 euros higher, 13296 euros",none,2025,2025,diw-2025-table,"sheet Gruene, row 10",yes,table,second round as printed: -25% of it
+diw,gruene,work expenses,-1.6,flat deduction 1500 euros,none,2025,2025,diw-2025-table,"sheet Gruene, row 11",yes,table,second round as printed: -25% of it; the cell holds -1.62
+diw,gruene,couples' splitting,11.0,"new marriages taxed one by one, basic allowance can be handed over",none,2025,2025,diw-2025-table,"sheet Gruene, row 13",yes,table,"second round as printed: 20% of it; printed in brackets; ""long-run reform"""
+diw,gruene,family benefits paid from it,-11.0,the money from the splitting goes to families,none,2025,2025,diw-2025-table,"sheet Gruene, row 14",yes,table,second round as printed: -10% of it; printed in brackets
+diw,gruene,solidarity surcharge on corporation tax,-2.4,abolished,none,2025,2025,diw-2025-table,"sheet Gruene, row 15",yes,table,second round as printed: -40% of it
+diw,gruene,investment premium,-26.0,10% on equipment,none,2025,2025,diw-2025-table,"sheet Gruene, row 16",yes,table,second round as printed: -50% of it
+diw,gruene,company cars,1.0,stricter tax,none,2025,2025,diw-2025-table,"sheet Gruene, row 17",yes,table,second round as printed: -10% of it
+diw,gruene,capital income,1.5,flat tax ends; 60% of dividends counted; costs can be deducted,none,2025,2025,diw-2025-table,"sheet Gruene, row 18",yes,table,second round as printed: -10% of it
+diw,gruene,property sales,7.5,tax breaks for property end,none,2025,2025,diw-2025-table,"sheet Gruene, row 19",yes,table,second round as printed: -10% of it
+diw,gruene,property transfer tax,1.0,limits on share deals,none,2025,2025,diw-2025-table,"sheet Gruene, row 20",yes,table,second round as printed: -20% of it
+diw,gruene,inheritance tax,5.0,reform of the rules for firms,none,2025,2025,diw-2025-table,"sheet Gruene, row 21",yes,table,second round as printed: -20% of it
+diw,gruene,wealth tax,5.0,"at least 2% on net wealth above 1 billion US dollars, income tax set against it",none,2025,2025,diw-2025-table,"sheet Gruene, row 22",yes,table,second round as printed: -40% of it
+diw,gruene,electricity tax and grid fees,-11.5,electricity tax at the EU minimum; lower grid fees,none,2025,2025,diw-2025-table,"sheet Gruene, row 23",yes,table,second round as printed: -15% of it
+diw,gruene,climate payment,-5.7,136 euros a year for people with low and middle incomes,none,2025,2025,diw-2025-table,"sheet Gruene, row 24",yes,table,second round as printed: -10% of it; the cell holds -5.721
+diw,gruene,contributions: small jobs,-1.0,reform of contributions for minijobs,none,2025,2025,diw-2025-table,"sheet Gruene, row 25",yes,table,second round as printed: -30% of it
+diw,gruene,parental benefit,-0.5,"at least 400, at most 2400 euros",none,2025,2025,diw-2025-table,"sheet Gruene, row 26",yes,table,second round as printed: -10% of it
+diw,gruene,contributions: health and care,6.4,everybody and all taxable income covered,none,2025,2025,diw-2025-table,"sheet Gruene, row 28",yes,table,second round as printed: -10% of it; the cell holds 6.364
+diw,gruene,"contributions: health and care, lower rate",-6.4,rate 2 points lower,none,2025,2025,diw-2025-table,"sheet Gruene, row 29",yes,table,second round as printed: -30% of it; the cell holds -6.364
+diw,spd,total,-11.4,all tax proposals and the few benefits and contributions listed in the rows of this party,none,2025,2025,diw-2025,2,total,table,"same number in diw-2025-table, sheet SPD, row 20"
+diw,spd,comes back after reactions,3.1,part of the total that DIW expects to come back,"working hours, spending, saving, investment, tax planning",2025,2025,diw-2025,2,no,table,"money for the state on top of the total; ""rather uncertain"", ""a rough orientation"" (page 3)"
+diw,spd,income tax curve and solidarity surcharge,-12.6,basic allowance and start of the second zone 1446 euros higher; top rate 45%; highest rate 47% from 210000 euros; surcharge from 77200 euros of taxable income,none,2025,2025,diw-2025-table,"sheet SPD, row 9",yes,table,second round as printed: -25% of it; curve and surcharge are printed in one number only
+diw,spd,investment premium,-12.0,10% on equipment without vehicles,none,2025,2025,diw-2025-table,"sheet SPD, row 10",yes,table,second round as printed: -50% of it
+diw,spd,property sales,6.0,gains from selling property taxed,none,2025,2025,diw-2025-table,"sheet SPD, row 11",yes,table,second round as printed: -10% of it
+diw,spd,capital income,1.5,flat tax ends; 60% of dividends counted; costs can be deducted,none,2025,2025,diw-2025-table,"sheet SPD, row 12",yes,table,second round as printed: -10% of it
+diw,spd,financial transaction tax,2.0,0.2% on trade in shares of large companies,none,2025,2025,diw-2025-table,"sheet SPD, row 13",yes,table,second round as printed: -10% of it
+diw,spd,inheritance tax,4.5,at least 15% on large firms; personal allowances 25% higher,none,2025,2025,diw-2025-table,"sheet SPD, row 14",yes,table,second round as printed: -25% of it
+diw,spd,wealth tax,15.0,"at least 2% on net wealth above 100 million euros, income tax set against it",none,2025,2025,diw-2025-table,"sheet SPD, row 15",yes,table,second round as printed: -40% of it
+diw,spd,value added tax,-4.7,5% on food,none,2025,2025,diw-2025-table,"sheet SPD, row 16",yes,table,second round as printed: -10% of it
+diw,spd,parental benefit,-2.3,up to 18 months if both take at least 6,none,2025,2025,diw-2025-table,"sheet SPD, row 17",yes,table,second round as printed: -10% of it
+diw,spd,electricity tax and grid fees,-8.8,grid fees halved; low electricity tax for industry stays,none,2025,2025,diw-2025-table,"sheet SPD, row 18",yes,table,second round as printed: -15% of it
+iw,afd,total,-181,all tax proposals in the rows of this party,none,2025,,iw-2025,8,total,table,"table 2-1; year of incomes not said for this table; ""all tax plans at once and in full"" (page 7)"
+iw,afd,income tax with child benefit,-95,"curve, allowances, child benefit; also proposals not simulated, such as overtime, pensioners, commuter allowance",none,2025,,iw-2025,8,yes,table,
+iw,afd,company taxes,-17,corporation tax and local business tax,none,2025,,iw-2025,8,yes,table,
+iw,afd,solidarity surcharge,-13,surcharge,none,2025,,iw-2025,8,yes,table,"IW does not say what it counts, but only the surcharge on all taxes is that large: 13.0 in 2025, of which persons pay 7.8 on income tax (bmf-2026, pages 12 and 66)"
+iw,afd,value added tax,-5,lower rates,none,2025,,iw-2025,8,yes,table,
+iw,afd,electricity tax and grid fees,-5,electricity tax and grid fees,none,2025,,iw-2025,8,yes,table,
+iw,afd,capital income,-2,"flat tax on capital income, saver allowance",none,2025,,iw-2025,8,yes,table,
+iw,afd,inheritance tax,-10,inheritance tax,none,2025,,iw-2025,8,yes,table,
+iw,afd,air traffic tax,-2,tax on flights or on aviation fuel,none,2025,,iw-2025,8,yes,table,
+iw,afd,property tax,-16,abolished,none,2025,,iw-2025,8,yes,table,
+iw,afd,carbon price,-16,abolished,none,2025,,iw-2025,8,yes,table,
+iw,bsw,total,-85,all tax proposals in the rows of this party,none,2025,,iw-2025,8,total,table,"table 2-1; year of incomes not said for this table; ""all tax plans at once and in full"" (page 7)"
+iw,bsw,income tax with child benefit,-73,"curve, allowances, child benefit; also proposals not simulated, such as overtime, pensioners, commuter allowance",none,2025,,iw-2025,8,yes,table,which of the two readings of BSW is meant is not said; -73 is near reading I in figure 4-1
+iw,bsw,value added tax,-16,lower rates,none,2025,,iw-2025,8,yes,table,
+iw,bsw,electricity tax and grid fees,-5,electricity tax and grid fees,none,2025,,iw-2025,8,yes,table,
+iw,bsw,capital income,7,"flat tax on capital income, saver allowance",none,2025,,iw-2025,8,yes,table,
+iw,bsw,inheritance tax,3,inheritance tax,none,2025,,iw-2025,8,yes,table,
+iw,bsw,wealth tax,15,wealth tax and levy on wealth,none,2025,,iw-2025,8,yes,table,
+iw,bsw,carbon price,-16,abolished,none,2025,,iw-2025,8,yes,table,
+iw,cdu-csu,total,-94,all tax proposals in the rows of this party,none,2025,,iw-2025,8,total,table,"table 2-1; year of incomes not said for this table; ""all tax plans at once and in full"" (page 7)"
+iw,cdu-csu,income tax with child benefit,-46,"curve, allowances, child benefit; also proposals not simulated, such as overtime, pensioners, commuter allowance",none,2025,,iw-2025,8,yes,table,
+iw,cdu-csu,company taxes,-20,corporation tax and local business tax,none,2025,,iw-2025,8,yes,table,
+iw,cdu-csu,solidarity surcharge,-13,surcharge,none,2025,,iw-2025,8,yes,table,"IW does not say what it counts, but only the surcharge on all taxes is that large: 13.0 in 2025, of which persons pay 7.8 on income tax (bmf-2026, pages 12 and 66)"
+iw,cdu-csu,value added tax,-4,lower rates,none,2025,,iw-2025,8,yes,table,
+iw,cdu-csu,electricity tax and grid fees,-10,electricity tax and grid fees,none,2025,,iw-2025,8,yes,table,
+iw,cdu-csu,inheritance tax,-1,inheritance tax,none,2025,,iw-2025,8,yes,table,
+iw,cdu-csu,income tax curve,-38,flatter curve alone,none,2025,,iwd-2025,3,no,hätten die Steuerzahler schätzungsweise 38 Milliarden Euro mehr zur Verfügung,inside the -46 of table 2-1
+iw,cdu-csu,"overtime, work past the pension age, restaurants",-10,three proposals together,none,2025,,iwd-2025,3,no,all diese Maßnahmen würden weitere 10 Milliarden Euro kosten,overlaps two rows of table 2-1: income tax and value added tax
+iw,cdu-csu,company taxes and solidarity surcharge,-30,"lower corporation tax, end of the surcharge, better write-offs",none,2025,,iwd-2025,3,no,Mindereinnahmen von mehr als 30 Milliarden Euro,"""more than"" 30; -20 and -13 in table 2-1"
+iw,die-linke,total,169,all tax proposals in the rows of this party,none,2025,,iw-2025,8,total,table,"table 2-1; year of incomes not said for this table; ""all tax plans at once and in full"" (page 7)"
+iw,die-linke,income tax with child benefit,-37,"curve, allowances, child benefit; also proposals not simulated, such as overtime, pensioners, commuter allowance",none,2025,,iw-2025,8,yes,table,
+iw,die-linke,company taxes,78,corporation tax and local business tax,none,2025,,iw-2025,8,yes,table,
+iw,die-linke,value added tax,-30,lower rates,none,2025,,iw-2025,8,yes,table,
+iw,die-linke,electricity tax and grid fees,-5,electricity tax and grid fees,none,2025,,iw-2025,8,yes,table,
+iw,die-linke,capital income,7,"flat tax on capital income, saver allowance",none,2025,,iw-2025,8,yes,table,
+iw,die-linke,inheritance tax,17,inheritance tax,none,2025,,iw-2025,8,yes,table,
+iw,die-linke,wealth tax,123,wealth tax and levy on wealth,none,2025,,iw-2025,8,yes,table,
+iw,die-linke,climate payment,-28,payment for each person,none,2025,,iw-2025,8,yes,table,
+iw,die-linke,air traffic tax,8,tax on flights or on aviation fuel,none,2025,,iw-2025,8,yes,table,
+iw,die-linke,financial transaction tax,36,new tax,none,2025,,iw-2025,8,yes,table,
+iw,fdp,total,-155,all tax proposals in the rows of this party,none,2025,,iw-2025,8,total,table,"table 2-1; year of incomes not said for this table; ""all tax plans at once and in full"" (page 7)"
+iw,fdp,income tax with child benefit,-97,"curve, allowances, child benefit; also proposals not simulated, such as overtime, pensioners, commuter allowance",none,2025,,iw-2025,8,yes,table,"iwd ascribes 97 to the flatter curve alone (iwd-2025, page 4)"
+iw,fdp,company taxes,-20,corporation tax and local business tax,none,2025,,iw-2025,8,yes,table,
+iw,fdp,solidarity surcharge,-13,surcharge,none,2025,,iw-2025,8,yes,table,"IW does not say what it counts, but only the surcharge on all taxes is that large: 13.0 in 2025, of which persons pay 7.8 on income tax (bmf-2026, pages 12 and 66)"
+iw,fdp,value added tax,-4,lower rates,none,2025,,iw-2025,8,yes,table,
+iw,fdp,electricity tax and grid fees,-5,electricity tax and grid fees,none,2025,,iw-2025,8,yes,table,
+iw,fdp,capital income,-1,"flat tax on capital income, saver allowance",none,2025,,iw-2025,8,yes,table,
+iw,fdp,inheritance tax,-1,inheritance tax,none,2025,,iw-2025,8,yes,table,
+iw,fdp,climate payment,-12,payment for each person,none,2025,,iw-2025,8,yes,table,
+iw,fdp,air traffic tax,-2,tax on flights or on aviation fuel,none,2025,,iw-2025,8,yes,table,
+iw,fdp,income tax curve,-97,flatter curve in steps,none,2025,,iwd-2025,4,no,die Belastung der Steuerzahler um insgesamt rund 97 Milliarden Euro reduzieren,"the same -97 as the row ""income tax with child benefit"" of table 2-1"
+iw,gruene,total,-51,all tax proposals in the rows of this party,none,2025,,iw-2025,8,total,table,"table 2-1; year of incomes not said for this table; ""all tax plans at once and in full"" (page 7)"
+iw,gruene,income tax with child benefit,-13,"curve, allowances, child benefit; also proposals not simulated, such as overtime, pensioners, commuter allowance",none,2025,,iw-2025,8,yes,table,
+iw,gruene,investment premium,-20,premium for investment by firms,none,2025,,iw-2025,8,yes,table,
+iw,gruene,solidarity surcharge,-7,surcharge,none,2025,,iw-2025,8,yes,table,"surcharge is built into the curve; what the -7 counts is not said; it is near the 7.8 that persons pay on income tax in 2025 (bmf-2026, page 66)"
+iw,gruene,electricity tax and grid fees,-10,electricity tax and grid fees,none,2025,,iw-2025,8,yes,table,
+iw,gruene,capital income,7,"flat tax on capital income, saver allowance",none,2025,,iw-2025,8,yes,table,
+iw,gruene,inheritance tax,3,inheritance tax,none,2025,,iw-2025,8,yes,table,
+iw,gruene,wealth tax,1,wealth tax and levy on wealth,none,2025,,iw-2025,8,yes,table,
+iw,gruene,climate payment,-12,payment for each person,none,2025,,iw-2025,8,yes,table,
+iw,gruene,basic allowance and climate payment,-20,two proposals together,none,2025,,iwd-2025,3,no,um mehr als 20 Milliarden Euro entlasten,"""more than"" 20; the text says ""according to the Greens"""
+iw,spd,total,-25,all tax proposals in the rows of this party,none,2025,,iw-2025,8,total,table,"table 2-1; year of incomes not said for this table; ""all tax plans at once and in full"" (page 7)"
+iw,spd,income tax with child benefit,-6,"curve, allowances, child benefit; also proposals not simulated, such as overtime, pensioners, commuter allowance",none,2025,,iw-2025,8,yes,table,
+iw,spd,investment premium,-20,premium for investment by firms,none,2025,,iw-2025,8,yes,table,
+iw,spd,value added tax,-4,lower rates,none,2025,,iw-2025,8,yes,table,
+iw,spd,electricity tax and grid fees,-10,electricity tax and grid fees,none,2025,,iw-2025,8,yes,table,
+iw,spd,capital income,7,"flat tax on capital income, saver allowance",none,2025,,iw-2025,8,yes,table,
+iw,spd,inheritance tax,3,inheritance tax,none,2025,,iw-2025,8,yes,table,
+iw,spd,wealth tax,5,wealth tax and levy on wealth,none,2025,,iw-2025,8,yes,table,
+iw,spd,income tax: relief for normal earners,-15,"relief only, before higher top rates",none,2025,,iwd-2025,3,no,die Normalverdiener um rund 15 Milliarden Euro entlasten,"""around"" 15; higher top rates are not in it"

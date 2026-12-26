@@ -11,7 +11,8 @@ export const YEARS = [2024, 2025, 2026] as const, MAIN_YEAR = 2025;
 const COLUMNS = ["party", "set", "law_and_incomes_of", "least", "middle", "most", "marked_from", "marked_to", "known_miss_from", "known_miss_to", "note"];
 const NOTHING_NAMED = "the programme names nothing that moves these taxes", BOTH = "curve and surcharge";
 const billions = (million: number): string => (million / 1000).toFixed(2);
-const lines = (rows: readonly (readonly string[])[]): string => rows.map((cells) => cells.map((cell) => (cell.includes(",") ? `"${cell}"` : cell)).join(",")).join("\n");
+const inCsv = (cell: string): string => (cell.includes(",") ? `"${cell}"` : cell);
+const lines = (rows: readonly (readonly string[])[]): string => rows.map((cells) => cells.map(inCsv).join(",")).join("\n");
 
 export function rowsOf(year: number, parties = Object.keys(PARTIES) as Party[]): string {
   const base = moneyBase(year), programmes = parties.map(programmeOf);
@@ -28,11 +29,13 @@ function asides(): string {
   const base = moneyBase(MAIN_YEAR), fdp = programmeOf("fdp"), spd = programmeOf("spd"), empty = ["", "", "", ""];
   const kept = spd.dropped.map(({ row }) =>
     ({ lever: row.lever, low: row.low, middle: row.middle, high: row.high, found: "by one, a third agrees", same: false, rows: [row] }) as const);
-  const withAll: Programme = { ...spd, changes: [...spd.changes, ...kept] }, { least, middle, most } = moneyRange(withAll, base, countedFor(withAll, SETS[BOTH]!));
+  const withAll: Programme = { ...spd, changes: [...spd.changes, ...kept] };
+  const { least, middle, most } = moneyRange(withAll, base, countedFor(withAll, SETS[BOTH]!));
   const literal = stateMoney(fdp, {}, base, countedFor(fdp, SETS[BOTH]!), true).total;
   return lines([
     ["fdp", BOTH, String(MAIN_YEAR), "", billions(literal), "", ...empty, "0.167 taken literally instead of a straight line (rule 19)"],
-    ["spd", BOTH, String(MAIN_YEAR), ...[least, middle, most].map(billions), ...empty, "with the three rows of the second reader that the third did not confirm"],
+    ["spd", BOTH, String(MAIN_YEAR), ...[least, middle, most].map(billions), ...empty,
+      "with the three rows of the second reader that the third did not confirm"],
   ]);
 }
 

@@ -15,6 +15,15 @@ rule, fix the pass mark first, and write the result down even if it is bad.
 | [Pension law](rules/de/pension/value.test.ts), 2005 to 2026, with the official inputs | right to the cent in all 22 years | The law can be calculated exactly |
 | [The government's 22 pension reports](replays/de-pensions/REPRODUCE.md), fed with their own assumptions | contribution rate 0.06 points and level 0.11 points off on average | We know how the government calculates |
 | [Pension forecast](replays/de-pensions/results/locked.md), put back to the reports of 2015 to 2025, scored once | miss 0.96 of the government's, 1.05 with equal weights; ranges held in 53 and 31% instead of 80% | Not better than the government. All forecasts were too pessimistic in the same direction |
+| [How many people work](replays/work/RULES.md), two new rules on years and countries nobody had looked at | People followed by year of birth: 13% worse than the rule in use after 5 years, 12% after 10. Leaning on other countries: 1.5% and 9% worse | Not passed, closed. The rule in use was confirmed: 5.1% off after 5 years in Europe since 2015, "shares stay" 6.6% |
+| [Statistics office against us](replays/people/OFFICE.md), seven old forecasts | People of 65 and older: 1.5% off, ours 3.7%. Working age and migration: about level | The office's older people are taken over in the [second version](replays/de-pensions/SECOND.md) of the pension forecast |
+| [Reforms](views/WHAT-IF.md) next to 49 official estimates | 28 met within 0.2 points of the contribution rate, 13 more with the paper's own assumptions, 8 open | Good enough to compare reforms, not to predict the rate |
+| [Pensions of six countries](views/COUNTRIES.md) against the OECD | Austria, the Netherlands, France, Sweden within 0.5 points; Denmark 3.0 off, Germany 2.3 | Four of the five new countries pass |
+| [Tax and benefits of households](views/HOUSEHOLDS.md) | official examples to the euro; ZEW's 175 results: 128 within 25 euros a year, one of five household types passes | Not passed. Today's law is safe, programmes at low pay are not |
+| [Money of a tax change](replays/tax-laws/README.md) against the finance ministry, laws from 2021 on scored once | 12 printed effects: 2.5% off on average, 7.9% at most. Higher rates at the top: 15 to 25% too much | Usable, but not for plans that raise the top rate a lot |
+| [Seven party programmes](replays/programmes-2025/RESULT.md), two blind readers each, against DIW, IW and ZEW | our range holds all their numbers for two of seven parties. With their assumptions our calculator meets seven of seven within 2.4 billion euros | Not passed. The reading decides, not the calculation |
+| [Downturn of 2009](replays/downturn-2009/RESULT.md), first joined replay | 3 of 4 comparisons better than "no downturn", the covering rate of April far worse | Not passed |
+| [Budget changes, technology, shocks across borders](experiments/README.md), scored once on locked countries | nothing found that helps to say beforehand what will happen | No path goes into the calculators; AI and shocks stay scenarios |
 | [IMF forecasts](backtests/imf-forecasts/accuracy.py) | 7 to 12% better than a ten-year average | Do not compete on plain growth forecasts |
 | [Budget cuts](backtests/imf-forecasts/policy_test.py) in Europe | 1 point of growth lost per 1% cut in 2010, nothing after 2013 | Effects depend on the situation |
 | [Jobs by district](backtests/local-jobs/granularity.py) | Country known: 65% of the differences between large regions explained, 22% between districts | Numbers for regions, exposure for districts |
@@ -26,21 +35,19 @@ rule, fix the pass mark first, and write the result down even if it is bad.
 
 | Test | Pass mark |
 | --- | --- |
-| People by age, Germany above all: too many older people since 2005, ranges too narrow | ranges hold in 70 to 90% of the cases |
 | The first dated pension prediction | the pension value of July 2027, known by May 2027 |
-| Pension of an average earner in five other countries | within 2 points of the OECD |
-| Official calculators for tax, child benefit, basic income support and housing benefit | to the euro |
-| All household types published by ZEW, lowest pay included | less than 25 euros a year off on average |
+| People by age: ranges too narrow since the start | ranges hold in 70 to 90% of the cases |
+| Pension of an average earner in Denmark and Germany | within 2 points of the OECD, once its figures for average pay are final |
+| Households with children and low pay under a programme | less than 25 euros a year off ZEW on average, or an explanation from ZEW |
 
 ## Next, for the economy and the world
 
-Cases are split before anyone looks at results: learn, choose, and a locked part that is opened once.
+Cases are split before anyone looks at results: learn, choose, and a locked part that is opened once. The locked parts of the first three experiments are used up. A second try needs new cases: later years, or countries that were not in them.
 
 | Experiment | Cases | To beat |
 | --- | --- | --- |
-| Budget changes and growth | 324 cases in 31 economies, 1978 to 2020 | no effect; the same effect everywhere |
-| Technology and jobs | computers from 1995, robots from 1994, AI since 2021, by country and industry | no change; the same trend |
-| Shocks that cross borders | US downturns, war in Ukraine in about 40 countries, tariffs of 2018 and 2025 | the same miss for all |
+| AI and jobs, second try | outcomes from 2026 on, and the countries left out in 2026 | no change; the same trend |
+| Shocks that cross borders, second try | the next shock, written down before its outcome | the same miss for all |
 | Regions | about 1,200 districts since 2014 | each region's own trend |
 
 ## Next, for the weights
@@ -51,7 +58,7 @@ What counts how much, by kind of question and years ahead ([decision 22](DECISIO
 | --- | --- | --- |
 | Numbers or judgement? | simple rule, our model and AI answer the same dated question, same score | live only, from the day the log starts |
 | Which inputs? | run a replay with what was known, then put in the true value of one input at a time | the forecasts in the German timeline, IMF editions |
-| How do we read it? | two or more readers turn the same law or programme into numbers without seeing each other | laws in the German timeline whose official cost is known |
+| How do we read it? | two or more readers turn the same law or programme into numbers without seeing each other. First try with language models: [seven programmes](replays/programmes-2025/RESULT.md). Next: people | laws in the German timeline whose official cost is known; the next election |
 
 **Famous cases** are examples, not proof: everybody knows how they ended, and they shaped our design.
 

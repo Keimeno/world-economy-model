@@ -3,8 +3,9 @@
 Working title. Second version of 25 December 2026, after two outside reviews and our own checks. What changed and why is in
 [DECISIONS.md](DECISIONS.md).
 
-**Where we are (26 December 2026).** The German pension calculator is built. The law is right to the cent for all 22 years since 2005, and the government's own forecasts of 22 reports are reproduced from
-their assumptions. Put back to 2015 to 2025 it forecast about as well as the government, not better. The [first dated prediction](predictions/de-pensions/README.md) stands, with ranges from real past misses.
+**Where we are (26 December 2026).** Every step of the build order has been worked on once; not every pass mark is met (section 5). German pension law is right to the cent for all 22 years since 2005. Put back to 2015 to 2025 the
+forecast was about as good as the government's, not better. The calculator now answers "[what would it change?](views/WHAT-IF.md)" for pension reforms, knows [five more countries](views/COUNTRIES.md), and works out taxes and benefits of a
+[household](views/HOUSEHOLDS.md). The [first experiments](experiments/README.md) on the economy found nothing that helps to say beforehand what will happen, so AI, a US slump and war are answered [as scenarios](views/answers/README.md).
 
 **The goal: any country, any policy, any event.** Change a law, a budget, a price, a technology or a war, and see who gains, who loses, by how much,
 and how sure we are. Every answer is a difference ("against today's law") with a range.
@@ -27,9 +28,9 @@ cases. It hands the first one yearly paths of pay, jobs and prices. The househol
 
 | Question | Can it? | Why |
 | --- | --- | --- |
-| Where does today's pension law lead, and what would change it? | **Yes, with ranges. Built first** | The law is exact. People, jobs and pay are ranges. |
-| What would this programme change for a household like mine? | **Taxes yes, benefits after that** | For employees without children our tax code is 7 euros a year off on average, compared with a research institute. At the lowest pay it is 310 off, because benefits are missing. |
-| Which of two programmes does more for low incomes, jobs, house prices? | **Later** | Errors that hit both sides cancel out, and the Dutch have done it since 1986. The hard part is reading: [four institutes](research/party-platforms/_summary.md) put the plans of one German party between +4 and -199 billion euros a year, partly because they count different things. |
+| Where does today's pension law lead, and what would change it? | **Yes, with ranges. Built** | The law is exact. People, jobs and pay are ranges. Of 49 official estimates of reforms we meet 28 within 0.2 points of the contribution rate at once. |
+| What would this programme change for a household like mine? | **Today's law yes. Programmes mostly** | Official examples are met to the euro. Of 175 published results for the programmes of 2025, 128 lie within 25 euros a year; the large misses are at low pay and for families. |
+| What does a whole programme cost, and which of two does more for low incomes? | **Income tax only, with a wide range** | A programme that names its numbers can be calculated as well as the institutes do it. One that says "clearly higher" cannot: [our range](views/PROGRAMMES.md) for one party runs from 30 to 136 billion euros a year. Jobs and house prices: not yet. |
 | What happens if gas stops, a tariff comes, a border closes? | **Experiment** | An industry model got Britain's lockdown right within a point. For German gas the big model alone was ten times too low. |
 | What happens to jobs and pay if AI takes over x% of the work? | **Experiment, as scenarios** | Two leading studies use the same formula and differ tenfold: the inputs decide. |
 | What will growth be in 2028? | Only as background | The IMF beats a ten-year average by 7 to 12%. |
@@ -112,9 +113,12 @@ The party's name has no effect. We do not guess coalitions or which promises wil
 | Step | State on 26 December 2026 |
 | --- | --- |
 | 0. Small foundation | done: money labels, figures with two dates, paired runs, scores, `npm run check` |
-| 1. People | works for 39 countries and beats the simple rule; ranges hold in 64 to 72% of later cases, below the target; too many older people in Germany |
-| 2. German pensions | law passed, first prediction published, [typical lives](views/PENSION-LIVES.md) and [the way to 2070](views/LONG-RUN.md) calculated; the five other countries are missing |
-| 3 to 5 | not started; the tax rules needed for step 3 are in `rules/de/tax` |
+| 1. People | works for 39 countries and beats the simple rule; ranges hold in 64 to 72% of later cases, below the target. Too many older people in Germany: the second version of the forecast takes the statistics office's |
+| How many work | two better-looking rules failed on [years and countries nobody had seen](replays/work/RULES.md); the simple one stays |
+| 2. German pensions | law passed, first prediction published, [typical lives](views/PENSION-LIVES.md), [the way to 2070](views/LONG-RUN.md), [reforms](views/WHAT-IF.md). Five other countries: Austria, the Netherlands, France and Sweden pass, Denmark is 3.0 points off, and Germany itself 2.3 |
+| 3. Households | official examples to the euro. **The exam with ZEW's households is not passed:** one of five types |
+| 4. Joined questions | **not passed:** in the replay of 2009 three of four comparisons are better than "no downturn". No experiment hands over a path yet |
+| 5. Reading programmes | **not passed:** for two of [seven programmes](views/PROGRAMMES.md) our range holds all numbers of the institutes, and there it is very wide. With the same assumptions we get nearly the same numbers, so the distance lies in the reading. No person has checked the readings yet |
 
 Each step ends with something usable, and later versions have to pass its tests again.
 
@@ -177,8 +181,7 @@ Rules for all of them:
 - The French election of 2027. The French page of Zenarios goes its own way.
 - A general language for laws. Each country's law is its own code.
 - Our own growth forecast as a product.
-- What nothing needs yet: converting currencies, a store for results, automatic reruns, an invented test country, answers calculated in advance. Each has a trigger in
-  [STANDARDS.md](STANDARDS.md).
+- What nothing needs yet: a store for results, automatic reruns, answers calculated in advance. Each has a trigger in [STANDARDS.md](STANDARDS.md). Currencies and an invented test country came with the five countries.
 
 ## 8. What has to be set up
 
@@ -188,7 +191,7 @@ Rules for all of them:
 | Pension value, contribution rate, average pay, life tables since the 1950s | step 2 | in Zenarios. One pay figure was still provisional and made a test look 3 points wrong |
 | Income and spending of the pension system by year | step 2 | here, 2000 to 2025, from the government's pension reports |
 | German pension and tax rules as code | steps 0, 2, 3 | done, in `rules/de`; the tax and points rules came from Zenarios with the owner's agreement |
-| Benefits | step 3 | missing, the largest piece. The EU's open model EUROMOD could supply some; licence to be confirmed |
+| Benefits | step 3 | done from the laws themselves, in `rules/de/benefits`: basic support, housing benefit, child supplement, child benefit, support in old age, advance on maintenance |
 | Effect sizes | experiments | 1,023 rows of evidence, 74% of them without a range and in 54 units; about 70 ranges proposed in two summaries are the start of the checked list |
 | Who buys from whom: 80 economies, 50 industries | experiments | one free OECD file |
 | Past decisions with date and size | replays | being built in `timeline/` |

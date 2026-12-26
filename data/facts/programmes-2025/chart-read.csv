@@ -1,0 +1,23 @@
+institute,party,variant,part,change_read,may_be_off_by,what_is_in_it,behaviour,law_compared,incomes_of,doc,page,in_our_ifo_note
+iw,afd,,"income tax, surcharge on income tax, child benefit",-100.4,0.3,"curve, surcharge, split among family members",none,2025,2025,iw-2025,16,
+iw,bsw,I,"income tax, surcharge on income tax, child benefit",-70.9,0.3,curve without higher top rates; no child allowance,none,2025,2025,iw-2025,16,
+iw,bsw,II,"income tax, surcharge on income tax, child benefit",-10.5,0.3,curve with higher top rates; no child allowance,none,2025,2025,iw-2025,16,
+iw,cdu-csu,,"income tax, surcharge on income tax, child benefit",-47.0,0.3,"curve, surcharge, single parents, child allowance and child benefit",none,2025,2025,iw-2025,16,
+iw,die-linke,,"income tax, surcharge on income tax, child benefit",-37.6,0.3,"curve, couples taxed one by one with a transfer, child benefit",none,2025,2025,iw-2025,16,
+iw,fdp,,"income tax, surcharge on income tax, child benefit",-104.1,0.3,"curve, surcharge, child allowance",none,2025,2025,iw-2025,16,
+iw,gruene,,"income tax, surcharge on income tax, child benefit",-19.2,0.3,"curve with surcharge, single parents, child benefit, work expenses",none,2025,2025,iw-2025,16,
+iw,spd,,"income tax, surcharge on income tax, child benefit",-5.2,0.3,curve; the surcharge stays as it is,none,2025,2025,iw-2025,16,
+ifo,afd,,total,-155.1,1.5,all modelled proposals together,none,,,afd-letter,17,-154.6
+ifo,afd,,total,-144.9,1.5,all modelled proposals together,working hours,,,afd-letter,17,-143.6
+ifo,bsw,,total,-197.9,1.5,all modelled proposals together,none,,,afd-letter,17,-198.7
+ifo,bsw,,total,-181.5,1.5,all modelled proposals together,working hours,,,afd-letter,17,-181.2
+ifo,cdu-csu,,total,-96.8,1.5,all modelled proposals together,none,,,afd-letter,17,-96.7
+ifo,cdu-csu,,total,-87.2,1.5,all modelled proposals together,working hours,,,afd-letter,17,-87.3
+ifo,die-linke,,total,49.1,1.5,all modelled proposals together,none,,,afd-letter,17,49.8
+ifo,die-linke,,total,,,all modelled proposals together,working hours,,,afd-letter,17,-1.7
+ifo,fdp,,total,-142.1,1.5,all modelled proposals together,none,,,afd-letter,17,-141.7
+ifo,fdp,,total,-129.1,1.5,all modelled proposals together,working hours,,,afd-letter,17,-129.2
+ifo,gruene,,total,-2.4,1.5,all modelled proposals together,none,,,afd-letter,17,-2.5
+ifo,gruene,,total,,,all modelled proposals together,working hours,,,afd-letter,17,-1.3
+ifo,spd,,total,-8.7,1.5,all modelled proposals together,none,,,afd-letter,17,-8.4
+ifo,spd,,total,-7.7,1.5,all modelled proposals together,working hours,,,afd-letter,17,-6.9

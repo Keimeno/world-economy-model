@@ -43,14 +43,18 @@ Shared types are in `rules/de/pension/types.ts` (owned by the lead; propose chan
 | finance | `rules/de/pension/finance.ts` | contribution rate (§ 158), federal money (§ 213), child contributions (§ 177), health share, month of own spending |
 | law | `rules/de/pension/law.ts`, `law.json` | which pension law was known on a day: `lawKnownOn(date)` |
 | tax | `rules/de/tax/` | German income tax and social contributions, moved over from Zenarios (the owner agreed) |
+| benefits | `rules/de/benefits/` | basic support, housing benefit, child supplement, child benefit, support in old age, from the laws |
+| other countries | `rules/<country>/`, `cases/<country>/` | pension law of at, nl, fr, se, dk and of the invented xx ([contract](rules/COUNTRIES.md)); `packages/lives/` runs the same lives |
 | points | `rules/de/pension/points.ts` | what one life earns: points, ages, deductions; from Zenarios |
 | people | `blocks/people/` | population by sex and single age, forward in time, with ranges |
 | work | `blocks/work/` | contributors by sex and age, from people and rates |
 | pensioners | `blocks/pensioners/` | volume of pensions in points, from people, retirement ages and points per person |
 | loop | `blocks/pension-money/` | the yearly loop: accounts, rate, value, level, reserve |
-| questions | `packages/questions/` | checks a question ([format](questions/README.md)) and gives every reason for a refusal |
+| questions | `packages/questions/` | checks a question ([format](questions/README.md)) and gives every reason for a refusal; `readings.ts` joins what two readers found in a text |
 | levers | `cases/de/levers/` | one file for each thing a question can move in Germany; `cases/de/what-if.ts` (pensions) and `cases/de/households.ts` (taxes) answer |
 | case | `cases/de/` | puts law, blocks and figures together for Germany; the only code besides the law and the replays that names it |
+| tax money | `blocks/tax-money/`, `cases/de/tax-money.ts` | what a change of the income tax brings or costs the state, from the income tax statistics; tested in `replays/tax-laws/` |
+| programmes | `cases/de/programmes.ts` | party programmes from the readings to money, households and pensions ([rules](questions/programmes/RULES.md)); compared with the institutes in `replays/programmes-2025/` |
 | pay | `cases/de/forecast.ts`, `middle.ts`, `uncertain.ts` | paths of pay and prices: official by report, our own rule, and the middle case after that with its ranges |
 | replays | `replays/de-pensions/` | put the calculator back to each report's date and score it; `replays/people/` and `replays/work/` do so for the blocks in all countries |
 

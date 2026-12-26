@@ -117,3 +117,47 @@ it is the one that was tested. The same calculation with the office's number sta
 
 **27 and 28. Two numbers corrected.** The numbers 21 and 22 were given again on 26 December, after they had gone to the three answers and the measured weights the day before. From now on "The pension forecast is
 published as not better than the government's" is decision 27, and "Ranges for pensions come from real past misses" is decision 28. The texts above stay as they are. The next free number is 29.
+
+**Number 29 is left free.** It stands in work of another tool that has lain unsaved in the main folder since 26 December 2026, 03:00. This branch goes on with 30.
+
+**30. How many people work: today's rule stays, and there is no third try.** Follows the rules fixed before the tests.
+Evidence: people followed by year of birth were 13% worse than the rule in use after 5 years and 12% worse after 10, on European years nobody had looked at. Leaning on other countries was 1.5% and 9% worse in eleven countries outside Europe
+([rules and results](replays/work/RULES.md)). The rule in use beat "shares stay" on the European years, 5.1 against 6.6% after 5 years. What would change our mind: new cases, not another idea on the old ones.
+
+**31. A second version of the pension forecast stands next to the first, in rows of its own.** Proposed.
+It takes older people from the statistics office (1.5% off in the past, ours 3.7%), halfway between both on migration, and a correction made of known parts. The old rows are untouched. It is untested, because all outcomes were known when it was built,
+and it comes close to the government's own numbers ([page](replays/de-pensions/SECOND.md)). The pension value of July 2027 will be the first word on both.
+
+**32. Reforms: one file per lever, one file per question, and no number is changed to meet an official estimate.** Proposed.
+Both runs use the same draws. The main table shows the middle of 500 draws, because in a single run a step of 0.1 points at the wrong moment can decide. Evidence: 28 of 49 official estimates are met within 0.2 points at once, 13 once the
+paper's own assumptions are put in, 8 stay open ([table](views/WHAT-IF.md)). A question that rests on a wrong picture of today's law is refused.
+
+**33. The sketch `engine/` is gone.** As the plan said for step 0. Taxes are in `rules/de/tax` and `cases/de/levers`, its sketch of AI and output in `experiments/ai-output`, its questions in the format of `questions/`.
+
+**34. Other countries: each law is code of its own, and an invented country has to run through the same blocks.** Proposed.
+No block learns the name of a country. Evidence: Austria, the Netherlands, France and Sweden come within 0.5 points of the OECD's figure for an average earner. Denmark is 3.0 points off, because its law takes 8% off contributions
+before they are saved and the OECD seems to leave that out; Germany is 2.3 off, because the OECD's average pay is still provisional. Neither was bent to fit ([page](views/COUNTRIES.md)).
+
+**35. Benefits come from the laws, and the exam with ZEW's households counts as not passed.**
+Evidence: official examples to the euro; of ZEW's 175 results 128 lie within 25 euros a year, one of five household types passes ([page](views/HOUSEHOLDS.md)). Known gaps are listed and not fitted away, because the study does not print
+how it treats them. What would change our mind: the missing assumptions from ZEW.
+
+**36. No experiment hands over a path, so AI and shocks stay switches.** Follows the rules fixed before the tests.
+Evidence: budget changes 0.4% closer than "no effect", which is chance; use of computers, robots and AI adds nothing to a forecast of jobs; exposure to a foreign shock adds nothing ([results](experiments/README.md)). Scenarios from published
+studies stand in `paths/`, each with its page. Their locked countries are used up: a second try needs later years or other countries.
+
+**37. The joined replay of 2009 counts as not passed.** Three of four comparisons are better than "no downturn", the covering rate of April 2009 is far worse ([result](replays/downturn-2009/RESULT.md)).
+
+**38. The check runs the tests of all tools, and a failure without a message counts as one.**
+Why: a new lever broke a test of the timeline and nobody saw it, because those tests were left out. While repairing that we found that a test which fails with an empty message was counted neither as passed nor as failed.
+
+**39. What a tax change costs the state comes from open statistics, and higher top rates are marked as counted too high.** Proposed.
+Evidence: 12 effects printed by the finance ministry for laws passed from 2021 on, calculated once after the choice was committed: 2.5% off on average, 7.9% at most. For changes of the top rate, which no law since 2010 has made, the ministry's
+rules of thumb and its draft of September 2026 are 15 to 25% below us ([test](replays/tax-laws/README.md)). Not repaired, because no unseen law is left to test a repair on. What would change our mind: the next law that moves a rate.
+
+**40. Party programmes are read by a fixed form, with one scale for vague words, by two readers who see neither each other nor what others made of the text.** Proposed.
+Evidence: 102 of 113 changes were found by both, 564 of 565 quotes stand on their page. **The test counts as not passed:** our range holds all comparable numbers of the institutes for two of seven programmes, and there it is more than three
+times as wide as the distance between them ([result](replays/programmes-2025/RESULT.md)). With the institutes' own assumptions our calculator meets seven of seven numbers within 2.4 billion euros. So the reading decides. The readers were language
+models; until people have read the texts, every such page carries the lowest grade in its first line. What would change our mind about the scale: a study of what parties meant by such words and did later.
+
+**41. A range that covers by being wide is not a success.** The page prints how wide our range is next to the distance between the institutes. Why: the vaguer a text, the wider the range, and the easier it is to be right.

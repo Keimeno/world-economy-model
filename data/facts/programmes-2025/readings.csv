@@ -1,0 +1,137 @@
+institute,party,variant,lever,value,unit,doc,page,note
+zew,afd,,all,,,zew-2025,10,"see data/facts/zew-2025/assumptions.csv, party afd and party all"
+zew,bsw,,all,,,zew-2025,12,"see data/facts/zew-2025/assumptions.csv, party bsw and party all"
+zew,cdu-csu,,all,,,zew-2025,7,"see data/facts/zew-2025/assumptions.csv, party cdu-csu and party all"
+zew,die-linke,,all,,,zew-2025,11,"see data/facts/zew-2025/assumptions.csv, party die-linke and party all"
+zew,fdp,,all,,,zew-2025,9,"see data/facts/zew-2025/assumptions.csv, party fdp and party all"
+zew,gruene,,all,,,zew-2025,8,"see data/facts/zew-2025/assumptions.csv, party gruene and party all"
+zew,spd,,all,,,zew-2025,6,"see data/facts/zew-2025/assumptions.csv, party spd and party all"
+ifo,afd,,all,,,,,"not found: the readings stand only in the ifo paper, which could not be opened"
+ifo,bsw,,all,,,,,"not found: the readings stand only in the ifo paper, which could not be opened"
+ifo,cdu-csu,,all,,,,,"not found: the readings stand only in the ifo paper, which could not be opened"
+ifo,die-linke,,all,,,,,"not found: the readings stand only in the ifo paper, which could not be opened"
+ifo,fdp,,all,,,,,"not found: the readings stand only in the ifo paper, which could not be opened"
+ifo,gruene,,all,,,,,"not found: the readings stand only in the ifo paper, which could not be opened"
+ifo,spd,,all,,,,,"not found: the readings stand only in the ifo paper, which could not be opened"
+diw,afd,,solidarity_rate,0,share,diw-2025-table,"sheet AfD, row 9",
+diw,afd,,tax_curve_follows_prices,1,yes or no,diw-2025-table,"sheet AfD, row 11",
+diw,afd,,basic_allowance,15000,euros a year,diw-2025-table,"sheet AfD, row 10",
+diw,afd,,tax_split_weight_child,,share,diw-2025-table,"sheet AfD, row 12","""unlimited"" split among family members; the weight of a child is not printed"
+diw,afd,,corporate_and_local_tax_rate,0.24,share,diw-2025-table,"sheet AfD, row 13",
+diw,afd,,saver_allowance,2000,euros a year,diw-2025-table,"sheet AfD, row 14",
+diw,afd,,vat_restaurant_rate,0.07,share,diw-2025-table,"sheet AfD, row 21",
+diw,cdu-csu,,solidarity_rate,0,share,diw-2025-table,"sheet Union, row 9",
+diw,cdu-csu,,tax_curve_follows_prices,1,yes or no,diw-2025-table,"sheet Union, row 11",
+diw,cdu-csu,,second_zone_rate,0.2,share,diw-2025-table,"sheet Union, row 10","""Tarif-Knickstelle auf 20%"""
+diw,cdu-csu,,top_rate_from,80000,euros a year,diw-2025-table,"sheet Union, row 10",
+diw,cdu-csu,,corporate_and_local_tax_rate,0.25,share,diw-2025-table,"sheet Union, row 12",
+diw,cdu-csu,,commuter_allowance_rise,0.1,euros per kilometre,diw-2025-table,"sheet Union, row 14","the rise, not the new value"
+diw,cdu-csu,,vat_restaurant_rate,0.07,share,diw-2025-table,"sheet Union, row 17",
+diw,cdu-csu,,overtime_extra_tax_free,1,yes or no,diw-2025-table,"sheet Union, row 20",full-time workers
+diw,cdu-csu,,tax_free_pay_after_pension_age,2000,euros a month,diw-2025-table,"sheet Union, row 21",
+diw,fdp,,solidarity_rate,0,share,diw-2025-table,"sheet FDP, row 9",
+diw,fdp,,tax_curve_follows_prices,1,yes or no,diw-2025-table,"sheet FDP, row 11",
+diw,fdp,,second_zone_rate,0.21,share,diw-2025-table,"sheet FDP, row 10","as printed; probably a copying error, see README"
+diw,fdp,,top_rate_from,80000,euros a year,diw-2025-table,"sheet FDP, row 10","as printed; probably a copying error, see README"
+diw,fdp,,corporate_and_local_tax_rate,0.24,share,diw-2025-table,"sheet FDP, row 12",
+diw,fdp,,vat_restaurant_rate,0.07,share,diw-2025-table,"sheet FDP, row 17",
+diw,fdp,,payment_per_person,136,euros a year,diw-2025-table,"sheet FDP, row 19",
+diw,fdp,,overtime_extra_tax_free,1,yes or no,diw-2025-table,"sheet FDP, row 21",full-time workers
+diw,gruene,,solidarity_rate,0,share,diw-2025-table,"sheet Gruene, row 9",built into the curve; which rates follow is not printed
+diw,gruene,,basic_allowance,13296,euros a year,diw-2025-table,"sheet Gruene, row 10",1200 more than the law
+diw,gruene,,work_expenses,1500,euros a year,diw-2025-table,"sheet Gruene, row 11",
+diw,gruene,,couples_taxed,alone with a transfer,words,diw-2025-table,"sheet Gruene, row 13",new marriages only
+diw,gruene,,capital_income_by_curve,1,yes or no,diw-2025-table,"sheet Gruene, row 18",60% of dividends counted
+diw,gruene,,payment_per_person,136,euros a year,diw-2025-table,"sheet Gruene, row 24",people with low and middle incomes only
+diw,gruene,,health_and_care_rate_change,-0.02,share,diw-2025-table,"sheet Gruene, row 29",
+diw,spd,,basic_allowance_rise,1446,euros a year,diw-2025-table,"sheet SPD, row 9",the rise; the new value is not printed
+diw,spd,,second_zone_from_rise,1446,euros a year,diw-2025-table,"sheet SPD, row 9",the rise; the new value is not printed
+diw,spd,,top_rate,0.45,share,diw-2025-table,"sheet SPD, row 9","where it begins is not printed; ZEW, which follows the same author, lets it begin where the surcharge begins (zew-2025, page 6)"
+diw,spd,,highest_rate,0.47,share,diw-2025-table,"sheet SPD, row 9",
+diw,spd,,highest_rate_from,210000,euros a year,diw-2025-table,"sheet SPD, row 9",
+diw,spd,,solidarity_free_income,77200,euros of taxable income a year,diw-2025-table,"sheet SPD, row 9","taxable income, not tax as in the lever solidarity_free_tax"
+diw,spd,,capital_income_by_curve,1,yes or no,diw-2025-table,"sheet SPD, row 12",60% of dividends counted
+diw,spd,,wealth_tax_rate,0.02,share,diw-2025-table,"sheet SPD, row 15",above 100 million euros
+diw,spd,,vat_basic_food_rate,0.05,share,diw-2025-table,"sheet SPD, row 16",
+iw,afd,,basic_allowance,15000,euros a year,iw-2025,24,
+iw,afd,,second_zone_from,25000,euros a year,iw-2025,24,
+iw,afd,,top_rate_from,68480,euros a year,iw-2025,24,
+iw,afd,,highest_rate_from,277825,euros a year,iw-2025,24,
+iw,afd,,top_rate,0.4,share,iw-2025,24,
+iw,afd,,highest_rate,0.43,share,iw-2025,24,
+iw,afd,,solidarity_rate,0,share,iw-2025,24,
+iw,afd,,tax_split_weight_child,,share,iw-2025,24,"split among family members for married couples, child benefit if better; the weight of a child is not printed"
+iw,afd,,saver_allowance,6672,euros a year,iw-2025,10,"from the description of the programme, not from the list of assumptions; ZEW reads 2400, DIW 2000"
+iw,afd,,vat_restaurant_rate,0.07,share,iw-2025,10,"from the description of the programme, not from the list of assumptions"
+iw,bsw,,capital_income_by_curve,1,yes or no,iw-2025,11,"from the description of the programme, not from the list of assumptions"
+iw,bsw,,vat_basic_food_rate,0,share,iw-2025,11,"from the description of the programme, not from the list of assumptions"
+iw,bsw,,pension_free_of_tax,2000,euros a month,iw-2025,11,"from the description of the programme, not from the list of assumptions"
+iw,bsw,,solidarity_rate,,share,iw-2025,23,"not mentioned, and no amount in table 2-1, so probably unchanged"
+iw,bsw,I,basic_allowance,16800,euros a year,iw-2025,23,
+iw,bsw,I,second_zone_from,20000,euros a year,iw-2025,23,
+iw,bsw,I,top_rate_from,100000,euros a year,iw-2025,23,
+iw,bsw,I,highest_rate_from,277825,euros a year,iw-2025,23,
+iw,bsw,I,top_rate,0.42,share,iw-2025,23,
+iw,bsw,I,highest_rate,0.45,share,iw-2025,23,
+iw,bsw,I,child_tax_allowance,none,euros a year,iw-2025,23,
+iw,bsw,II,basic_allowance,16800,euros a year,iw-2025,23,
+iw,bsw,II,second_zone_from,20000,euros a year,iw-2025,23,
+iw,bsw,II,top_rate_from,88000,euros a year,iw-2025,23,
+iw,bsw,II,highest_rate_from,277825,euros a year,iw-2025,23,
+iw,bsw,II,top_rate,0.55,share,iw-2025,23,
+iw,bsw,II,highest_rate,0.6,share,iw-2025,23,
+iw,bsw,II,child_tax_allowance,none,euros a year,iw-2025,23,
+iw,cdu-csu,,basic_allowance,12096,euros a year,iw-2025,23,
+iw,cdu-csu,,second_zone_from,25000,euros a year,iw-2025,23,
+iw,cdu-csu,,top_rate_from,80000,euros a year,iw-2025,23,
+iw,cdu-csu,,highest_rate_from,277825,euros a year,iw-2025,23,
+iw,cdu-csu,,top_rate,0.42,share,iw-2025,23,
+iw,cdu-csu,,highest_rate,0.45,share,iw-2025,23,
+iw,cdu-csu,,solidarity_rate,0,share,iw-2025,23,
+iw,cdu-csu,,single_parent_tax_relief,4500,euros a year,iw-2025,23,
+iw,cdu-csu,,child_tax_allowance,11000,euros a year,iw-2025,23,
+iw,cdu-csu,,child_benefit_each_child,265,euros a month,iw-2025,23,
+iw,cdu-csu,,company_tax_all_together,0.25,share,iw-2025,8,"from the description of the programme, not from the list of assumptions; at most"
+iw,die-linke,,basic_allowance,16800,euros a year,iw-2025,23,
+iw,die-linke,,second_zone_from,none,euros a year,iw-2025,23,one rising zone only
+iw,die-linke,,top_rate_from,65000,euros a year,iw-2025,23,
+iw,die-linke,,highest_rate_from,250000,euros a year,iw-2025,23,
+iw,die-linke,,top_rate,0.53,share,iw-2025,23,
+iw,die-linke,,highest_rate,0.6,share,iw-2025,23,
+iw,die-linke,,solidarity_rate,,share,iw-2025,23,"not mentioned, and no amount in table 2-1, so probably unchanged"
+iw,die-linke,,couples_taxed,alone with a transfer,words,iw-2025,23,
+iw,die-linke,,child_benefit_each_child,350,euros a month,iw-2025,24,
+iw,die-linke,,extra_rate,0.75,share,iw-2025,11,"from the description of the programme, not from the list of assumptions; above 1 million euros; it is missing in the list of assumptions"
+iw,die-linke,,payment_per_person,320,euros a year,iw-2025,11,"from the description of the programme, not from the list of assumptions"
+iw,die-linke,,corporate_tax_rate,0.25,share,iw-2025,11,"from the description of the programme, not from the list of assumptions"
+iw,fdp,,basic_allowance,13000,euros a year,iw-2025,23,
+iw,fdp,,second_zone_from,none,euros a year,iw-2025,23,one rising zone only
+iw,fdp,,top_rate_from,96600,euros a year,iw-2025,23,
+iw,fdp,,highest_rate_from,277825,euros a year,iw-2025,23,
+iw,fdp,,top_rate,0.42,share,iw-2025,23,
+iw,fdp,,highest_rate,0.45,share,iw-2025,23,
+iw,fdp,,solidarity_rate,0,share,iw-2025,23,
+iw,fdp,,child_tax_allowance,11000,euros a year,iw-2025,23,
+iw,fdp,,vat_restaurant_rate,0.07,share,iw-2025,10,"from the description of the programme, not from the list of assumptions"
+iw,fdp,,company_tax_all_together,0.25,share,iw-2025,10,"from the description of the programme, not from the list of assumptions; below"
+iw,gruene,,basic_allowance,13000,euros a year,iw-2025,23,
+iw,gruene,,second_zone_from,20000,euros a year,iw-2025,23,
+iw,gruene,,top_rate_from,73500,euros a year,iw-2025,23,
+iw,gruene,,highest_rate_from,277825,euros a year,iw-2025,23,
+iw,gruene,,top_rate,0.455,share,iw-2025,23,
+iw,gruene,,highest_rate,0.48,share,iw-2025,23,
+iw,gruene,,solidarity_rate,0,share,iw-2025,23,built into the curve
+iw,gruene,,single_parent_tax_relief,4500,euros a year,iw-2025,23,
+iw,gruene,,child_benefit_each_child,265,euros a month,iw-2025,23,
+iw,gruene,,work_expenses,1500,euros a year,iw-2025,23,
+iw,gruene,,capital_income_by_curve,1,yes or no,iw-2025,9,"from the description of the programme, not from the list of assumptions"
+iw,spd,,basic_allowance,13000,euros a year,iw-2025,23,
+iw,spd,,second_zone_from,17443,euros a year,iw-2025,23,
+iw,spd,,top_rate_from,80000,euros a year,iw-2025,23,
+iw,spd,,highest_rate_from,277825,euros a year,iw-2025,23,
+iw,spd,,top_rate,0.45,share,iw-2025,23,
+iw,spd,,highest_rate,0.48,share,iw-2025,23,
+iw,spd,,solidarity_rate,0.055,share,iw-2025,17,the page says only that the surcharge stays as it is; 0.055 is the law
+iw,spd,,capital_income_by_curve,1,yes or no,iw-2025,9,"from the description of the programme, not from the list of assumptions"
+iw,spd,,wealth_tax_from,100000000,euros,iw-2025,9,"from the description of the programme, not from the list of assumptions"
+iw,spd,,vat_basic_food_rate,0.05,share,iw-2025,9,"from the description of the programme, not from the list of assumptions"
