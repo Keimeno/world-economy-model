@@ -117,7 +117,8 @@ export type Years = (ahead: number) => boolean;
 const ALL: Years = () => true;
 
 /** Every case that would get a range today, with what the misses in view say about it. */
-const tested = (misses: readonly Miss[], way: Way, view: View, years: Years, wider = 1) => misses.filter((m) => years(m.ahead) && m.ahead <= longest(misses)).flatMap((m) => {
+const tested = (misses: readonly Miss[], way: Way, view: View, years: Years, wider = 1) => misses
+  .filter((m) => years(m.ahead) && m.ahead <= longest(misses)).flatMap((m) => {
   const seen = view(misses, m);
   return seen.length < ENOUGH ? [] : [{ miss: m.miss, said: stretched(WAYS[way](seen, m.ahead), wider) }];
 });
