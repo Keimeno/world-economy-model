@@ -77,3 +77,13 @@ test("higher start ages and points lie above the middle, lower ones below, and t
     assert.ok(sign * (index[10]! - 1) > 0);
   }
 });
+
+test("the same earliest and regular age: everybody starts on that day, also if a shifted start falls on a birthday", () => {
+  const between = { early: 0, between: 1, after45Years: 0, regular: 0 }, same = { earliest: 62 * 12, after45Years: 62 * 12, regular: 62 * 12 };
+  for (const later of [-4.5, -1.5, 0, 1.5, 4.5]) {
+    const share = startedShare(between, 62, same, later);
+    assert.ok(share >= 0 && share <= 1, `${later} months later: ${share}`);
+  }
+  assert.equal(startedShare(between, 61, same), 0);
+  assert.equal(startedShare(between, 63, same), 1);
+});

@@ -131,6 +131,8 @@ export function startedShare(starts: Starts, age: number, ages: StartAges, later
   const at = (months: number) => reached(age, months + later);
   // Four birthdays stand for the whole year.
   const months = [-4.5, -1.5, 1.5, 4.5].map((m) => age * 12 + m - later - ages.earliest);
-  const spread = months.reduce((sum, m) => sum + Math.min(1, Math.max(0, m / (ages.regular - ages.earliest))), 0) / months.length;
+  // If both ages are the same, everybody starts on that day.
+  const width = ages.regular - ages.earliest, started = (m: number) => (width > 0 ? Math.min(1, Math.max(0, m / width)) : Number(m >= 0));
+  const spread = months.reduce((sum, m) => sum + started(m), 0) / months.length;
   return starts.early * at(ages.earliest) + starts.between * spread + starts.after45Years * at(ages.after45Years) + starts.regular * at(ages.regular);
 }

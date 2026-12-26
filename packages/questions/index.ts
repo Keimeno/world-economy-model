@@ -221,7 +221,7 @@ function readReading(to: Fields, { min, max }: LeverRow, where: string, say: Say
 }
 
 function checkMoves(moves: unknown, { unit }: LeverRow, possible: readonly string[] | undefined, where: string, say: Say): void {
-  const isMoney = /\beuros?\b/.test(unit);
+  const isMoney = /\b(euros?|[A-Z]{3})\b/.test(unit); // "euros a month", or the three letters of another currency: "SEK a month"
   if (!isMoney) {
     if (moves !== "") say(1, `${where}: "moves" is for money only`);
   } else if (!MOVES.some((way) => way === moves)) say(1, `${where}: "moves" says how the amount goes on: ${list(MOVES)}, not ${show(moves)}`);

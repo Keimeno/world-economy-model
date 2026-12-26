@@ -23,18 +23,18 @@ planted on purpose ([trial](prototypes/standards-trial/README.md)), and against 
 Laws differ in structure, not only in numbers: a German tax curve is a formula, Swedish pensions are accounts. So each country's law is its own code. No block and no runner knows a country
 by name.
 
-**A question holds no code.** Every change names its source:
+**A question holds no code.** Every change names its source. The columns are those of a change in the timeline, so an event can be turned into a question ([format](questions/README.md)):
 
 ```json
 {
-  "id": "ai-2030",
-  "question": "How far could AI move output, pay and labour's share by 2030?",
-  "changes": [
-    { "block": "ai-output", "lever": "reach", "value": { "low": 0.2, "middle": 0.3, "high": 0.5 }, "source": "Korinek and others 2026, table 1" }
-  ],
-  "ask": ["output", "pay", "labour_share"]
+  "format": 1, "id": "DE-retirement-age-68", "question": "What if the regular retirement age rose by one more year, to 68?",
+  "made": "2026-12-26", "place": "DE", "known": "2026-12-25", "until": 2060,
+  "changes": [{ "lever": "retirement_age", "place": "DE", "from": 67, "to": 68, "unit": "years", "starts": "2032-01-01", "full from": "2044-01-01", "ends": "", "moves": "", "source": "commission" }],
+  "sources": { "commission": { "what": "...", "published": "2026-06-24", "url": "https://..." } }
 }
 ```
+
+What a country's calculator can move is one file per lever in `cases/<country>/levers/`.
 
 A new wish starts at the first of these steps:
 
@@ -43,8 +43,8 @@ A new wish starts at the first of these steps:
 3. **A variant** of a rule, for example a pension system that includes civil servants. It has a name, lives in the country's code and can be used by any question.
 4. **A new block,** only when the mechanism does not exist yet.
 
-The runner never gets a special case. What no question uses goes out, but not while a saved result needs it. A question names the version of its format, and a result names the version of the engine, so
-a new engine does not make old questions invalid.
+The runner never gets a special case. What no question uses goes out, but not while a saved result needs it. A question names the version of its format, and a result names the version of the calculator, so
+a new one does not make old questions invalid.
 
 ## 2. Rules now
 
