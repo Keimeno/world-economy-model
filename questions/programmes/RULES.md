@@ -12,3 +12,29 @@
 4. **Compared like with like:** next to each institute stands only the part of its number that belongs to the same taxes. If an institute does not print the parts, it is not compared, and the page says so.
 5. The same template, order (alphabet) and length for every party. No total score, no ranking, no praise, no blame, no advice.
 6. **Grade.** The readings come from a language model. Until a person has checked them, every answer built on them carries the lowest grade, and the first line of the page says so.
+
+## Added on 26 December 2026, still before any programme was read for this test
+
+7. **Texts.** One document for each party, the programme that stands on its own site: [AfD](https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf) (177 pages),
+   [BSW](https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf) (45), [CDU/CSU](https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf) (82),
+   [Die Linke](https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf) (60), [FDP](https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf) (52),
+   [Grüne](https://cms.gruene.de/uploads/assets/20250205_Regierungsprogramm_DIGITAL_DINA5.pdf) (160), [SPD](https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf) (68). Other
+   papers of a party do not count, such as the FDP's 102 pages of additional decisions of 13 January 2025. In the CDU/CSU file bold words come out with every letter twice; a script put that right before the reading. The
+   institutes may have worked with earlier drafts.
+8. **One form for all,** [FORM.md](FORM.md): the levers, today's values, and one scale for words of size such as "clearly" or "slightly". It was written by a language model that had seen how ZEW read the programmes
+   and the four totals. The readers are not shown them.
+9. **Readers.** Two different language models of the same company (Claude Opus 5.6 and Claude Sonnet 5.6), a fresh one for each programme, with the form and one text and nothing else. They may remember press reports about
+   the institutes from their training; nobody can rule that out. A script checks that every quote stands on its page. If not, the third agent checks that row too.
+10. **Joining.** The same lever in both lists counts as found by both. For words instead of numbers (how couples are taxed) the third agent decides where they differ.
+11. **Law and year.** Compared with the law of 1 January 2025 and the incomes of 2025, everything in force at once and in full. Where an institute says that it compares with the law of another year, our number for that
+    comparison uses that law and the incomes of that year.
+12. **The range of a programme** runs from all changes at the reading that costs the state most to all at the reading that costs it least. In the middle all stand at their middle.
+13. **What is counted in the test:** the curve, the surcharge, and those levers of list A for which the open tables print how many people they concern, by income. The rest is named and left out on both sides.
+14. **The money calculator is tested before it meets a programme,** on what the finance ministry printed for earlier laws that changed the curve, the surcharge or the flat deduction (effect in a full year). Laws passed up to 2020
+    may be used to make choices. Laws passed from 2021 on are locked and scored once. **Usable if** the average miss of the locked ones is at most 10% and none is above 20%. Otherwise the page says so before any number.
+15. **The range that is marked** is that of rule 12, widened on both sides by the average miss of rule 14, because a programme with clear numbers has no range of readings and no two calculators agree to the euro. The narrower
+    range of readings alone is printed next to it.
+16. **Passed** if for every party every number that can be compared lies in that range. A party with fewer than two institutes to compare counts as not testable, and then the whole test cannot be passed, only partly.
+    The width of our range stands next to the distance between the institutes: if it is more than three times as wide, covering them says little, and the page says so.
+17. **Pensions and benefits** (lists B and C) go through the calculators that exist. They are shown on the page and are not part of the test.
+18. **Order of work:** this text and the form are committed first. Then the readings. The institutes' parts are collected by an agent that does not see our readings, and our numbers are calculated and committed before the two are put side by side.
