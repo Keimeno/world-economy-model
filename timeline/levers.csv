@@ -173,3 +173,46 @@ policy_rate,banks and money,share,-0.1,10000,,main interest rate of the central 
 corporate_tax_rate_all_levels,business tax,share,0,1,,"tax on company profits, all levels of government together"
 top_income_tax_rate_all_levels,income tax,share,0,1,,"highest income tax rate, all levels of government together"
 minimum_wage_month,work,euros a month,0,20000,,"lowest legal pay for a month of full-time work, own currency where there is no euro"
+eu_deficit_limit,public budget,share,0,1,,largest yearly deficit of all public budgets of a member state against GDP before the EU procedure starts
+eu_debt_limit,public budget,share,0,3,,debt of all public budgets of a member state against GDP above which it must fall towards the limit
+eu_deficit_deposit_most,public budget,share,0,1,,largest yearly deposit against GDP that a euro country may have to pay if it does not correct its deficit
+eu_deficit_excused_gdp_fall,public budget,share,0,1,,fall of real GDP in a year from which a deficit above the EU limit normally counts as exceptional; 0 means any fall
+eu_yearly_deficit_cut,public budget,share,0,1,,yearly improvement of the budget balance without the business cycle against GDP that EU rules ask of states above their target
+eu_emissions_trading_industry,energy and climate,yes or no,0,1,,power plants and heavy industry must hand in a permit for every tonne of CO2 they emit
+eu_emissions_penalty,energy and climate,euros per tonne of CO2,0,10000,,penalty for every tonne of CO2 without a permit in EU emissions trading; the permit is still owed
+eu_emissions_free_share_least,energy and climate,share,0,1,,smallest share of the permits in EU emissions trading that states must give away for free
+eu_member,trade,yes or no,0,1,,the country belongs to the European Union with its common market
+eu_farm_payments_new_members,trade,share,0,1,,direct payments to farmers in the members that joined in 2004 against those in the older members
+rescue_loans_euro_states,banks and money,billion euros,0,5000,,most that the euro states or their rescue fund may lend under the decision the event names; amounts of different decisions are not a series
+rescue_loans_eu_budget,banks and money,billion euros,0,5000,,most that the EU may borrow and lend to states in trouble with its budget as security
+rescue_loans_imf,banks and money,billion euros,0,5000,,loans promised by the International Monetary Fund next to the ones of the euro states
+rescue_loan_margin,banks and money,share,0,1,,what a state in trouble pays on rescue loans above the three-month money market rate
+central_bank_buys_state_bonds,banks and money,yes or no,0,1,,the central bank buys bonds of states on the market under a programme
+eu_structural_deficit_limit,public budget,share,0,1,,"largest deficit without the business cycle and one-off effects, against GDP, that a state must write into its own law under the fiscal compact"
+central_bank_rescue_bond_offer,banks and money,yes or no,0,1,,the central bank offers to buy bonds of states in a rescue programme with no limit set in advance
+central_bank_deposit_rate,banks and money,share,-0.1,10,,interest that banks get from the central bank for money left there over night; below zero they pay for it
+central_bank_buying_month,banks and money,billion euros a month,0,1000,,value of bonds the central bank plans to buy every month under its programmes
+eu_recovery_green_share_least,energy and climate,share,0,1,,smallest share of a member state's EU recovery plan that must go to climate goals
+eu_recovery_digital_share_least,technology,share,0,1,,smallest share of a member state's EU recovery plan that must go to digital goals
+eu_emissions_cut_per_year,energy and climate,share,0,1,,part of the starting quantity by which the number of new permits in EU emissions trading for power plants and industry falls every year
+eu_emissions_target_2030,energy and climate,share,0,1,,cut of emissions by 2030 against 2005 that EU emissions trading for power plants and industry is set up to reach
+eu_emissions_trading_heat_transport,energy and climate,yes or no,0,1,,sellers of fuel for heating and road traffic must hand in EU permits for the CO2 it causes
+eu_heat_transport_price_brake,energy and climate,euros per tonne of CO2,0,10000,,price from which extra permits for heating and transport fuel are released to hold the price down
+eu_free_permits_border_goods,energy and climate,share,0,1,,"share of the usual free permits still given for goods under the EU border charge on CO2, such as steel and cement"
+eu_shipping_emissions_covered,energy and climate,share,0,1,,share of the counted emissions of a year for which shipping companies must hand in EU permits
+eu_russian_crude_by_sea_allowed,trade,yes or no,0,1,,firms in the EU may buy and import Russian crude oil that comes by ship
+eu_russian_oil_products_allowed,trade,yes or no,0,1,,"firms in the EU may buy and import Russian diesel, petrol and other oil products"
+discount_rate,banks and money,share,0,1,,rate at which the central bank lends to single banks that ask for it
+marginal_reserve_requirement,banks and money,share,0,1,,part of any increase in certain large deposits and borrowings that banks have to leave with the central bank
+import_tariff_bound_industry,trade,share,0,5,,"average of the highest tariffs a country promises never to exceed, industrial goods"
+import_tariff_bound_farm,trade,share,0,5,,"average of the highest tariffs a country promises never to exceed, farm goods"
+bank_rescue_purchases,banks and money,billion euros,0,10000,,"most the state may spend at one time on assets of banks or shares in them, own currency where there is no euro"
+deposit_insurance_limit,banks and money,euros,0,10000000,,"savings of one person at one bank that are insured, own currency where there is no euro"
+central_bank_bond_purchases,banks and money,billion euros,0,20000,,"most the central bank says it will buy under the programme the event names, own currency where there is no euro; different programmes, so never compare them"
+stimulus_package_size,public budget,billion euros,0,20000,,"tax cuts and spending of one stimulus law over all its years, as estimated when it passed, own currency where there is no euro"
+worker_tax_credit_single,income tax,euros a year,0,20000,,"highest amount taken off the income tax of one person because of work, own currency where there is no euro"
+us_extra_tariff_steel,trade,share,0,5,,extra tariff the United States charges on imported steel
+us_extra_tariff_aluminium,trade,share,0,5,,extra tariff the United States charges on imported aluminium
+us_extra_tariff_china_list_1,trade,share,0,5,,"extra tariff the United States charges on the first list of goods from China, about 34 billion dollars of imports a year"
+us_extra_tariff_china_list_3,trade,share,0,5,,"extra tariff the United States charges on the third list of goods from China, about 200 billion dollars of imports a year"
+us_general_extra_tariff,trade,share,0,5,,"extra tariff the United States charges on most goods from the place named in the row, on top of the normal tariff"

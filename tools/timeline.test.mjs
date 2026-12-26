@@ -1,7 +1,7 @@
 // node --test tools/timeline.test.mjs      Plants typical mistakes and expects the check to name each one.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, cpSync, rmSync } from "node:fs";
+import { mkdtempSync, mkdirSync, readdirSync, readFileSync, writeFileSync, cpSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
@@ -15,7 +15,7 @@ function planted(file, from, to) {
   const dir = mkdtempSync(join(tmpdir(), "timeline-"));
   try {
     for (const d of ["events", "places", "rates", "lists"]) cpSync(join(REAL, d), join(dir, d), { recursive: true });
-    cpSync(join(REAL, "levers.csv"), join(dir, "levers.csv"));
+    for (const f of readdirSync(REAL).filter((f) => f.startsWith("levers"))) cpSync(join(REAL, f), join(dir, f)); // with proposals of agents that are not merged yet
     const text = readFileSync(join(dir, file), "utf8");
     assert.ok(from instanceof RegExp ? from.test(text) : text.includes(from), `the test looks for "${from}", which is no longer in ${file}`);
     writeFileSync(join(dir, file), text.replace(from, to));
