@@ -82,7 +82,7 @@ function germanJobs(employees: number, rows: readonly (readonly [year: number, p
 
 /** The American study by Korinek and others runs to January 2030, our year 4. Labour's share without AI: 60.0% (table 3). */
 const US_YEARS = 4, US_LABOUR = 0.6;
-/** Table 6: how freely pay in office jobs falls. Pay is not in the file of scenarios, the jobs are. */
+/** Table 6: how freely pay in office jobs falls. With 0.9 it ends 2.8% above the path without AI, with 0 it ends 42.2% below. The jobs are in the file. */
 const TABLE_6 = { stiff: { pay: 0.119, output: 0.292 }, free: { pay: 0.016, output: 0.366 } } as const;
 
 function american(scenario: string, place: string): Case[] {
@@ -105,7 +105,7 @@ function extremePay(): Case[] {
     return { size, pay: [[US_YEARS, pay]], output: [[US_YEARS, output]], capital: [[US_YEARS, capital]],
       jobs: [[US_YEARS, jobs]], unemployed: [[US_YEARS, -jobs]] };
   };
-  return [one("office pay hardly falls", TABLE_6.stiff, of("low")), one("office pay falls freely", TABLE_6.free, of("high"))];
+  return [one("office pay does not fall", TABLE_6.stiff, of("low")), one("office pay falls freely", TABLE_6.free, of("high"))];
 }
 
 /** Growth without a word on pay: all of it goes into pay per head, which needs an unchanged share of labour. */
@@ -151,7 +151,7 @@ const listed = (employees: number): readonly Switch[] => [
     cases: american("large-new-work", "United States") },
   { id: "lost-work-germany", name: "Large, work lost", place: "Germany", study: "IAB, our reading of its chart", ours: "pay per head as without AI",
     cases: [{ size: "middle", pay: NOTHING, jobs: germanJobs(employees, [[5, -580_000], [15, -780_000]]) }] },
-  { id: "lost-work-us-slow", name: "Large, work lost slowly", place: "US", study: "Dynan and others", ours: "straight lines over the 30 years",
+  { id: "lost-work-us-slow", name: "Large, work lost slowly", place: "US", study: "Dynan and others", ours: "straight lines between the years printed",
     cases: [{ size: "middle", pay: NOTHING, output: [[10, 0.09], [30, 0.35]],
       jobs: [[30, figure("large-lost-work", "United States, slow and lasting", "people_at_work")]], unemployed: [[30, 0.02]] }] },
   { id: "lost-work-us", name: "Large, work lost fast", place: "US", study: "Korinek and others, extreme", ours: "low and high: jobs as in the middle",
@@ -288,6 +288,13 @@ export function neededFor(germany: Germany, world: World, cap: Cap, year: number
   return { money, ofToday, ...(extra === undefined ? {} : { extra, ofExtra: money / extra }) };
 }
 
+/** Federal money that today's law adds because of the scenario and the money for the cap together, against today's law without AI. */
+export function lawAndCap(germany: Germany, world: World, cap: Cap, year: number, one?: Case) {
+  const all = resultOf(world.run(one, cap), world.times, year).federal - resultOf(world.base, world.times, year).federal;
+  const extra = one && neededFor(germany, world, cap, year, one).extra;
+  return { all, ...(extra ? { ofExtra: all / extra } : {}) };
+}
+
 // --- What counts for more? ---
 
 export type Other = { readonly name: string; readonly run: Outlook };
@@ -367,16 +374,16 @@ const YEAR = 2040;
 function short(germany: Germany): string {
   const world = germany.world(USUAL), before = resultOf(world.base, world.times, YEAR), cap: Cap = 0.2, usual = neededFor(germany, world, cap, YEAR);
   const euros = (x: number) => signed(x, 0), whole = (x: number) => x.toFixed(0);
-  return table(["If AI did what the study assumes", "All pay together, %", "Extra income of owners, billion euros a year", "Contribution rate, points",
+  return table(["If AI did what the study assumes", "Extra income of owners, billion euros a year", "Contribution rate, points",
     "Pension after 45 years, euros a month", "Federal money by today's law, billion euros a year", "Money to keep the rate at 20%, billion euros a year",
     "that as a share of the owners' extra income, %"], [
-    line(`**${NOTHING_NEW}: the level itself**`, 0, 0, `${percent(before.rate)}%`, whole(before.pension), whole(before.federal),
+    line(`**${NOTHING_NEW}: the level itself**`, 0, `${percent(before.rate)}%`, whole(before.pension), whole(before.federal),
       whole(usual.money), "no extra income"),
     ...switches(germany.employees).map((one) => {
       const cell = (of: (one: Case) => number | undefined, show: (x: number) => string) => spread(one.cases, of, show);
       const after = (one: Case) => usualChange(germany, one, YEAR), needed = (one: Case) => neededFor(germany, world, cap, YEAR, one);
-      return line(nameOf(one), cell((x) => payTogether(x, YEAR), change), cell((x) => needed(x).extra, whole), cell((x) => after(x).rate, change),
-        cell((x) => after(x).pension, euros), cell((x) => after(x).federal, euros), cell((x) => needed(x).money, whole),
+      return line(nameOf(one), cell((x) => needed(x).extra, whole), cell((x) => after(x).rate, change), cell((x) => after(x).pension, euros),
+        cell((x) => after(x).federal, euros), cell((x) => needed(x).money, whole),
         cell((x) => needed(x).ofExtra, (x) => (x > 1 ? "more than all" : percent(x, 0))));
     }),
   ]);
@@ -418,9 +425,12 @@ export function tables(germany: Germany): Readonly<Record<string, string>> {
   });
   return {
     short: short(germany),
-    inputs: table(["Scenario", "Study", "Set by us", "Size", "Pay per head, %", "Jobs, %", "Output, %", "Years until then"],
-      switches(germany.employees).flatMap((one) => one.cases.map(({ size, pay, jobs, output }) => line(nameOf(one), one.study, one.ours, size,
-        last(pay), last(jobs), last(output), Math.max(...[pay, jobs, output ?? NOTHING].map((points) => points.at(-1)![0])))))),
+    inputs: table(["Scenario", "Study", "Set by us", "Size", "Pay per head, %", "Jobs, %", "Output, %", "Years until then",
+      `All pay together in ${YEAR}, %`],
+      switches(germany.employees).flatMap((one) => one.cases.map((each) => {
+        const { size, pay, jobs, output } = each, years = Math.max(...[pay, jobs, output ?? NOTHING].map((points) => points.at(-1)![0]));
+        return line(nameOf(one), one.study, one.ours, size, last(pay), last(jobs), last(output), years, change(payTogether(each, YEAR)));
+      }))),
     results: table(["Scenario", "Size", ...outcomes], [
       line(`${NOTHING_NEW}: the level itself`, "", overYears((year) => `${percent(before.get(year)!.rate)}%`),
         overYears((year) => `${percent(before.get(year)!.level)}%`), overYears((year) => before.get(year)!.pension.toFixed(0)),
@@ -431,9 +441,7 @@ export function tables(germany: Germany): Readonly<Record<string, string>> {
       line("AI, lowest to highest of all cases", range((x) => 100 * x.rate, 2), range((x) => 100 * x.level, 2),
         range((x) => x.pension, 0), range((x) => x.federal, 0))]),
     rate: crossed(germany, (one, year, each) => percent(result(one, year, each).rate)),
-    level: crossed(germany, (one, year, each) => percent(result(one, year, each).level)),
     pension: crossed(germany, (one, year, each) => result(one, year, each).pension.toFixed(0)),
-    federal: crossed(germany, (one, year, each) => result(one, year, each).federal.toFixed(0)),
     needed: crossed(germany, (one, year, each) => neededFor(germany, one, 0.2, year, each).money.toFixed(0)),
   };
 }
@@ -463,6 +471,12 @@ if (import.meta.main) {
   console.log("Pension of 45 points and federal money in 2026:", STANDARD_POINTS * world.base.rows[0]!.value, federalOf(world.base.rows[0]!));
   console.log("Income from capital without AI:", SHOWN.map((year) => [year, capitalIn(germany, world, year)]));
   console.log("Work lost fast, 2040: money for 20%", needed, "today's taxes on the extra income", [taxes.low, taxes.high].map((x) => x * needed.extra!));
+  for (const one of switches(germany.employees)) for (const each of one.cases) {
+    const { all, ofExtra } = lawAndCap(germany, world, 0.2, YEAR, each);
+    const growth = [1, 2, 3, 4].map((n) => (100 * world.run(each).growthOfPay(START + n)).toFixed(1));
+    console.log(one.id, each.size, "law and 20% together, 2040:", all.toFixed(1), "share of the extra income:", ofExtra?.toFixed(2));
+    console.log(one.id, each.size, "growth of pay 2027 to 2030, %:", ...growth);
+  }
   console.log("Where the money for 20% goes, 2040, million euros of that year:", whereItGoes(world, YEAR));
   for (const one of switches(germany.employees)) for (const each of one.cases) {
     if (each.output) console.log(one.id, each.size, "by value added tax, 2040:", byValueAddedTax(world, each, YEAR).toFixed(1));

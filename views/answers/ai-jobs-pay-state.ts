@@ -42,6 +42,14 @@ export const GDP_2024 = 4386.94, EMPLOYEES_2025 = 42_214;
  * read off figure 24 (page 48 of the PDF) of the Annual Report on Taxation 2026, give or take half a point.
  */
 export const COMMISSION = { revenueOfGdp: 0.396, capitalOfRevenue: 0.176, labour: 0.364 } as const;
+/**
+ * Taxes that fall on income from firms and wealth in 2025, billion euros: tax estimate of October 2026, tables 2 and 8.2, as on the page
+ * do-robots-pay-the-pensions.md. Narrow: company tax, trade tax, tax on dividends, on interest and share sales, and the solidarity surcharge on them.
+ * Wide: also the whole assessed income tax, which the self-employed and landlords pay, but others too.
+ */
+export const TAXES_2025 = { narrow: 176.79, wide: 258.68 } as const;
+/** Destatis, press release 409 of 25 November 2026: third quarter of 2026 against a year before. */
+export const NEWEST_QUARTER = { all: 0.051, pay: 0.037, capital: 0.09 } as const;
 /** Section 23 KStG (company tax by year), section 11 GewStG and Destatis press release 369 of October 2026 (trade tax), section 32d EStG, section 4 SolzG. */
 export const PROFIT = { company: { 2026: 0.15, 2032: 0.1 }, tradeBase: 0.035, tradeMultiplier: 4.1, dividends: 0.25, solidarity: 0.055 } as const;
 /** Sections 149, 151, 153 and 154 SGB III. A month has 30 days, the pay of a day is a 365th of the year. */
@@ -82,9 +90,9 @@ export const yearlyPay = (id: string): number => 12 * PAY.jobs.find((job) => job
 
 // --- One euro moves from pay to profit ---
 
-/** What the state gets of one more euro that an employer spends on this pay. */
-export function ofOneMoreEuro(pay: number, step = 100): number {
-  const before = yearAtWork(pay), after = yearAtWork(pay + step);
+/** What the state gets of one more euro that an employer spends on this pay. A wide step, as the law rounds tax to whole euros. */
+export function ofOneMoreEuro(pay: number, step = 4000): number {
+  const before = yearAtWork(pay - step / 2), after = yearAtWork(pay + step / 2);
   return (after.state - before.state) / (after.cost - before.cost);
 }
 export function profitTax(year: 2026 | 2032) {
@@ -93,6 +101,8 @@ export function profitTax(year: 2026 | 2032) {
 }
 /** All taxes that the Commission counts as taxes on capital, against all income from firms and wealth. Holds taxes on property and on the self-employed. */
 export const averageOnCapital = (): number => (COMMISSION.capitalOfRevenue * COMMISSION.revenueOfGdp * GDP_2024) / INCOME[2024].capital;
+/** Only taxes on income from firms and wealth, without those on property and inheritance. */
+export const incomeTaxesOnCapital = (count: "narrow" | "wide"): number => TAXES_2025[count] / INCOME[2025].capital;
 
 // --- The scenarios ---
 
@@ -102,20 +112,27 @@ const blockOf = (scenario: string, study: string): Values =>
   data.scenarios.find(({ id }) => id === scenario)!.blocks.find((block) => block.study === study)!.values as unknown as Values;
 
 /** The only study with jobs, pay and income from capital. It is about the United States in 2030. */
-const AMERICAN = [["middle", "Middle"], ["large-new-work", "Large, new work"], ["large-lost-work", "Large, work lost"]] as const;
+const AMERICAN = [["middle", "Middle"], ["large-new-work", "Large, new work"], ["large-lost-work", "Large, work lost fast"]] as const;
 /** Billion euros a year if Germany's economy of 2025 moved as this study says for the United States. */
 export function asInAmerica(scenario: string) {
   const values = blockOf(scenario, "korinek"), share = (name: string) => values[name]!.middle! / 100;
   const pay = share("pay_total") * INCOME[2025].pay * COMMISSION.labour, capital = share("capital_income") * INCOME[2025].capital * averageOnCapital();
   const outOfWork = -share("people_at_work") * EMPLOYEES_2025, benefits = (outOfWork * unemploymentBenefit(yearlyPay("all"))) / 10 ** 6;
   // Low: none of the extra income from capital is taxed in Germany, because it arises abroad. High: all of it is, like such income today.
-  return { pay, capital, outOfWork, benefits, low: pay - benefits, high: pay + capital - benefits };
+  const narrow = (capital * incomeTaxesOnCapital("narrow")) / averageOnCapital(), averageBenefits = (outOfWork * 12 * AGENCY.paidOut2025) / 10 ** 6;
+  return {
+    pay, capital, outOfWork, benefits, low: pay - benefits, high: pay + capital - benefits,
+    highNarrow: pay + narrow - benefits, lowAverageBenefit: pay - averageBenefits,
+  };
 }
 /** The German study gives jobs and no pay. So this is only what the missing jobs cost, a part and not the whole. */
 export function jobsAlone(scenario: string) {
   const people = -blockOf(scenario, "iab").people_at_work_number!.middle!;
-  return { people, billions: (people * withoutWork(yearlyPay("all")).first) / 10 ** 9 };
+  const averageJob = (INCOME[2025].pay * 10 ** 6 * COMMISSION.labour) / EMPLOYEES_2025 + 12 * AGENCY.paidOut2025;
+  return { people, billions: (people * withoutWork(yearlyPay("all")).first) / 10 ** 9, averageBillions: (people * averageJob) / 10 ** 9 };
 }
+/** The American study names a case in which AI replaces people and saves little: all pay is lower by 4.3% of output, and pay is 60% of output. */
+export const payLostIfAiSavesLittle = (): number => (0.043 / 0.6) * INCOME[2025].pay * COMMISSION.labour;
 
 // --- Pay after prices, and labour's share ---
 
@@ -124,6 +141,11 @@ export function payGrowth(id: string) {
   return { euros, real: ((1 + euros) * PRICES[2022]) / PRICES[2025] - 1 };
 }
 export const labourShare = (year: 2022 | 2024 | 2025): number => INCOME[year].pay / INCOME[year].all;
+/** Points by which pay's share changed in a year to the newest quarter. The three growth rates also give the share of the year before. */
+export function labourShareNewestChange(): number {
+  const { all, pay, capital } = NEWEST_QUARTER, before = (capital - all) / (capital - pay);
+  return before * ((1 + pay) / (1 + all) - 1);
+}
 
 // --- Tables ---
 
@@ -146,7 +168,9 @@ function scenarioTable(): string {
     const { people, billions } = jobsAlone(id!);
     return [`${name}: Germany after five years`, `${(-people).toLocaleString("en-US")} people`, none, none, none, `${signed(-billions)} for the jobs alone`];
   });
-  return table(["Scenario", "All jobs", "Office and knowledge jobs", "All pay", "Pay in office and knowledge work", "Germany's state, billion euros a year"], [
+  const head = ["Scenario", "All jobs", "Office and knowledge jobs", "Average pay",
+    "Pay in office and knowledge work", "Germany's state, billion euros a year"];
+  return table(head, [
     ["Nothing new", "0", "0", "0", "0", "0"],
     ["Small: United States after ten years", none, none, `${percent(low)} to ${percent(high)}`, none, "not calculated, no jobs in the study"],
     american[0]!, american[1]!, german[0]!, american[2]!, german[1]!,
@@ -169,7 +193,8 @@ function workTable(): string {
 function euroTable(): string {
   const now = profitTax(2026), then = profitTax(2032), of = (id: string) => cents(ofOneMoreEuro(yearlyPay(id)));
   return table(["Out of one euro the state gets", "as pay", "as profit"], [
-    ["On average today (Commission, 2024)", cents(COMMISSION.labour), cents(averageOnCapital())],
+    ["On average today", cents(COMMISSION.labour), `${cents(averageOnCapital())} if every tax on capital counts, ` +
+      `${cents(incomeTaxesOnCapital("wide"))} or ${cents(incomeTaxesOnCapital("narrow"))} if only taxes on income count`],
     ["One more euro, law of 2026", `${of("all")} at middle pay, ${of("software")} for a software developer`,
       `${cents(now.kept)} if the firm keeps it, ${cents(now.paidOut)} if it is paid out to owners`],
     ["The same, company tax of 2032", "", `${cents(then.kept)} or ${cents(then.paidOut)}`],

@@ -28,6 +28,7 @@ test("the numbers in the text are those of the script", () => {
   near(said.pay, -0.029, 0.0005), near(said.jobs, -0.017, 0.0005), near(came.pay, -0.033, 0.0005), near(came.contributors, 0.011, 0.0005);
   near((1 + came.pay) * (1 + came.contributors) - 1, -0.02, 0.005);
   near(reserve.accounts.reserve / 10 ** 3, 11, 0.5), near(reserve.reserveMonths, 0.3, 0.05), assert.equal(runs.employees, 39900);
+  near(45 * runs.base.rows[0]!.value, 1913, 0.5), near(runs.base.rows[0]!.accounts.rate, 0.186, 1e-9), near(runs.base.rows[3]!.accounts.rate, 0.198, 1e-9);
   const highest = Math.max(...cases.flatMap(({ shocked }) => changesOf(runs, shocked).map(({ rate }) => rate)));
   near(highest, 0.02, 0.0015, "the largest rise of the contribution rate");
 });

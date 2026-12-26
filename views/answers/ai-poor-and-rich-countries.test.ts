@@ -3,8 +3,8 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import data from "../../paths/ai/scenarios.json" with { type: "json" };
 import {
-  cases, catchUp, GROUPS, IN_1995, INCOME_2025, lag, lineOf, localPrices, median, NOW, openAiWorld, openWorldBank, priceFall, prices, reached, realGrowth,
-  relative, shareOfIncome, tables, useByGroup, users, YEARS,
+  cases, catchUp, closerSince, fromToday, GROUPS, IN_1995, INCOME_2025, lag, lineOf, localPrices, median, NOW, openAiWorld, openWorldBank,
+  priceFall, prices, reached, realGrowth, relative, shareOfIncome, tables, useByGroup, users, WORLD_BANK_GROWTH, YEARS,
 } from "./ai-poor-and-rich-countries.ts";
 
 const read = (file: string): string => readFileSync(new URL(`../../${file}`, import.meta.url), "utf8");
@@ -40,7 +40,10 @@ test("the numbers in the text: use of AI", () => {
 
 test("the numbers in the text: prices", () => {
   const cost = prices(ai), [india, indonesia] = localPrices(ai, bank);
-  near(cost.smallModel, 0.1, 0.01), near(cost.bigModel, 4, 0.3), near(priceFall(ai).times, 300, 10);
+  near(cost.smallest, 0.1, 0.01), near(cost.dearestSmall, 0.47, 0.01), near(cost.bigModel, 4, 0.3);
+  for (const price of cost.largest) near(price, 8, 0.5);
+  assert.ok(flat.includes("cost 10 to 47 cents a month"));
+  near(priceFall(ai).times, 300, 10);
   near(india!.dollars, 4.6, 0.05), near(indonesia!.dollars, 4.6, 0.05), near(india!.share, 2, 0.1), near(indonesia!.share, 1, 0.1);
   assert.ok(shareOfIncome(cost.plus, INCOME_2025.low) > 25 && shareOfIncome(cost.go, INCOME_2025["lower-middle"]) > 2);
 });
@@ -50,6 +53,12 @@ test("the numbers in the text: the past", () => {
   assert.deepEqual([countries, closer], [60, 43]);
   for (const [country, from, to] of [["ET", 1.7, 4.8], ["RW", 2.1, 5.5], ["GH", 8, 11.4], ["MG", 4.6, 2.6], ["CF", 3.8, 2.7]] as const) {
     near(each.get(country)![0]!, from, 0.11, country), near(each.get(country)![2]!, to, 0.06, country);
+  }
+  assert.deepEqual(closerSince(bank, { group: "low" }, 1995), { closer, countries }, "a second way to the same count");
+  assert.deepEqual(closerSince(bank, { group: "low" }, 1990), { closer: 33, countries: 60 });
+  const { each: upper } = catchUp(bank, { group: "upper-middle" });
+  for (const [country, from, to] of [["ZA", 30, 22], ["MX", 37, 34], ["BR", 34, 31]] as const) {
+    near(upper.get(country)![0]!, from, 0.51, country), near(upper.get(country)![2]!, to, 0.5, country);
   }
   near(realGrowth(bank, { group: "low" }, 1995, 2025), 2.7, 0.05), near(realGrowth(bank, { group: "high" }, 1995, 2025), 1.3, 0.05);
   for (const weighted of [true, false]) near(lag(bank, { group: "low", without: ["CN", "IN"] }, 25, weighted)!, 19, 0.5);
@@ -84,13 +93,18 @@ test("scenario figures typed in the script stand in the collection or our note",
     assert.ok(all.includes(text), text);
   }
   assert.match(note, /United States 5\.4% and 1\.8%/), assert.match(note, /low-income countries 2\.7% and 0\.9%/);
+  const big = cases().find(({ name }) => name === "IMF, big push")!;
+  near(relative(big), (100 * 102.7) / 105.4, 1e-9), near(big.total!.poor / 10, big.poor, 1e-9), near(big.total!.rich / 10, big.rich, 1e-9);
+  near(fromToday(WORLD_BANK_GROWTH.without), 133, 0.5), near(fromToday(WORLD_BANK_GROWTH.withAi), 113, 0.5);
+  assert.ok(flat.includes("they would have 133 after ten years without AI and 113 with it"));
   const bank4 = cases().find(({ name }) => name.startsWith("World Bank"))!;
   near(relative(bank4), 100 * ((1.049 / 1.036) / (1.041 / 1.012)) ** 10, 0.6, "with the growth rates themselves");
 });
 
 test("the page gives scenarios, no odds, and respects every country", () => {
   assert.doesNotMatch(flat, /likely|probabl|backward|third world|underdeveloped|\bodds\b/i);
-  for (const text of ["not a forecast", "It is not a test of AI", "What nobody can know", "How sure is each part"]) assert.ok(flat.includes(text), text);
+  const needed = ["not a forecast", "It is not a test of AI", "What nobody can know", "How sure is each part", "36 to 1", "33 of 60", "Who has an interest?"];
+  for (const text of needed) assert.ok(flat.includes(text), text);
   const answer = flat.split("## The answer")[1]!.split("## One table")[0]!;
   assert.deepEqual([...answer.matchAll(/ (\d)\. /g)].map((hit) => hit[1]), ["1", "2", "3", "4", "5"]);
 });

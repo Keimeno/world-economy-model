@@ -31,9 +31,11 @@ Each cell: **low / middle / high** harm, against the path without the shock. The
 - **What low, middle and high are:** three published figures or past cases, one after the other in size. They are not chances, and the truth can lie outside.
 - **Two years:** 2029. **Pension:** the pension value, the amount for one point that moves all pensions. -4% means 4% less than without the shock, not a cut.
 - **Buying power:** take-home pay of a single person without children on average pay (2,781 euros a month today) and a pension after 45 years at average pay
-  (1,619 euros after contributions and tax). It holds dearer goods, slower pay or pension and, for the employee, the contribution rate, in the third year. For
+  (1,619 euros after contributions and tax, 1,913 before, as on the page on [robots and pensions](do-robots-pay-the-pensions.md)). It holds dearer goods, slower pay or pension and, for the employee, the contribution rate, in the third year. For
   China and Taiwan no study gives prices for Germany, so there it is the first year, as if all lost the same share.
-- **Jobs** are fewer people working for an employer, out of 39.9 million, not people dismissed. Whoever loses the job loses far more than these averages.
+- **Contribution rate:** the share of gross pay that goes to the pension insurance. It is 18.6% today and rises without any shock too, to 19.8% in 2029.
+- **Jobs** are fewer people working for an employer, out of 39.9 million without civil servants (pension report 2026), not people dismissed. The page on
+  [AI, jobs and pay](ai-jobs-pay-state.md) has 42.6 million for all jobs in Germany, from a survey that also counts civil servants and the self-employed. Whoever loses the job loses far more than these averages.
 
 ## 1. A deep US downturn like 2008-09
 
@@ -132,7 +134,8 @@ Each cell: **low / middle / high** harm, against the path without the shock. The
 - The Bundesbank's tables are made for small shocks. It says itself that very large ones may work differently. For Hormuz and the Red Sea most figures are for
   the euro area, for a war over Taiwan for the EU.
 - Replays of our pension calculator in a downturn were [not passed](../../replays/downturn-2009/RESULT.md): the pension value was right, the contribution rate
-  was not.
+  was not. The page on robots and pensions uses the same calculator and calls it "fair until 2040": tested on pension
+  reports since 2015 it missed the rate by 1.6 points after ten years.
 
 ## All numbers
 
@@ -211,6 +214,9 @@ On 26 December 2026 a second agent, who had not built this page, opened the sour
 | China, EU figures from 2.4 to 9.5% | "if West and East stop trading" | only the 9.5% | The 2.4% belongs to a mild case |
 | Hormuz, prices in 2026 | "worse than feared" | better than feared in June | The Bundesbank said 2.9% in June and 2.7% now |
 | Taiwan, 300 and 180 euros | "it could be" | with its condition | No study gives prices for Germany, so this is an assumption and not a result |
+
+**Compared with the other three pages** the same day: no result changed. Added were the contribution rate without a shock, the pension before tax, whom the
+39.9 million jobs leave out, and the grade of the calculator.
 
 **Not changed, but worth knowing:** gaps between growth rates are simply added up, which can be 0.1 points off. The high cases of Hormuz and the Red Sea are
 harsh, for the reasons given there. The Kiel paper on Hormuz was read only in a stored copy, as its site now asks for a browser check. The IMF's figure for the

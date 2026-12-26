@@ -47,6 +47,14 @@ export const POWER: ByGroup<number> = { low: 48.8, "lower-middle": 91.4, "upper-
 export const JOBS: ByGroup<{ replace: number; help: number }> = {
   low: { replace: 1.5, help: 10 }, "lower-middle": { replace: 3, help: 16.5 }, "upper-middle": { replace: 8, help: 18 }, high: { replace: 14, help: 19 },
 };
+/** Dollars per million tokens for text, each from the maker's own price page, read on 26 December 2026. DeepSeek asks half as much outside peak hours. */
+export const OTHER_MAKERS: { name: string; in: number; out: number; page: string }[] = [
+  { name: "OpenAI GPT-6 Luna", in: 0.1, out: 0.5, page: "https://developers.openai.com/api/docs/pricing" },
+  { name: "DeepSeek Flash, off-peak", in: 0.15, out: 0.6, page: "https://api-docs.deepseek.com/quick_start/pricing" },
+  { name: "DeepSeek Flash, peak", in: 0.3, out: 1.2, page: "https://api-docs.deepseek.com/quick_start/pricing" },
+  { name: "Google Gemini 3.5 Flash-Lite", in: 0.3, out: 2.5, page: "https://ai.google.dev/gemini-api/docs/pricing" },
+];
+export const OPENAI_LARGE = { name: "OpenAI GPT-6.3 Astra", in: 8, out: 40, page: "https://developers.openai.com/api/docs/pricing" };
 /** Our own assumption about a modest user, not a measured figure: 10 questions a day, each 1,000 tokens (pieces of words) in and 500 out. */
 export const MODEST_USER = { questions: 300, in: 1000, out: 500 };
 
@@ -130,14 +138,15 @@ const priceOf = (ai: AiRow[], country: string, what: string): number => {
   if (!hit) throw new Error(`no price: ${what}`);
   return hit.value;
 };
-export function prices(ai: AiRow[]): { go: number; plus: number; smallModel: number; bigModel: number } {
-  const month = (model: string): number => {
-    const { questions, in: put, out } = MODEST_USER;
-    return questions * (put * priceOf(ai, "world", `${model}, input`) + out * priceOf(ai, "world", `${model}, output`)) / 1e6;
-  };
+const aMonth = (put: number, out: number): number => (MODEST_USER.questions * (MODEST_USER.in * put + MODEST_USER.out * out)) / 1e6;
+export interface Prices { go: number; plus: number; smallModel: number; smallest: number; dearestSmall: number; bigModel: number; largest: number[] }
+export function prices(ai: AiRow[]): Prices {
+  const month = (model: string): number => aMonth(priceOf(ai, "world", `${model}, input`), priceOf(ai, "world", `${model}, output`));
+  const small = month("Claude Haiku 5.5 (for prompts up to 100,000 tokens)"), all = [small, ...OTHER_MAKERS.map((one) => aMonth(one.in, one.out))];
   return {
     go: priceOf(ai, "US", "ChatGPT Go, a month"), plus: priceOf(ai, "US", "ChatGPT Plus, a month"),
-    smallModel: month("Claude Haiku 5.5 (for prompts up to 100,000 tokens)"), bigModel: month("Claude Opus 5.6"),
+    smallModel: small, smallest: Math.min(...all), dearestSmall: Math.max(...all), bigModel: month("Claude Opus 5.6"),
+    largest: [month("Claude Fable 5.2"), aMonth(OPENAI_LARGE.in, OPENAI_LARGE.out)],
   };
 }
 /** Price in % of the average income of one month. */
@@ -212,6 +221,18 @@ export function catchUp(bank: (measure: string) => Series, choice: Choice): Catc
     each: new Map(own.map((country) => [country, YEARS.map((year) => share(country, year))])),
   };
 }
+/** How many countries stand closer to the rich ones today than in another starting year. */
+export function closerSince(bank: (measure: string) => Series, choice: Choice, from: number): { closer: number; countries: number } {
+  const incomes = bank("gdp_per_person_ppp"), heads = bank("population_midyear"), years = [from, 2025];
+  const value = (country: string, year: number): number => latest(incomes.get(country), year, year >= 2025 ? 2 : 0)!;
+  const own = complete(incomes, choice, years), rich = complete(incomes, { group: "high" }, years);
+  const level = (year: number): number => {
+    const count = rich.map((country) => heads.get(country)!.get(year)!);
+    return sum(rich.map((country, i) => value(country, year) * count[i]!)) / sum(count);
+  };
+  const [then, now] = [level(from), level(2025)];
+  return { closer: own.filter((country) => value(country, 2025) / now > value(country, from) / then).length, countries: own.length };
+}
 /** A second way to the same question: growth per person after inflation, % a year, the country in the middle. */
 export function realGrowth(bank: (measure: string) => Series, choice: Choice, from: number, to: number): number {
   const growth = bank("gdp_growth"), heads = bank("population_midyear"), years = Array.from({ length: to - from }, (_, i) => from + 1 + i);
@@ -232,7 +253,8 @@ const block = (id: string, group: string): Values => {
 /** OECD, slow path by country. */
 const slow = (country: "ID" | "IN" | "DE for comparison"): number =>
   scenarios.scenarios.flatMap(({ blocks }) => blocks as { by_country?: Record<string, number> }[]).find(({ by_country }) => by_country)!.by_country![country]!;
-export interface Case { name: string; poor: number; rich: number; years: number; who: string }
+/** "total" is the extra output after all the years in %, where the study gives that and not a yearly rate. */
+export interface Case { name: string; poor: number; rich: number; years: number; who: string; total?: { poor: number; rich: number } }
 /**
  * Extra growth in points a year. What stands as a number in paths/ai/scenarios.json is read from there. OECD medium path and World Bank for rich countries
  * stand in the "beyond", "care" and "note" lines of the same file, the IMF in research/ai-growth/imf-ai-widens-gap-between-countries.md (output after ten
@@ -242,8 +264,10 @@ export function cases(): Case[] {
   const poor = (id: string) => block(id, "poorer_countries").extra_growth!;
   return [
     { name: "Nothing new", who: "all", poor: poor("nothing-new").middle!, rich: 0, years: 10 },
-    { name: "IMF, small push", who: "low-income countries against the United States", poor: poor("small").low!, rich: 0.18, years: 10 },
-    { name: "IMF, big push", who: "low-income countries against the United States", poor: 0.27, rich: 0.54, years: 10 },
+    { name: "IMF, small push", who: "low-income countries against the United States", poor: poor("small").low!, rich: 0.18, years: 10,
+      total: { poor: 0.9, rich: 1.8 } },
+    { name: "IMF, big push", who: "low-income countries against the United States", poor: 0.27, rich: 0.54, years: 10,
+      total: { poor: 2.7, rich: 5.4 } },
     { name: "OECD, slow path", who: "Indonesia against Germany", poor: slow("ID"), rich: slow("DE for comparison"), years: 10 },
     { name: "OECD, slow path", who: "India against Germany", poor: slow("IN"), rich: slow("DE for comparison"), years: 10 },
     { name: "OECD, medium path", who: "Indonesia against Germany", poor: 0.09, rich: 0.83, years: 10 },
@@ -252,7 +276,11 @@ export function cases(): Case[] {
   ];
 }
 /** What a poorer country has after the years, for every 100 it would have against the rich one without AI. */
-export const relative = ({ poor, rich, years }: Case): number => 100 * ((1 + poor / 100) / (1 + rich / 100)) ** years;
+export const relative = ({ poor, rich, years, total }: Case): number =>
+  total ? (100 * (1 + total.poor / 100)) / (1 + total.rich / 100) : 100 * ((1 + poor / 100) / (1 + rich / 100)) ** years;
+/** World Bank, most optimistic case, page 40: growth of all output in % a year. What the poorer side has after ten years for every 100 it has today. */
+export const WORLD_BANK_GROWTH = { without: { poor: 4.1, rich: 1.2 }, withAi: { poor: 4.9, rich: 3.6 } };
+export const fromToday = ({ poor, rich }: { poor: number; rich: number }): number => 100 * ((1 + poor / 100) / (1 + rich / 100)) ** 10;
 
 // Tables of the page
 export function tables(): Record<string, string> {
@@ -261,15 +289,19 @@ export function tables(): Record<string, string> {
     const part = shareOfIncome(price, INCOME_2025[g]);
     return part < 0.01 ? "under 0.01%" : percent(part, part < 1 ? 2 : 0);
   });
+  const range = of((g) => {
+    const [least, most] = [cost.smallest, cost.dearestSmall].map((price) => shareOfIncome(price, INCOME_2025[g])) as [number, number];
+    return least < 0.01 ? `up to ${percent(most, 2)}` : `${percent(least, 2)} to ${percent(most, 2)}`;
+  });
   const main = table(["", "Low income", "Lower-middle", "Upper-middle", "High income"], [
     ["Average income a month, dollars (2025)", ...of((g) => (INCOME_2025[g] / 12).toLocaleString("en-US", { maximumFractionDigits: 0 }))],
     ["People with electricity (2024)", ...of((g) => percent(POWER[g]))],
     ["People on the internet (2025)", ...of((g) => percent(INTERNET[g]))],
-    ["People aged 15 to 64 who used AI, early 2025 (model)", ...of((g) => percent(use[g].before))],
+    ["People aged 15 to 64 who used AI, early 2025 (an estimate)", ...of((g) => percent(use[g].before))],
     ["the same, spring 2026", ...of((g) => percent(use[g].use))],
     [`ChatGPT Go, ${cost.go} dollars, in % of the income of a month`, ...share(cost.go)],
     [`ChatGPT Plus, ${cost.plus} dollars, the same`, ...share(cost.plus)],
-    ["Small model paid by use, 10 questions a day, the same", ...share(cost.smallModel)],
+    ["Simple AI paid per question, 10 questions a day, the same", ...range],
     ["Jobs that AI could largely take over", ...of((g) => `about ${percent(JOBS[g].replace, JOBS[g].replace % 1 ? 1 : 0)}`)],
     ["Jobs that AI could help with", ...of((g) => `about ${percent(JOBS[g].help, JOBS[g].help % 1 ? 1 : 0)}`)],
   ]);
@@ -317,6 +349,10 @@ if (import.meta.main) {
   console.log("by group", useByGroup(list), "\nprices", prices(ai), localPrices(ai, bank), "\nfall", priceFall(ai));
   const { each: paths } = catchUp(bank, { group: "low" }), africa = codes("ET RW GH MZ UG TZ KE NG SN CI CD BI CF MG MW GM ZW ZM AO CM ML");
   console.log("some African countries, % of the rich level:", africa.map((c) => `${c} ${paths.get(c)?.map((n) => n.toFixed(1)).join(" ")}`).join("; "));
+  console.log("closer than in 1990:", closerSince(bank, { group: "low" }, 1990), "than in 1995:", closerSince(bank, { group: "low" }, 1995));
+  const { each: upper } = catchUp(bank, { group: "upper-middle" });
+  console.log("Brazil, Mexico, South Africa:", ["BR", "MX", "ZA"].map((c) => upper.get(c)!.map((n) => n.toFixed(1)).join(" ")).join("; "));
+  console.log("World Bank, 100 today becomes, without and with AI:", fromToday(WORLD_BANK_GROWTH.without), fromToday(WORLD_BANK_GROWTH.withAi));
   for (const g of GROUPS) console.log(g, "big model, % of income", shareOfIncome(prices(ai).bigModel, INCOME_2025[g]).toFixed(2));
   for (const { name, choice } of [...POORER, { name: "High", choice: { group: "high" } as Choice }]) {
     console.log(name, "growth per person after inflation, % a year, 1995-2010, 2010-2025, 1995-2025:",

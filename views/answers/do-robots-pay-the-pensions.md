@@ -1,47 +1,51 @@
 # Do robots pay the pensions?
 
-Pensions, artificial intelligence (AI) and migration together, for Germany. Of 26 December 2026, not yet checked by a second person or agent. Scenarios, not a forecast:
+Pensions, artificial intelligence (AI) and migration together, for Germany. Of 26 December 2026, checked by a second agent on 26 December 2026. Scenarios, not a forecast:
 we do not say which one comes. Numbers: `node views/answers/do-robots-pay-the-pensions.ts`. Studies with page: [paths/ai](../../paths/ai/README.md).
 
 ## The answer
 
-1. **Not by themselves:** pension contributions are taken from people's pay, so a machine pays nothing in, however much it produces.
-2. If AI makes pay rise, pensions rise with it (by 257 euros a month in 2040 if all the growth of the one German study went into pay), but the contribution rate still
-   ends at about 21% of pay.
-3. If the same extra income goes to the owners of the machines instead, pensions and contributions stay as they would be without AI, and the pension insurance gets
-   next to nothing of it unless the state passes some on.
-4. To hold the rate at 20% in 2040 the state would have to add about 25 billion euros a year even without AI, and 24 to 51 billion if AI took over much work quickly;
-   in the scenarios with large gains that is between 3 and 22% of what the owners would gain.
-5. By 2060, 100,000 migrants a year more or fewer move the contribution rate more than any AI scenario we ran, but how high pensions are in euros can depend more
-   on AI than on everything else here.
+1. **Not by themselves.** Pension contributions are taken from people's pay, so a machine pays nothing in, however much it produces.
+2. If AI makes pay rise, pensions rise with it: by 257 euros a month in 2040 if all the growth in the one German study went into pay. But the contribution rate, the share
+   of gross pay that goes to the pension insurance, still rises from 18.6% today to about 21%, just as without AI.
+3. If the same extra income goes to the owners of the machines instead, pensions and contribution rate stay as they would be without AI. The pension insurance gets next to
+   nothing of that income unless the state passes some on.
+4. Holding the rate at 20% in 2040 would cost the state about 25 billion euros a year even without AI, and 24 to 51 billion if AI took over much work quickly. Today's law
+   would then add up to 55 billion by itself. Where the studies see large gains, holding the rate takes 3 to 22% of what the owners gain, if they gain it in Germany and not abroad.
+5. By 2060, 100,000 migrants a year more or fewer move the rate about as much as the harshest AI cases: each by about half a point. How high pensions are in euros can
+   depend more on AI than on everything else here.
 
-"Owners" are all who have income from companies, shares, savings and houses. The self-employed count as well. "AI" stands for robots too, but most of the studies leave
-physical robots out.
+"Owners" are all who have income from companies, shares, savings and houses, the self-employed included. "AI" stands for robots too, but most of the studies leave
+physical robots out. All euros are in prices of 2026. From 20% to 21% is one point.
 
 ## One table
 
-The year 2040, prices of 2026, 250,000 migrants a year. The first row is the level without new AI; all others are changes against it, apart from the last two columns.
+The year 2040, 250,000 migrants a year. The first row is the level without new AI; all others are changes against it, apart from the last two columns.
 **The middle case of each study, in brackets the lowest and highest.** Without brackets all cases round to the same, or there is only one. These are not chances, and the truth can lie outside.
 
-| If AI did what the study assumes | All pay together, % | Extra income of owners, billion euros a year | Contribution rate, points | Pension after 45 years, euros a month | Federal money by today's law, billion euros a year | Money to keep the rate at 20%, billion euros a year | that as a share of the owners' extra income, % |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **Nothing new: the level itself** | 0 | 0 | 21.0% | 2097 | 161 | 25 | no extra income |
-| Small (Europe) | +1.0 (+0.5 to +2.0) | 10 (5 to 20) | 0.0 | +21 (+7 to +40) | +2 (0 to +3) | 25 | more than all |
-| Small (US) | +0.9 (+0.8 to +1.0) | 19 (13 to 31) | 0.0 | +13 (+13 to +18) | +1 (0 to +1) | 25 | more than all (80 to more than all) |
-| Middle (euro area) | +3.0 (+2.0 to +4.1) | 31 (20 to 41) | +0.1 (0.0 to +0.1) | +59 (+36 to +80) | +4 (+2 to +6) | 25 | 82 (61 to more than all) |
-| Middle (US) | +0.6 | 31 | 0.0 | +16 | +1 | 25 | 81 |
-| Large, new work (Germany) | +2.0 (0.0 to +11.8) | 396 (120 to 455) | 0.0 | +45 (-1 to +257) | +4 (0 to +17) | 25 (25 to 26) | 6 (6 to 22) |
-| Large, new work (US) | +1.3 (-2.4 to +4.8) | 190 (184 to 196) | +0.1 | +37 (-34 to +108) | +3 (-1 to +8) | 27 (25 to 28) | 14 (13 to 15) |
-| Large, work lost (Germany) | -1.9 | not known | +0.2 | -8 | +2 | 29 | not known |
-| Large, work lost slowly (US) | -2.8 | 509 | +0.2 | -16 | +1 | 30 | 6 |
-| Large, work lost fast (US) | +0.5 (-16.8 to +19.2) | 820 (757 to 887) | +0.6 (0.0 to +0.8) | +187 (-193 to +595) | +24 (-4 to +55) | 41 (24 to 51) | 5 (3 to 6) |
+| If AI did what the study assumes | Extra income of owners, billion euros a year | Contribution rate, points | Pension after 45 years, euros a month | Federal money by today's law, billion euros a year | Money to keep the rate at 20%, billion euros a year | that as a share of the owners' extra income, % |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Nothing new: the level itself** | 0 | 21.0% | 2097 | 161 | 25 | no extra income |
+| Small (Europe) | 10 (5 to 20) | 0.0 | +21 (+7 to +40) | +2 (0 to +3) | 25 | more than all |
+| Small (US) | 19 (13 to 31) | 0.0 | +13 (+13 to +18) | +1 (0 to +1) | 25 | more than all (80 to more than all) |
+| Middle (euro area) | 31 (20 to 41) | +0.1 (0.0 to +0.1) | +59 (+36 to +80) | +4 (+2 to +6) | 25 | 82 (61 to more than all) |
+| Middle (US) | 31 | 0.0 | +16 | +1 | 25 | 81 |
+| Large, new work (Germany) | 396 (120 to 455) | 0.0 | +45 (-1 to +257) | +4 (0 to +17) | 25 (25 to 26) | 6 (6 to 22) |
+| Large, new work (US) | 190 (184 to 196) | +0.1 | +37 (-34 to +108) | +3 (-1 to +8) | 27 (25 to 28) | 14 (13 to 15) |
+| Large, work lost (Germany) | not known | +0.2 | -8 | +2 | 29 | not known |
+| Large, work lost slowly (US) | 509 | +0.2 | -16 | +1 | 30 | 6 |
+| Large, work lost fast (US) | 820 (757 to 887) | +0.6 (0.0 to +0.8) | +187 (-193 to +595) | +24 (-4 to +55) | 41 (24 to 51) | 5 (3 to 6) |
 
-- **Contribution rate:** the share of gross pay that goes to the pension insurance, half from the employee and half from the employer. Today it is 18.6%. It moves in steps, so we
-  show the average of the last five years, for the money too.
-- **Pension after 45 years** at average pay, before health insurance and tax. Today it is 1,913 euros.
-- **Money to keep the rate at 20%:** what the federal budget would have to pay on top of today's law.
+- **Small, middle, large** say how much more is produced. "New work": most of those whose work goes find other work. "Work lost": many do not.
+- **Contribution rate:** half comes from the employee and half from the employer. It moves in steps, so we show the average of the last five years, for the money too.
+- **Pension after 45 years** at average pay, before health insurance and tax. Today it is 1,913 euros. The page on [slumps and wars](germany-us-slump-war-trade-route.md) has 1,619 for the same
+  pension, after both.
+- **Federal money by today's law:** today it is 118 billion euros. Much of it grows with pay per head. The money to keep the rate at 20% comes on top of it.
+- **The same names** stand on the page on [AI, jobs and pay](ai-jobs-pay-state.md). There the German cases are shown after 5 years (100,000 or 580,000 fewer jobs), here they run on to
+  year 15 (as many jobs as without AI, or 780,000 fewer).
 - **(US)** marks American figures used for Germany. Rules on dismissal, pay talks and taxes differ, so read them as "what if it went here as that study has it there".
-- **All pay together** is what counts for contributions: pay per head times people at work.
+- **Who stands behind the biggest gains:** "Middle", "new work" and "work lost fast" for the US are one study, published by Anthropic, a company that sells AI. The AI that wrote and checked this page is
+  made by Anthropic too. If that study promises too much, the bill looks too easy to pay. The German study alone has 6 to 22% instead of 3 to 6% for work lost fast.
 
 ## Why
 
@@ -59,14 +63,14 @@ money. So we ran both ends. In 2040, against no new AI:
 Higher pay brings in more and costs more, because pensions follow. That is why growth makes pensioners better off and does not make the system cheaper. The rate rises because there are more old
 people for each person at work, and no growth of pay changes that.
 
-**3. What moves the rate is jobs.** If many people lose work quickly, fewer pay in while the pensioners stay. In the harshest American study the rate is 0.6 points higher in 2040, up to 0.8 if pay in
-offices hardly falls. By 2060 the gap is about half as large, as those who paid in less then draw less. If the lost work is made up elsewhere, nothing happens to the rate.
+**3. What moves the rate is jobs.** If many people lose work quickly, fewer pay in while the pensioners stay. In the fastest American case the rate is 0.6 points higher in 2040, and 0.8 if pay in
+offices does not fall. By 2060 the gap is about half as large, as those who paid in less then draw less. If the lost work is made up elsewhere, nothing happens to the rate.
 
 **4. One road does lead from machines to pensions by itself, and it is narrow.** One federal subsidy grows with value added tax
 ([section 213 (3)](https://www.gesetze-im-internet.de/sgb_6/__213.html)). If owners spent their extra income as others do, up to 7 billion euros more would come in 2040. The table does not count it.
 
-**5. Migration and AI hardly touch each other.** Whatever the number of migrants, AI changes the rate by nearly the same amount: the difference is at most 0.1 points until 2040 and 0.2 in 2060. So the
-two can be added up. With work lost fast and 497,000 migrants a year the rate of 2040 is 21.3%, with 150,000 it is 21.7%.
+**5. Until 2040 the effects of migration and AI can be added up, in 2060 only roughly.** Whatever the number of migrants, AI changes the rate of 2040 by the same amount within 0.1 points. With work lost
+fast and 497,000 migrants a year it is 21.3%, with 150,000 it is 21.7%. In 2060 the harshest AI case adds between 0.4 and 0.7 points, depending on how many people come.
 
 ## What would it take?
 
@@ -75,18 +79,22 @@ This shows sizes. It is no advice for or against a tax.
 - **Without new AI** it takes 11 billion euros a year in 2035, 25 in 2040 and 56 in 2060 to hold the rate at 20%. To hold it at today's 18.6% it takes 40, 55 and 91.
   About seven tenths of it replaces contributions. The rest goes into higher pensions, because a lower rate raises pensions by law.
 - **With AI** the sum hardly changes in most scenarios. It grows clearly only where work is lost: to 41 billion euros a year (24 to 51) for 20% in 2040.
+- **Today's law adds to the bill by itself** when pay per head rises. In that same case it is 24 billion more (-4 to +55). Law and 20% together then cost up to 106 billion a year, 13% of
+  what the owners gain. In the German study with all growth in pay it is 43 billion or 36%, though higher pay then also brings more tax.
 - **Against the owners' extra income in the study:** with small gains there is not enough. Where AI adds less than half a point of growth a year, it takes from six tenths of their extra income to
   more than all of it. With large gains it is 3 to 22% in 2040, for 18.6% it is 6 to 51%.
 - **Against all income from companies and wealth today:** that was [893 billion euros](https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/lrvgr04.html)
-  in 2025, after wear of machines and buildings (Destatis, state of 30 September 2026). 25 billion is 2.7% of it.
+  in 2025, after wear of machines and buildings (Destatis, state of 30 September 2026). 25 billion is 2.7% of it, both in prices of 2026.
   The figure also holds what the self-employed earn by their own work, and the rent that home owners save, which nobody receives as money
   ([IW](https://www.iwkoeln.de/fileadmin/user_upload/Studien/Kurzberichte/PDF/2026/IW-Kurzbericht_2026-Lohnquote.pdf), pages 2 and 3).
-- **What taxes on it bring today:** company tax 39 billion euros, trade tax 76, tax on dividends 31, on interest and sales of shares 25, and the solidarity surcharge on these 5. Together 177 billion, or 20 cents of
+- **What taxes on it bring today:** company tax 39.2 billion euros, trade tax 76.4, tax on dividends 31.1, on interest and sales of shares 24.8, and the solidarity surcharge on these 5.3. Together 176.8 billion, or 20 cents of
   each euro. With the whole assessed income tax, which the self-employed, partners and landlords pay but others too, it is 259 billion or 29 cents
   ([finance ministry](https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerschaetzungen_und_Steuereinnahmen/Steuerschaetzung/2026-10-22-ergebnisse-171-steuerschaetzung-dl.pdf?__blob=publicationFile&v=2),
-  tables 2 and 8.2, pages 3 and 10). These are averages, not what one more euro would pay.
-- **If the extra income paid the same:** with work lost fast (middle case) 162 to 238 billion euros a year would come in by 2040. Holding the rate at 20% takes 41. So the money would be there on paper. But it goes to federal
-  government, states and towns: of the 177 billion only about three tenths belongs to the federal budget directly
+  tables 2 and 8.2, pages 3 and 10). The page on [AI, jobs and pay](ai-jobs-pay-state.md) says 34 cents because the EU Commission also counts
+  taxes on property, and 30 or 49 cents for one more euro of profit, kept in the firm or paid out, because that is the rate in the law and not the average of what comes in.
+- **If the extra income paid the same:** with work lost fast (middle case) 162 to 238 billion euros a year would come in by 2040. The page on AI, jobs and pay has up to 244 for this case, because it
+  counts 34 cents, but on the smaller gain in the economy of 2025. Holding the rate at 20% takes 41. So the money would be there on paper, if the gains arise in Germany:
+  what AI firms earn abroad may hardly be taxed here. And it goes to federal government, states and towns: of the 177 billion only about three tenths belongs to the federal budget directly
   ([shares](https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile&v=8), page 10).
   And the same money would be wanted for the people who lost their work, and for the taxes on pay that they no longer bring. We have not counted those.
 
@@ -114,7 +122,7 @@ This shows sizes. It is no advice for or against a tax.
 | Large, work lost fast (US) | low | 18 / 30 / 52 | 2 / 4 / 6 | 2.0 / 3.3 / 5.7 | 43 / 56 / 82 | 6 / 7 / 9 | 4.6 / 6.1 / 9.0 |
 | Large, work lost fast (US) | middle | 26 / 41 / 69 | 3 / 5 / 7 | 2.8 / 4.4 / 7.5 | 56 / 72 / 106 | 7 / 9 / 11 | 6.1 / 7.8 / 11.5 |
 | Large, work lost fast (US) | high | 33 / 51 / 85 | 4 / 6 / 9 | 3.6 / 5.6 / 9.3 | 69 / 89 / 130 | 9 / 11 / 13 | 7.6 / 9.7 / 14.2 |
-| Large, work lost fast (US) | office pay hardly falls | 32 / 48 / 73 | 4 / 6 / 8 | 3.5 / 5.2 / 8.0 | 62 / 79 / 110 | 9 / 10 / 12 | 6.7 / 8.6 / 12.0 |
+| Large, work lost fast (US) | office pay does not fall | 32 / 48 / 73 | 4 / 6 / 8 | 3.5 / 5.2 / 8.0 | 62 / 79 / 110 | 9 / 10 / 12 | 6.7 / 8.6 / 12.0 |
 | Large, work lost fast (US) | office pay falls freely | 11 / 24 / 56 | 1 / 3 / 5 | 1.1 / 2.6 / 6.1 | 41 / 55 / 93 | 5 / 6 / 9 | 4.4 / 6.0 / 10.2 |
 
 Each cell shows 2035 / 2040 / 2060. "Not known": the study gives no output for that case.
@@ -133,22 +141,23 @@ Each cell shows 2035 / 2040 / 2060, against today's law without the change. No s
 | AI, lowest to highest of all cases | -0.14 to +0.82 / -0.02 to +0.82 / -0.04 to +0.46 | -0.51 to +0.22 / -0.45 to +0.19 / -0.65 to +0.54 | -179 to +573 / -193 to +595 / -203 to +732 | -3 to +49 / -4 to +55 / -6 to +65 |
 
 - **For the rate until 2040:** people at work. Five points more people of 25 to 59 at work take off half a point; AI that destroys much work adds up to 0.8.
-- **For the rate in 2060:** migration, with about half a point for 100,000 people a year. One more year of retirement age gives about half of that. Five points more people of 60 to 66 at work give next
-  to nothing by then, because they earn higher pensions as well.
+- **For the rate in 2060:** migration and lost work, each up to about half a point. For 100,000 migrants a year that is rather too much: here they work like everybody of their age from the first day on. The
+  Council of Economic Experts finds [0.3 points at most](https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/Arbeitspapiere/Arbeitspapier_01_2024.pdf) (page 12). For AI it rests on the assumption that the lost jobs never come back.
+  One more year of retirement age gives about 0.3. Five points more people of 60 to 66 at work give next to nothing by then, because they earn higher pensions as well.
 - **For the pension in euros:** AI, in both directions, because pensions follow pay. The others move it by 51 euros a month at most.
 - The page [What would it change?](../WHAT-IF.md) has ranges for these questions. Its numbers are middles of 500 draws and can differ by about 0.1 points.
-- The five points of people from 25 to 59 are our own addition, in even steps from 2028 to 2032. Migrants work here like everybody of their age from the first day on, so their effect is rather too large.
+- The five points of people from 25 to 59 are our own addition, in even steps from 2028 to 2032.
 
 ## What has already happened
 
 | When | What | Source |
 | --- | --- | --- |
-| 1994 to 2014 | Each industrial robot in Germany cost about two factory jobs, and service firms added as many. Output per worker rose, average pay did not | [Dauth and others](../../research/ai-jobs/robots-germany.md) |
+| 1994 to 2014 | Each industrial robot in Germany cost about two factory jobs, and service firms added as many. Output per worker rose, average pay did not. The authors conclude that mostly owners gained | [Dauth and others](../../research/ai-jobs/robots-germany.md) |
 | 2018 to today | The contribution rate has stood at 18.6% since January 2018 | [Federal Office for Social Security](https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Rentenversicherung/20220530Beitragssatz.pdf) for the start |
-| 2023 to 2025 | So far income has moved towards employees, not owners: pay with employers' contributions +10.6%, income from companies and wealth -5.7%. The employees' share rose from 70.2% to 73.5% | [Council of Economic Experts](https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/jg202627/JG202627_Gesamtausgabe.pdf), autumn 2026, page 79 of the file |
+| 2023 to 2025 | Income moved towards employees, not owners: pay with employers' contributions +10.6%, income from companies and wealth -5.7%. The employees' share rose from 70.2% to 73.5%. That is usual in a slump, when profits fall first; the Council expects profits to grow faster than pay again. In the third quarter of 2026 they did: the share was [about a point lower](ai-jobs-pay-state.md#five-figures-that-would-show-in-two-years-which-way-it-goes) than a year before | [Council of Economic Experts](https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/jg202627/JG202627_Gesamtausgabe.pdf), autumn 2026, page 79 of the file |
 | 2025 | 235,000 more people came than left, after 430,000 in 2024 | [Destatis](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_184_12411.html), 1 June 2026 |
 | 2026 | 37% of German firms with ten or more staff use AI, after 26% in 2025 | [Destatis](../../research/ai-jobs/ai-use-eu-firms.md), November 2026 |
-| Mid-2022 to early 2026 | In the jobs most open to AI there are 14% fewer full-time workers aged 20 to 24, but 1.8% more of all ages | [ifo](../../research/ai-jobs/germany-young-workers-ifo.md) |
+| Mid-2022 to early 2026 | In the fifth of jobs most open to AI there are 14% fewer full-time workers aged 20 to 24, but 1.8% more of all ages. The 5.5% on the page on AI, jobs and pay come from the same study, for each step of openness to AI and against older colleagues | [ifo](../../research/ai-jobs/germany-young-workers-ifo.md) |
 
 None of this proves that AI was the cause. Our own [experiments](../../experiments/technology-and-jobs/RESULT.md) found no effect of computers, robots or AI on jobs that helps to say what comes next.
 
@@ -172,7 +181,8 @@ None of this proves that AI was the cause. Our own [experiments](../../experimen
 | --- | --- |
 | Contributions come from pay, and pensions follow pay | **Sure:** it is the law |
 | Income and taxes of 2025 | **Good:** official figures. Which taxes fall on owners is partly a matter of definition |
-| What the calculator makes of a given path of pay and jobs | **Fair:** it follows the law step by step, but its forecasts of the past were no better than the government's |
+| What the calculator makes of a given path of pay and jobs | **Fair until 2040:** it follows the law step by step, but its forecasts of the past were no better than the government's and [missed the rate by 1.6 points](../../replays/de-pensions/results/locked.md) after ten years. The differences between two runs, which this page uses, could not be tested that way |
+| The same where pay jumps or falls | **Weak:** in the case with work lost fast and plentiful machines pay grows by 9 to 11% a year until 2030. In the years it was tested on, pay never grew by more than 6.5% |
 | Money needed, and its share of the owners' extra income | **Fair to weak:** the money follows from the calculator, the extra income from the studies and our split |
 | Pay and jobs in the scenarios | **Weak:** assumptions of the studies, untested, and American for the harshest cases |
 | Everything in 2060 | **Weak** |
@@ -187,11 +197,12 @@ None of this proves that AI was the cause. Our own [experiments](../../experimen
 ## How we calculated
 
 1. **From the studies:** pay per head and people at work against a world without AI, from the [file of scenarios](../../paths/ai/scenarios.json). Year 1 of each study is 2027. The study by Acemoglu counts from 2024, so with us it
-   comes three years late. Between the years that a study prints we draw straight lines.
+   comes three years late. Between the years that a study prints we draw straight lines. The IMF and the ECB count only what the same work and machines produce more, not all output. So the owners' gain in the
+   two European rows is rather too small, and the share of it too high.
 2. **What we had to add** stands in the next table. For Germany no study gives pay. We say how much of the extra output goes into it: nothing, as much as in the American study with new work (17% of the
    growth of output), or all of it. For Germany with work lost, pay per head stays as without AI.
-3. **Low and high** of the American study by Korinek and others are its runs with scarce and plentiful machines. It prints no jobs for them, so we take those of the middle. "Office pay hardly falls"
-   and "falls freely" are two more of its runs (table 6). That study was published by a company that sells AI.
+3. **Low and high** of the American study by Korinek and others are its runs with scarce and plentiful machines. It prints no jobs for them, so we take those of the middle. Worked out roughly from its table 5
+   they would be 7.6% and 9.2% lower instead of 8.4%, which moves the money by about one billion. "Office pay does not fall" and "falls freely" are two more of its runs (table 6): 2.8% above and 42% below the path without AI.
 4. **The pension calculator** runs under today's law with and without the scenario. The jobs move at ages 25 to 59. For some of those without work the employment agency pays contributions, as many as today on average.
 5. **Extra income of owners:** the American study prints its percentage or lets it be worked out from pay's share of income, and we apply it to the 893 billion euros. There it is counted before wear of machines, here after it, so our sums are rather
    too small and the shares rather too high. For all other studies it is the extra output less extra pay. Without AI this income keeps its distance to pay.
@@ -207,33 +218,34 @@ None of this proves that AI was the cause. Our own [experiments](../../experimen
 
 **What goes in,** level at the end of the study against a world without AI.
 
-| Scenario | Study | Set by us | Size | Pay per head, % | Jobs, % | Output, % | Years until then |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Small (Europe) | IMF, 31 countries | pay grows like output per hour | low | +0.5 | 0.0 | +0.5 | 5 |
-| Small (Europe) | IMF, 31 countries | pay grows like output per hour | middle | +1.0 | 0.0 | +1.0 | 5 |
-| Small (Europe) | IMF, 31 countries | pay grows like output per hour | high | +2.0 | 0.0 | +2.0 | 5 |
-| Small (US) | Acemoglu | as many jobs as without AI; middle is halfway between low and high | low | +0.8 | 0.0 | +0.9 | 10 |
-| Small (US) | Acemoglu | as many jobs as without AI; middle is halfway between low and high | middle | +0.9 | 0.0 | +1.2 | 10 |
-| Small (US) | Acemoglu | as many jobs as without AI; middle is halfway between low and high | high | +1.0 | 0.0 | +1.6 | 10 |
-| Middle (euro area) | ECB staff | pay grows like output per hour | low | +2.0 | 0.0 | +2.0 | 10 |
-| Middle (euro area) | ECB staff | pay grows like output per hour | middle | +3.0 | 0.0 | +3.0 | 10 |
-| Middle (euro area) | ECB staff | pay grows like output per hour | high | +4.1 | 0.0 | +4.1 | 10 |
-| Middle (US) | Korinek and others, modest |  | middle | +0.7 | -0.1 | +1.6 | 4 |
-| Large, new work (Germany) | IAB | low: nothing of the extra output goes into pay; middle: as much as in the American study; high: all | low | 0.0 | 0.0 | +11.3 | 15 |
-| Large, new work (Germany) | IAB | low: nothing of the extra output goes into pay; middle: as much as in the American study; high: all | middle | +1.9 | 0.0 | +11.3 | 15 |
-| Large, new work (Germany) | IAB | low: nothing of the extra output goes into pay; middle: as much as in the American study; high: all | high | +11.3 | 0.0 | +11.3 | 15 |
-| Large, new work (US) | Korinek and others, substantial | low and high: jobs as in the middle | low | -1.6 | -0.8 | +6.4 | 4 |
-| Large, new work (US) | Korinek and others, substantial | low and high: jobs as in the middle | middle | +2.1 | -0.8 | +8.3 | 4 |
-| Large, new work (US) | Korinek and others, substantial | low and high: jobs as in the middle | high | +5.6 | -0.8 | +10.0 | 4 |
-| Large, work lost (Germany) | IAB, our reading of its chart | pay per head as without AI | middle | 0.0 | -2.0 | not known | 15 |
-| Large, work lost slowly (US) | Dynan and others | straight lines over the 30 years | middle | 0.0 | -6.0 | +35.0 | 30 |
-| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | low | -9.2 | -8.4 | +21.3 | 4 |
-| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | middle | +9.7 | -8.4 | +32.4 | 4 |
-| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | high | +30.1 | -8.4 | +43.3 | 4 |
-| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | office pay hardly falls | +11.9 | -11.9 | +29.2 | 4 |
-| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | office pay falls freely | +1.6 | +0.7 | +36.6 | 4 |
+| Scenario | Study | Set by us | Size | Pay per head, % | Jobs, % | Output, % | Years until then | All pay together in 2040, % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Small (Europe) | IMF, 31 countries | pay grows like output per hour | low | +0.5 | 0.0 | +0.5 | 5 | +0.5 |
+| Small (Europe) | IMF, 31 countries | pay grows like output per hour | middle | +1.0 | 0.0 | +1.0 | 5 | +1.0 |
+| Small (Europe) | IMF, 31 countries | pay grows like output per hour | high | +2.0 | 0.0 | +2.0 | 5 | +2.0 |
+| Small (US) | Acemoglu | as many jobs as without AI; middle is halfway between low and high | low | +0.8 | 0.0 | +0.9 | 10 | +0.8 |
+| Small (US) | Acemoglu | as many jobs as without AI; middle is halfway between low and high | middle | +0.9 | 0.0 | +1.2 | 10 | +0.9 |
+| Small (US) | Acemoglu | as many jobs as without AI; middle is halfway between low and high | high | +1.0 | 0.0 | +1.6 | 10 | +1.0 |
+| Middle (euro area) | ECB staff | pay grows like output per hour | low | +2.0 | 0.0 | +2.0 | 10 | +2.0 |
+| Middle (euro area) | ECB staff | pay grows like output per hour | middle | +3.0 | 0.0 | +3.0 | 10 | +3.0 |
+| Middle (euro area) | ECB staff | pay grows like output per hour | high | +4.1 | 0.0 | +4.1 | 10 | +4.1 |
+| Middle (US) | Korinek and others, modest |  | middle | +0.7 | -0.1 | +1.6 | 4 | +0.6 |
+| Large, new work (Germany) | IAB | low: nothing of the extra output goes into pay; middle: as much as in the American study; high: all | low | 0.0 | 0.0 | +11.3 | 15 | 0.0 |
+| Large, new work (Germany) | IAB | low: nothing of the extra output goes into pay; middle: as much as in the American study; high: all | middle | +1.9 | 0.0 | +11.3 | 15 | +2.0 |
+| Large, new work (Germany) | IAB | low: nothing of the extra output goes into pay; middle: as much as in the American study; high: all | high | +11.3 | 0.0 | +11.3 | 15 | +11.8 |
+| Large, new work (US) | Korinek and others, substantial | low and high: jobs as in the middle | low | -1.6 | -0.8 | +6.4 | 4 | -2.4 |
+| Large, new work (US) | Korinek and others, substantial | low and high: jobs as in the middle | middle | +2.1 | -0.8 | +8.3 | 4 | +1.3 |
+| Large, new work (US) | Korinek and others, substantial | low and high: jobs as in the middle | high | +5.6 | -0.8 | +10.0 | 4 | +4.8 |
+| Large, work lost (Germany) | IAB, our reading of its chart | pay per head as without AI | middle | 0.0 | -2.0 | not known | 15 | -1.9 |
+| Large, work lost slowly (US) | Dynan and others | straight lines between the years printed | middle | 0.0 | -6.0 | +35.0 | 30 | -2.8 |
+| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | low | -9.2 | -8.4 | +21.3 | 4 | -16.8 |
+| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | middle | +9.7 | -8.4 | +32.4 | 4 | +0.5 |
+| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | high | +30.1 | -8.4 | +43.3 | 4 | +19.2 |
+| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | office pay does not fall | +11.9 | -11.9 | +29.2 | 4 | -1.4 |
+| Large, work lost fast (US) | Korinek and others, extreme | low and high: jobs as in the middle | office pay falls freely | +1.6 | +0.7 | +36.6 | 4 | +2.3 |
 
-**What comes out,** 2035 / 2040 / 2060, with 250,000 migrants a year. Prices of 2026.
+**What comes out,** 2035 / 2040 / 2060, with 250,000 migrants a year. Pension level: a pension after 45 years against average pay, both after social contributions
+and before tax.
 
 | Scenario | Size | Contribution rate, points | Pension level, points | Pension, euros a month | Federal money, billion euros a year |
 | --- | --- | --- | --- | --- | --- |
@@ -259,7 +271,7 @@ None of this proves that AI was the cause. Our own [experiments](../../experimen
 | Large, work lost fast (US) | low | +0.58 / +0.38 / +0.28 | +0.22 / +0.19 / +0.54 | -179 / -193 / -203 | -2.8 / -4.2 / -6.2 |
 | Large, work lost fast (US) | middle | +0.56 / +0.60 / +0.30 | -0.23 / -0.17 / +0.20 | +179 / +187 / +246 | +22.1 / +24.3 / +27.6 |
 | Large, work lost fast (US) | high | +0.58 / +0.60 / +0.28 | -0.51 / -0.45 / -0.09 | +573 / +595 / +732 | +49.3 / +54.9 / +64.8 |
-| Large, work lost fast (US) | office pay hardly falls | +0.82 / +0.82 / +0.46 | -0.29 / -0.27 / +0.15 | +216 / +224 / +296 | +28.7 / +31.3 / +35.4 |
+| Large, work lost fast (US) | office pay does not fall | +0.82 / +0.82 / +0.46 | -0.29 / -0.27 / +0.15 | +216 / +224 / +296 | +28.7 / +31.3 / +35.4 |
 | Large, work lost fast (US) | office pay falls freely | -0.06 / 0.00 / -0.04 | -0.11 / -0.06 / -0.05 | +30 / +31 / +39 | +1.2 / +1.6 / +1.7 |
 
 ## AI and migration together
@@ -281,21 +293,6 @@ Middle case of each study, 2035 / 2040 / 2060. Columns: people a year who come m
 | Large, work lost slowly (US) | 20.7 / 21.4 / 22.9 | 20.7 / 21.2 / 22.3 | 20.6 / 21.1 / 21.7 | 20.5 / 21.0 / 21.2 |
 | Large, work lost fast (US) | 21.2 / 21.7 / 22.8 | 21.1 / 21.6 / 22.2 | 21.0 / 21.4 / 21.6 | 21.0 / 21.3 / 21.0 |
 
-**Pension level, %** (a pension after 45 years against average pay, both after social contributions and before tax)
-
-| Scenario, middle | 150,000 a year | 250,000 a year | 374,000 a year | 497,000 a year |
-| --- | --- | --- | --- | --- |
-| Nothing new | 46.9 / 46.2 / 44.5 | 47.0 / 46.5 / 45.3 | 47.0 / 46.7 / 46.2 | 47.2 / 47.0 / 47.1 |
-| Small (Europe) | 46.9 / 46.2 / 44.5 | 46.9 / 46.5 / 45.3 | 47.2 / 46.7 / 46.3 | 47.3 / 47.0 / 47.1 |
-| Small (US) | 46.8 / 46.2 / 44.5 | 46.9 / 46.4 / 45.3 | 47.0 / 46.6 / 46.2 | 47.2 / 46.9 / 47.0 |
-| Middle (euro area) | 46.9 / 46.2 / 44.5 | 46.9 / 46.4 / 45.2 | 47.0 / 46.6 / 46.2 | 47.2 / 46.9 / 47.0 |
-| Middle (US) | 46.9 / 46.2 / 44.5 | 47.0 / 46.5 / 45.4 | 47.1 / 46.7 / 46.2 | 47.1 / 46.9 / 47.1 |
-| Large, new work (Germany) | 47.0 / 46.2 / 44.5 | 46.9 / 46.5 / 45.3 | 47.2 / 46.7 / 46.2 | 47.2 / 47.0 / 47.2 |
-| Large, new work (US) | 46.8 / 46.2 / 44.4 | 47.0 / 46.3 / 45.2 | 47.0 / 46.6 / 46.2 | 47.1 / 46.9 / 47.0 |
-| Large, work lost (Germany) | 46.7 / 46.1 / 44.4 | 46.9 / 46.3 / 45.3 | 46.9 / 46.6 / 46.1 | 47.1 / 46.8 / 47.0 |
-| Large, work lost slowly (US) | 46.8 / 45.9 / 43.8 | 46.9 / 46.2 / 44.6 | 46.9 / 46.4 / 45.6 | 47.0 / 46.6 / 46.4 |
-| Large, work lost fast (US) | 46.7 / 46.1 / 44.6 | 46.8 / 46.3 / 45.5 | 46.9 / 46.5 / 46.3 | 47.1 / 46.8 / 47.3 |
-
 **Pension after 45 years, euros a month**
 
 | Scenario, middle | 150,000 a year | 250,000 a year | 374,000 a year | 497,000 a year |
@@ -311,21 +308,6 @@ Middle case of each study, 2035 / 2040 / 2060. Columns: people a year who come m
 | Large, work lost slowly (US) | 2009 / 2065 / 2374 | 2015 / 2081 / 2427 | 2019 / 2094 / 2490 | 2025 / 2106 / 2544 |
 | Large, work lost fast (US) | 2195 / 2269 / 2654 | 2202 / 2284 / 2715 | 2208 / 2296 / 2779 | 2217 / 2314 / 2845 |
 
-**Federal money by today's law, billion euros a year**
-
-| Scenario, middle | 150,000 a year | 250,000 a year | 374,000 a year | 497,000 a year |
-| --- | --- | --- | --- | --- |
-| Nothing new | 152 / 161 / 197 | 152 / 161 / 198 | 152 / 161 / 198 | 152 / 161 / 199 |
-| Small (Europe) | 153 / 163 / 199 | 153 / 162 / 200 | 153 / 163 / 201 | 153 / 163 / 202 |
-| Small (US) | 152 / 162 / 198 | 152 / 162 / 199 | 152 / 162 / 199 | 152 / 161 / 200 |
-| Middle (euro area) | 154 / 165 / 203 | 154 / 165 / 203 | 154 / 165 / 204 | 154 / 165 / 205 |
-| Middle (US) | 153 / 162 / 199 | 153 / 162 / 199 | 153 / 162 / 200 | 153 / 162 / 201 |
-| Large, new work (Germany) | 154 / 165 / 201 | 154 / 164 / 202 | 154 / 165 / 203 | 154 / 165 / 204 |
-| Large, new work (US) | 155 / 164 / 201 | 155 / 164 / 202 | 155 / 164 / 203 | 155 / 164 / 204 |
-| Large, work lost (Germany) | 153 / 163 / 198 | 154 / 163 / 199 | 153 / 163 / 200 | 153 / 162 / 202 |
-| Large, work lost slowly (US) | 153 / 162 / 198 | 153 / 162 / 198 | 153 / 162 / 199 | 153 / 162 / 201 |
-| Large, work lost fast (US) | 174 / 185 / 225 | 174 / 185 / 226 | 174 / 185 / 227 | 174 / 185 / 229 |
-
 **Money on top to keep the rate at 20%, billion euros a year**
 
 | Scenario, middle | 150,000 a year | 250,000 a year | 374,000 a year | 497,000 a year |
@@ -340,3 +322,27 @@ Middle case of each study, 2035 / 2040 / 2060. Columns: people a year who come m
 | Large, work lost (Germany) | 16 / 32 / 72 | 15 / 29 / 59 | 14 / 25 / 43 | 12 / 21 / 26 |
 | Large, work lost slowly (US) | 16 / 33 / 79 | 14 / 30 / 67 | 13 / 26 / 52 | 12 / 22 / 36 |
 | Large, work lost fast (US) | 27 / 44 / 82 | 26 / 41 / 69 | 24 / 37 / 51 | 23 / 32 / 34 |
+
+## Checked by a second agent
+
+On 26 December 2026 a second agent, who had not written this page, ran every scenario again with a program of its own on the same pension calculator. All results came out as printed: the first table and the
+tables of results, of money and of migration. It opened the sources for income, taxes and the law, all studies of the scenarios but that of the IMF, and those of the past events but one. It changed:
+
+| Where | Before | Now | Why |
+| --- | --- | --- | --- |
+| Answer 5 | 100,000 migrants move the rate of 2060 "more than any AI scenario" | about as much as the harshest AI cases | With 374,000 migrants a year AI adds up to 0.66 points, more than the 0.52 to 0.56 of the migrants. The Council has only 0.3 for them |
+| Migration and AI | "hardly touch each other" | in 2060 they add up only roughly | The largest effect of AI in 2060 runs from 0.44 to 0.66 points |
+| Money for 20% | only what comes on top of the law | also what the law adds by itself, up to 55 billion | Together up to 106 billion a year and not 51 |
+| Tax on income from capital | 20 and 29 cents without a word on other figures | why another page says 34, 30 and 49 | Three ways to count |
+| One American case | pay in offices "hardly falls" | does not fall | It ends 2.8% above the path without AI |
+| Pay up 30% in four years | no warning | "weak" | The calculator was never tested on pay growing by 9 to 11% a year |
+| Robots, and pay since 2023 | without the owners' side, without the slump | with both | Both stand in the sources |
+| Who made the studies | one line far below | under the first table | Anthropic published the study with the biggest gains |
+
+Two tables by number of migrants went out to keep the page short: the pension level, which mirrors the contribution rate, and the federal money, which hardly moves with migration.
+
+**Compared with the other three pages** the same day: added that pay's share has fallen in the newest quarter, and why four figures differ on other pages (pension before or after tax,
+jobs after 5 or 15 years, taxes on the owners' gain, young workers at ifo).
+
+**Still open:** the calculator itself was used and not rebuilt. The site of ifo refuses our reader, so its two figures rest on our note, like those of the IMF. The jobs lost in Germany (580,000 and
+780,000) are read off a chart and were not read again. How much of the owners' gain would arise in Germany, no source we opened says.
