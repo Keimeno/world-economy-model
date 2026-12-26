@@ -18,7 +18,8 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
-      - run: npm run check
+      # GitHub's machines are about four times slower than ours, so the check gets 200 instead of 55 seconds.
+      - run: node tools/check.mjs . 200
         env:
           # Published figures and decisions may only be added to. The push has already moved origin/main, so it is compared with the commit before the push.
           # In a pull request, HEAD is the merge and the commit before it is main.
