@@ -70,6 +70,7 @@ function mayImport(file, { to, onlyTypes }) {
   if (layerOf(file) === "packages") return from("packages") || to.startsWith("node:");
   if (to.endsWith(".json")) return from(ownFolder(file));
   if (from("packages/money", ownFolder(file))) return true;
+  if (layerOf(file) === "rules" && from("packages/lives")) return true; // the form in which a life is handed to the law of any country
   return layerOf(file) === "rules" ? from(ownCountry(file)) : onlyTypes && from("rules", "blocks");
 }
 

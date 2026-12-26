@@ -1,0 +1,60 @@
+# Questions: "what would change it?"
+
+A question is a data file. It says what changes, from what to what, from when, and where that is written. It holds no code. Every question runs twice on the same draws: today's law, and today's law with the changes.
+The answer is the difference, with two ranges.
+
+```bash
+node views/what-if.ts questions/de/retirement-age-68.json          # one answer
+node tools/timeline.mjs question DE-2014-05-pension-at-63          # turns an event of the timeline into a question
+```
+
+## The file
+
+```json
+{
+  "format": 1,
+  "id": "DE-retirement-age-68",
+  "question": "What if the regular retirement age rose by one more year, to 68?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2060,
+  "changes": [
+    { "lever": "retirement_age", "place": "DE", "from": 67, "to": 68, "unit": "years", "starts": "2032-01-01", "full from": "2044-01-01", "ends": "", "moves": "", "source": "commission" }
+  ],
+  "sources": { "commission": { "what": "Commission on old-age security, report, page 10", "published": "2026-06-24", "url": "https://..." } }
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `format` | version of this format. An older file stays valid as long as its version is known |
+| `place` | the country whose calculator answers |
+| `known` | the day whose law is the starting point, with the bills that the official report of the time counted |
+| `until` | last year of the answer, at most 2070 |
+| `changes` | rows with the columns of "Changes" in [timeline/HOW-TO-ADD.md](../timeline/HOW-TO-ADD.md): `lever, place, from, to, unit, starts, full from, ends, moves, source` |
+| `sources` | by key: `what` (with page), `published`, `url`. A change may name `assumption: <reason>` instead of a key |
+
+**Values.** A plain number, or `"none"` if there was or will be no such rule. `from` is what would hold without the change. Where a programme is vague, `to` is a reading: `{ "low": 1, "middle": 2, "high": 4, "reason": "..." }`.
+A person decides readings; until then the answer carries the lowest grade.
+
+**Steps.** Between `starts` and `full from` a number moves in a straight line from year to year; a yes or no holds from `starts`. For ages both days belong to the first and the last birth year concerned, as in the timeline.
+
+## Refused, with the reason
+
+1. unknown or missing fields, an unknown version, two changes with overlapping time on the same lever and place;
+2. a lever that is not in `timeline/levers*.csv`, another unit, a value outside its limits, `from` equal to `to`;
+3. a lever that the calculator of this country cannot move: there is no file for it in `cases/<country>/levers/`;
+4. days that are no days, `starts` before `known`, `full from` before `starts`, `ends` before either;
+5. a `from` that is not what the law says for that day: the question rests on a wrong picture of today;
+6. values that contradict each other after all changes, such as a lowest rate above the highest, or an earliest age above the regular one;
+7. a change without a source.
+
+## What an answer names
+
+- **Contributors:** contribution rate, and euros a month for somebody with average pay (the employee's half).
+- **Pensioners:** pension level, the pension after 45 years at average pay in euros a month, how many pensions (in points) are paid.
+- **Federal budget:** all payments to the pension insurance, billion euros a year.
+- **Typical lives** (born 1965, 1980, 1995 and 2010; average, half, one and a half times average pay, part time with children): when the pension starts, how high it is, what is paid in over life and what comes back.
+- For each: today's law, with the change, the difference, its range with uncertain values drawn separately and moving together, and which uncertain value decides. Money in prices of today.
+- What is **not** counted, and the grade: data, checks, replays, fit for this question.
