@@ -39,7 +39,7 @@ export type Setting = { readonly pensions: PensionSetting; readonly households: 
 export type Lever = {
   /** Which calculator answers. */
   readonly part: keyof Setting;
-  /** What holds on a day without the change, in the unit of the lever; "none" if there is no such rule. For ages the day stands for those who reach the age then. */
+  /** What holds on a day without the change, in the unit of the lever; "none" if there is no such rule. For ages: for those who reach the age that day. */
   readonly now: (setting: Setting, day: string) => number | "none";
   readonly apply: (setting: Setting, change: Change) => Setting;
 };

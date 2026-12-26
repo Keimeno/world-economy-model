@@ -123,3 +123,24 @@ years and 9% worse after 10 ([locked part](results/second-locked.md), run once).
 - Its ranges held in 84 and 85% of the later European cases, and in 97 and 99% outside Europe, where they are too wide.
 - Leaning on others *without* catching up was a little closer than the rule in use in both parts. It was not the version chosen, so it is not taken over. Whoever wants to try it needs new cases.
 - **What this means for Germany:** no rule we know sees a rise like the German one after 2005 coming. The number of contributors needs a wide range more than it needs a better middle.
+
+## Results of parts B, C and D, 26 December 2026
+
+**B. The gap of 0.5 points a year is explained for the most part** ([GAP.md](GAP.md)). From 2006 to 2023 our index grew by 1.55% a year, the official number by 1.05%. The parts multiply to the whole in every year: fewer small jobs
+-0.32 points, fewer people on unemployment benefit -0.17, average pay as fixed by law against today's accounts +0.27, hours and part time -0.02, insured pay -0.02, unexplained -0.24. Three faults of the old correction came
+out: it took insured pay from each report's estimate and never the final figure, it left out contributions for carers and on sick pay, and it counted the unemployed twice since the report of 2024. The parts replace it in the second
+version of the forecast. **They would not have made past forecasts better:** after ten years contributors were 10.7% too few with the parts, 10.5% with the old correction and 10.8% without any. The rise in work was the miss.
+
+**C. The statistics office was better on older people, and nobody was good on migration** ([OFFICE.md](../people/OFFICE.md)). Average miss, seven editions of 2000 to 2019 (three or six of them for people by age):
+
+| | Ours | The office's middle | Average of both | Taken by the rule |
+| --- | --- | --- | --- | --- |
+| People of 65 and older | 3.68% | 1.52% | 2.55% | the office's |
+| People of 20 to 64 | 1.84% | 1.66% | 1.69% | the average, as the office is not 5% better |
+| Net migration, people a year | 201,800 | 200,100 | 195,300 | the average |
+
+Only the first choice is firm. For 2026 the average of both means about 370,000 more people coming than leaving a year, between our 497,000 and the office's 250,000.
+
+**D. A slower fall of death rates wins by the letter, not by much** ([OLDER.md](../people/OLDER.md)). Learned from 15 instead of 20 years, and losing 2% of itself every year, it was closer in the open part by 0.7% and in the check by
+2.9%. The second agent showed that with other starting years the settings in use win the open part. So it is not called an improvement. The settings of the block stay as they are, because the tested forecast rests on them; Germany's
+second version takes the office's death rates by part C. Half of Germany's miss since 2005 was the count itself: the census of 2011 took out 1.2% at 65 to 84 and 4.6% at 85 and older.
