@@ -18,38 +18,53 @@ export type Outlook = {
   readonly at: (position: number) => (year: number) => Shares;
 };
 
-const PRIME = GROUPS.map((_, group) => group).filter((group) => GROUPS[group]! >= 25 && GROUPS[group]! < 55);
+export const PRIME = GROUPS.map((_, group) => group).filter((group) => GROUPS[group]! >= 25 && GROUPS[group]! < 55);
 const OLDER = GROUPS.indexOf(55), NEAR_PENSION = 60, TO_10_PERCENT = 1.2816;
-const logit = (share: number): number => Math.log(share / (1 - share));
-const share = (x: number): number => 1 / (1 + Math.exp(-x));
-const inside = (x: number): number => Math.min(0.97, Math.max(1e-4, x));
+export const logit = (share: number): number => Math.log(share / (1 - share));
+export const share = (x: number): number => 1 / (1 + Math.exp(-x));
+export const inside = (x: number): number => Math.min(0.97, Math.max(1e-4, x));
 const mean = (list: readonly number[]): number => list.reduce((a, b) => a + b, 0) / list.length;
 
+/** What the starting year knows about ages: the shares by single age, and how the way out of work moves with the law. */
+export type Ages = {
+  readonly years: readonly number[];
+  readonly start: number;
+  readonly today: Shares;
+  /** From 60 on the whole curve of leaving work moves with the regular age; below it stays. */
+  readonly moved: (sex: "men" | "women", age: number, year: number) => number;
+};
+
 /** `retirementAge` is the regular age in months by year of birth, in the law known at `knownUntil`. */
-export function rates(history: WorkHistory, knownUntil: number, retirementAge: (birthYear: number) => number, settings: Settings = SETTINGS): Outlook {
-  const years = [...history.shares.keys()].filter((year) => year <= knownUntil).sort((a, b) => a - b);
-  const start = years.at(-1), first = years.find((year) => year >= knownUntil - settings.trendYears);
-  if (start === undefined || first === undefined || first === start) throw new Error(`no two years of work known until ${knownUntil}`);
+export function agesAt(history: WorkHistory, knownUntil: number, retirementAge: (birthYear: number) => number): Ages {
+  const years = [...history.shares.keys()].filter((year) => year <= knownUntil).sort((a, b) => a - b), start = years.at(-1);
+  if (start === undefined) throw new Error(`no year of work known until ${knownUntil}`);
   /** People born in the middle between two calendar years, as those who are `age` in the middle of a year. */
   const limit = (year: number, age: number) => (retirementAge(year - age) + retirementAge(year - age - 1)) / 24;
-  const now = history.shares.get(start)!, then = history.shares.get(first)!, today = byAge(history, start, limit);
-  /** The whole curve of leaving work moves with the regular age. */
-  const moved = (sex: "men" | "women", age: number, year: number): number =>
+  const today = byAge(history, start, limit);
+  const moved: Ages["moved"] = (sex, age, year) =>
     age < NEAR_PENSION ? today[sex][age]! : between(today[sex], age - (limit(year, age) - limit(start, age)));
+  return { years, start, today, moved };
+}
+
+/** What the rising age alone does to a group from one year to another, in log odds. It must not count as a trend and then come again from the law. */
+export function byLawAlone(moved: Ages["moved"], sex: "men" | "women", group: number, from: number, to: number): number {
+  if (GROUPS[group]! < NEAR_PENSION) return 0;
+  const level = (year: number) => logit(inside(mean(agesOf(group).map((age) => moved(sex, age, year)))));
+  return level(to) - level(from);
+}
+
+export function rates(history: WorkHistory, knownUntil: number, retirementAge: (birthYear: number) => number, settings: Settings = SETTINGS): Outlook {
+  const { years, start, moved } = agesAt(history, knownUntil, retirementAge), first = years.find((year) => year >= knownUntil - settings.trendYears);
+  if (first === undefined || first === start) throw new Error(`no two years of work known until ${knownUntil}`);
+  const now = history.shares.get(start)!, then = history.shares.get(first)!;
 
   // Men of 25 to 54 mostly work already: their share moves with the economy, which nobody knows ahead.
   const cycle = mean(PRIME.map((group) => logit(inside(now.men[group]!)) - logit(inside(then.men[group]!))));
-  const trend = bySex((sex) => GROUPS.map((from, group) => {
+  const trend = bySex((sex) => GROUPS.map((_, group) => {
     const seen = logit(inside(now[sex][group]!)) - logit(inside(then[sex][group]!));
-    if (group >= OLDER) return (seen - byLaw(sex, from)) / (start - first);
+    if (group >= OLDER) return (seen - byLawAlone(moved, sex, group, first, start)) / (start - first);
     return sex === "women" && PRIME.includes(group) ? (seen - cycle) / (start - first) : 0;
   }));
-  /** What the rising age alone has done to a group since `first`. It must not count as a trend and then come again from the law. */
-  function byLaw(sex: "men" | "women", from: number): number {
-    if (from < NEAR_PENSION) return 0;
-    const group = (year: number) => mean(agesOf(groupOf(from)).map((age) => moved(sex, age, year)));
-    return logit(inside(group(start!))) - logit(inside(group(first!)));
-  }
 
   const swing = yearlySwing(history, years), at = (position: number) => (year: number): Shares => {
     const ahead = year - start;
@@ -87,7 +102,7 @@ function between(row: Float64Array, age: number): number {
 }
 
 /** How much the share of men aged 25 to 54 has moved from year to year. The more years are known, the less the average change itself can be off. */
-function yearlySwing({ shares }: WorkHistory, years: readonly number[]): { size: number; years: number } {
+export function yearlySwing({ shares }: WorkHistory, years: readonly number[]): { size: number; years: number } {
   const level = (year: number) => mean(PRIME.map((group) => logit(inside(shares.get(year)!.men[group]!))));
   const steps = years.slice(1).map((year, i) => (level(year) - level(years[i]!)) / Math.sqrt(year - years[i]!));
   return { size: Math.sqrt(mean(steps.map((step) => step ** 2))), years: steps.length };
