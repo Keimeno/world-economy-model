@@ -36,6 +36,7 @@ and with the changes. **These are differences between two calculations with the 
 
 ## Not counted
 
+- Interest and dividends free of tax up to 2,400 euros a year instead of 1,000: no household here has income from capital
 - Benefits: they are worked out, but no household on this page gets any. For low pay, children, single parents, two earners or a pension ask for one household: node views/household.ts '<household>' <question file>. All 25 households of the ZEW study are in views/HOUSEHOLDS.md.
 - Civil servants, the self-employed, people without work who get unemployment benefit, parental benefit, student aid, and savings that shut out a benefit.
 - Taxes on interest, wealth, inheritance and consumption, church tax, and the minimum wage.

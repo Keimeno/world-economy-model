@@ -13,7 +13,7 @@ import { LEVERS } from "./levers/index.ts";
 import { JULY } from "./levers/steps.ts";
 import { plannedLaw, type PlannedLaw } from "./levers/tax.ts";
 import type { Setting } from "./levers/types.ts";
-import { readingInputs, settingOn, withChanges, type Grade } from "./what-if.ts";
+import { leftOut, readingInputs, settingOn, withChanges, type Grade } from "./what-if.ts";
 
 /** A household in the words of the studies. Pay is in euros a year; rent, heating and pensions are in euros a month. */
 export type Home = {
@@ -172,7 +172,7 @@ export function answerHouseholds(question: Question, options: DrawOptions, homes
       ...(ranges ? { ranges: { apart: inYear(ranges.apart), together: inYear(ranges.together) } } : {}) };
   });
   const grades = gradesOf(changes), grade = (["weak", "fair", "good"] as const).find((mark) => grades.some((part) => part.mark === mark))!;
-  const notCounted = homes === HOMES ? [ELSEWHERE, ...NOT_COUNTED] : NOT_COUNTED;
+  const notCounted = [...leftOut(question.id), ...(homes === HOMES ? [ELSEWHERE] : []), ...NOT_COUNTED];
   return { question, lawOf: yearOf(question.known), outcomes, notes: notesOf(changes), notCounted, grades, grade };
 }
 

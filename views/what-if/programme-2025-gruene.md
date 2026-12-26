@@ -41,6 +41,9 @@ and with the changes. **These are differences between two calculations with the 
 
 ## Not counted
 
+- A tax credit that falls by 65% of taxable income, and more of the pay kept next to basic support (30% up to 2,000 euros, 35% above): ZEW takes them from a study of ifo and ZEW and does not print how they work together with housing benefit; they decide at low pay
+- Income from capital taxed like pay, and a tax on billionaires: no household here has income from capital or such wealth
+- A minimum wage of 15 euros, which ZEW enters as 14.59 euros in the money of 2024: the pay of the households is given; ZEW does not say whether it changes them
 - Benefits: they are worked out, but no household on this page gets any. For low pay, children, single parents, two earners or a pension ask for one household: node views/household.ts '<household>' <question file>. All 25 households of the ZEW study are in views/HOUSEHOLDS.md.
 - Civil servants, the self-employed, people without work who get unemployment benefit, parental benefit, student aid, and savings that shut out a benefit.
 - Taxes on interest, wealth, inheritance and consumption, church tax, and the minimum wage.

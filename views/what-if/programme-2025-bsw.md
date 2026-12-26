@@ -29,6 +29,8 @@ and with the changes. **These are differences between two calculations with the 
 
 ## Not counted
 
+- Income from capital taxed like pay, and a yearly tax on wealth of 1 to 3% from 25 million euros on: no household here has income from capital or such wealth
+- A minimum wage of 15 euros, which ZEW enters as 14.59 euros in the money of 2024: the pay of the households is given; ZEW does not say whether it changes them
 - Benefits: they are worked out, but no household on this page gets any. For low pay, children, single parents, two earners or a pension ask for one household: node views/household.ts '<household>' <question file>. All 25 households of the ZEW study are in views/HOUSEHOLDS.md.
 - Civil servants, the self-employed, people without work who get unemployment benefit, parental benefit, student aid, and savings that shut out a benefit.
 - Taxes on interest, wealth, inheritance and consumption, church tax, and the minimum wage.

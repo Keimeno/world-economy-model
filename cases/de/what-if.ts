@@ -235,7 +235,7 @@ const mapped = <A, B>(record: Readonly<Record<string, A>>, change: (x: A) => B):
 
 /** What the source of a question changes as well and the calculator cannot follow. Column "what" and the reason. */
 const LEFT_OUT = readTable(readFileSync(new URL("../../questions/de/not-counted.csv", import.meta.url), "utf8"));
-const leftOut = (id: string): string[] => LEFT_OUT.filter(({ question }) => question === id).map(({ what, why }) => `${what}: ${why}`);
+export const leftOut = (id: string): string[] => LEFT_OUT.filter(({ question }) => question === id).map(({ what, why }) => `${what}: ${why}`);
 const NOT_COUNTED = [
   "How pay, jobs, prices and growth react to other contributions, pensions and taxes, or to a larger or smaller federal budget.",
   "Pensions of civil servants, company pensions, private savings, basic support for people with too little, and unemployment benefit.",
