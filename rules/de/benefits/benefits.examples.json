@@ -1,0 +1,439 @@
+{
+  "about": [
+    "Published results that the benefit rules have to meet. Test data for benefits.test.ts and ../tax/children.test.ts. page: PDF page (part of a web page) as tools/source.mjs counts it.",
+    "Tables and the amounts of the housing examples were read by extract/read-tables.py. The other examples were typed from the text of the page and read again.",
+    "Brochures of 2023 stay useful: the rules have not changed since, only the standard needs, which are handed in from the same official table (standardNeeds2023)."
+  ],
+  "standardNeeds2023": {"value": [502, 451, 402, 420, 348, 318], "source": "SGB XII, annex to section 28", "page": 1, "url": "https://www.gesetze-im-internet.de/sgb_12/anlage.html"},
+  "earnedIncomeAllowance": {
+    "about": "Part of gross pay that is not counted in basic support, law since July 2023",
+    "columns": ["doc", "page", "gross pay", "parent of a minor child", "not counted"],
+    "rows": [
+      ["BMAS A430 2023", 30, 100, false, 100],
+      ["BMAS A430 2023", 30, 200, false, 120],
+      ["BMAS A430 2023", 30, 400, false, 160],
+      ["BMAS A430 2023", 30, 800, false, 268],
+      ["BMAS A430 2023", 30, 1000, false, 328],
+      ["BMAS A430 2023", 30, 1200, false, 348],
+      ["BMAS A430 2023", 30, 1500, true, 378],
+      ["BMAS income page", 5, 165, false, 113],
+      ["BMAS income page", 5, 900, false, 298],
+      ["BA leaflet SGB II 2026", 61, 1900, false, 348],
+      ["BA leaflet SGB II 2026", 61, 1900, true, 378],
+      ["BA leaflet SGB II 2026", 61, 603, false, 208.9],
+      ["KiZ leaflet 2026", 19, 3000, true, 378],
+      ["BA orders sections 11-11b", 15, 1600, false, 348],
+      ["BA orders sections 11-11b", 30, 250, false, 130],
+      ["BA orders sections 11-11b", 70, 1450, false, 348]
+    ]
+  },
+  "countedPay": {
+    "about": "Net pay less the allowance",
+    "columns": ["doc", "page", "gross pay", "net pay", "counted"],
+    "rows": [
+      ["BMAS income page", 5, 165, 165, 52],
+      ["BMAS income page", 5, 400, 400, 240],
+      ["BMAS income page", 5, 800, 635, 367],
+      ["BA orders sections 11-11b", 30, 250, 250, 120],
+      ["BA orders sections 11-11b", 70, 250, 250, 120],
+      ["BA orders sections 11-11b", 70, 1450, 1150, 802]
+    ]
+  },
+  "lumpSumLeft": {
+    "about": "Low pay uses up only a part of the costs for insurance. The rest comes off other income",
+    "columns": ["doc", "page", "pay", "other income", "costs for insurance", "taken off other income"],
+    "rows": [
+      ["BA orders sections 11-11b", 68, 40, 150, 65, 25],
+      ["BA orders sections 11-11b", 68, 150, 120, 105, 5]
+    ]
+  },
+  "needs": {
+    "about": "Needs of a household on basic support with housing. For the Menzel family (A207, page 54) without the bonus of 20 euros a child, which the brochure adds to the needs. For the Hansen family (A209, page 28: 5,142.47 euros) without bonus, school costs and the needs for diet, pregnancy and hot water",
+    "columns": ["doc", "page", "standard needs of", "adults", "ages of children", "housing", "need"],
+    "rows": [
+      ["BMAS A430 2023", 116, 2023, 1, [], 372, 874],
+      ["BMAS A430 2023", 116, 2023, 2, [], 472, 1374],
+      ["BMAS A430 2023", 116, 2023, 1, [4], 529, 1529.72],
+      ["BMAS A430 2023", 116, 2023, 1, [4, 12], 602, 1950.72],
+      ["BMAS A430 2023", 116, 2023, 2, [4], 651, 1871],
+      ["BMAS A430 2023", 116, 2023, 2, [4, 12], 743, 2311],
+      ["BMAS A430 2023", 116, 2023, 2, [4, 12, 15], 917, 2905],
+      ["KiZ leaflet 2026", 10, 2026, 2, [16, 11], 900, 2773],
+      ["DA-KiZ 2026", 57, 2026, 2, [8, 5], 600, 2359],
+      ["BMAS A207 2024", 54, 2024, 1, [13, 5], 830, 2342.68],
+      ["BMAS needs page 2026", 6, 2026, 1, [], 419, 982],
+      ["BMAS needs page 2026", 6, 2026, 2, [], 559, 1571],
+      ["BMAS needs page 2026", 6, 2026, 1, [4], 620, 1742.68],
+      ["BMAS needs page 2026", 6, 2026, 1, [4, 12], 722, 2234.68],
+      ["BMAS needs page 2026", 6, 2026, 2, [4], 776, 2145],
+      ["BMAS needs page 2026", 6, 2026, 2, [4, 12], 895, 2654],
+      ["BMAS needs page 2026", 6, 2026, 2, [4, 12, 15], 1123, 3353],
+      ["BMAS A209 2026", 28, 2026, 1, [17, 14, 14, 12, 7], 1039, 4132.8]
+    ]
+  },
+  "singleParentNeed": {
+    "about": "Extra need of single parents, in euros of 2026 or as a share",
+    "columns": ["doc", "page", "ages of children", "extra need"],
+    "rows": [
+      ["Single parents 2026", 1, [8], 67.56],
+      ["Single parents 2026", 1, [17, 16], 135.12],
+      ["Single parents 2026", 1, [17, 16, 15], 202.68],
+      ["Single parents 2026", 1, [17, 16, 16, 15], 270.24],
+      ["Single parents 2026", 1, [17, 16, 16, 15, 14], 337.8],
+      ["Single parents 2026", 1, [6], 202.68],
+      ["Single parents 2026", 1, [8, 15], 202.68],
+      ["BMAS A207 2024", 38, [6, 17], 0.36],
+      ["BMAS A207 2024", 38, [7], 0.12],
+      ["BMAS A207 2024", 38, [6, 8, 15, 17], 0.48],
+      ["BMAS A207 2024", 38, [8, 9, 10, 11, 12, 13], 0.6],
+      ["BMAS A209 2026", 28, [17, 14, 14, 12, 7], 337.8],
+      ["DA-KiZ 2026", 62, [3, 6, 14, 17], 0.48],
+      ["DA-KiZ 2026", 62, [3, 14], 0.36],
+      ["DA-KiZ 2026", 62, [5, 17], 0.36],
+      ["DA-KiZ 2026", 64, [9, 12], 202.68],
+      ["DA-KiZ 2026", 63, [12], 0.12]
+    ]
+  },
+  "basicSupport": {
+    "about": "What is paid",
+    "columns": ["doc", "page", "standard needs of", "adults", "children: age, income without child benefit", "child benefit", "housing", "income of the first adult before the lump sum of 30 euros", "other needs", "payment"],
+    "rows": [
+      ["BMAS A430 2023", 117, 2023, 1, [], 250, 372, 0, 0, 874],
+      ["BMAS A430 2023", 118, 2023, 2, [], 250, 472, 0, 0, 1374],
+      ["BMAS A430 2023", 119, 2023, 1, [[4, 177]], 250, 529, 0, 0, 1102.72],
+      ["BMAS A430 2023", 120, 2023, 2, [[4, 0]], 250, 651, 0, 0, 1621],
+      ["BMAS A430 2023", 121, 2023, 2, [[4, 0], [12, 0]], 250, 743, 0, 0, 1811],
+      ["BMAS A430 2023", 122, 2023, 2, [[4, 0], [12, 0], [15, 0]], 250, 917, 0, 0, 2155],
+      ["BA orders section 9", 21, 2023, 2, [[5, 239]], 250, 500, 430, 50.2, 881.21],
+      ["BA orders section 9", 29, 2023, 2, [[5, 0]], 250, 500, 430, 50.2, 1120.21],
+      ["BMAS needs page 2026", 7, 2026, 1, [], 259, 419, 0, 0, 982],
+      ["BMAS needs page 2026", 6, 2026, 2, [], 259, 559, 0, 0, 1571],
+      ["BMAS needs page 2026", 6, 2026, 2, [[4, 0]], 259, 776, 0, 0, 1886],
+      ["BMAS needs page 2026", 6, 2026, 2, [[4, 0], [12, 0]], 259, 895, 0, 0, 2136],
+      ["BMAS needs page 2026", 7, 2026, 2, [[4, 0], [12, 0], [15, 0]], 259, 1123, 0, 0, 2576],
+      ["BMAS needs page 2026", 7, 2026, 1, [[4, 227]], 259, 620, 0, 0, 1256.68]
+    ]
+  },
+  "oldAge": {
+    "about": "Social assistance and basic support in old age. takenOff: contributions and dues printed there; 0 where pensions are printed after contributions",
+    "rows": [
+      {"doc": "BMAS A207 2024", "page": 20, "year": 2024, "housing": 460, "people": [{"statePension": 850, "takenOff": 0}], "payments": [173]},
+      {"doc": "BMAS A207 2024", "page": 37, "year": 2024, "housing": 480, "people": [{"statePension": 888.24, "takenOff": 0, "walkingDisability": true}], "payments": [250.47], "note": "The text beside the table says 270.47 euros. The table adds up, the text does not"},
+      {"doc": "BMAS A207 2024", "page": 73, "year": 2024, "housing": 515, "people": [{"statePension": 750, "takenOff": 8, "grossPay": 200}], "payments": [196]},
+      {"doc": "BMAS A207 2024", "page": 74, "year": 2024, "housing": 525, "people": [{"statePension": 416, "takenOff": 0, "grossPay": 945, "walkingDisability": true}], "payments": [104.21]},
+      {"doc": "BMAS A207 2024", "page": 77, "year": 2024, "housing": 542, "people": [{"statePension": 800, "takenOff": 0, "privatePension": 400}], "payments": [95]},
+      {"doc": "BMAS A207 2024", "page": 79, "year": 2024, "housing": 550, "people": [{"statePension": 1125, "takenOff": 0, "insured33Years": true}], "payments": [269.5]},
+      {"doc": "BMAS A207 2024", "page": 47, "year": 2024, "housing": 437, "people": [{"statePension": 800, "takenOff": 200}], "payments": [400], "note": "Printed with a need of 1,000 euros in all; the housing costs are what is missing to it"},
+      {"doc": "BMAS A209 2023", "page": 22, "year": 2023, "housing": 470, "people": [{"statePension": 365, "takenOff": 8, "grossPay": 200}], "payments": [475]},
+      {"doc": "BMAS A209 2023", "page": 23, "year": 2023, "housing": 535, "people": [{"statePension": 395, "takenOff": 0, "grossPay": 850}], "payments": [43]},
+      {"doc": "BMAS A209 2023", "page": 24, "year": 2023, "housing": 720, "people": [{"statePension": 700, "takenOff": 0}, {"statePension": 800, "takenOff": 0}], "payments": [111, 11]},
+      {"doc": "BMAS A209 2023", "page": 25, "year": 2023, "housing": 720, "people": [{"statePension": 450, "takenOff": 0}, {"statePension": 950, "takenOff": 0}], "payments": [222, 0]},
+      {"doc": "BMAS A209 2023", "page": 26, "year": 2023, "housing": 542, "people": [{"statePension": 750, "takenOff": 0, "privatePension": 400}], "payments": [84]},
+      {"doc": "BMAS A209 2023", "page": 27, "year": 2023, "housing": 538, "people": [{"statePension": 1058, "takenOff": 0, "insured33Years": true}], "payments": [233]},
+      {"doc": "BMAS A209 2026", "page": 22, "year": 2026, "housing": 515, "people": [{"statePension": 750, "takenOff": 8, "grossPay": 200}], "payments": [196]},
+      {"doc": "BMAS A209 2026", "page": 23, "year": 2026, "housing": 525, "people": [{"statePension": 416, "takenOff": 0, "grossPay": 945, "walkingDisability": true}], "payments": [104.21]},
+      {"doc": "BMAS A209 2026", "page": 24, "year": 2026, "housing": 830, "people": [{"statePension": 550, "takenOff": 0, "walkingDisability": true}, {"statePension": 700, "takenOff": 0}], "payments": [457.02, 221]},
+      {"doc": "BMAS A209 2026", "page": 25, "year": 2026, "housing": 830, "people": [{"statePension": 450, "takenOff": 0, "walkingDisability": true}, {"statePension": 1200, "takenOff": 0, "walkingDisability": true}], "payments": [364.04, 0]},
+      {"doc": "BMAS A209 2026", "page": 26, "year": 2026, "housing": 542, "people": [{"statePension": 800, "takenOff": 0, "privatePension": 400}], "payments": [95]},
+      {"doc": "BMAS A209 2026", "page": 27, "year": 2026, "housing": 550, "people": [{"statePension": 1125, "takenOff": 0, "insured33Years": true}], "payments": [269.5]}
+    ]
+  },
+  "housingBenefit": {
+    "about": "Housing benefit from gross income and rent",
+    "rows": [
+      {"doc": "BMWSB 2025", "page": 2, "example": 1, "rentLevel": 1, "rent": 335, "people": [{"pension": 1300, "paysHealthInsurance": true}], "countedIncome": 1162.35, "payment": 110},
+      {"doc": "BMWSB 2025", "page": 3, "example": 2, "rentLevel": 4, "rent": 470, "people": [{"other": 1350}], "countedIncome": 1350, "payment": 88},
+      {"doc": "BMWSB 2025", "page": 4, "example": 3, "rentLevel": 2, "rent": 480, "people": [{"pension": 1410, "severelyDisabled": true, "paysHealthInsurance": true}, {"pension": 540, "paysHealthInsurance": true}], "countedIncome": 1589.7, "payment": 166},
+      {"doc": "BMWSB 2025", "page": 5, "example": 4, "rentLevel": 1, "rent": 750, "people": [{"pay": 2150, "paysHealthInsurance": true, "paysPensionInsurance": true}, {}, {}], "countedIncome": 1638, "payment": 320},
+      {"doc": "BMWSB 2025", "page": 6, "example": 5, "rentLevel": 6, "rent": 700, "singleParent": true, "people": [{"pay": 1530, "paysHealthInsurance": true, "paysPensionInsurance": true}, {"other": 696}, {}], "countedIncome": 1728, "payment": 372},
+      {"doc": "BMWSB 2025", "page": 7, "example": 6, "rentLevel": 7, "rent": 1225, "people": [{"pay": 2490, "paysIncomeTax": true, "paysHealthInsurance": true, "paysPensionInsurance": true}, {"other": 556}, {}, {}], "countedIncome": 2227.25, "payment": 691},
+      {"doc": "BMWSB 2025", "page": 8, "example": 7, "rentLevel": 3, "rent": 580, "people": [{"pay": 2240, "paysHealthInsurance": true, "paysPensionInsurance": true}, {}, {}, {}], "countedIncome": 1710, "payment": 485},
+      {"doc": "BMWSB 2025", "page": 9, "example": 8, "rentLevel": 5, "rent": 870, "people": [{"pay": 2750, "paysIncomeTax": true, "paysHealthInsurance": true, "paysPensionInsurance": true}, {}, {"other": 60, "childWithPay": true}, {}, {}], "countedIncome": 1853.25, "payment": 747},
+      {"doc": "BMWSB 2025", "page": 10, "example": 9, "rentLevel": 2, "rent": 780, "people": [{"pay": 4000, "paysIncomeTax": true, "paysHealthInsurance": true, "paysPensionInsurance": true}, {}, {}, {}, {}, {"pension": 645, "paysHealthInsurance": true}], "countedIncome": 3301.1, "payment": 343},
+      {"doc": "BMWSB 2025", "page": 11, "example": 10, "rentLevel": 4, "rent": 570, "shutOut": 1, "people": [{"pension": 880, "paysHealthInsurance": true}], "countedIncome": 784.35, "payment": 191},
+      {"doc": "BMWSB 2025", "page": 12, "example": 11, "rentLevel": 2, "rent": 345, "people": [{"pension": 945, "insured33Years": true, "paysHealthInsurance": true}], "countedIncome": 561.35, "payment": 342},
+      {"doc": "BMWSB 2023", "page": 1, "example": 1, "rentLevel": 1, "rent": 335, "people": [{"pension": 860, "paysHealthInsurance": true}], "countedIncome": 766.35, "payment": 250},
+      {"doc": "BMWSB 2023", "page": 2, "example": 2, "rentLevel": 4, "rent": 385, "people": [{"other": 820}], "countedIncome": 820, "payment": 263},
+      {"doc": "BMWSB 2023", "page": 3, "example": 3, "rentLevel": 2, "rent": 480, "people": [{"pension": 870, "severelyDisabled": true, "paysHealthInsurance": true}, {"pension": 540, "paysHealthInsurance": true}], "countedIncome": 1103.7, "payment": 336},
+      {"doc": "BMWSB 2023", "page": 4, "example": 4, "rentLevel": 1, "rent": 500, "people": [{"pay": 1900, "paysHealthInsurance": true, "paysPensionInsurance": true}, {}, {}], "countedIncome": 1438, "payment": 335},
+      {"doc": "BMWSB 2023", "page": 5, "example": 5, "rentLevel": 6, "rent": 650, "singleParent": true, "people": [{"pay": 1460, "paysHealthInsurance": true, "paysPensionInsurance": true}, {"other": 474}, {}], "countedIncome": 1450, "payment": 428},
+      {"doc": "BMWSB 2023", "page": 6, "example": 6, "rentLevel": 7, "rent": 770, "people": [{"pay": 1990, "paysHealthInsurance": true, "paysPensionInsurance": true}, {"other": 430}, {}, {}], "countedIncome": 1940, "payment": 518},
+      {"doc": "BMWSB 2023", "page": 7, "example": 7, "rentLevel": 3, "rent": 580, "people": [{"pay": 1770, "paysHealthInsurance": true, "paysPensionInsurance": true}, {}, {}, {}], "countedIncome": 1334, "payment": 570},
+      {"doc": "BMWSB 2023", "page": 8, "example": 8, "rentLevel": 5, "rent": 800, "people": [{"pay": 2600, "paysIncomeTax": true, "paysHealthInsurance": true, "paysPensionInsurance": true}, {}, {"other": 60, "childWithPay": true}, {}, {}], "countedIncome": 1748.25, "payment": 701},
+      {"doc": "BMWSB 2023", "page": 9, "example": 9, "rentLevel": 2, "rent": 780, "people": [{"pay": 2500, "paysIncomeTax": true, "paysHealthInsurance": true, "paysPensionInsurance": true}, {}, {}, {}, {}, {"pension": 645, "paysHealthInsurance": true}], "countedIncome": 2251.1, "payment": 625},
+      {"doc": "BMWSB 2023", "page": 10, "example": 10, "rentLevel": 4, "rent": 570, "shutOut": 1, "people": [{"pension": 880, "paysHealthInsurance": true}], "countedIncome": 784.35, "payment": 181}
+    ]
+  },
+  "housingBenefitMore": {
+    "about": "More printed results of 2025. For a pension of 800 euros and a rent of 420 euros Hannover prints 342 euros, and 402 with a disability of 100; the act gives 345 and 405. Both printed results fit a rent of 416.50 euros, so they stand here with it",
+    "rows": [
+      {"doc": "BMWSB notes 2024", "page": 4, "rentLevel": 3, "rent": 1600, "people": [{"other": 4688.25}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}], "payment": 1335},
+      {"doc": "Hannover 2025", "page": 1, "rentLevel": 5, "rent": 540, "people": [{"pension": 1000, "paysHealthInsurance": true}], "payment": 349},
+      {"doc": "Hannover 2025", "page": 1, "rentLevel": 5, "rent": 540, "people": [{"pension": 1000, "severelyDisabled": true, "paysHealthInsurance": true}], "payment": 422},
+      {"doc": "Hannover 2025", "page": 1, "rentLevel": 5, "rent": 600, "people": [{"pension": 1300, "paysHealthInsurance": true}, {}], "payment": 412},
+      {"doc": "Hannover 2025", "page": 1, "rentLevel": 5, "rent": 416.5, "people": [{"pension": 800, "paysHealthInsurance": true}], "payment": 342, "printedRent": 420},
+      {"doc": "Hannover 2025", "page": 1, "rentLevel": 5, "rent": 416.5, "people": [{"pension": 800, "severelyDisabled": true, "paysHealthInsurance": true}], "payment": 402, "printedRent": 420}
+    ]
+  },
+  "housingIncomeLimits2025": {
+    "about": "Highest total income with housing benefit in Munich (rent level 7) at the highest rent, and the pension and pay that lead to it",
+    "doc": "Munich 2025", "page": 1, "rentLevel": 7,
+    "columns": ["people", "total income", "pension before contributions", "pay before tax and contributions"],
+    "rows": [
+      [1, 1619, 1807, 2415],
+      [2, 2181, 2432, 3218],
+      [3, 2717, 3027, 3984],
+      [4, 3671, null, 5347],
+      [5, 4200, null, 6103],
+      [6, 4717, null, 6842]
+    ]
+  },
+  "highestRentWithClimatePart2027": {"about": "Highest rent and climate part together as printed in annex 1 of 2027: rows for 1 to 5 people and each further one, columns for rent levels 1 to 7", "doc": "BR-Drs. 738/26", "pages": [10, 11],
+    "rows": [
+      [380.2, 427.2, 475.2, 530.2, 581.2, 634.2, 696.2],
+      [461.8, 517.8, 575.8, 643.8, 704.8, 769.8, 844.8],
+      [550.6, 616.6, 686.6, 766.6, 838.6, 916.6, 1004.6],
+      [642.4, 720.4, 800.4, 892.4, 980.4, 1069.4, 1173.4],
+      [733.2, 821.2, 914.2, 1021.2, 1119.2, 1222.2, 1341.2],
+      [86.8, 98.8, 110.8, 123.8, 133.8, 153.8, 167.8]
+    ] },
+  "riseOf2025": {"about": "Growth of rents and of prices by which every amount of housing benefit rose in 2025 (b and c in the formula fell by it)", "doc": "BR-Drs. 401/24", "pages": [18, 19], "rents": 1.040434, "prices": 1.1319},
+  "smallAmounts": {"about": "Standard needs: single parent, couple, child of 5, 13, 17 and 24 (page 8 of the leaflet), and the bonus for two children in 2024 (page 54 of the brochure)", "docs": ["KiZ leaflet 2026", "BMAS A207 2024"], "singleParent": 563, "couple": 1012, "children": [[5, 357], [6, 390], [13, 390], [14, 471], [17, 471], [18, 451], [24, 451]], "bonusForTwo2024": 40},
+  "childSupplement": {
+    "about": "Child supplement from income after allowances as printed there: [pay, other income] of each adult. The gross pay is put back in the test. Children: [age, income]",
+    "rows": [
+      {"doc": "KiZ leaflet 2026", "page": 13, "countedOfAdults": [[1000, 0]], "children": [[8, 300]], "housing": 600, "payment": 162, "note": "Only the reduction by income of the child is printed; the parent and the rent are ours and lie below the need"},
+      {"doc": "KiZ leaflet 2026", "page": 15, "countedOfAdults": [[1585, 0], [330, 0]], "children": [[8, 0], [10, 0], [12, 0]], "housing": 900, "needOfParents": 1570, "payment": 736},
+      {"doc": "KiZ leaflet 2026", "page": 16, "countedOfAdults": [[2100, 0], [0, 0]], "children": [[8, 0]], "housing": 800, "needOfParents": 1676, "payment": 106},
+      {"doc": "KiZ leaflet 2026", "page": 10, "countedOfAdults": [[1600, 0], [0, 0]], "children": [[11, 0], [16, 0]], "housing": 900, "payment": 594},
+      {"doc": "KiZ leaflet 2026", "page": 11, "countedOfAdults": [[700, 0], [0, 0]], "children": [[11, 0], [16, 0]], "housing": 900, "payment": 594},
+      {"doc": "KiZ leaflet 2026", "page": 12, "countedOfAdults": [[1030, 0], [0, 0]], "children": [[11, 0], [16, 0]], "housing": 900, "payment": 594},
+      {"doc": "DA-KiZ 2026", "page": 33, "countedOfAdults": [[600, 0]], "children": [[16, 280]], "housing": 600, "payment": 171, "note": "Only the reduction by income of the child is printed; the parent and the rent are ours and lie below the need"},
+      {"doc": "DA-KiZ 2026", "page": 57, "countedOfAdults": [[1538, 0], [0, 0]], "children": [[8, 100], [5, 0]], "housing": 600, "needOfParents": 1438, "payment": 504}
+    ]
+  },
+  "childSupplementSteps": {
+    "about": "The last step: what income above the need of the parents takes away",
+    "columns": ["doc", "page", "need of parents", "counted pay", "counted other income", "supplement before", "supplement after", "note"],
+    "rows": [
+      ["DA-KiZ 2026", 56, 1017.68, 600, 450, 594, 579.456, "Printed: lowered by 14.54 euros"],
+      ["DA-KiZ 2026", 56, 1412, 300, 1450, 891, 718, null],
+      ["DA-KiZ 2026", 70, 685.55, 0, 719, 594, 560.55, "Printed: rounded up to 561"],
+      ["DA-KiZ 2026", 71, 0, 0, 59.44, 297, 237.56, "Printed: rounded to 238"],
+      ["KiZ leaflet 2026", 15, 1570, 1915, 0, 891, 735.75, "Printed: rounded to 736"],
+      ["KiZ leaflet 2026", 16, 1676, 2100, 0, 297, 106.2, "Printed: rounded to 106"]
+    ]
+  },
+  "housingOfParents": {
+    "about": "Housing costs that count for a couple with two children. The grandmother of the second example stands in the test as a child that lives on its own income",
+    "columns": ["doc", "page", "housing", "others in the home who are not in need", "part of the parents"],
+    "rows": [
+      ["DA-KiZ 2026", 42, 800, 0, 568],
+      ["DA-KiZ 2026", 43, 605, 1, 343.64]
+    ]
+  },
+  "childOnItsOwn": {
+    "about": "Does a child still count for the supplement if 45% of its income and child benefit are held against its need?",
+    "columns": ["doc", "page", "age", "income", "housing of parent and child", "still counts", "child benefit left over for the parent"],
+    "rows": [
+      ["DA-KiZ 2026", 27, 5, 400, 300, true, 0],
+      ["DA-KiZ 2026", 27, 5, 600, 300, false, null],
+      ["DA-KiZ 2026", 48, 5, 600, 300, false, 22],
+      ["DA-KiZ 2026", 48, 5, 600, 600, true, 0]
+    ]
+  },
+  "needsCovered": {
+    "about": "Couple with children of 11 and 16, housing 900 euros: are the needs covered with child supplement and housing benefit?",
+    "columns": ["doc", "page", "gross pay", "counted pay", "housing benefit", "covered"],
+    "rows": [
+      ["KiZ leaflet 2026", 10, 2700, 1600, 450, true],
+      ["KiZ leaflet 2026", 11, 1300, 700, 800, false],
+      ["KiZ leaflet 2026", 12, 1800, 1030, 600, false]
+    ]
+  },
+  "maintenanceAdvance": {
+    "about": "Advance on maintenance for a child up to 5, 6 to 11 and 12 to 17 years",
+    "columns": ["doc", "page", "year", "amounts"],
+    "rows": [
+      ["Bremen 2024", 2, 2024, [230, 301, 395]],
+      ["Single parents 2025", 2, 2025, [227, 299, 394]],
+      ["Single parents 2026", 2, 2026, [227, 299, 394]],
+      ["Family ministry 2027", 1, 2027, [238, 312, 410]]
+    ]
+  },
+  "childSupplement2027": {"about": "The highest supplement follows from the report on the subsistence minimum: a twelfth of it without school and activities, less child benefit, with the bonus of 25 euros (section 6a (2) BKGG)", "doc": "BT-Drs. 21/9545", "page": 10, "subsistenceMinimum": 6852, "schoolAndActivities": 396, "bonus": 25},
+  "taxReturn": {"about": "Share taken off health insurance in the tax return because it also buys sick pay, section 10 (1) no. 3 EStG", "sickPayShare": 0.04, "source": "EStG section 10", "page": 1, "url": "https://www.gesetze-im-internet.de/estg/__10.html"},
+  "childTaxRelief2025": {
+    "about": "What child benefit and the tax allowances for children bring in a year, 2025. Table 2.8.2",
+    "doc": "BMF data 2025", "pages": [58, 59],
+    "columns": ["gross pay", "1 child: child benefit", "part of it above the effect of the allowances", "less surcharge", "extra relief", "total", "2 children: the same five"],
+    "single parent": [
+      [10000, 3060, 3060, 0, 0, 3060, 6120, 6120, 0, 0, 6120],
+      [15000, 3060, 3060, 0, 0, 3060, 6120, 6120, 0, 0, 6120],
+      [20000, 3060, 3060, 0, 0, 3060, 6120, 6120, 0, 0, 6120],
+      [25000, 3060, 2643, 0, 0, 3060, 6120, 5736, 0, 0, 6120],
+      [30000, 3060, 1746, 0, 0, 3060, 6120, 4846, 0, 0, 6120],
+      [35000, 3060, 885, 0, 0, 3060, 6120, 3832, 0, 0, 6120],
+      [40000, 3060, 606, 0, 0, 3060, 6120, 2760, 0, 0, 6120],
+      [45000, 3060, 469, 0, 0, 3060, 6120, 1630, 0, 0, 6120],
+      [50000, 3060, 333, 0, 0, 3060, 6120, 1026, 0, 0, 6120],
+      [55000, 3060, 195, 0, 0, 3060, 6120, 724, 0, 0, 6120],
+      [60000, 3060, 58, 0, 0, 3060, 6120, 449, 0, 0, 6120],
+      [65000, 3060, 0, 0, 78, 3138, 6120, 250, 0, 75, 6195],
+      [70000, 3060, 0, 0, 228, 3288, 6120, 100, 0, 226, 6346],
+      [75000, 3060, 0, 0, 382, 3442, 6120, 0, 0, 433, 6553],
+      [80000, 3060, 0, 0, 536, 3596, 6120, 0, 0, 741, 6861],
+      [85000, 3060, 0, 0, 690, 3750, 6120, 0, 0, 1049, 7169],
+      [90000, 3060, 0, 0, 841, 3901, 6120, 0, 0, 1354, 7474],
+      [95000, 3060, 0, 27, 943, 4030, 6120, 0, 23, 1611, 7754],
+      [100000, 3060, 0, 269, 972, 4301, 6120, 0, 266, 1804, 8190],
+      [110000, 3060, 0, 480, 972, 4512, 6120, 0, 765, 1944, 8829],
+      [120000, 3060, 0, 480, 972, 4512, 6120, 0, 960, 1944, 9024],
+      [130000, 3060, 0, 480, 972, 4512, 6120, 0, 960, 1944, 9024],
+      [140000, 3060, 0, 357, 972, 4389, 6120, 0, 839, 1944, 8903],
+      [150000, 3060, 0, 222, 972, 4254, 6120, 0, 570, 1944, 8634]
+    ],
+    "couple with one earner": [
+      [10000, 3060, 3060, 0, 0, 3060, 6120, 6120, 0, 0, 6120],
+      [15000, 3060, 3060, 0, 0, 3060, 6120, 6120, 0, 0, 6120],
+      [20000, 3060, 3060, 0, 0, 3060, 6120, 6120, 0, 0, 6120],
+      [25000, 3060, 3060, 0, 0, 3060, 6120, 6120, 0, 0, 6120],
+      [30000, 3060, 3060, 0, 0, 3060, 6120, 6120, 0, 0, 6120],
+      [35000, 3060, 2690, 0, 0, 3060, 6120, 5750, 0, 0, 6120],
+      [40000, 3060, 1898, 0, 0, 3060, 6120, 4936, 0, 0, 6120],
+      [45000, 3060, 1178, 0, 0, 3060, 6120, 4034, 0, 0, 6120],
+      [50000, 3060, 880, 0, 0, 3060, 6120, 3048, 0, 0, 6120],
+      [55000, 3060, 710, 0, 0, 3060, 6120, 2034, 0, 0, 6120],
+      [60000, 3060, 632, 0, 0, 3060, 6120, 1598, 0, 0, 6120],
+      [65000, 3060, 564, 0, 0, 3060, 6120, 1316, 0, 0, 6120],
+      [70000, 3060, 490, 0, 0, 3060, 6120, 1136, 0, 0, 6120],
+      [75000, 3060, 412, 0, 0, 3060, 6120, 982, 0, 0, 6120],
+      [80000, 3060, 336, 0, 0, 3060, 6120, 830, 0, 0, 6120],
+      [85000, 3060, 258, 0, 0, 3060, 6120, 674, 0, 0, 6120],
+      [90000, 3060, 182, 0, 0, 3060, 6120, 522, 0, 0, 6120],
+      [95000, 3060, 104, 0, 0, 3060, 6120, 368, 0, 0, 6120],
+      [100000, 3060, 24, 0, 0, 3060, 6120, 204, 0, 0, 6120],
+      [110000, 3060, 0, 0, 148, 3208, 6120, 14, 0, 150, 6270],
+      [120000, 3060, 0, 0, 316, 3376, 6120, 0, 0, 474, 6594],
+      [130000, 3060, 0, 0, 486, 3546, 6120, 0, 0, 814, 6934],
+      [140000, 3060, 0, 0, 656, 3716, 6120, 0, 0, 1154, 7274],
+      [150000, 3060, 0, 0, 826, 3886, 6120, 0, 0, 1494, 7614]
+    ]
+  },
+  "childTaxRelief2026": {
+    "about": "The same for 2026. A footnote there names allowances of 9,600 euros, the amount of 2025, but the results only fit 9,756 euros",
+    "doc": "BMF data 2026", "pages": [57, 58],
+    "single parent": [
+      [10000, 3108, 3108, 0, 0, 3108, 6216, 6216, 0, 0, 6216],
+      [15000, 3108, 3108, 0, 0, 3108, 6216, 6216, 0, 0, 6216],
+      [20000, 3108, 3108, 0, 0, 3108, 6216, 6216, 0, 0, 6216],
+      [25000, 3108, 2747, 0, 0, 3108, 6216, 5887, 0, 0, 6216],
+      [30000, 3108, 1875, 0, 0, 3108, 6216, 5023, 0, 0, 6216],
+      [35000, 3108, 949, 0, 0, 3108, 6216, 4018, 0, 0, 6216],
+      [40000, 3108, 640, 0, 0, 3108, 6216, 2956, 0, 0, 6216],
+      [45000, 3108, 499, 0, 0, 3108, 6216, 1838, 0, 0, 6216],
+      [50000, 3108, 363, 0, 0, 3108, 6216, 1116, 0, 0, 6216],
+      [55000, 3108, 226, 0, 0, 3108, 6216, 790, 0, 0, 6216],
+      [60000, 3108, 90, 0, 0, 3108, 6216, 517, 0, 0, 6216],
+      [65000, 3108, 0, 0, 45, 3153, 6216, 287, 0, 43, 6259],
+      [70000, 3108, 0, 0, 182, 3290, 6216, 150, 0, 180, 6396],
+      [75000, 3108, 0, 0, 335, 3443, 6216, 0, 0, 337, 6553],
+      [80000, 3108, 0, 0, 488, 3596, 6216, 0, 0, 642, 6858],
+      [85000, 3108, 0, 0, 641, 3749, 6216, 0, 0, 949, 7165],
+      [90000, 3108, 0, 0, 795, 3903, 6216, 0, 0, 1255, 7471],
+      [95000, 3108, 0, 0, 925, 4033, 6216, 0, 0, 1540, 7756],
+      [100000, 3108, 0, 155, 986, 4249, 6216, 0, 151, 1754, 8121],
+      [110000, 3108, 0, 488, 989, 4585, 6216, 0, 645, 1975, 8836],
+      [120000, 3108, 0, 488, 989, 4585, 6216, 0, 975, 1979, 9170],
+      [130000, 3108, 0, 488, 989, 4585, 6216, 0, 975, 1979, 9170],
+      [140000, 3108, 0, 452, 989, 4549, 6216, 0, 941, 1979, 9136],
+      [150000, 3108, 0, 225, 989, 4322, 6216, 0, 673, 1979, 8868]
+    ],
+    "couple with one earner": [
+      [10000, 3108, 3108, 0, 0, 3108, 6216, 6216, 0, 0, 6216],
+      [15000, 3108, 3108, 0, 0, 3108, 6216, 6216, 0, 0, 6216],
+      [20000, 3108, 3108, 0, 0, 3108, 6216, 6216, 0, 0, 6216],
+      [25000, 3108, 3108, 0, 0, 3108, 6216, 6216, 0, 0, 6216],
+      [30000, 3108, 3108, 0, 0, 3108, 6216, 6216, 0, 0, 6216],
+      [35000, 3108, 2820, 0, 0, 3108, 6216, 5928, 0, 0, 6216],
+      [40000, 3108, 2064, 0, 0, 3108, 6216, 5154, 0, 0, 6216],
+      [45000, 3108, 1266, 0, 0, 3108, 6216, 4280, 0, 0, 6216],
+      [50000, 3108, 946, 0, 0, 3108, 6216, 3304, 0, 0, 6216],
+      [55000, 3108, 748, 0, 0, 3108, 6216, 2298, 0, 0, 6216],
+      [60000, 3108, 660, 0, 0, 3108, 6216, 1714, 0, 0, 6216],
+      [65000, 3108, 592, 0, 0, 3108, 6216, 1400, 0, 0, 6216],
+      [70000, 3108, 524, 0, 0, 3108, 6216, 1204, 0, 0, 6216],
+      [75000, 3108, 448, 0, 0, 3108, 6216, 1052, 0, 0, 6216],
+      [80000, 3108, 370, 0, 0, 3108, 6216, 900, 0, 0, 6216],
+      [85000, 3108, 292, 0, 0, 3108, 6216, 746, 0, 0, 6216],
+      [90000, 3108, 216, 0, 0, 3108, 6216, 592, 0, 0, 6216],
+      [95000, 3108, 140, 0, 0, 3108, 6216, 440, 0, 0, 6216],
+      [100000, 3108, 62, 0, 0, 3108, 6216, 286, 0, 0, 6216],
+      [110000, 3108, 0, 0, 102, 3210, 6216, 58, 0, 106, 6322],
+      [120000, 3108, 0, 0, 272, 3380, 6216, 0, 0, 386, 6602],
+      [130000, 3108, 0, 0, 442, 3550, 6216, 0, 0, 722, 6938],
+      [140000, 3108, 0, 0, 610, 3718, 6216, 0, 0, 1060, 7276],
+      [150000, 3108, 0, 0, 780, 3888, 6216, 0, 0, 1400, 7616]
+    ]
+  },
+  "allowancesPayFrom": {
+    "about": "Taxable income from which the allowances are better than child benefit for all children, for good. Table 2.8.3",
+    "doc": "BMF data 2026", "page": 59,
+    "columns": ["1 child: gross pay", "taxable income", "2 children: gross pay", "taxable income"],
+    "2024": {"single parent": [59078, 42431, 70007, 51971], "couple with one earner": [95779, 80136, 105163, 89676]},
+    "2025": {"single parent": [62175, 44644, 73280, 54244], "couple with one earner": [101455, 84548, 110889, 94148]},
+    "2026": {"single parent": [63360, 45479, 74907, 55235], "couple with one earner": [103983, 86136, 113564, 95892]}
+  },
+  "sources": {
+    "BMAS A430 2023": { "about": "Labour ministry, brochure on basic support for people of working age, January 2023, copy of the town of Meschede",
+      "url": "https://www.meschede.de/fileadmin/Mediendatenbank/Downloads/Soziales/Buergergeld.pdf" },
+    "BMAS income page": { "about": "Labour ministry, web page on income and savings in basic support, read in December 2026",
+      "url": "https://bmas.de/DE/Arbeit/Grundsicherung-Buergergeld/Leistungen-und-Bedarfe-im-Buergergeld/einkommen-und-vermoegen.html" },
+    "BA leaflet SGB II 2026": { "about": "Employment agency, leaflet on basic support, edition for the law since July 2026",
+      "url": "https://www.arbeitsagentur.de/datei/merkblatt-sgb2_ba043375.pdf" },
+    "BA orders section 9": { "about": "Employment agency, orders on section 9 SGB II, 1 March 2023",
+      "url": "https://www.arbeitsagentur.de/datei/dok_ba033590.pdf" },
+    "Single parents 2026": { "about": "Family ministry, insert for 2026 to the brochures for single parents",
+      "url": "https://www.bmbfsfj.bund.de/resource/blob/256052/b06df600859f876c04d6c878b2d01e63/einlegeblatt-leistungen-fuer-alleinerziehende-2025-data.pdf" },
+    "Single parents 2025": { "about": "Family ministry, insert for 2025 to the brochure for single parents",
+      "url": "https://bmfsfj.de/resource/blob/256050/6355b4a17ae41e3e7dd12e83a1c74116/allein-erziehend-tipps-und-informationen-einleger-2025-data.pdf" },
+    "BMAS A207 2024": { "about": "Labour ministry, brochure on social assistance and basic support in old age, January 2024, copy of the town of Marl",
+      "url": "https://www.marl.de/fileadmin/user_upload/Dokumente/Amt_50/2024_07_24_Broschuere_Sozialhilfe_und_Grundsicherung_im_Alter_und_bei_Erwerbsminderung.pdf" },
+    "BMAS A209 2023": { "about": "Labour ministry, short brochure on social assistance, amounts of January 2023, copy of Bremen",
+      "url": "https://www.soziales.bremen.de/sixcms/media.php/13/a209-sozialhilfe-kurz-und-knapp.pdf" },
+    "KiZ leaflet 2026": { "about": "Family benefits office, leaflet on the child supplement, July 2026",
+      "url": "https://www.arbeitsagentur.de/datei/kiz2-merkblattkinderzuschlag_ba015395.pdf" },
+    "DA-KiZ 2026": { "about": "Family benefits office, orders on the child supplement, 20 February 2026",
+      "url": "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023130.pdf" },
+    "BMWSB 2023": { "about": "Building ministry, worked examples of housing benefit, 17 February 2023. The rent that counts is printed there without the relief for heating, but the results contain it",
+      "url": "https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohngeld-2023/rechenbeispiele-2023.pdf?__blob=publicationFile&v=2" },
+    "BMWSB 2025": { "about": "Building ministry, worked examples of housing benefit, 1 January 2025",
+      "url": "https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohngeld-2025/rechenbeispiele-2025.pdf?__blob=publicationFile&v=2" },
+    "Bremen 2024": { "about": "City of Bremen, leaflet on the advance on maintenance, March 2024",
+      "url": "https://www.buergerservice.bremen.de/sixcms/media.php/9/2024-3_Merkblatt%20ab%20M%C3%A4rz%202024.pdf" },
+    "Family ministry 2027": { "about": "Family ministry, amounts of the advance on maintenance from 1 January 2027",
+      "url": "https://www.bmbfsfj.bund.de/resource/blob/165740/7d97bd93b506b5fa10abbb350f31d493/unterhaltsvorschuss-regelsaetze-ab-01-01-2025-data.pdf" },
+    "BR-Drs. 738/26": { "about": "Housing benefit act for 2027 as passed",
+      "url": "https://dserver.bundestag.de/brd/2026/0738-26.pdf" },
+    "BR-Drs. 401/24": { "about": "Regulation on housing benefit for 2025",
+      "url": "https://dserver.bundestag.de/brd/2024/0401-24.pdf" },
+    "BT-Drs. 21/9545": { "about": "Federal government, 16th report on the subsistence minimum, for 2027 and 2028",
+      "url": "https://dserver.bundestag.de/btd/21/095/2109545.pdf" },
+    "BA orders sections 11-11b": { "about": "Employment agency, orders on sections 11 to 11b SGB II, 24 October 2024",
+      "url": "https://www.arbeitsagentur.de/datei/fw-p11-11b-sgb-ii-stand-01072023_ba044381.pdf" },
+    "BMAS needs page 2026": { "about": "Labour ministry, web page on needs and payments of basic support in 2026, read in December 2026",
+      "url": "https://www.bmas.de/DE/Arbeit/Grundsicherung-fuer-Arbeitsuchende/Leistungen-und-Bedarfe-in-der-Grundsicherung-fuer-Arbeitsuchende/leistungen-und-bedarfe-in-der-grundsicherung-fuer-arbeitsuchende-art.html" },
+    "BMAS A209 2026": { "about": "Labour ministry, short brochure on social assistance, January 2026, copy of the town of Mülheim",
+      "url": "https://cms.muelheim-ruhr.de/sites/default/files/2026-01/a209-sozialhilfe-kurz-und-knapp_0.pdf" },
+    "BMWSB notes 2024": { "about": "Building ministry, notes to the states on housing benefit for more than 12 people, 2 December 2024, copy of the association Tacheles",
+      "url": "https://www.tacheles-sozialhilfe.de/files/Weisungen/WoGG/241202-hinweise-wogmehrals12hmer_geschwaerzt.pdf" },
+    "Hannover 2025": { "about": "City of Hannover, leaflet on housing benefit for old people, January 2025. Its rent level 5 stands in the regulation on housing benefit",
+      "url": "https://hannover.gov.de/downloads/datei/ZjI5MDA2ZmE1YzAwODlhY0IzWU1ubFpWcE94NVVtdGtoM1ZqZk02U0owU1BHQ01jOWN1VVYzRXZJd0lFOXAyd3JWZ1BudFdlb3FyMzV2ZzRWcnQrSW9KMFpNYmNsdVk5Tm5sM1dmaTI3Z0kxa3d2NUNHUHJnQVVtY0Z3PQ" },
+    "Munich 2025": { "about": "City of Munich, income limits of housing benefit, January 2025",
+      "url": "https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Sozialreferat/wohnungsamt/wohngeld/Einkommensgrenzen-ab-dem-01-01-2025-Wohngeld_Plus-Gesetz.pdf" },
+    "BMF data 2026": { "about": "Finance ministry, tax data 2026, tables 2.8.2 and 2.8.3",
+      "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile" },
+    "BMF data 2025": { "about": "Finance ministry, tax data 2025, tables 2.8.2 and 2.8.3",
+      "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Oeffentliche-Finanzen/Datensammlungen-zur-Steuerpolitik/datensammlung-zur-steuerpolitik-2025.pdf?__blob=publicationFile&v=11" }
+  }
+}

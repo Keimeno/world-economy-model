@@ -1,0 +1,493 @@
+{
+  "about": [
+    "German benefits for households with little income: every amount, limit and share, as the law stood on 25 December 2026. Read by law.ts.",
+    "steps: a value holds from the day `from` until the next step. The first step starts with the first day covered, even where the value is older. page: PDF page (part of a web page) as tools/source.mjs counts it.",
+    "moves: what happens after the last step. with ...: a rule moves it. by decision: it stays until a new law or notice. not at all: a fixed number that no rule moves and lawmakers rarely touch.",
+    "published: day of the document. Statutes have no such day, they were read in the version in force in December 2026. Tables were read by extract/read-tables.py.",
+    "Not passed by that day and therefore not here: child benefit of 267 euros and higher allowances for children in 2027 (BR-Drs. 507/26), new standard needs and other changes from April 2027 (BR-Drs. 747/26)."
+  ],
+  "place": "DE",
+  "entered": "2026-12-26",
+  "days": { "first": "2024-01-01", "last": "2027-12-31" },
+  "figures": {
+    "standardNeeds": {
+      "about": "standard need (Regelbedarf) of levels 1 to 6: adult alone, each partner of a couple, grown-up child to 24, child 14 to 17, 6 to 13, under 6; section 20 and 23 SGB II, annex to section 28 SGB XII",
+      "unit": "euros a month", "moves": "with prices and pay, next on 1 July 2028 (section 28a and 134 SGB XII)",
+      "steps": [
+        { "from": "2024-01-01", "value": [563, 506, 451, 471, 390, 357], "source": "SGB XII annex to section 28", "page": 1 },
+        { "from": "2025-01-01", "value": [563, 506, 451, 471, 390, 357], "source": "SGB XII annex to section 28", "page": 1 },
+        { "from": "2026-01-01", "value": [563, 506, 451, 471, 390, 357], "source": "SGB XII annex to section 28", "page": 1 },
+        { "from": "2027-01-01", "value": [563, 506, 451, 471, 390, 357], "source": "BR-Drs. 688/26", "page": 36, "note": "The law keeps the amounts of 31 December 2026 until 30 June 2028" }
+      ]
+    },
+    "childNeedAges": {
+      "about": "a child needs level 6 below the first age, level 5 below the second, level 4 below the third, level 3 below the last, section 23 no. 1 and section 20 (2) SGB II",
+      "unit": "years of age", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": [6, 14, 18, 25], "source": "SGB II section 23", "page": 1 }
+      ]
+    },
+    "singleParentNeedShares": {
+      "about": "extra need of single parents as a share of level 1: for one child under 7 or two or three under 16; for each child if that is more; at most, section 21 (3) SGB II",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": [0.36, 0.12, 0.6], "source": "SGB II section 21", "page": 1 }
+      ]
+    },
+    "singleParentNeedAges": {
+      "about": "the two ages of the rule before: a child under 7, children under 16, section 21 (3) no. 1 SGB II",
+      "unit": "years of age", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": [7, 16], "source": "SGB II section 21", "page": 1 }
+      ]
+    },
+    "earnedIncomeFree": {
+      "about": "pay that is not counted at all, in place of insurance, travel and other costs, section 11b (2) SGB II",
+      "unit": "euros a month", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": 100, "source": "SGB II section 11b", "page": 1 }
+      ]
+    },
+    "earnedIncomeBands": {
+      "about": "edges of the bands of gross pay from which a share stays free; the last edge counts for parents of a minor child, the one before it for others, section 11b (3) SGB II",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": [100, 520, 1000, 1200, 1500], "source": "SGB II section 11b", "page": 1 }
+      ]
+    },
+    "earnedIncomeShares": {
+      "about": "share of pay that stays free in the three bands, section 11b (3) SGB II",
+      "unit": "share", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": [0.2, 0.3, 0.1], "source": "SGB II section 11b", "page": 1 }
+      ]
+    },
+    "insuranceLumpSum": {
+      "about": "taken off other income of an adult for private insurance, section 6 (1) no. 1 Grundsicherungsgeld-Verordnung, until June 2026 Bürgergeld-Verordnung",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 30, "source": "GrusiGV section 6", "page": 1 }
+      ]
+    },
+    "childBonus": {
+      "about": "extra payment for each child on basic support (Sofortzuschlag), section 72 SGB II",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 20, "source": "BGBl. 2024 I 449", "page": 4, "note": "The amount that the law of 2024 replaced" },
+        { "from": "2025-01-01", "value": 25, "source": "BGBl. 2024 I 449", "page": 4 }
+      ]
+    },
+    "breachCuts": {
+      "about": "cut of the standard need for the first, second and any later breach of duty within a year, section 31a (1) SGB II",
+      "unit": "share", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": [0.1, 0.2, 0.3], "source": "BA orders on section 31 SGB II", "page": 3 },
+        { "from": "2026-07-01", "value": [0.3, 0.3, 0.3], "source": "BGBl. 2026 I 107", "page": 7 }
+      ]
+    },
+    "breachMonths": {
+      "about": "months that the cut lasts for the first, second and any later breach, section 31b (2) SGB II",
+      "unit": "months", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": [1, 2, 3], "source": "BA orders on section 31 SGB II", "page": 4 },
+        { "from": "2026-07-01", "value": [3, 3, 3], "source": "BGBl. 2026 I 107", "page": 7 }
+      ]
+    },
+    "oldAgeEarnedShare": {
+      "about": "share of pay that is not counted in old age, section 82 (3) SGB XII",
+      "unit": "share", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 0.3, "source": "SGB XII section 82", "page": 1 }
+      ]
+    },
+    "oldAgePensionFree": {
+      "about": "part of the state pension that is not counted after 33 years of insurance (section 82a SGB XII), and the same for a private or company pension (section 82 (4) SGB XII)",
+      "unit": "euros a month", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": 100, "source": "SGB XII section 82a", "page": 1 }
+      ]
+    },
+    "oldAgePensionShare": {
+      "about": "share of the pension above that part which is not counted, sections 82 (4) and 82a SGB XII",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": 0.3, "source": "SGB XII section 82a", "page": 1 }
+      ]
+    },
+    "oldAgeAllowanceCap": {
+      "about": "each of these allowances is at most this share of level 1 of the standard needs, sections 82 (3), (4) and 82a SGB XII",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": 0.5, "source": "SGB XII section 82a", "page": 1 }
+      ]
+    },
+    "walkingDisabilityShare": {
+      "about": "extra need of old people with a severe walking disability (mark G), as a share of their standard need, section 30 (1) SGB XII",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": 0.17, "source": "SGB XII section 30", "page": 1 }
+      ]
+    },
+    "rentCeilings": {
+      "about": "highest rent that counts, without heating: one row each for 1 to 5 people, one column for each rent level 1 to 7, annex 1 to section 12 (1) WoGG",
+      "unit": "euros a month", "moves": "with rents, every two years; the rise of 2027 was skipped",
+      "steps": [
+        { "from": "2024-01-01", "value": [
+            [347, 392, 438, 491, 540, 591, 651],
+            [420, 474, 530, 595, 654, 716, 788],
+            [501, 564, 631, 708, 778, 853, 937],
+            [584, 659, 736, 825, 909, 995, 1095],
+            [667, 752, 841, 944, 1038, 1137, 1251]
+          ], "source": "NRW rents 2024 and 2025", "page": 1, "note": "In force since 2023" },
+        { "from": "2025-01-01", "value": [
+            [361, 408, 456, 511, 562, 615, 677],
+            [437, 493, 551, 619, 680, 745, 820],
+            [521, 587, 657, 737, 809, 887, 975],
+            [608, 686, 766, 858, 946, 1035, 1139],
+            [694, 782, 875, 982, 1080, 1183, 1302]
+          ], "source": "BR-Drs. 401/24", "page": 7, "note": "Rows for 3 to 5 people end on page 8" },
+        { "from": "2027-01-01", "value": [
+            [361, 408, 456, 511, 562, 615, 677],
+            [437, 493, 551, 619, 680, 745, 820],
+            [521, 587, 657, 737, 809, 887, 975],
+            [608, 686, 766, 858, 946, 1035, 1139],
+            [694, 782, 875, 982, 1080, 1183, 1302]
+          ], "source": "BR-Drs. 738/26", "page": 10, "note": "Same amounts, confirmed by the law that skips the rise due in 2027" }
+      ]
+    },
+    "rentCeilingEachMore": {
+      "about": "added to the row of 5 people for each further one, by rent level, annex 1 to section 12 (1) WoGG",
+      "unit": "euros a month", "moves": "with rents, every two years; the rise of 2027 was skipped",
+      "steps": [
+        { "from": "2024-01-01", "value": [79, 90, 102, 114, 124, 143, 157], "source": "NRW rents 2024 and 2025", "page": 1, "note": "In force since 2023" },
+        { "from": "2025-01-01", "value": [82, 94, 106, 119, 129, 149, 163], "source": "BR-Drs. 401/24", "page": 8 },
+        { "from": "2027-01-01", "value": [82, 94, 106, 119, 129, 149, 163], "source": "BR-Drs. 738/26", "page": 11, "note": "Same amounts, confirmed by the law that skips the rise due in 2027" }
+      ]
+    },
+    "heatingRelief": {
+      "about": "added to the rent for heating, whatever it costs, for 1 to 5 people, section 12 (6) WoGG",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": [110.4, 142.6, 170.2, 197.8, 225.4], "source": "BR-Drs. 483/22", "page": 8, "note": "In force since 2023" },
+        { "from": "2026-01-01", "value": [110.4, 142.6, 170.2, 197.8, 225.4], "source": "WoGG", "page": 10 }
+      ]
+    },
+    "heatingReliefEachMore": {
+      "about": "the same for each further person, section 12 (6) WoGG",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 27.6, "source": "BR-Drs. 483/22", "page": 8 },
+        { "from": "2026-01-01", "value": 27.6, "source": "WoGG", "page": 10 }
+      ]
+    },
+    "climatePart": {
+      "about": "added to the highest rent for modernised homes, for 1 to 5 people, section 12 (7) WoGG, from 2027 annex 1",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": [19.2, 24.8, 29.6, 34.4, 39.2], "source": "BR-Drs. 483/22", "page": 8, "note": "Values for 3 to 5 people on page 9" },
+        { "from": "2027-01-01", "value": [19.2, 24.8, 29.6, 34.4, 39.2], "source": "BR-Drs. 738/26", "page": 10 }
+      ]
+    },
+    "climatePartEachMore": {
+      "about": "the same for each further person, section 12 (7) WoGG",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 4.8, "source": "BR-Drs. 483/22", "page": 9 },
+        { "from": "2027-01-01", "value": 4.8, "source": "BR-Drs. 738/26", "page": 11 }
+      ]
+    },
+    "housingA": {
+      "about": "a in the formula 1.15 (M - (a + b M + c Y) Y) for 1 to 12 people, annex 2 to section 19 (1) WoGG",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": [0.04, 0.03, 0.02, 0.01, 0, -0.01, -0.02, -0.03, -0.04, -0.06, -0.09, -0.12], "source": "BR-Drs. 483/22", "page": 13, "note": "In force since 2023" },
+        { "from": "2025-01-01", "value": [0.04, 0.03, 0.02, 0.01, 0, -0.01, -0.02, -0.03, -0.04, -0.06, -0.09, -0.12], "source": "BR-Drs. 401/24", "page": 8, "note": "Values for 7 to 12 people on page 9" }
+      ]
+    },
+    "housingB": {
+      "about": "b in that formula, by which a higher rent M raises the part a household pays itself, annex 2 to section 19 (1) WoGG",
+      "unit": "share per euro a month", "moves": "with rents (b) and prices (c), every two years; the change of 2027 was skipped",
+      "steps": [
+        { "from": "2024-01-01", "value": [0.0004991, 0.0003716, 0.0003035, 0.0002251, 0.0001985, 0.0001792, 0.0001657, 0.0001648, 0.0001432, 0.00013, 0.0001188, 0.0001152], "source": "BR-Drs. 483/22", "page": 13, "note": "In force since 2023" },
+        { "from": "2025-01-01", "value": [0.0004797, 0.0003571, 0.0002917, 0.0002163, 0.0001907, 0.0001722, 0.0001592, 0.0001583, 0.0001376, 0.0001249, 0.0001141, 0.0001107], "source": "BR-Drs. 401/24", "page": 8, "note": "Values for 7 to 12 people on page 9" }
+      ]
+    },
+    "housingC": {
+      "about": "c in that formula, by which a higher income Y raises it, annex 2 to section 19 (1) WoGG",
+      "unit": "share per euro a month", "moves": "with rents (b) and prices (c), every two years; the change of 2027 was skipped",
+      "steps": [
+        { "from": "2024-01-01", "value": [4.62e-05, 3.45e-05, 2.78e-05, 2e-05, 1.95e-05, 1.88e-05, 1.87e-05, 1.87e-05, 1.88e-05, 1.88e-05, 2.22e-05, 2.51e-05], "source": "BR-Drs. 483/22", "page": 13, "note": "In force since 2023" },
+        { "from": "2025-01-01", "value": [4.08e-05, 3.04e-05, 2.45e-05, 1.76e-05, 1.72e-05, 1.66e-05, 1.65e-05, 1.65e-05, 1.66e-05, 1.66e-05, 1.96e-05, 2.21e-05], "source": "BR-Drs. 401/24", "page": 8, "note": "Values for 7 to 12 people on page 9" }
+      ]
+    },
+    "housingFactor": {
+      "about": "factor before the bracket of the formula, section 19 (1) WoGG",
+      "unit": "share", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 1.15, "source": "WoGG", "page": 16 }
+      ]
+    },
+    "leastRent": {
+      "about": "least rent M that is put into the formula, for 1 to 12 people, annex 3 to section 19 (2) WoGG",
+      "unit": "euros a month", "moves": "with rents, every two years; the rise of 2027 was skipped",
+      "steps": [
+        { "from": "2024-01-01", "value": [52, 64, 76, 88, 99, 99, 111, 123, 135, 146, 180, 286], "source": "BR-Drs. 483/22", "page": 14 },
+        { "from": "2025-01-01", "value": [54, 67, 79, 92, 103, 103, 115, 128, 140, 152, 187, 298], "source": "BR-Drs. 401/24", "page": 9 }
+      ]
+    },
+    "leastIncome": {
+      "about": "least income Y that is put into the formula, for 1 to 12 people, annex 3 to section 19 (2) WoGG",
+      "unit": "euros a month", "moves": "with prices, every two years; the rise of 2027 was skipped",
+      "steps": [
+        { "from": "2024-01-01", "value": [350, 600, 800, 1000, 1200, 1400, 1600, 1800, 2000, 2200, 2400, 2600], "source": "BR-Drs. 483/22", "page": 14 },
+        { "from": "2025-01-01", "value": [396, 679, 906, 1132, 1358, 1585, 1811, 2037, 2264, 2490, 2717, 2943], "source": "BR-Drs. 401/24", "page": 9 }
+      ]
+    },
+    "housingEachAbove12": {
+      "about": "added for the 13th and each further person, section 19 (3) WoGG",
+      "unit": "euros a month", "moves": "with prices, every two years; the rise of 2027 was skipped",
+      "steps": [
+        { "from": "2024-01-01", "value": 57, "source": "BR-Drs. 483/22", "page": 9 },
+        { "from": "2025-01-01", "value": 65, "source": "WoGG", "page": 16 },
+        { "from": "2027-01-01", "value": 65, "source": "BR-Drs. 738/26", "page": 7 }
+      ]
+    },
+    "housingUncappedUpTo": {
+      "about": "in homes with more people than this the benefit is at most the rent that counts, section 19 (3) WoGG, from 2027 section 19 (4) for every home",
+      "unit": "people", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 12, "source": "WoGG", "page": 16 },
+        { "from": "2027-01-01", "value": 0, "source": "BR-Drs. 738/26", "page": 7 }
+      ]
+    },
+    "housingLeastPayment": {
+      "about": "less than this is not paid, section 21 WoGG",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 10, "source": "WoGG", "page": 16 },
+        { "from": "2027-01-01", "value": 15, "source": "BR-Drs. 738/26", "page": 7 }
+      ]
+    },
+    "housingDeductionShare": {
+      "about": "taken off income for each of three: income tax, health and care insurance, pension insurance, section 16 WoGG",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": 0.1, "source": "WoGG", "page": 14 }
+      ]
+    },
+    "housingDisabilityAllowance": {
+      "about": "taken off a year for a person with a degree of disability of 100, section 17 no. 1 WoGG",
+      "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 1800, "source": "WoGG", "page": 14 }
+      ]
+    },
+    "housingSingleParentAllowance": {
+      "about": "taken off a year if one adult lives alone with children, one of them under 18, section 17 no. 3 WoGG",
+      "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 1320, "source": "WoGG", "page": 14 }
+      ]
+    },
+    "housingChildPayAllowance": {
+      "about": "own pay of a child under 25 that is taken off, at most, section 17 no. 4 WoGG",
+      "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 1200, "source": "WoGG", "page": 15 }
+      ]
+    },
+    "housingPensionFree": {
+      "about": "part of the state pension that is taken off after 33 years of insurance, section 17a (1) WoGG",
+      "unit": "euros a year", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": 1200, "source": "WoGG", "page": 15 }
+      ]
+    },
+    "housingPensionShare": {
+      "about": "share of the pension above that part which is taken off, section 17a (1) WoGG",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": 0.3, "source": "WoGG", "page": 15 }
+      ]
+    },
+    "housingPensionCap": {
+      "about": "at most this share of level 1 of the standard needs each month, section 17a (1) WoGG",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": 0.5, "source": "WoGG", "page": 15 }
+      ]
+    },
+    "childBenefit": {
+      "about": "child benefit (Kindergeld) for each child, section 66 (1) EStG, section 6 (1) BKGG",
+      "unit": "euros a month", "moves": "with the tax allowances for children (section 66 (3) EStG)",
+      "steps": [
+        { "from": "2024-01-01", "value": 250, "source": "BGBl. 2024 I 449", "page": 2, "note": "The amount that the law of 2024 replaced" },
+        { "from": "2025-01-01", "value": 255, "source": "BGBl. 2024 I 449", "page": 2 },
+        { "from": "2026-01-01", "value": 259, "source": "BGBl. 2024 I 449", "page": 2 },
+        { "from": "2027-01-01", "value": 259, "source": "EStG section 66", "page": 1, "note": "A draft with 267 euros (BR-Drs. 507/26) was not passed by 25 December 2026" }
+      ]
+    },
+    "childSupplement": {
+      "about": "highest child supplement (Kinderzuschlag) for a child, with the bonus of section 6a (2) sentence 4 BKGG",
+      "unit": "euros a month", "moves": "with the subsistence minimum of children, never down (section 6a (2) BKGG)",
+      "steps": [
+        { "from": "2024-01-01", "value": 292, "source": "DA-KiZ 2026", "page": 31 },
+        { "from": "2025-01-01", "value": 297, "source": "DA-KiZ 2026", "page": 31 },
+        { "from": "2026-01-01", "value": 297, "source": "KiZ 2 leaflet July 2026", "page": 13 },
+        { "from": "2027-01-01", "value": 304, "source": "Family ministry on child supplement 2027", "page": 2, "note": "It would change if child benefit is raised for 2027 later" }
+      ]
+    },
+    "supplementLeastIncome": {
+      "about": "least gross income of a couple, and of a single parent, for the child supplement, section 6a (1) no. 2 BKGG",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": [900, 600], "source": "BKGG section 6a", "page": 1 }
+      ]
+    },
+    "supplementCountedShare": {
+      "about": "share by which income of the child, and pay of the parents above their own need, lowers the child supplement, section 6a (3) and (6) BKGG",
+      "unit": "share", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 0.45, "source": "BKGG section 6a", "page": 1 }
+      ]
+    },
+    "supplementGap": {
+      "about": "families may choose the supplement if at most this is missing to cover their needs, section 6a (1a) BKGG",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 100, "source": "BKGG section 6a", "page": 1 }
+      ]
+    },
+    "supplementHousingSingle": {
+      "about": "part of the housing costs that counts as the need of a single parent with 1 to 10 children, section 6a (5) BKGG",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": [0.77, 0.63, 0.53, 0.46, 0.4, 0.36, 0.33, 0.3, 0.27, 0.25], "source": "DA-KiZ 2026", "page": 42 }
+      ]
+    },
+    "supplementHousingCouple": {
+      "about": "part of the housing costs that counts as the need of a couple with 1 to 10 children, section 6a (5) BKGG",
+      "unit": "share", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": [0.83, 0.71, 0.62, 0.55, 0.5, 0.45, 0.41, 0.38, 0.35, 0.33], "source": "DA-KiZ 2026", "page": 42 }
+      ]
+    },
+    "minimumMaintenance": {
+      "about": "least maintenance for a child under 6, 6 to 11, 12 to 17 (Mindestunterhalt), section 1 MinUhV",
+      "unit": "euros a month", "moves": "with the subsistence minimum of children, every two years",
+      "steps": [
+        { "from": "2024-01-01", "value": [480, 551, 645], "source": "BGBl. 2023 I 330", "page": 1 },
+        { "from": "2025-01-01", "value": [482, 554, 649], "source": "BGBl. 2024 I 359", "page": 1 },
+        { "from": "2026-01-01", "value": [486, 558, 653], "source": "BGBl. 2024 I 359", "page": 1 },
+        { "from": "2027-01-01", "value": [497, 571, 669], "source": "BGBl. 2026 I 376", "page": 1 }
+      ]
+    },
+    "maintenanceAges": {
+      "about": "the ages at which the next amount of maintenance begins, and the end of the advance, section 1612a (1) BGB and section 1 UhVorschG",
+      "unit": "years of age", "moves": "not at all",
+      "steps": [
+        { "from": "2024-01-01", "value": [6, 12, 18], "source": "BGB section 1612a", "page": 1 }
+      ]
+    },
+    "maintenanceLeastPay": {
+      "about": "gross income of the parent from which a child of 12 to 17 gets the advance next to basic support, section 1 (1a) no. 2 UhVorschG",
+      "unit": "euros a month", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 600, "source": "UhVorschG section 1", "page": 1 }
+      ]
+    },
+    "childAllowance": {
+      "about": "tax allowance for the subsistence of a child, for each parent (Kinderfreibetrag), section 32 (6) EStG",
+      "unit": "euros a year", "moves": "with the subsistence minimum of children, by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 3306, "source": "BGBl. 2024 I 386", "page": 1 },
+        { "from": "2025-01-01", "value": 3336, "source": "BGBl. 2024 I 449", "page": 1 },
+        { "from": "2026-01-01", "value": 3414, "source": "BGBl. 2024 I 449", "page": 2 },
+        { "from": "2027-01-01", "value": 3414, "source": "EStG section 32", "page": 1, "note": "A draft with 7,128 euros for both parents (BR-Drs. 507/26) was not passed by 25 December 2026" }
+      ]
+    },
+    "childCareAllowance": {
+      "about": "tax allowance for care, education and training of a child, for each parent, section 32 (6) EStG",
+      "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 1464, "source": "EStG section 32", "page": 1 }
+      ]
+    },
+    "singleParentTaxRelief": {
+      "about": "taken off income of a single parent with one child (Entlastungsbetrag), section 24b (2) EStG",
+      "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 4260, "source": "EStG section 24b", "page": 1 }
+      ]
+    },
+    "singleParentTaxReliefEachMore": {
+      "about": "added for each further child, section 24b (2) EStG",
+      "unit": "euros a year", "moves": "by decision",
+      "steps": [
+        { "from": "2024-01-01", "value": 240, "source": "EStG section 24b", "page": 1 }
+      ]
+    }
+  },
+  "sources": {
+    "SGB XII annex to section 28": { "about": "statute, table of the standard needs since 2011",
+      "url": "https://www.gesetze-im-internet.de/sgb_12/anlage.html" },
+    "BR-Drs. 688/26": { "about": "Haushaltsbegleitgesetz 2027 as passed on 27 November 2026; the Bundesrat let it pass on 18 December. Section 134 SGB XII is already in the consolidated statute", "published": "2026-11-27",
+      "url": "https://dserver.bundestag.de/brd/2026/0688-26.pdf" },
+    "SGB II section 11b": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__11b.html" },
+    "SGB II section 21": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__21.html" },
+    "SGB II section 23": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__23.html" },
+    "GrusiGV section 6": { "about": "regulation",
+      "url": "https://www.gesetze-im-internet.de/algiiv_2008/__6.html" },
+    "BGBl. 2024 I 449": { "about": "Steuerfortentwicklungsgesetz", "published": "2024-12-30",
+      "url": "https://www.recht.bund.de/bgbl/1/2024/449/regelungstext.pdf?__blob=publicationFile&v=2" },
+    "BGBl. 2024 I 386": { "about": "Gesetz zur steuerlichen Freistellung des Existenzminimums 2024", "published": "2024-12-05",
+      "url": "https://www.recht.bund.de/bgbl/1/2024/386/regelungstext.pdf?__blob=publicationFile&v=2" },
+    "BGBl. 2026 I 107": { "about": "13. Gesetz zur Änderung des SGB II: Bürgergeld becomes Grundsicherungsgeld", "published": "2026-04-22",
+      "url": "https://www.recht.bund.de/bgbl/1/2026/107/regelungstext.pdf?__blob=publicationFile&v=1" },
+    "SGB XII section 30": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/sgb_12/__30.html" },
+    "SGB XII section 82": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/sgb_12/__82.html" },
+    "SGB XII section 82a": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/sgb_12/__82a.html" },
+    "WoGG": { "about": "housing benefit act, consolidated text of December 2026 without the changes for 2027",
+      "url": "https://www.gesetze-im-internet.de/wogg/WoGG.pdf" },
+    "NRW rents 2024 and 2025": { "about": "building ministry of North Rhine-Westphalia, highest rents of 2024 and 2025 side by side",
+      "url": "https://mhkbd.nrw/system/files/media/document/file/hochstbetrage-2025.pdf" },
+    "BR-Drs. 401/24": { "about": "Zweite Verordnung zur Fortschreibung des Wohngeldes, in the gazette unchanged as BGBl. 2024 I 314", "published": "2024-08-16",
+      "url": "https://dserver.bundestag.de/brd/2024/0401-24.pdf" },
+    "BR-Drs. 483/22": { "about": "draft of the Wohngeld-Plus-Gesetz; the tables were passed unchanged (BR-Drs. 581/22 lists every change)", "published": "2022-09-28",
+      "url": "https://dserver.bundestag.de/brd/2022/0483-22.pdf" },
+    "BR-Drs. 738/26": { "about": "housing benefit act for 2027 as passed on 11 December 2026; the Bundesrat agreed on 18 December, not yet in the gazette", "published": "2026-12-11",
+      "url": "https://dserver.bundestag.de/brd/2026/0738-26.pdf" },
+    "EStG section 66": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/estg/__66.html" },
+    "EStG section 32": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/estg/__32.html" },
+    "EStG section 24b": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/estg/__24b.html" },
+    "BKGG section 6a": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html" },
+    "DA-KiZ 2026": { "about": "orders of the family benefits office on the child supplement", "published": "2026-02-20",
+      "url": "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023130.pdf" },
+    "KiZ 2 leaflet July 2026": { "about": "leaflet of the family benefits office on the child supplement", "published": "2026-07-01",
+      "url": "https://www.arbeitsagentur.de/datei/kiz2-merkblattkinderzuschlag_ba015395.pdf" },
+    "Family ministry on child supplement 2027": { "about": "page of the family ministry, read on 26 December 2026",
+      "url": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/familie/familienleistungen/kinderzuschlag-und-leistungen-fuer-bildung-und-teilhabe-73906" },
+    "BGBl. 2023 I 330": { "about": "6. Verordnung zur Änderung der Mindestunterhaltsverordnung", "published": "2023-11-30",
+      "url": "https://www.recht.bund.de/bgbl/1/2023/330/regelungstext.pdf?__blob=publicationFile&v=2" },
+    "BGBl. 2024 I 359": { "about": "7. Verordnung zur Änderung der Mindestunterhaltsverordnung", "published": "2024-11-21",
+      "url": "https://www.recht.bund.de/bgbl/1/2024/359/regelungstext.pdf?__blob=publicationFile&v=2" },
+    "BGBl. 2026 I 376": { "about": "8. Verordnung zur Änderung der Mindestunterhaltsverordnung", "published": "2026-12-14",
+      "url": "https://www.recht.bund.de/bgbl/1/2026/376/regelungstext.pdf?__blob=publicationFile&v=1" },
+    "BGB section 1612a": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1612a.html" },
+    "UhVorschG section 1": { "about": "statute",
+      "url": "https://www.gesetze-im-internet.de/uhvorschg/__1.html" },
+    "BA orders on section 31 SGB II": { "about": "orders of the employment agency, with the statute as it stood until June 2026", "published": "2024-03-28",
+      "url": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-31-31b_ba034000.pdf" }
+  }
+}

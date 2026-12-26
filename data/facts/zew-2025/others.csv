@@ -1,0 +1,105 @@
+study,household,type,adults,children,pay_first,pay_second,party,change,unit,counts,table,page
+iw-2025,single-30000,single,1,0,30000,,spd,173,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-50000,single,1,0,50000,,spd,210,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-70000,single,1,0,70000,,spd,293,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-100000,single,1,0,100000,,spd,212,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-130000,single,1,0,130000,,spd,-791,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-30000,single,1,0,30000,,cdu-csu,407,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-50000,single,1,0,50000,,cdu-csu,869,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-70000,single,1,0,70000,,cdu-csu,1400,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-100000,single,1,0,100000,,cdu-csu,2559,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-130000,single,1,0,130000,,cdu-csu,4059,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-30000,single,1,0,30000,,gruene,401,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-50000,single,1,0,50000,,gruene,478,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-70000,single,1,0,70000,,gruene,427,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-100000,single,1,0,100000,,gruene,308,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-130000,single,1,0,130000,,gruene,758,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-30000,single,1,0,30000,,fdp,813,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-50000,single,1,0,50000,,fdp,2211,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-70000,single,1,0,70000,,fdp,3694,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-100000,single,1,0,100000,,fdp,6393,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-130000,single,1,0,130000,,fdp,8215,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-30000,single,1,0,30000,,die-linke,1361,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-50000,single,1,0,50000,,die-linke,1902,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-70000,single,1,0,70000,,die-linke,1241,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-100000,single,1,0,100000,,die-linke,-1913,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-130000,single,1,0,130000,,die-linke,-5326,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-30000,single,1,0,30000,,bsw-1,1061,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-50000,single,1,0,50000,,bsw-1,1426,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-70000,single,1,0,70000,,bsw-1,2142,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-100000,single,1,0,100000,,bsw-1,4204,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-130000,single,1,0,130000,,bsw-1,4580,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-30000,single,1,0,30000,,bsw-2,1052,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-50000,single,1,0,50000,,bsw-2,1019,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-70000,single,1,0,70000,,bsw-2,711,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-100000,single,1,0,100000,,bsw-2,-882,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-130000,single,1,0,130000,,bsw-2,-4921,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-30000,single,1,0,30000,,afd,953,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-50000,single,1,0,50000,,afd,1381,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-70000,single,1,0,70000,,afd,1764,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-100000,single,1,0,100000,,afd,2791,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,single-130000,single,1,0,130000,,afd,4891,euros a year,income tax and solidarity surcharge,3-1,13
+iw-2025,lone-parent-1-30000,lone-parent-1,1,1,30000,,spd,171,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-36000,lone-parent-1,1,1,36000,,spd,174,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-50000,lone-parent-1,1,1,50000,,spd,197,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-70000,lone-parent-1,1,1,70000,,spd,221,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-30000,lone-parent-1,1,1,30000,,cdu-csu,391,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-36000,lone-parent-1,1,1,36000,,cdu-csu,608,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-50000,lone-parent-1,1,1,50000,,cdu-csu,937,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-70000,lone-parent-1,1,1,70000,,cdu-csu,1438,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-30000,lone-parent-1,1,1,30000,,gruene,520,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-36000,lone-parent-1,1,1,36000,,gruene,588,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-50000,lone-parent-1,1,1,50000,,gruene,662,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-70000,lone-parent-1,1,1,70000,,gruene,557,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-30000,lone-parent-1,1,1,30000,,fdp,465,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-36000,lone-parent-1,1,1,36000,,fdp,879,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-50000,lone-parent-1,1,1,50000,,fdp,1861,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-70000,lone-parent-1,1,1,70000,,fdp,3113,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-30000,lone-parent-1,1,1,30000,,die-linke,2177,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-36000,lone-parent-1,1,1,36000,,die-linke,2553,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-50000,lone-parent-1,1,1,50000,,die-linke,3017,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-70000,lone-parent-1,1,1,70000,,die-linke,2419,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-30000,lone-parent-1,1,1,30000,,bsw-1,996,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-36000,lone-parent-1,1,1,36000,,bsw-1,1071,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-50000,lone-parent-1,1,1,50000,,bsw-1,1306,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-70000,lone-parent-1,1,1,70000,,bsw-1,1715,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-30000,lone-parent-1,1,1,30000,,bsw-2,996,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-36000,lone-parent-1,1,1,36000,,bsw-2,1057,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-50000,lone-parent-1,1,1,50000,,bsw-2,1052,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-70000,lone-parent-1,1,1,70000,,bsw-2,580,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-30000,lone-parent-1,1,1,30000,,afd,732,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-36000,lone-parent-1,1,1,36000,,afd,982,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-50000,lone-parent-1,1,1,50000,,afd,1283,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,lone-parent-1-70000,lone-parent-1,1,1,70000,,afd,1450,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-2,14
+iw-2025,couple-2-42000+0,couple-2,2,2,42000,0,spd,340,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+24000,couple-2,2,2,42000,24000,spd,352,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-60000+30000,couple-2,2,2,60000,30000,spd,396,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-90000+40000,couple-2,2,2,90000,40000,spd,452,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+0,couple-2,2,2,42000,0,cdu-csu,440,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+24000,couple-2,2,2,42000,24000,cdu-csu,1218,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-60000+30000,couple-2,2,2,60000,30000,cdu-csu,1764,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-90000+40000,couple-2,2,2,90000,40000,cdu-csu,2822,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+0,couple-2,2,2,42000,0,gruene,722,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+24000,couple-2,2,2,42000,24000,gruene,1084,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-60000+30000,couple-2,2,2,60000,30000,gruene,1184,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-90000+40000,couple-2,2,2,90000,40000,gruene,956,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+0,couple-2,2,2,42000,0,fdp,556,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+24000,couple-2,2,2,42000,24000,fdp,2088,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-60000+30000,couple-2,2,2,60000,30000,fdp,3782,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-90000+40000,couple-2,2,2,90000,40000,fdp,6358,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+0,couple-2,2,2,42000,0,die-linke,3814,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+24000,couple-2,2,2,42000,24000,die-linke,5346,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-60000+30000,couple-2,2,2,60000,30000,die-linke,6044,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-90000+40000,couple-2,2,2,90000,40000,die-linke,4442,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+0,couple-2,2,2,42000,0,bsw-1,1534,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+24000,couple-2,2,2,42000,24000,bsw-1,2198,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-60000+30000,couple-2,2,2,60000,30000,bsw-1,2630,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-90000+40000,couple-2,2,2,90000,40000,bsw-1,3466,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+0,couple-2,2,2,42000,0,bsw-2,1534,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+24000,couple-2,2,2,42000,24000,bsw-2,2130,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-60000+30000,couple-2,2,2,60000,30000,bsw-2,2100,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-90000+40000,couple-2,2,2,90000,40000,bsw-2,1026,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+0,couple-2,2,2,42000,0,afd,1134,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-42000+24000,couple-2,2,2,42000,24000,afd,2080,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-60000+30000,couple-2,2,2,60000,30000,afd,3934,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15
+iw-2025,couple-2-90000+40000,couple-2,2,2,90000,40000,afd,7719,euros a year,"income tax, solidarity surcharge, child benefit or child allowance",3-3,15

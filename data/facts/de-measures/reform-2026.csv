@@ -1,0 +1,24 @@
+lever,place,from,to,unit,starts,full from,ends,moves,source,page,quote,note
+retirement_age_share_of_longer_life,DE,0,0.667,share,2035-01-01,,,,refe-2026-11-27,12,Hiervon werden zwei Drittel berücksichtigt,2035 is our reading: birth year 1968 turns 67 then; fact paper (page 7) and commission say from 2032
+retirement_age_first_birth_year_tied_to_life_expectancy,DE,none,1968,birth year,2035-01-01,,,,refe-2026-11-27,12,"Versicherte, die nach dem 31. Dezember 1967 geboren sind",same reading; people born before 1972 with a contract for early part-time work keep 67
+long_insured_earliest_pension_age,DE,63,64,years,2031-01-01,2032-01-01,,,refe-2026-11-27,13,drei Jahre vor Erreichen der Regelaltersgrenze,2031 is our reading: birth year 1968 turns 63 then and has to wait; fact paper (page 8) says in one step in 2032
+early_pension_deduction_month,DE,0.003,0.004,share,2028-07-01,,,,refe-2026-11-27,15,"der Faktor 0,004, wenn Versicherte nach dem 30. Juni 1965 geboren sind",only for the pension after 35 years; other early pensions keep 0.3% a month
+early_full_pension_age,DE,65,two years below the regular age,years,2033-01-01,,,,refe-2026-11-27,13,Die Altersgrenze wird zwei Jahre vor der Regelaltersgrenze erreicht,"birth year 1968 turns 65 in 2033; the coalition has since spoken of one year instead of two by 2047, no official text yet"
+disabled_full_pension_age,DE,65,two years below the regular age,years,2035-01-01,,,,refe-2026-11-27,19,nach dem 31. Dezember 1963 und vor dem 1. Januar 1970 geboren sind,"severely disabled people; follows the regular age from birth year 1970 on (page 13), before that 65"
+full_pension_45_counts_only_work_and_care,DE,0,1,yes or no,2029-01-01,,,,faktenpapier-2026-11,8,bei der Wartezeit von 45 Jahren nur noch Arbeitsjahre (Erwerbs- und Sorgearbeit) angerechnet,"from birth year 1964 on; years of unemployment benefit, sick pay, small jobs and voluntary contributions no longer count"
+insured_new_self_employed,DE,0,1,share,2030-01-01,,,,refe-2026-11-27,113,wird zum 1. Januar 2030 eine Rentenversicherungspflicht für alle Selbstständigen eingeführt,for businesses started from 2027 on; who was in business before may join until the end of 2031
+insured_company_board_members,DE,0,1,yes or no,,,,,refe-2026-11-27,115,auch Mitglieder des Vorstands von Aktiengesellschaften der Versicherungspflicht,starts on the first day of the month after the law is published (pages 9 and 108); people on a board before that day stay outside (page 18)
+insured_members_of_federal_parliament,DE,0,1,yes or no,,,,,refe-2026-11-27,115,Mit Beginn der 22. Wahlperiode des Deutschen Bundestages,starts with the 22nd Bundestag (page 108); the key points leave the matter to a working group
+small_jobs_opt_out,DE,1,0,yes or no,2028-01-01,,,,refe-2026-11-27,115,"die Möglichkeit, sich von der Versicherungspflicht befreien zu lassen",pupils and people working in private homes may still opt out; existing exemptions end on 31 December 2027 (page 18)
+minijob_limit,DE,633,633,euros a month,2028-01-01,,,not at all,refe-2026-11-27,110,die Geringfügigkeitsgrenze dauerhaft auf 633 Euro im Monat festgesetzt,"the value of 2027, frozen; until now it moved every year (page 246)"
+funded_pension_contribution_rate,DE,0,0.005,share,2028-01-01,,,,refe-2026-11-27,23,"0,5 Prozent, für das Jahr 2029 1 Prozent",
+funded_pension_contribution_rate,DE,0.005,0.01,share,2029-01-01,,,,refe-2026-11-27,23,für das Jahr 2029 1 Prozent,
+funded_pension_contribution_rate,DE,0.01,0.015,share,2030-01-01,,,,refe-2026-11-27,23,"für das Jahr 2030 1,5 Prozent",
+funded_pension_contribution_rate,DE,0.015,0.02,share,2031-01-01,,,,refe-2026-11-27,23,Ab dem Jahr 2031 beträgt der Beitragssatz 2 Prozent,
+funded_pension_paid_out,DE,0,1,yes or no,2032-01-01,,,,refe-2026-11-27,23,Ab dem 1. Januar 2032 können daraus ausschließlich lebenslange Rentenleistungen,"only the frame is in the draft, details follow in a second law"
+rehab_budget_follows_ageing,DE,1,0,yes or no,2027-01-01,,,,refe-2026-11-27,113,Die Demografiekomponente wird daher aufgehoben,
+partial_retirement_earliest_age,DE,55,58,years,2030-01-01,,,,refe-2026-11-27,116,die Erhöhung des Eintrittsalters für die weiterhin mögliche Altersteilzeitarbeit,
+partial_retirement_block_model,DE,1,0,yes or no,2030-01-01,,,,refe-2026-11-27,116,Die Abschaffung des Blockmodells,"full work first, then no work until the pension starts"
+pension_administration_cost,DE,0,-0.1,share against 2028,2029-01-01,2034-12-31,,,refe-2026-11-27,126,im Jahr 2028 um 10 Prozent vermindert,
+pension_sustainability_weight,DE,0.25,0.33,share,2032-01-01,,,,eckpunkte-2026-11-27,3,"wird ab 2032 auf 0,33 erhöht","only in the key points, planned for the second law"
+pension_level_floor_new_pensions,DE,none,0.48,share,2032-01-01,,,,eckpunkte-2026-11-27,3,für Rentenneuzugänge künftig mindestens so hoch wie heute,"only in the key points; level together with the funded pension, topped up with tax money; the text says at least as high as today"

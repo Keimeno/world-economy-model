@@ -1,0 +1,9 @@
+doc,figure,place,variant,about,value,unit,page,note
+dk-vej-9883-2023,basic_pension,DK,actual,2024,83136,own currency a year,9,"table 12, line 1"
+dk-vej-9883-2023,basic_pension_supplement,DK,actual,2024,96192,own currency a year,9,"table 12, line 2; person living alone"
+dk-vej-9883-2023,supplement_free_income,DK,actual,2024,82100,own currency a year,10,"table 15, line 1; without the passing rise of 11300 on page 11, which the OECD's figure does not contain"
+dk-vej-9883-2023,supplement_withdrawal,DK,actual,2024,0.309,share,11,"table 15, line 9; person living alone"
+dk-skat-pal,tax_on_pension_returns,DK,actual,2026,0.153,share,1,rate on the day of reading
+se-pm-ibb-2024,income_base_amount,SE,actual,2024,76200,own currency a year,3,table 1
+se-skv-pgi,pay_ceiling_base_amounts,SE,before-contribution,2026,8.07,income base amounts,1,limit on pay before the pension contribution of 7%
+se-skv-pgi,pay_ceiling_base_amounts,SE,after-contribution,2026,7.5,income base amounts,1,the same limit after the contribution

@@ -1,0 +1,1089 @@
+doc,figure,place,variant,about,value,unit,page,note
+pag-2025,replacement_gross,DE,mandatory/pay-0.5/men,2024,0.463,share,165,table 4.1
+pag-2025,replacement_gross,DE,mandatory/pay-1/men,2024,0.421,share,165,table 4.1
+pag-2025,replacement_gross,DE,mandatory/pay-2/men,2024,0.302,share,165,table 4.1
+pag-2025,replacement_gross,DE,mandatory/pay-0.5/women,2024,0.463,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,DE,mandatory/pay-1/women,2024,0.421,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,DE,mandatory/pay-2/women,2024,0.302,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,AT,mandatory/pay-0.5/men,2024,0.741,share,165,table 4.1
+pag-2025,replacement_gross,AT,mandatory/pay-1/men,2024,0.741,share,165,table 4.1
+pag-2025,replacement_gross,AT,mandatory/pay-2/men,2024,0.525,share,165,table 4.1
+pag-2025,replacement_gross,AT,mandatory/pay-0.5/women,2024,0.741,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,AT,mandatory/pay-1/women,2024,0.741,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,AT,mandatory/pay-2/women,2024,0.525,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,NL,mandatory/pay-0.5/men,2024,0.866,share,165,table 4.1
+pag-2025,replacement_gross,NL,mandatory/pay-1/men,2024,0.747,share,165,table 4.1
+pag-2025,replacement_gross,NL,mandatory/pay-2/men,2024,0.688,share,165,table 4.1
+pag-2025,replacement_gross,NL,mandatory/pay-0.5/women,2024,0.866,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,NL,mandatory/pay-1/women,2024,0.747,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,NL,mandatory/pay-2/women,2024,0.688,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,FR,mandatory/pay-0.5/men,2024,0.566,share,165,table 4.1
+pag-2025,replacement_gross,FR,mandatory/pay-1/men,2024,0.566,share,165,table 4.1
+pag-2025,replacement_gross,FR,mandatory/pay-2/men,2024,0.474,share,165,table 4.1
+pag-2025,replacement_gross,FR,mandatory/pay-0.5/women,2024,0.566,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,FR,mandatory/pay-1/women,2024,0.566,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,FR,mandatory/pay-2/women,2024,0.474,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,SE,mandatory/pay-0.5/men,2024,0.642,share,165,table 4.1
+pag-2025,replacement_gross,SE,mandatory/pay-1/men,2024,0.637,share,165,table 4.1
+pag-2025,replacement_gross,SE,mandatory/pay-2/men,2024,0.783,share,165,table 4.1
+pag-2025,replacement_gross,SE,mandatory/pay-0.5/women,2024,0.642,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,SE,mandatory/pay-1/women,2024,0.637,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,SE,mandatory/pay-2/women,2024,0.783,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,DK,mandatory/pay-0.5/men,2024,1.152,share,165,table 4.1
+pag-2025,replacement_gross,DK,mandatory/pay-1/men,2024,0.727,share,165,table 4.1
+pag-2025,replacement_gross,DK,mandatory/pay-2/men,2024,0.536,share,165,table 4.1
+pag-2025,replacement_gross,DK,mandatory/pay-0.5/women,2024,1.152,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,DK,mandatory/pay-1/women,2024,0.727,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,DK,mandatory/pay-2/women,2024,0.536,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,US,mandatory/pay-0.5/men,2024,0.505,share,165,table 4.1
+pag-2025,replacement_gross,US,mandatory/pay-1/men,2024,0.397,share,165,table 4.1
+pag-2025,replacement_gross,US,mandatory/pay-2/men,2024,0.285,share,165,table 4.1
+pag-2025,replacement_gross,US,mandatory/pay-0.5/women,2024,0.505,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,US,mandatory/pay-1/women,2024,0.397,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,US,mandatory/pay-2/women,2024,0.285,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,JP,mandatory/pay-0.5/men,2024,0.514,share,165,table 4.1
+pag-2025,replacement_gross,JP,mandatory/pay-1/men,2024,0.365,share,165,table 4.1
+pag-2025,replacement_gross,JP,mandatory/pay-2/men,2024,0.29,share,165,table 4.1
+pag-2025,replacement_gross,JP,mandatory/pay-0.5/women,2024,0.514,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,JP,mandatory/pay-1/women,2024,0.365,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,JP,mandatory/pay-2/women,2024,0.29,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,IT,mandatory/pay-0.5/men,2024,0.706,share,165,table 4.1
+pag-2025,replacement_gross,IT,mandatory/pay-1/men,2024,0.706,share,165,table 4.1
+pag-2025,replacement_gross,IT,mandatory/pay-2/men,2024,0.703,share,165,table 4.1
+pag-2025,replacement_gross,IT,mandatory/pay-0.5/women,2024,0.706,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,IT,mandatory/pay-1/women,2024,0.706,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,IT,mandatory/pay-2/women,2024,0.703,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,UK,mandatory/pay-0.5/men,2024,0.656,share,165,table 4.1
+pag-2025,replacement_gross,UK,mandatory/pay-1/men,2024,0.447,share,165,table 4.1
+pag-2025,replacement_gross,UK,mandatory/pay-2/men,2024,0.299,share,165,table 4.1
+pag-2025,replacement_gross,UK,mandatory/pay-0.5/women,2024,0.656,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,UK,mandatory/pay-1/women,2024,0.447,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,UK,mandatory/pay-2/women,2024,0.299,share,165,table 4.1; printed once for men and women
+pag-2025,replacement_gross,OECD,mandatory/pay-0.5/men,2024,0.655,share,165,table 4.1
+pag-2025,replacement_gross,OECD,mandatory/pay-1/men,2024,0.52,share,165,table 4.1
+pag-2025,replacement_gross,OECD,mandatory/pay-2/men,2024,0.42,share,165,table 4.1
+pag-2025,replacement_net,DE,mandatory/pay-0.5/men,2024,0.577,share,171,table 4.4
+pag-2025,replacement_net,DE,mandatory/pay-1/men,2024,0.533,share,171,table 4.4
+pag-2025,replacement_net,DE,mandatory/pay-2/men,2024,0.388,share,171,table 4.4
+pag-2025,replacement_net,DE,mandatory/pay-0.5/women,2024,0.577,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,DE,mandatory/pay-1/women,2024,0.533,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,DE,mandatory/pay-2/women,2024,0.388,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,AT,mandatory/pay-0.5/men,2024,0.848,share,171,table 4.4
+pag-2025,replacement_net,AT,mandatory/pay-1/men,2024,0.868,share,171,table 4.4
+pag-2025,replacement_net,AT,mandatory/pay-2/men,2024,0.624,share,171,table 4.4
+pag-2025,replacement_net,AT,mandatory/pay-0.5/women,2024,0.848,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,AT,mandatory/pay-1/women,2024,0.868,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,AT,mandatory/pay-2/women,2024,0.624,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,NL,mandatory/pay-0.5/men,2024,0.972,share,171,table 4.4
+pag-2025,replacement_net,NL,mandatory/pay-1/men,2024,0.96,share,171,table 4.4
+pag-2025,replacement_net,NL,mandatory/pay-2/men,2024,0.897,share,171,table 4.4
+pag-2025,replacement_net,NL,mandatory/pay-0.5/women,2024,0.972,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,NL,mandatory/pay-1/women,2024,0.96,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,NL,mandatory/pay-2/women,2024,0.897,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,FR,mandatory/pay-0.5/men,2024,0.661,share,171,table 4.4
+pag-2025,replacement_net,FR,mandatory/pay-1/men,2024,0.7,share,171,table 4.4
+pag-2025,replacement_net,FR,mandatory/pay-2/men,2024,0.589,share,171,table 4.4
+pag-2025,replacement_net,FR,mandatory/pay-0.5/women,2024,0.661,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,FR,mandatory/pay-1/women,2024,0.7,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,FR,mandatory/pay-2/women,2024,0.589,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,SE,mandatory/pay-0.5/men,2024,0.674,share,171,table 4.4
+pag-2025,replacement_net,SE,mandatory/pay-1/men,2024,0.663,share,171,table 4.4
+pag-2025,replacement_net,SE,mandatory/pay-2/men,2024,0.844,share,171,table 4.4
+pag-2025,replacement_net,SE,mandatory/pay-0.5/women,2024,0.674,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,SE,mandatory/pay-1/women,2024,0.663,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,SE,mandatory/pay-2/women,2024,0.844,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,DK,mandatory/pay-0.5/men,2024,1.167,share,171,table 4.4
+pag-2025,replacement_net,DK,mandatory/pay-1/men,2024,0.771,share,171,table 4.4
+pag-2025,replacement_net,DK,mandatory/pay-2/men,2024,0.636,share,171,table 4.4
+pag-2025,replacement_net,DK,mandatory/pay-0.5/women,2024,1.167,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,DK,mandatory/pay-1/women,2024,0.771,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,DK,mandatory/pay-2/women,2024,0.636,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,US,mandatory/pay-0.5/men,2024,0.625,share,171,table 4.4
+pag-2025,replacement_net,US,mandatory/pay-1/men,2024,0.513,share,171,table 4.4
+pag-2025,replacement_net,US,mandatory/pay-2/men,2024,0.4,share,171,table 4.4
+pag-2025,replacement_net,US,mandatory/pay-0.5/women,2024,0.625,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,US,mandatory/pay-1/women,2024,0.513,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,US,mandatory/pay-2/women,2024,0.4,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,JP,mandatory/pay-0.5/men,2024,0.618,share,171,table 4.4
+pag-2025,replacement_net,JP,mandatory/pay-1/men,2024,0.424,share,171,table 4.4
+pag-2025,replacement_net,JP,mandatory/pay-2/men,2024,0.34,share,171,table 4.4
+pag-2025,replacement_net,JP,mandatory/pay-0.5/women,2024,0.618,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,JP,mandatory/pay-1/women,2024,0.424,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,JP,mandatory/pay-2/women,2024,0.34,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,IT,mandatory/pay-0.5/men,2024,0.704,share,171,table 4.4
+pag-2025,replacement_net,IT,mandatory/pay-1/men,2024,0.79,share,171,table 4.4
+pag-2025,replacement_net,IT,mandatory/pay-2/men,2024,0.819,share,171,table 4.4
+pag-2025,replacement_net,IT,mandatory/pay-0.5/women,2024,0.704,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,IT,mandatory/pay-1/women,2024,0.79,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,IT,mandatory/pay-2/women,2024,0.819,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,UK,mandatory/pay-0.5/men,2024,0.762,share,171,table 4.4
+pag-2025,replacement_net,UK,mandatory/pay-1/men,2024,0.542,share,171,table 4.4
+pag-2025,replacement_net,UK,mandatory/pay-2/men,2024,0.395,share,171,table 4.4
+pag-2025,replacement_net,UK,mandatory/pay-0.5/women,2024,0.762,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,UK,mandatory/pay-1/women,2024,0.542,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,UK,mandatory/pay-2/women,2024,0.395,share,171,table 4.4; printed once for men and women
+pag-2025,replacement_net,OECD,mandatory/pay-0.5/men,2024,0.754,share,171,table 4.4
+pag-2025,replacement_net,OECD,mandatory/pay-1/men,2024,0.632,share,171,table 4.4
+pag-2025,replacement_net,OECD,mandatory/pay-2/men,2024,0.529,share,171,table 4.4
+pag-2025,retirement_age_normal,DE,starting-work/men,2024,67,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,DE,starting-work/women,2024,67,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,AT,starting-work/men,2024,65,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,AT,starting-work/women,2024,65,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,NL,starting-work/men,2024,70,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,NL,starting-work/women,2024,70,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,FR,starting-work/men,2024,65,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,FR,starting-work/women,2024,65,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,SE,starting-work/men,2024,70,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,SE,starting-work/women,2024,70,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,DK,starting-work/men,2024,74,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,DK,starting-work/women,2024,74,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,US,starting-work/men,2024,67,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,US,starting-work/women,2024,67,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,JP,starting-work/men,2024,65,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,JP,starting-work/women,2024,65,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,IT,starting-work/men,2024,70,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,IT,starting-work/women,2024,70,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,UK,starting-work/men,2024,68,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,UK,starting-work/women,2024,68,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,retirement_age_normal,OECD,starting-work/men,2024,66.4,years,165,table 4.1; for people who start work at 22 in 2024
+pag-2025,replacement_gross,AT,public/pay-0.5/men,2024,0.741,share,167,table 4.2
+pag-2025,replacement_gross,AT,public/pay-1/men,2024,0.741,share,167,table 4.2
+pag-2025,replacement_gross,AT,public/pay-2/men,2024,0.525,share,167,table 4.2
+pag-2025,replacement_gross,DK,public/pay-0.5/men,2024,0.714,share,167,table 4.2
+pag-2025,replacement_gross,DK,public/pay-1/men,2024,0.29,share,167,table 4.2
+pag-2025,replacement_gross,DK,public/pay-2/men,2024,0.098,share,167,table 4.2
+pag-2025,replacement_gross,DK,private-mandatory/pay-0.5/men,2024,0.438,share,167,table 4.2
+pag-2025,replacement_gross,DK,private-mandatory/pay-1/men,2024,0.438,share,167,table 4.2
+pag-2025,replacement_gross,DK,private-mandatory/pay-2/men,2024,0.438,share,167,table 4.2
+pag-2025,replacement_gross,FR,public/pay-0.5/men,2024,0.566,share,167,table 4.2
+pag-2025,replacement_gross,FR,public/pay-1/men,2024,0.566,share,167,table 4.2
+pag-2025,replacement_gross,FR,public/pay-2/men,2024,0.474,share,167,table 4.2
+pag-2025,replacement_gross,DE,public/pay-0.5/men,2024,0.463,share,167,table 4.2
+pag-2025,replacement_gross,DE,public/pay-1/men,2024,0.421,share,167,table 4.2
+pag-2025,replacement_gross,DE,public/pay-2/men,2024,0.302,share,167,table 4.2
+pag-2025,replacement_gross,DE,voluntary/pay-0.5/men,2024,0.112,share,167,table 4.2
+pag-2025,replacement_gross,DE,voluntary/pay-1/men,2024,0.112,share,167,table 4.2
+pag-2025,replacement_gross,DE,voluntary/pay-2/men,2024,0.112,share,167,table 4.2
+pag-2025,replacement_gross,DE,with-voluntary/pay-0.5/men,2024,0.568,share,167,table 4.2
+pag-2025,replacement_gross,DE,with-voluntary/pay-1/men,2024,0.534,share,167,table 4.2
+pag-2025,replacement_gross,DE,with-voluntary/pay-2/men,2024,0.414,share,167,table 4.2
+pag-2025,replacement_gross,IT,public/pay-0.5/men,2024,0.706,share,167,table 4.2
+pag-2025,replacement_gross,IT,public/pay-1/men,2024,0.706,share,167,table 4.2
+pag-2025,replacement_gross,IT,public/pay-2/men,2024,0.703,share,167,table 4.2
+pag-2025,replacement_gross,JP,public/pay-0.5/men,2024,0.514,share,167,table 4.2
+pag-2025,replacement_gross,JP,public/pay-1/men,2024,0.365,share,167,table 4.2
+pag-2025,replacement_gross,JP,public/pay-2/men,2024,0.29,share,167,table 4.2
+pag-2025,replacement_gross,NL,public/pay-0.5/men,2024,0.573,share,167,table 4.2
+pag-2025,replacement_gross,NL,public/pay-1/men,2024,0.286,share,167,table 4.2
+pag-2025,replacement_gross,NL,public/pay-2/men,2024,0.143,share,167,table 4.2
+pag-2025,replacement_gross,NL,private-mandatory/pay-0.5/men,2024,0.293,share,167,table 4.2
+pag-2025,replacement_gross,NL,private-mandatory/pay-1/men,2024,0.461,share,167,table 4.2
+pag-2025,replacement_gross,NL,private-mandatory/pay-2/men,2024,0.545,share,167,table 4.2
+pag-2025,replacement_gross,SE,public/pay-0.5/men,2024,0.506,share,167,table 4.2
+pag-2025,replacement_gross,SE,public/pay-1/men,2024,0.501,share,167,table 4.2
+pag-2025,replacement_gross,SE,public/pay-2/men,2024,0.286,share,167,table 4.2
+pag-2025,replacement_gross,SE,private-mandatory/pay-0.5/men,2024,0.136,share,167,table 4.2
+pag-2025,replacement_gross,SE,private-mandatory/pay-1/men,2024,0.136,share,167,table 4.2
+pag-2025,replacement_gross,SE,private-mandatory/pay-2/men,2024,0.497,share,167,table 4.2
+pag-2025,replacement_gross,UK,public/pay-0.5/men,2024,0.448,share,167,table 4.2
+pag-2025,replacement_gross,UK,public/pay-1/men,2024,0.224,share,167,table 4.2
+pag-2025,replacement_gross,UK,public/pay-2/men,2024,0.112,share,167,table 4.2
+pag-2025,replacement_gross,UK,private-mandatory/pay-0.5/men,2024,0.208,share,167,table 4.2
+pag-2025,replacement_gross,UK,private-mandatory/pay-1/men,2024,0.223,share,167,table 4.2
+pag-2025,replacement_gross,UK,private-mandatory/pay-2/men,2024,0.187,share,167,table 4.2
+pag-2025,replacement_gross,US,public/pay-0.5/men,2024,0.505,share,167,table 4.2
+pag-2025,replacement_gross,US,public/pay-1/men,2024,0.397,share,167,table 4.2
+pag-2025,replacement_gross,US,public/pay-2/men,2024,0.285,share,167,table 4.2
+pag-2025,replacement_gross,US,voluntary/pay-0.5/men,2024,0.351,share,167,table 4.2
+pag-2025,replacement_gross,US,voluntary/pay-1/men,2024,0.351,share,167,table 4.2
+pag-2025,replacement_gross,US,voluntary/pay-2/men,2024,0.351,share,167,table 4.2
+pag-2025,replacement_gross,US,with-voluntary/pay-0.5/men,2024,0.856,share,167,table 4.2
+pag-2025,replacement_gross,US,with-voluntary/pay-1/men,2024,0.748,share,167,table 4.2
+pag-2025,replacement_gross,US,with-voluntary/pay-2/men,2024,0.636,share,167,table 4.2
+pag-2025,replacement_gross,OECD,public/pay-0.5/men,2024,0.568,share,167,table 4.2
+pag-2025,replacement_gross,OECD,public/pay-1/men,2024,0.43,share,167,table 4.2
+pag-2025,replacement_gross,OECD,public/pay-2/men,2024,0.323,share,167,table 4.2
+pag-2025,replacement_gross,OECD,with-voluntary/pay-0.5/men,2024,0.7,share,167,table 4.2
+pag-2025,replacement_gross,OECD,with-voluntary/pay-1/men,2024,0.566,share,167,table 4.2
+pag-2025,replacement_gross,OECD,with-voluntary/pay-2/men,2024,0.471,share,167,table 4.2
+pag-2025,replacement_net,DE,with-voluntary/pay-0.5/men,2024,0.716,share,173,table 4.5
+pag-2025,replacement_net,DE,with-voluntary/pay-1/men,2024,0.68,share,173,table 4.5
+pag-2025,replacement_net,DE,with-voluntary/pay-2/men,2024,0.527,share,173,table 4.5
+pag-2025,replacement_net,US,with-voluntary/pay-0.5/men,2024,1.114,share,173,table 4.5
+pag-2025,replacement_net,US,with-voluntary/pay-1/men,2024,1.007,share,173,table 4.5
+pag-2025,replacement_net,US,with-voluntary/pay-2/men,2024,0.922,share,173,table 4.5
+pag-2025,replacement_net,OECD,with-voluntary/pay-0.5/men,2024,0.812,share,173,table 4.5
+pag-2025,replacement_net,OECD,with-voluntary/pay-1/men,2024,0.692,share,173,table 4.5
+pag-2025,replacement_net,OECD,with-voluntary/pay-2/men,2024,0.599,share,173,table 4.5
+pag-2025,pension_wealth_gross,DE,mandatory/pay-0.5/men,2024,9.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DE,mandatory/pay-1/men,2024,9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DE,mandatory/pay-2/men,2024,6.5,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DE,mandatory/pay-0.5/women,2024,10.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DE,mandatory/pay-1/women,2024,9.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DE,mandatory/pay-2/women,2024,7.1,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,AT,mandatory/pay-0.5/men,2024,14.7,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,AT,mandatory/pay-1/men,2024,14.7,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,AT,mandatory/pay-2/men,2024,10.4,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,AT,mandatory/pay-0.5/women,2024,16.2,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,AT,mandatory/pay-1/women,2024,16.2,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,AT,mandatory/pay-2/women,2024,11.5,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,NL,mandatory/pay-0.5/men,2024,15.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,NL,mandatory/pay-1/men,2024,13.3,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,NL,mandatory/pay-2/men,2024,11.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,NL,mandatory/pay-0.5/women,2024,17.3,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,NL,mandatory/pay-1/women,2024,14.4,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,NL,mandatory/pay-2/women,2024,12.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,FR,mandatory/pay-0.5/men,2024,11.5,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,FR,mandatory/pay-1/men,2024,11.5,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,FR,mandatory/pay-2/men,2024,9.7,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,FR,mandatory/pay-0.5/women,2024,13.1,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,FR,mandatory/pay-1/women,2024,13.1,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,FR,mandatory/pay-2/women,2024,11,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,SE,mandatory/pay-0.5/men,2024,10.8,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,SE,mandatory/pay-1/men,2024,10.7,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,SE,mandatory/pay-2/men,2024,13.4,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,SE,mandatory/pay-0.5/women,2024,11.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,SE,mandatory/pay-1/women,2024,11.8,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,SE,mandatory/pay-2/women,2024,14.7,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DK,mandatory/pay-0.5/men,2024,17.4,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DK,mandatory/pay-1/men,2024,10.8,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DK,mandatory/pay-2/men,2024,7.8,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DK,mandatory/pay-0.5/women,2024,19.2,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DK,mandatory/pay-1/women,2024,11.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,DK,mandatory/pay-2/women,2024,8.5,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,US,mandatory/pay-0.5/men,2024,9.3,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,US,mandatory/pay-1/men,2024,7.3,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,US,mandatory/pay-2/men,2024,5.3,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,US,mandatory/pay-0.5/women,2024,9.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,US,mandatory/pay-1/women,2024,7.8,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,US,mandatory/pay-2/women,2024,5.6,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,JP,mandatory/pay-0.5/men,2024,10.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,JP,mandatory/pay-1/men,2024,7.8,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,JP,mandatory/pay-2/men,2024,6.2,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,JP,mandatory/pay-0.5/women,2024,13,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,JP,mandatory/pay-1/women,2024,9.2,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,JP,mandatory/pay-2/women,2024,7.3,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,IT,mandatory/pay-0.5/men,2024,12.2,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,IT,mandatory/pay-1/men,2024,12.2,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,IT,mandatory/pay-2/men,2024,12.1,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,IT,mandatory/pay-0.5/women,2024,13.8,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,IT,mandatory/pay-1/women,2024,13.8,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,IT,mandatory/pay-2/women,2024,13.7,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,UK,mandatory/pay-0.5/men,2024,13,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,UK,mandatory/pay-1/men,2024,8.6,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,UK,mandatory/pay-2/men,2024,5.7,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,UK,mandatory/pay-0.5/women,2024,13.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,UK,mandatory/pay-1/women,2024,9.3,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,UK,mandatory/pay-2/women,2024,6.1,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,OECD,mandatory/pay-0.5/men,2024,12.7,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,OECD,mandatory/pay-1/men,2024,10.1,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,OECD,mandatory/pay-2/men,2024,8,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,OECD,mandatory/pay-0.5/women,2024,14.1,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,OECD,mandatory/pay-1/women,2024,11.2,years of pay,175,table 4.6
+pag-2025,pension_wealth_gross,OECD,mandatory/pay-2/women,2024,8.9,years of pay,175,table 4.6
+pag-2025,pension_wealth_net,DE,mandatory/pay-0.5/men,2024,12.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DE,mandatory/pay-1/men,2024,11.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DE,mandatory/pay-2/men,2024,8.3,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DE,mandatory/pay-0.5/women,2024,13.6,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DE,mandatory/pay-1/women,2024,12.5,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DE,mandatory/pay-2/women,2024,9.1,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,AT,mandatory/pay-0.5/men,2024,16.9,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,AT,mandatory/pay-1/men,2024,17.3,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,AT,mandatory/pay-2/men,2024,12.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,AT,mandatory/pay-0.5/women,2024,18.5,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,AT,mandatory/pay-1/women,2024,19,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,AT,mandatory/pay-2/women,2024,13.6,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,NL,mandatory/pay-0.5/men,2024,17.9,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,NL,mandatory/pay-1/men,2024,17,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,NL,mandatory/pay-2/men,2024,15.6,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,NL,mandatory/pay-0.5/women,2024,19.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,NL,mandatory/pay-1/women,2024,18.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,NL,mandatory/pay-2/women,2024,16.8,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,FR,mandatory/pay-0.5/men,2024,13.5,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,FR,mandatory/pay-1/men,2024,14.3,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,FR,mandatory/pay-2/men,2024,12,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,FR,mandatory/pay-0.5/women,2024,15.3,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,FR,mandatory/pay-1/women,2024,16.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,FR,mandatory/pay-2/women,2024,13.6,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,SE,mandatory/pay-0.5/men,2024,11.6,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,SE,mandatory/pay-1/men,2024,11.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,SE,mandatory/pay-2/men,2024,14.5,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,SE,mandatory/pay-0.5/women,2024,12.8,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,SE,mandatory/pay-1/women,2024,12.5,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,SE,mandatory/pay-2/women,2024,16,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DK,mandatory/pay-0.5/men,2024,17.7,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DK,mandatory/pay-1/men,2024,11.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DK,mandatory/pay-2/men,2024,9.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DK,mandatory/pay-0.5/women,2024,19.5,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DK,mandatory/pay-1/women,2024,12.6,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,DK,mandatory/pay-2/women,2024,10.1,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,US,mandatory/pay-0.5/men,2024,11.5,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,US,mandatory/pay-1/men,2024,9.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,US,mandatory/pay-2/men,2024,7.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,US,mandatory/pay-0.5/women,2024,12.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,US,mandatory/pay-1/women,2024,10,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,US,mandatory/pay-2/women,2024,7.8,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,JP,mandatory/pay-0.5/men,2024,13.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,JP,mandatory/pay-1/men,2024,9,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,JP,mandatory/pay-2/men,2024,7.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,JP,mandatory/pay-0.5/women,2024,15.6,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,JP,mandatory/pay-1/women,2024,10.7,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,JP,mandatory/pay-2/women,2024,8.6,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,IT,mandatory/pay-0.5/men,2024,12.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,IT,mandatory/pay-1/men,2024,13.7,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,IT,mandatory/pay-2/men,2024,14.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,IT,mandatory/pay-0.5/women,2024,13.7,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,IT,mandatory/pay-1/women,2024,15.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,IT,mandatory/pay-2/women,2024,16,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,UK,mandatory/pay-0.5/men,2024,15.1,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,UK,mandatory/pay-1/men,2024,10.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,UK,mandatory/pay-2/men,2024,7.5,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,UK,mandatory/pay-0.5/women,2024,16.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,UK,mandatory/pay-1/women,2024,11.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,UK,mandatory/pay-2/women,2024,8,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,OECD,mandatory/pay-0.5/men,2024,14.7,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,OECD,mandatory/pay-1/men,2024,12.2,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,OECD,mandatory/pay-2/men,2024,10.1,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,OECD,mandatory/pay-0.5/women,2024,16.4,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,OECD,mandatory/pay-1/women,2024,13.6,years of pay,177,table 4.7
+pag-2025,pension_wealth_net,OECD,mandatory/pay-2/women,2024,11.2,years of pay,177,table 4.7
+pag-2025,replacement_gross,AT,mandatory/pay-1/men/low-growth,2024,0.752,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,DK,mandatory/pay-1/men/low-growth,2024,0.733,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,FR,mandatory/pay-1/men/low-growth,2024,0.608,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,DE,mandatory/pay-1/men/low-growth,2024,0.421,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,IT,mandatory/pay-1/men/low-growth,2024,0.706,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,JP,mandatory/pay-1/men/low-growth,2024,0.365,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,NL,mandatory/pay-1/men/low-growth,2024,0.73,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,SE,mandatory/pay-1/men/low-growth,2024,0.64,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,UK,mandatory/pay-1/men/low-growth,2024,0.513,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,US,mandatory/pay-1/men/low-growth,2024,0.412,share,189,"table 5.4, other assumptions"
+pag-2025,replacement_gross,OECD,mandatory/pay-1/men/low-growth,2024,0.543,share,189,"table 5.4, other assumptions"
+pag-2025,average_pay,AT,average-worker,2024,61699,own currency a year,219,table 7.5
+pag-2025,average_pay,DK,average-worker,2024,509093,own currency a year,219,table 7.5
+pag-2025,average_pay,FR,average-worker,2024,44968,own currency a year,219,table 7.5
+pag-2025,average_pay,DE,average-worker,2024,63288,own currency a year,219,table 7.5
+pag-2025,average_pay,IT,average-worker,2024,35616,own currency a year,219,table 7.5
+pag-2025,average_pay,JP,average-worker,2024,5426969,own currency a year,219,table 7.5
+pag-2025,average_pay,NL,average-worker,2024,65782,own currency a year,219,table 7.5
+pag-2025,average_pay,SE,average-worker,2024,537302,own currency a year,219,table 7.5
+pag-2025,average_pay,UK,average-worker,2024,51310,own currency a year,219,table 7.5
+pag-2025,average_pay,US,average-worker,2024,70627,own currency a year,219,table 7.5
+pag-2025,first_tier_value,DE,targeted,2024,0.19,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,AT,targeted,2024,0.225,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,AT,minimum-in-scheme,2024,0.359,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,NL,basic-by-residence,2024,0.286,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,FR,targeted,2024,0.27,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,FR,minimum-in-scheme,2024,0.238,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,SE,targeted,2024,0.259,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,DK,basic-by-residence,2024,0.163,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,DK,targeted,2024,0.189,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,US,targeted,2024,0.16,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,JP,targeted,2024,0.172,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,JP,basic-by-contributions,2024,0.158,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,IT,targeted,2024,0.195,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,IT,minimum-in-scheme,2024,0.218,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,UK,targeted,2024,0.221,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,first_tier_value,UK,basic-by-contributions,2024,0.224,share,151,"table 3.2; rules of the year itself, not of the future"
+pag-2025,accrual_nominal,AT,earnings-related,2024,0.0178,share per year,155,table 3.4
+pag-2025,pay_ceiling,AT,earnings-related,2024,1.42,times average pay,155,table 3.4
+pag-2025,accrual_effective,AT,earnings-related,2024,0.0172,share per year,155,table 3.4
+pag-2025,contribution_rate_accounts,DK,occupational,2024,0.12,share,155,table 3.4
+pag-2025,accrual_effective,DK,occupational,2024,0.0084,share per year,155,"table 3.4; the report says it includes ATP, but 52 years of it give the works pension alone"
+pag-2025,accrual_nominal,FR,basic,2024,0.0116,share per year,155,table 3.4
+pag-2025,pay_ceiling,FR,basic,2024,1.01,times average pay,155,table 3.4
+pag-2025,pay_ceiling,FR,points,2024,8.11,times average pay,155,table 3.4
+pag-2025,accrual_effective,FR,basic,2024,0.0099,share per year,155,table 3.4
+pag-2025,accrual_effective,FR,points,2024,0.0032,share per year,155,table 3.4
+pag-2025,pay_ceiling,DE,earnings-related,2024,1.43,times average pay,155,table 3.4
+pag-2025,accrual_effective,DE,earnings-related,2024,0.0094,share per year,155,table 3.4
+pag-2025,contribution_rate_accounts,IT,earnings-related,2024,0.33,share,155,table 3.4
+pag-2025,pay_ceiling,IT,earnings-related,2024,1.83,times average pay,155,table 3.4
+pag-2025,accrual_effective,IT,earnings-related,2024,0.0142,share per year,155,table 3.4
+pag-2025,accrual_nominal,JP,earnings-related,2024,0.0055,share per year,155,table 3.4
+pag-2025,pay_ceiling,JP,earnings-related,2024,2.27,times average pay,155,table 3.4
+pag-2025,accrual_effective,JP,earnings-related,2024,0.005,share per year,155,table 3.4
+pag-2025,contribution_rate_accounts,NL,occupational,2024,0.186,share,155,table 3.4
+pag-2025,accrual_effective,NL,occupational,2024,0.0096,share per year,155,table 3.4
+pag-2025,contribution_rate_accounts,SE,notional,2024,0.149,share,155,table 3.4
+pag-2025,contribution_rate_accounts,SE,premium,2024,0.023,share,155,table 3.4
+pag-2025,contribution_rate_accounts,SE,occupational,2024,0.045,share,155,table 3.4; varies with pay
+pag-2025,pay_ceiling,SE,notional,2024,1.14,times average pay,155,table 3.4
+pag-2025,pay_ceiling,SE,premium,2024,1.14,times average pay,155,table 3.4
+pag-2025,accrual_effective,SE,notional,2024,0.0088,share per year,155,table 3.4
+pag-2025,accrual_effective,SE,premium,2024,0.0016,share per year,155,table 3.4
+pag-2025,accrual_effective,SE,occupational,2024,0.0028,share per year,155,table 3.4
+pag-2025,contribution_rate_accounts,UK,occupational,2024,0.08,share,155,table 3.4
+pag-2025,pay_ceiling,UK,occupational,2024,0.98,times average pay,155,table 3.4
+pag-2025,accrual_effective,UK,occupational,2024,0.0048,share per year,155,table 3.4
+pag-2025,accrual_nominal,US,earnings-related,2024,0.0121,share per year,155,table 3.4; varies with pay
+pag-2025,pay_ceiling,US,earnings-related,2024,2.39,times average pay,155,table 3.4
+pag-2025,accrual_effective,US,earnings-related,2024,0.0088,share per year,155,table 3.4
+pag-2025,contribution_rate_accounts,SE,occupational/above-ceiling,2024,0.3,share,166,"text; on pay above the ceiling of the public pension; that is 1.06 to 1.08 times average pay here, not 1.14, see README.md"
+pag-2025,scheme_age_early,AT,retiring-now/db+min/men,2024,62,years,157,table 3.5
+pag-2025,scheme_age_normal,AT,retiring-now/db+min/men,2024,65,years,157,table 3.5
+pag-2025,scheme_age_normal,AT,retiring-now/db+min/women,2024,60.5,years,157,table 3.5
+pag-2025,scheme_age_normal,DK,retiring-now/basic+t,2024,67,years,157,table 3.5
+pag-2025,scheme_age_early,DK,retiring-now/fdc+atp,2024,67,years,157,table 3.5
+pag-2025,scheme_age_early,DK,retiring-now/fdc+occ,2024,64,years,157,table 3.5
+pag-2025,scheme_age_early,FR,retiring-now/db+min,2024,62.5,years,157,table 3.5
+pag-2025,scheme_age_normal,FR,retiring-now/db+min,2024,64.3,years,157,table 3.5
+pag-2025,scheme_age_early,FR,retiring-now/points,2024,57,years,157,table 3.5
+pag-2025,scheme_age_normal,FR,retiring-now/points,2024,64.3,years,157,table 3.5
+pag-2025,scheme_age_early,DE,retiring-now/points,2024,63,years,157,table 3.5
+pag-2025,scheme_age_normal,DE,retiring-now/points,2024,66.2,years,157,table 3.5
+pag-2025,scheme_age_normal,DE,retiring-now/t,2024,66.2,years,157,table 3.5
+pag-2025,scheme_age_early,IT,retiring-now/ndc+db/men,2024,63,years,157,table 3.5
+pag-2025,scheme_age_normal,IT,retiring-now/ndc+db/men,2024,64.8,years,157,table 3.5
+pag-2025,scheme_age_early,IT,retiring-now/ndc+db/women,2024,63,years,157,table 3.5
+pag-2025,scheme_age_normal,IT,retiring-now/ndc+db/women,2024,63.8,years,157,table 3.5
+pag-2025,scheme_age_early,JP,retiring-now/basic+db,2024,60,years,157,table 3.5
+pag-2025,scheme_age_normal,JP,retiring-now/basic+db,2024,65,years,157,table 3.5
+pag-2025,scheme_age_normal,NL,retiring-now/basic,2024,67,years,157,table 3.5
+pag-2025,scheme_age_normal,SE,retiring-now/basic+t,2024,66,years,157,table 3.5
+pag-2025,scheme_age_early,SE,retiring-now/db+ndc+fdc,2024,63,years,157,table 3.5
+pag-2025,scheme_age_early,SE,retiring-now/fdc+occ,2024,55,years,157,table 3.5
+pag-2025,scheme_age_normal,SE,retiring-now/fdc+occ,2024,66,years,157,table 3.5
+pag-2025,scheme_age_normal,UK,retiring-now/basic+db,2024,66,years,157,table 3.5
+pag-2025,scheme_age_early,US,retiring-now/db,2024,62,years,157,table 3.5
+pag-2025,scheme_age_normal,US,retiring-now/db,2024,66.7,years,157,table 3.5
+pag-2025,scheme_age_early,AT,starting-work/db+min,2024,62,years,160,table 3.6
+pag-2025,scheme_age_normal,AT,starting-work/db+min,2024,65,years,160,table 3.6
+pag-2025,penalty_early,AT,starting-work/db+min,2024,0.051,share per year,160,table 3.6
+pag-2025,bonus_late,AT,starting-work/db+min,2024,0.051,share per year,160,table 3.6
+pag-2025,scheme_age_normal,DK,starting-work/basic+t,2024,74,years,160,table 3.6
+pag-2025,bonus_late,DK,starting-work/basic+t/low,2024,0.069,share per year,160,table 3.6; depends on years or length
+pag-2025,bonus_late,DK,starting-work/basic+t/high,2024,0.119,share per year,160,table 3.6; depends on years or length
+pag-2025,scheme_age_early,DK,starting-work/fdc+atp,2024,74,years,160,table 3.6
+pag-2025,bonus_late,DK,starting-work/fdc+atp/low,2024,0.05,share per year,160,table 3.6; depends on years or length
+pag-2025,bonus_late,DK,starting-work/fdc+atp/high,2024,0.082,share per year,160,table 3.6; depends on years or length
+pag-2025,scheme_age_early,DK,starting-work/fdc+occ,2024,71,years,160,table 3.6
+pag-2025,scheme_age_early,FR,starting-work/db+min,2024,64,years,160,table 3.6
+pag-2025,scheme_age_normal,FR,starting-work/db+min,2024,65,years,160,table 3.6
+pag-2025,penalty_early,FR,starting-work/db+min,2024,0.05,share per year,160,table 3.6
+pag-2025,bonus_late,FR,starting-work/db+min,2024,0.05,share per year,160,table 3.6
+pag-2025,scheme_age_early,FR,starting-work/points,2024,57,years,160,table 3.6
+pag-2025,scheme_age_normal,FR,starting-work/points,2024,65,years,160,table 3.6
+pag-2025,penalty_early,FR,starting-work/points/low,2024,0.04,share per year,160,table 3.6; depends on years or length
+pag-2025,penalty_early,FR,starting-work/points/high,2024,0.057,share per year,160,table 3.6; depends on years or length
+pag-2025,bonus_late,FR,starting-work/points,2024,0,share per year,160,table 3.6
+pag-2025,scheme_age_early,DE,starting-work/points,2024,63,years,160,table 3.6
+pag-2025,scheme_age_normal,DE,starting-work/points,2024,67,years,160,table 3.6
+pag-2025,penalty_early,DE,starting-work/points,2024,0.036,share per year,160,table 3.6
+pag-2025,bonus_late,DE,starting-work/points,2024,0.06,share per year,160,table 3.6
+pag-2025,scheme_age_early,IT,starting-work/ndc,2024,68,years,160,table 3.6
+pag-2025,scheme_age_normal,IT,starting-work/ndc,2024,70,years,160,table 3.6
+pag-2025,scheme_age_early,JP,starting-work/basic+db,2024,60,years,160,table 3.6
+pag-2025,scheme_age_normal,JP,starting-work/basic+db,2024,65,years,160,table 3.6
+pag-2025,penalty_early,JP,starting-work/basic+db,2024,0.048,share per year,160,table 3.6
+pag-2025,bonus_late,JP,starting-work/basic+db,2024,0.084,share per year,160,table 3.6
+pag-2025,scheme_age_normal,NL,starting-work/basic,2024,70,years,160,table 3.6
+pag-2025,bonus_late,NL,starting-work/basic,2024,0,share per year,160,table 3.6
+pag-2025,scheme_age_normal,SE,starting-work/t,2024,70,years,160,table 3.6
+pag-2025,bonus_late,SE,starting-work/t,2024,0,share per year,160,table 3.6
+pag-2025,scheme_age_early,SE,starting-work/ndc+fdc,2024,67,years,160,table 3.6
+pag-2025,scheme_age_early,SE,starting-work/fdc+occ,2024,55,years,160,table 3.6
+pag-2025,scheme_age_normal,SE,starting-work/fdc+occ,2024,70,years,160,table 3.6
+pag-2025,scheme_age_normal,UK,starting-work/basic,2024,68,years,160,table 3.6
+pag-2025,bonus_late,UK,starting-work/basic,2024,0.058,share per year,160,table 3.6
+pag-2025,scheme_age_early,UK,starting-work/fdc+occ,2024,58,years,160,table 3.6
+pag-2025,scheme_age_normal,UK,starting-work/fdc+occ,2024,68,years,160,table 3.6
+pag-2025,scheme_age_early,US,starting-work/db,2024,62,years,160,table 3.6
+pag-2025,scheme_age_normal,US,starting-work/db,2024,67,years,160,table 3.6
+pag-2025,penalty_early,US,starting-work/db/low,2024,0.05,share per year,160,table 3.6; depends on years or length
+pag-2025,penalty_early,US,starting-work/db/high,2024,0.067,share per year,160,table 3.6; depends on years or length
+pag-2025,bonus_late,US,starting-work/db,2024,0.08,share per year,160,table 3.6
+pag-2025,assumption_price_growth,OECD,all-countries,2024,0.02,share,162,same in all countries
+pag-2025,assumption_real_pay_growth,OECD,all-countries,2024,0.0125,share,162,same in all countries
+pag-2025,assumption_pay_growth,OECD,all-countries,2024,0.03275,share,162,same in all countries
+pag-2025,assumption_real_discount,OECD,all-countries,2024,0.015,share,162,same in all countries
+pag-2025,assumption_real_return,OECD,all-countries,2024,0.025,share,162,same in all countries
+pag-2025,assumption_annuity_factor,OECD,all-countries,2024,0.9,share,162,same in all countries
+pag-2025,career_start_age,OECD,all-countries,2024,22,years,162,same in all countries
+pag-2025,birth_year,OECD,all-countries,2024,2002,year,162,same in all countries
+pag-2023,replacement_gross,DE,mandatory/pay-0.5/men,2022,0.478,share,153,table 4.1
+pag-2023,replacement_gross,DE,mandatory/pay-1/men,2022,0.439,share,153,table 4.1
+pag-2023,replacement_gross,DE,mandatory/pay-2/men,2022,0.337,share,153,table 4.1
+pag-2023,replacement_gross,DE,mandatory/pay-0.5/women,2022,0.478,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,DE,mandatory/pay-1/women,2022,0.439,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,DE,mandatory/pay-2/women,2022,0.337,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,AT,mandatory/pay-0.5/men,2022,0.741,share,153,table 4.1
+pag-2023,replacement_gross,AT,mandatory/pay-1/men,2022,0.741,share,153,table 4.1
+pag-2023,replacement_gross,AT,mandatory/pay-2/men,2022,0.559,share,153,table 4.1
+pag-2023,replacement_gross,AT,mandatory/pay-0.5/women,2022,0.741,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,AT,mandatory/pay-1/women,2022,0.741,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,AT,mandatory/pay-2/women,2022,0.559,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,NL,mandatory/pay-0.5/men,2022,0.873,share,153,table 4.1
+pag-2023,replacement_gross,NL,mandatory/pay-1/men,2022,0.747,share,153,table 4.1
+pag-2023,replacement_gross,NL,mandatory/pay-2/men,2022,0.684,share,153,table 4.1
+pag-2023,replacement_gross,NL,mandatory/pay-0.5/women,2022,0.873,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,NL,mandatory/pay-1/women,2022,0.747,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,NL,mandatory/pay-2/women,2022,0.684,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,FR,mandatory/pay-0.5/men,2022,0.577,share,153,table 4.1
+pag-2023,replacement_gross,FR,mandatory/pay-1/men,2022,0.576,share,153,table 4.1
+pag-2023,replacement_gross,FR,mandatory/pay-2/men,2022,0.494,share,153,table 4.1
+pag-2023,replacement_gross,FR,mandatory/pay-0.5/women,2022,0.577,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,FR,mandatory/pay-1/women,2022,0.576,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,FR,mandatory/pay-2/women,2022,0.494,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,SE,mandatory/pay-0.5/men,2022,0.623,share,153,table 4.1
+pag-2023,replacement_gross,SE,mandatory/pay-1/men,2022,0.623,share,153,table 4.1
+pag-2023,replacement_gross,SE,mandatory/pay-2/men,2022,0.764,share,153,table 4.1
+pag-2023,replacement_gross,SE,mandatory/pay-0.5/women,2022,0.623,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,SE,mandatory/pay-1/women,2022,0.623,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,SE,mandatory/pay-2/women,2022,0.764,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,DK,mandatory/pay-0.5/men,2022,1.166,share,153,table 4.1
+pag-2023,replacement_gross,DK,mandatory/pay-1/men,2022,0.731,share,153,table 4.1
+pag-2023,replacement_gross,DK,mandatory/pay-2/men,2022,0.531,share,153,table 4.1
+pag-2023,replacement_gross,DK,mandatory/pay-0.5/women,2022,1.166,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,DK,mandatory/pay-1/women,2022,0.731,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,DK,mandatory/pay-2/women,2022,0.531,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,US,mandatory/pay-0.5/men,2022,0.494,share,153,table 4.1
+pag-2023,replacement_gross,US,mandatory/pay-1/men,2022,0.391,share,153,table 4.1
+pag-2023,replacement_gross,US,mandatory/pay-2/men,2022,0.278,share,153,table 4.1
+pag-2023,replacement_gross,US,mandatory/pay-0.5/women,2022,0.494,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,US,mandatory/pay-1/women,2022,0.391,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,US,mandatory/pay-2/women,2022,0.278,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,JP,mandatory/pay-0.5/men,2022,0.433,share,153,table 4.1
+pag-2023,replacement_gross,JP,mandatory/pay-1/men,2022,0.324,share,153,table 4.1
+pag-2023,replacement_gross,JP,mandatory/pay-2/men,2022,0.269,share,153,table 4.1
+pag-2023,replacement_gross,JP,mandatory/pay-0.5/women,2022,0.433,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,JP,mandatory/pay-1/women,2022,0.324,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,JP,mandatory/pay-2/women,2022,0.269,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,IT,mandatory/pay-0.5/men,2022,0.761,share,153,table 4.1
+pag-2023,replacement_gross,IT,mandatory/pay-1/men,2022,0.761,share,153,table 4.1
+pag-2023,replacement_gross,IT,mandatory/pay-2/men,2022,0.761,share,153,table 4.1
+pag-2023,replacement_gross,IT,mandatory/pay-0.5/women,2022,0.761,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,IT,mandatory/pay-1/women,2022,0.761,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,IT,mandatory/pay-2/women,2022,0.761,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,UK,mandatory/pay-0.5/men,2022,0.618,share,153,table 4.1
+pag-2023,replacement_gross,UK,mandatory/pay-1/men,2022,0.419,share,153,table 4.1
+pag-2023,replacement_gross,UK,mandatory/pay-2/men,2022,0.283,share,153,table 4.1
+pag-2023,replacement_gross,UK,mandatory/pay-0.5/women,2022,0.618,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,UK,mandatory/pay-1/women,2022,0.419,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,UK,mandatory/pay-2/women,2022,0.283,share,153,table 4.1; printed once for men and women
+pag-2023,replacement_gross,OECD,mandatory/pay-0.5/men,2022,0.638,share,153,table 4.1
+pag-2023,replacement_gross,OECD,mandatory/pay-1/men,2022,0.507,share,153,table 4.1
+pag-2023,replacement_gross,OECD,mandatory/pay-2/men,2022,0.423,share,153,table 4.1
+pag-2023,replacement_net,DE,mandatory/pay-0.5/men,2022,0.592,share,159,table 4.4
+pag-2023,replacement_net,DE,mandatory/pay-1/men,2022,0.553,share,159,table 4.4
+pag-2023,replacement_net,DE,mandatory/pay-2/men,2022,0.432,share,159,table 4.4
+pag-2023,replacement_net,DE,mandatory/pay-0.5/women,2022,0.592,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,DE,mandatory/pay-1/women,2022,0.553,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,DE,mandatory/pay-2/women,2022,0.432,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,AT,mandatory/pay-0.5/men,2022,0.855,share,159,table 4.4
+pag-2023,replacement_net,AT,mandatory/pay-1/men,2022,0.874,share,159,table 4.4
+pag-2023,replacement_net,AT,mandatory/pay-2/men,2022,0.659,share,159,table 4.4
+pag-2023,replacement_net,AT,mandatory/pay-0.5/women,2022,0.855,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,AT,mandatory/pay-1/women,2022,0.874,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,AT,mandatory/pay-2/women,2022,0.659,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,NL,mandatory/pay-0.5/men,2022,0.946,share,159,table 4.4
+pag-2023,replacement_net,NL,mandatory/pay-1/men,2022,0.932,share,159,table 4.4
+pag-2023,replacement_net,NL,mandatory/pay-2/men,2022,0.875,share,159,table 4.4
+pag-2023,replacement_net,NL,mandatory/pay-0.5/women,2022,0.946,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,NL,mandatory/pay-1/women,2022,0.932,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,NL,mandatory/pay-2/women,2022,0.875,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,FR,mandatory/pay-0.5/men,2022,0.677,share,159,table 4.4
+pag-2023,replacement_net,FR,mandatory/pay-1/men,2022,0.719,share,159,table 4.4
+pag-2023,replacement_net,FR,mandatory/pay-2/men,2022,0.618,share,159,table 4.4
+pag-2023,replacement_net,FR,mandatory/pay-0.5/women,2022,0.677,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,FR,mandatory/pay-1/women,2022,0.719,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,FR,mandatory/pay-2/women,2022,0.618,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,SE,mandatory/pay-0.5/men,2022,0.665,share,159,table 4.4
+pag-2023,replacement_net,SE,mandatory/pay-1/men,2022,0.653,share,159,table 4.4
+pag-2023,replacement_net,SE,mandatory/pay-2/men,2022,0.829,share,159,table 4.4
+pag-2023,replacement_net,SE,mandatory/pay-0.5/women,2022,0.665,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,SE,mandatory/pay-1/women,2022,0.653,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,SE,mandatory/pay-2/women,2022,0.829,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,DK,mandatory/pay-0.5/men,2022,1.175,share,159,table 4.4
+pag-2023,replacement_net,DK,mandatory/pay-1/men,2022,0.773,share,159,table 4.4
+pag-2023,replacement_net,DK,mandatory/pay-2/men,2022,0.625,share,159,table 4.4
+pag-2023,replacement_net,DK,mandatory/pay-0.5/women,2022,1.175,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,DK,mandatory/pay-1/women,2022,0.773,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,DK,mandatory/pay-2/women,2022,0.625,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,US,mandatory/pay-0.5/men,2022,0.606,share,159,table 4.4
+pag-2023,replacement_net,US,mandatory/pay-1/men,2022,0.505,share,159,table 4.4
+pag-2023,replacement_net,US,mandatory/pay-2/men,2022,0.389,share,159,table 4.4
+pag-2023,replacement_net,US,mandatory/pay-0.5/women,2022,0.606,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,US,mandatory/pay-1/women,2022,0.505,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,US,mandatory/pay-2/women,2022,0.389,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,JP,mandatory/pay-0.5/men,2022,0.495,share,159,table 4.4
+pag-2023,replacement_net,JP,mandatory/pay-1/men,2022,0.388,share,159,table 4.4
+pag-2023,replacement_net,JP,mandatory/pay-2/men,2022,0.318,share,159,table 4.4
+pag-2023,replacement_net,JP,mandatory/pay-0.5/women,2022,0.495,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,JP,mandatory/pay-1/women,2022,0.388,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,JP,mandatory/pay-2/women,2022,0.318,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,IT,mandatory/pay-0.5/men,2022,0.778,share,159,table 4.4
+pag-2023,replacement_net,IT,mandatory/pay-1/men,2022,0.826,share,159,table 4.4
+pag-2023,replacement_net,IT,mandatory/pay-2/men,2022,0.875,share,159,table 4.4
+pag-2023,replacement_net,IT,mandatory/pay-0.5/women,2022,0.778,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,IT,mandatory/pay-1/women,2022,0.826,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,IT,mandatory/pay-2/women,2022,0.875,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,UK,mandatory/pay-0.5/men,2022,0.749,share,159,table 4.4
+pag-2023,replacement_net,UK,mandatory/pay-1/men,2022,0.544,share,159,table 4.4
+pag-2023,replacement_net,UK,mandatory/pay-2/men,2022,0.39,share,159,table 4.4
+pag-2023,replacement_net,UK,mandatory/pay-0.5/women,2022,0.749,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,UK,mandatory/pay-1/women,2022,0.544,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,UK,mandatory/pay-2/women,2022,0.39,share,159,table 4.4; printed once for men and women
+pag-2023,replacement_net,OECD,mandatory/pay-0.5/men,2022,0.732,share,159,table 4.4
+pag-2023,replacement_net,OECD,mandatory/pay-1/men,2022,0.614,share,159,table 4.4
+pag-2023,replacement_net,OECD,mandatory/pay-2/men,2022,0.528,share,159,table 4.4
+pag-2023,retirement_age_normal,DE,starting-work/men,2022,67,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,DE,starting-work/women,2022,67,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,AT,starting-work/men,2022,65,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,AT,starting-work/women,2022,65,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,NL,starting-work/men,2022,70,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,NL,starting-work/women,2022,70,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,FR,starting-work/men,2022,65,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,FR,starting-work/women,2022,65,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,SE,starting-work/men,2022,70,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,SE,starting-work/women,2022,70,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,DK,starting-work/men,2022,74,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,DK,starting-work/women,2022,74,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,US,starting-work/men,2022,67,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,US,starting-work/women,2022,67,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,JP,starting-work/men,2022,65,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,JP,starting-work/women,2022,65,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,IT,starting-work/men,2022,71,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,IT,starting-work/women,2022,71,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,UK,starting-work/men,2022,67,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,UK,starting-work/women,2022,67,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,retirement_age_normal,OECD,starting-work/men,2022,66.3,years,153,table 4.1; for people who start work at 22 in 2022
+pag-2023,replacement_gross,AT,public/pay-0.5/men,2022,0.741,share,155,table 4.2
+pag-2023,replacement_gross,AT,public/pay-1/men,2022,0.741,share,155,table 4.2
+pag-2023,replacement_gross,AT,public/pay-2/men,2022,0.559,share,155,table 4.2
+pag-2023,replacement_gross,DK,public/pay-0.5/men,2022,0.736,share,155,table 4.2
+pag-2023,replacement_gross,DK,public/pay-1/men,2022,0.302,share,155,table 4.2
+pag-2023,replacement_gross,DK,public/pay-2/men,2022,0.101,share,155,table 4.2
+pag-2023,replacement_gross,DK,private-mandatory/pay-0.5/men,2022,0.429,share,155,table 4.2
+pag-2023,replacement_gross,DK,private-mandatory/pay-1/men,2022,0.429,share,155,table 4.2
+pag-2023,replacement_gross,DK,private-mandatory/pay-2/men,2022,0.429,share,155,table 4.2
+pag-2023,replacement_gross,FR,public/pay-0.5/men,2022,0.577,share,155,table 4.2
+pag-2023,replacement_gross,FR,public/pay-1/men,2022,0.576,share,155,table 4.2
+pag-2023,replacement_gross,FR,public/pay-2/men,2022,0.494,share,155,table 4.2
+pag-2023,replacement_gross,DE,public/pay-0.5/men,2022,0.478,share,155,table 4.2
+pag-2023,replacement_gross,DE,public/pay-1/men,2022,0.439,share,155,table 4.2
+pag-2023,replacement_gross,DE,public/pay-2/men,2022,0.337,share,155,table 4.2
+pag-2023,replacement_gross,DE,voluntary/pay-0.5/men,2022,0.109,share,155,table 4.2
+pag-2023,replacement_gross,DE,voluntary/pay-1/men,2022,0.109,share,155,table 4.2
+pag-2023,replacement_gross,DE,voluntary/pay-2/men,2022,0.109,share,155,table 4.2
+pag-2023,replacement_gross,DE,with-voluntary/pay-0.5/men,2022,0.586,share,155,table 4.2
+pag-2023,replacement_gross,DE,with-voluntary/pay-1/men,2022,0.547,share,155,table 4.2
+pag-2023,replacement_gross,DE,with-voluntary/pay-2/men,2022,0.446,share,155,table 4.2
+pag-2023,replacement_gross,IT,public/pay-0.5/men,2022,0.761,share,155,table 4.2
+pag-2023,replacement_gross,IT,public/pay-1/men,2022,0.761,share,155,table 4.2
+pag-2023,replacement_gross,IT,public/pay-2/men,2022,0.761,share,155,table 4.2
+pag-2023,replacement_gross,JP,public/pay-0.5/men,2022,0.433,share,155,table 4.2
+pag-2023,replacement_gross,JP,public/pay-1/men,2022,0.324,share,155,table 4.2
+pag-2023,replacement_gross,JP,public/pay-2/men,2022,0.269,share,155,table 4.2
+pag-2023,replacement_gross,NL,public/pay-0.5/men,2022,0.582,share,155,table 4.2
+pag-2023,replacement_gross,NL,public/pay-1/men,2022,0.291,share,155,table 4.2
+pag-2023,replacement_gross,NL,public/pay-2/men,2022,0.146,share,155,table 4.2
+pag-2023,replacement_gross,NL,private-mandatory/pay-0.5/men,2022,0.29,share,155,table 4.2
+pag-2023,replacement_gross,NL,private-mandatory/pay-1/men,2022,0.456,share,155,table 4.2
+pag-2023,replacement_gross,NL,private-mandatory/pay-2/men,2022,0.538,share,155,table 4.2
+pag-2023,replacement_gross,SE,public/pay-0.5/men,2022,0.49,share,155,table 4.2
+pag-2023,replacement_gross,SE,public/pay-1/men,2022,0.49,share,155,table 4.2
+pag-2023,replacement_gross,SE,public/pay-2/men,2022,0.284,share,155,table 4.2
+pag-2023,replacement_gross,SE,private-mandatory/pay-0.5/men,2022,0.133,share,155,table 4.2
+pag-2023,replacement_gross,SE,private-mandatory/pay-1/men,2022,0.133,share,155,table 4.2
+pag-2023,replacement_gross,SE,private-mandatory/pay-2/men,2022,0.48,share,155,table 4.2
+pag-2023,replacement_gross,UK,public/pay-0.5/men,2022,0.435,share,155,table 4.2
+pag-2023,replacement_gross,UK,public/pay-1/men,2022,0.217,share,155,table 4.2
+pag-2023,replacement_gross,UK,public/pay-2/men,2022,0.109,share,155,table 4.2
+pag-2023,replacement_gross,UK,private-mandatory/pay-0.5/men,2022,0.184,share,155,table 4.2
+pag-2023,replacement_gross,UK,private-mandatory/pay-1/men,2022,0.201,share,155,table 4.2
+pag-2023,replacement_gross,UK,private-mandatory/pay-2/men,2022,0.175,share,155,table 4.2
+pag-2023,replacement_gross,US,public/pay-0.5/men,2022,0.494,share,155,table 4.2
+pag-2023,replacement_gross,US,public/pay-1/men,2022,0.391,share,155,table 4.2
+pag-2023,replacement_gross,US,public/pay-2/men,2022,0.278,share,155,table 4.2
+pag-2023,replacement_gross,US,voluntary/pay-0.5/men,2022,0.341,share,155,table 4.2
+pag-2023,replacement_gross,US,voluntary/pay-1/men,2022,0.341,share,155,table 4.2
+pag-2023,replacement_gross,US,voluntary/pay-2/men,2022,0.341,share,155,table 4.2
+pag-2023,replacement_gross,US,with-voluntary/pay-0.5/men,2022,0.835,share,155,table 4.2
+pag-2023,replacement_gross,US,with-voluntary/pay-1/men,2022,0.732,share,155,table 4.2
+pag-2023,replacement_gross,US,with-voluntary/pay-2/men,2022,0.619,share,155,table 4.2
+pag-2023,replacement_gross,OECD,public/pay-0.5/men,2022,0.563,share,155,table 4.2
+pag-2023,replacement_gross,OECD,public/pay-1/men,2022,0.423,share,155,table 4.2
+pag-2023,replacement_gross,OECD,public/pay-2/men,2022,0.335,share,155,table 4.2
+pag-2023,replacement_gross,OECD,with-voluntary/pay-0.5/men,2022,0.681,share,155,table 4.2
+pag-2023,replacement_gross,OECD,with-voluntary/pay-1/men,2022,0.553,share,155,table 4.2
+pag-2023,replacement_gross,OECD,with-voluntary/pay-2/men,2022,0.472,share,155,table 4.2
+pag-2023,replacement_net,DE,with-voluntary/pay-0.5/men,2022,0.734,share,161,table 4.5
+pag-2023,replacement_net,DE,with-voluntary/pay-1/men,2022,0.695,share,161,table 4.5
+pag-2023,replacement_net,DE,with-voluntary/pay-2/men,2022,0.566,share,161,table 4.5
+pag-2023,replacement_net,US,with-voluntary/pay-0.5/men,2022,1.015,share,161,table 4.5
+pag-2023,replacement_net,US,with-voluntary/pay-1/men,2022,0.877,share,161,table 4.5
+pag-2023,replacement_net,US,with-voluntary/pay-2/men,2022,0.757,share,161,table 4.5
+pag-2023,replacement_net,OECD,with-voluntary/pay-0.5/men,2022,0.783,share,161,table 4.5
+pag-2023,replacement_net,OECD,with-voluntary/pay-1/men,2022,0.669,share,161,table 4.5
+pag-2023,replacement_net,OECD,with-voluntary/pay-2/men,2022,0.59,share,161,table 4.5
+pag-2023,pension_wealth_gross,DE,mandatory/pay-0.5/men,2022,10.6,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DE,mandatory/pay-1/men,2022,9.7,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DE,mandatory/pay-2/men,2022,7.5,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DE,mandatory/pay-0.5/women,2022,11.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DE,mandatory/pay-1/women,2022,10.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DE,mandatory/pay-2/women,2022,8.3,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,AT,mandatory/pay-0.5/men,2022,15,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,AT,mandatory/pay-1/men,2022,15,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,AT,mandatory/pay-2/men,2022,11.3,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,AT,mandatory/pay-0.5/women,2022,16.6,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,AT,mandatory/pay-1/women,2022,16.6,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,AT,mandatory/pay-2/women,2022,12.5,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,NL,mandatory/pay-0.5/men,2022,16.3,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,NL,mandatory/pay-1/men,2022,13.5,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,NL,mandatory/pay-2/men,2022,12,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,NL,mandatory/pay-0.5/women,2022,17.6,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,NL,mandatory/pay-1/women,2022,14.5,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,NL,mandatory/pay-2/women,2022,13,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,FR,mandatory/pay-0.5/men,2022,11.9,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,FR,mandatory/pay-1/men,2022,11.9,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,FR,mandatory/pay-2/men,2022,10.2,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,FR,mandatory/pay-0.5/women,2022,13.5,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,FR,mandatory/pay-1/women,2022,13.5,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,FR,mandatory/pay-2/women,2022,11.6,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,SE,mandatory/pay-0.5/men,2022,10.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,SE,mandatory/pay-1/men,2022,10.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,SE,mandatory/pay-2/men,2022,13.4,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,SE,mandatory/pay-0.5/women,2022,11.7,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,SE,mandatory/pay-1/women,2022,11.7,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,SE,mandatory/pay-2/women,2022,14.5,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DK,mandatory/pay-0.5/men,2022,18,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DK,mandatory/pay-1/men,2022,11,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DK,mandatory/pay-2/men,2022,7.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DK,mandatory/pay-0.5/women,2022,19.9,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DK,mandatory/pay-1/women,2022,12.2,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,DK,mandatory/pay-2/women,2022,8.6,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,US,mandatory/pay-0.5/men,2022,9.3,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,US,mandatory/pay-1/men,2022,7.4,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,US,mandatory/pay-2/men,2022,5.3,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,US,mandatory/pay-0.5/women,2022,10,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,US,mandatory/pay-1/women,2022,7.9,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,US,mandatory/pay-2/women,2022,5.6,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,JP,mandatory/pay-0.5/men,2022,9.2,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,JP,mandatory/pay-1/men,2022,6.9,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,JP,mandatory/pay-2/men,2022,5.7,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,JP,mandatory/pay-0.5/women,2022,10.9,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,JP,mandatory/pay-1/women,2022,8.2,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,JP,mandatory/pay-2/women,2022,6.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,IT,mandatory/pay-0.5/men,2022,13,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,IT,mandatory/pay-1/men,2022,13,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,IT,mandatory/pay-2/men,2022,13,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,IT,mandatory/pay-0.5/women,2022,14.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,IT,mandatory/pay-1/women,2022,14.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,IT,mandatory/pay-2/women,2022,14.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,UK,mandatory/pay-0.5/men,2022,13.2,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,UK,mandatory/pay-1/men,2022,8.7,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,UK,mandatory/pay-2/men,2022,5.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,UK,mandatory/pay-0.5/women,2022,14.2,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,UK,mandatory/pay-1/women,2022,9.4,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,UK,mandatory/pay-2/women,2022,6.2,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,OECD,mandatory/pay-0.5/men,2022,12.8,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,OECD,mandatory/pay-1/men,2022,10.1,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,OECD,mandatory/pay-2/men,2022,8.3,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,OECD,mandatory/pay-0.5/women,2022,14.4,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,OECD,mandatory/pay-1/women,2022,11.2,years of pay,163,table 4.6
+pag-2023,pension_wealth_gross,OECD,mandatory/pay-2/women,2022,9.2,years of pay,163,table 4.6
+pag-2023,pension_wealth_net,DE,mandatory/pay-0.5/men,2022,13.1,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DE,mandatory/pay-1/men,2022,12.3,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DE,mandatory/pay-2/men,2022,9.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DE,mandatory/pay-0.5/women,2022,14.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DE,mandatory/pay-1/women,2022,13.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DE,mandatory/pay-2/women,2022,10.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,AT,mandatory/pay-0.5/men,2022,17.4,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,AT,mandatory/pay-1/men,2022,17.7,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,AT,mandatory/pay-2/men,2022,13.4,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,AT,mandatory/pay-0.5/women,2022,19.1,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,AT,mandatory/pay-1/women,2022,19.5,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,AT,mandatory/pay-2/women,2022,14.7,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,NL,mandatory/pay-0.5/men,2022,17.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,NL,mandatory/pay-1/men,2022,16.8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,NL,mandatory/pay-2/men,2022,15.4,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,NL,mandatory/pay-0.5/women,2022,19.1,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,NL,mandatory/pay-1/women,2022,18.1,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,NL,mandatory/pay-2/women,2022,16.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,FR,mandatory/pay-0.5/men,2022,14,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,FR,mandatory/pay-1/men,2022,14.8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,FR,mandatory/pay-2/men,2022,12.8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,FR,mandatory/pay-0.5/women,2022,15.9,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,FR,mandatory/pay-1/women,2022,16.8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,FR,mandatory/pay-2/women,2022,14.5,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,SE,mandatory/pay-0.5/men,2022,11.8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,SE,mandatory/pay-1/men,2022,11.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,SE,mandatory/pay-2/men,2022,14.7,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,SE,mandatory/pay-0.5/women,2022,12.8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,SE,mandatory/pay-1/women,2022,12.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,SE,mandatory/pay-2/women,2022,16,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DK,mandatory/pay-0.5/men,2022,18.1,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DK,mandatory/pay-1/men,2022,11.7,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DK,mandatory/pay-2/men,2022,9.2,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DK,mandatory/pay-0.5/women,2022,20.1,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DK,mandatory/pay-1/women,2022,12.9,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,DK,mandatory/pay-2/women,2022,10.2,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,US,mandatory/pay-0.5/men,2022,11.5,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,US,mandatory/pay-1/men,2022,9.5,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,US,mandatory/pay-2/men,2022,7.4,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,US,mandatory/pay-0.5/women,2022,12.2,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,US,mandatory/pay-1/women,2022,10.2,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,US,mandatory/pay-2/women,2022,7.9,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,JP,mandatory/pay-0.5/men,2022,10.5,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,JP,mandatory/pay-1/men,2022,8.2,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,JP,mandatory/pay-2/men,2022,6.8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,JP,mandatory/pay-0.5/women,2022,12.5,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,JP,mandatory/pay-1/women,2022,9.8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,JP,mandatory/pay-2/women,2022,8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,IT,mandatory/pay-0.5/men,2022,13.3,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,IT,mandatory/pay-1/men,2022,14.2,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,IT,mandatory/pay-2/men,2022,15,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,IT,mandatory/pay-0.5/women,2022,15.1,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,IT,mandatory/pay-1/women,2022,16,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,IT,mandatory/pay-2/women,2022,17,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,UK,mandatory/pay-0.5/men,2022,16,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,UK,mandatory/pay-1/men,2022,11.3,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,UK,mandatory/pay-2/men,2022,8,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,UK,mandatory/pay-0.5/women,2022,17.2,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,UK,mandatory/pay-1/women,2022,12.2,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,UK,mandatory/pay-2/women,2022,8.5,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,OECD,mandatory/pay-0.5/men,2022,14.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,OECD,mandatory/pay-1/men,2022,12.3,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,OECD,mandatory/pay-2/men,2022,10.3,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,OECD,mandatory/pay-0.5/women,2022,16.3,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,OECD,mandatory/pay-1/women,2022,13.6,years of pay,165,table 4.7
+pag-2023,pension_wealth_net,OECD,mandatory/pay-2/women,2022,11.5,years of pay,165,table 4.7
+pag-2023,replacement_gross,AT,mandatory/pay-1/men/low-growth,2022,0.752,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,AT,mandatory/pay-1/men/assumptions-2021,2022,0.741,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,DK,mandatory/pay-1/men/low-growth,2022,0.735,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,DK,mandatory/pay-1/men/assumptions-2021,2022,0.749,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,FR,mandatory/pay-1/men/low-growth,2022,0.615,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,FR,mandatory/pay-1/men/assumptions-2021,2022,0.576,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,DE,mandatory/pay-1/men/low-growth,2022,0.439,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,DE,mandatory/pay-1/men/assumptions-2021,2022,0.439,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,IT,mandatory/pay-1/men/low-growth,2022,0.76,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,IT,mandatory/pay-1/men/assumptions-2021,2022,0.761,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,JP,mandatory/pay-1/men/low-growth,2022,0.324,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,JP,mandatory/pay-1/men/assumptions-2021,2022,0.324,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,NL,mandatory/pay-1/men/low-growth,2022,0.725,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,NL,mandatory/pay-1/men/assumptions-2021,2022,0.839,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,SE,mandatory/pay-1/men/low-growth,2022,0.634,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,SE,mandatory/pay-1/men/assumptions-2021,2022,0.664,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,UK,mandatory/pay-1/men/low-growth,2022,0.479,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,UK,mandatory/pay-1/men/assumptions-2021,2022,0.443,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,US,mandatory/pay-1/men/low-growth,2022,0.407,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,US,mandatory/pay-1/men/assumptions-2021,2022,0.391,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,OECD,mandatory/pay-1/men/low-growth,2022,0.527,share,177,"table 5.4, other assumptions"
+pag-2023,replacement_gross,OECD,mandatory/pay-1/men/assumptions-2021,2022,0.52,share,177,"table 5.4, other assumptions"
+pag-2023,average_pay,AT,average-worker,2022,52666,own currency a year,207,table 7.5
+pag-2023,average_pay,DK,average-worker,2022,468195,own currency a year,207,table 7.5
+pag-2023,average_pay,FR,average-worker,2022,41540,own currency a year,207,table 7.5
+pag-2023,average_pay,DE,average-worker,2022,55041,own currency a year,207,table 7.5
+pag-2023,average_pay,IT,average-worker,2022,33855,own currency a year,207,table 7.5
+pag-2023,average_pay,JP,average-worker,2022,5154009,own currency a year,207,table 7.5
+pag-2023,average_pay,NL,average-worker,2022,57513,own currency a year,207,table 7.5
+pag-2023,average_pay,SE,average-worker,2022,494513,own currency a year,207,table 7.5
+pag-2023,average_pay,UK,average-worker,2022,44300,own currency a year,207,table 7.5
+pag-2023,average_pay,US,average-worker,2022,64889,own currency a year,207,table 7.5
+pag-2023,first_tier_value,DE,targeted,2022,0.195,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,AT,targeted,2022,0.223,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,AT,minimum-in-scheme,2022,0.274,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,NL,basic-by-residence,2022,0.291,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,FR,targeted,2022,0.27,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,FR,minimum-in-scheme,2022,0.214,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,SE,targeted,2022,0.237,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,DK,basic-by-residence,2022,0.168,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,DK,targeted,2022,0.192,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,US,targeted,2022,0.156,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,JP,targeted,2022,0.182,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,JP,basic-by-contributions,2022,0.151,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,IT,targeted,2022,0.18,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,IT,minimum-in-scheme,2022,0.202,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,UK,targeted,2022,0.214,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,first_tier_value,UK,basic-by-contributions,2022,0.217,share,139,"table 3.2; rules of the year itself, not of the future"
+pag-2023,accrual_nominal,AT,earnings-related,2022,0.0178,share per year,143,table 3.4
+pag-2023,pay_ceiling,AT,earnings-related,2022,1.51,times average pay,143,table 3.4
+pag-2023,accrual_effective,AT,earnings-related,2022,0.0172,share per year,143,table 3.4
+pag-2023,contribution_rate_accounts,DK,occupational,2022,0.12,share,143,table 3.4
+pag-2023,accrual_effective,DK,occupational,2022,0.0083,share per year,143,"table 3.4; the report says it includes ATP, but 52 years of it give the works pension alone"
+pag-2023,accrual_nominal,FR,basic,2022,0.0116,share per year,143,table 3.4
+pag-2023,pay_ceiling,FR,basic,2022,0.99,times average pay,143,table 3.4
+pag-2023,pay_ceiling,FR,points,2022,7.92,times average pay,143,table 3.4
+pag-2023,accrual_effective,FR,basic,2022,0.0098,share per year,143,table 3.4
+pag-2023,accrual_effective,FR,points,2022,0.0036,share per year,143,table 3.4
+pag-2023,pay_ceiling,DE,earnings-related,2022,1.54,times average pay,143,table 3.4
+pag-2023,accrual_effective,DE,earnings-related,2022,0.0097,share per year,143,table 3.4
+pag-2023,contribution_rate_accounts,IT,earnings-related,2022,0.33,share,143,table 3.4
+pag-2023,pay_ceiling,IT,earnings-related,2022,3.10,times average pay,143,table 3.4
+pag-2023,accrual_effective,IT,earnings-related,2022,0.0155,share per year,143,table 3.4
+pag-2023,accrual_nominal,JP,earnings-related,2022,0.0055,share per year,143,table 3.4
+pag-2023,pay_ceiling,JP,earnings-related,2022,2.39,times average pay,143,table 3.4
+pag-2023,accrual_effective,JP,earnings-related,2022,0.005,share per year,143,table 3.4
+pag-2023,contribution_rate_accounts,NL,occupational,2022,0.186,share,143,table 3.4
+pag-2023,accrual_effective,NL,occupational,2022,0.0095,share per year,143,table 3.4
+pag-2023,contribution_rate_accounts,SE,notional,2022,0.149,share,143,table 3.4
+pag-2023,contribution_rate_accounts,SE,premium,2022,0.023,share,143,table 3.4
+pag-2023,contribution_rate_accounts,SE,occupational,2022,0.045,share,143,table 3.4; varies with pay
+pag-2023,pay_ceiling,SE,notional,2022,1.16,times average pay,143,table 3.4
+pag-2023,pay_ceiling,SE,premium,2022,1.16,times average pay,143,table 3.4
+pag-2023,accrual_effective,SE,notional,2022,0.008,share per year,143,table 3.4
+pag-2023,accrual_effective,SE,premium,2022,0.0016,share per year,143,table 3.4
+pag-2023,accrual_effective,SE,occupational,2022,0.0028,share per year,143,table 3.4
+pag-2023,contribution_rate_accounts,UK,occupational,2022,0.08,share,143,table 3.4
+pag-2023,pay_ceiling,UK,occupational,2022,1.13,times average pay,143,table 3.4
+pag-2023,accrual_effective,UK,occupational,2022,0.0045,share per year,143,table 3.4
+pag-2023,accrual_nominal,US,earnings-related,2022,0.0123,share per year,143,table 3.4; varies with pay
+pag-2023,pay_ceiling,US,earnings-related,2022,2.27,times average pay,143,table 3.4
+pag-2023,accrual_effective,US,earnings-related,2022,0.0087,share per year,143,table 3.4
+pag-2023,contribution_rate_accounts,SE,occupational/above-ceiling,2022,0.3,share,154,"text; on pay above the ceiling of the public pension; that is 1.06 to 1.08 times average pay here, not 1.14, see README.md"
+pag-2023,scheme_age_early,AT,retiring-now/db+min/men,2022,62,years,145,table 3.5
+pag-2023,scheme_age_normal,AT,retiring-now/db+min/men,2022,65,years,145,table 3.5
+pag-2023,scheme_age_normal,AT,retiring-now/db+min/women,2022,60,years,145,table 3.5
+pag-2023,scheme_age_normal,DK,retiring-now/basic+t,2022,67,years,145,table 3.5
+pag-2023,scheme_age_early,DK,retiring-now/fdc+atp,2022,67,years,145,table 3.5
+pag-2023,scheme_age_early,DK,retiring-now/fdc+occ,2022,64,years,145,table 3.5
+pag-2023,scheme_age_early,FR,retiring-now/db+min,2022,62,years,145,table 3.5
+pag-2023,scheme_age_normal,FR,retiring-now/db+min,2022,63.8,years,145,table 3.5
+pag-2023,scheme_age_early,FR,retiring-now/points,2022,55,years,145,table 3.5
+pag-2023,scheme_age_normal,FR,retiring-now/points,2022,64.8,years,145,table 3.5
+pag-2023,scheme_age_early,DE,retiring-now/points,2022,63,years,145,table 3.5
+pag-2023,scheme_age_normal,DE,retiring-now/points,2022,65.8,years,145,table 3.5
+pag-2023,scheme_age_normal,DE,retiring-now/t,2022,65.8,years,145,table 3.5
+pag-2023,scheme_age_early,IT,retiring-now/ndc+db,2022,64,years,145,table 3.5
+pag-2023,scheme_age_normal,IT,retiring-now/ndc+db,2022,64,years,145,table 3.5
+pag-2023,scheme_age_early,JP,retiring-now/basic+db,2022,60,years,145,table 3.5
+pag-2023,scheme_age_normal,JP,retiring-now/basic+db,2022,65,years,145,table 3.5
+pag-2023,scheme_age_normal,NL,retiring-now/basic,2022,66.6,years,145,table 3.5
+pag-2023,scheme_age_normal,SE,retiring-now/basic+t,2022,65,years,145,table 3.5
+pag-2023,scheme_age_early,SE,retiring-now/db+ndc+fdc,2022,62,years,145,table 3.5
+pag-2023,scheme_age_early,SE,retiring-now/fdc+occ,2022,55,years,145,table 3.5
+pag-2023,scheme_age_normal,SE,retiring-now/fdc+occ,2022,65,years,145,table 3.5
+pag-2023,scheme_age_normal,UK,retiring-now/basic+db,2022,66,years,145,table 3.5
+pag-2023,scheme_age_early,US,retiring-now/db,2022,62,years,145,table 3.5
+pag-2023,scheme_age_normal,US,retiring-now/db,2022,66,years,145,table 3.5
+pag-2023,scheme_age_early,AT,starting-work/db+min,2022,62,years,148,table 3.6
+pag-2023,scheme_age_normal,AT,starting-work/db+min,2022,65,years,148,table 3.6
+pag-2023,penalty_early,AT,starting-work/db+min,2022,0.051,share per year,148,table 3.6
+pag-2023,bonus_late,AT,starting-work/db+min,2022,0.042,share per year,148,table 3.6
+pag-2023,scheme_age_normal,DK,starting-work/basic+t,2022,74,years,148,table 3.6
+pag-2023,bonus_late,DK,starting-work/basic+t/low,2022,0.069,share per year,148,table 3.6; depends on years or length
+pag-2023,bonus_late,DK,starting-work/basic+t/high,2022,0.119,share per year,148,table 3.6; depends on years or length
+pag-2023,scheme_age_early,DK,starting-work/fdc+atp,2022,74,years,148,table 3.6
+pag-2023,bonus_late,DK,starting-work/fdc+atp,2022,0.05,share per year,148,table 3.6
+pag-2023,scheme_age_early,DK,starting-work/fdc+occ,2022,71,years,148,table 3.6
+pag-2023,scheme_age_early,FR,starting-work/db+min,2022,64,years,148,table 3.6
+pag-2023,scheme_age_normal,FR,starting-work/db+min,2022,65,years,148,table 3.6
+pag-2023,penalty_early,FR,starting-work/db+min,2022,0.05,share per year,148,table 3.6
+pag-2023,bonus_late,FR,starting-work/db+min,2022,0.05,share per year,148,table 3.6
+pag-2023,scheme_age_early,FR,starting-work/points,2022,57,years,148,table 3.6
+pag-2023,scheme_age_normal,FR,starting-work/points,2022,65,years,148,table 3.6
+pag-2023,bonus_late,FR,starting-work/points,2022,0,share per year,148,table 3.6
+pag-2023,scheme_age_early,DE,starting-work/points,2022,63,years,148,table 3.6
+pag-2023,scheme_age_normal,DE,starting-work/points,2022,67,years,148,table 3.6
+pag-2023,penalty_early,DE,starting-work/points,2022,0.036,share per year,148,table 3.6
+pag-2023,bonus_late,DE,starting-work/points,2022,0.06,share per year,148,table 3.6
+pag-2023,scheme_age_early,IT,starting-work/ndc,2022,68,years,148,table 3.6
+pag-2023,scheme_age_normal,IT,starting-work/ndc,2022,71,years,148,table 3.6
+pag-2023,scheme_age_early,JP,starting-work/basic+db,2022,60,years,148,table 3.6
+pag-2023,scheme_age_normal,JP,starting-work/basic+db,2022,65,years,148,table 3.6
+pag-2023,penalty_early,JP,starting-work/basic+db,2022,0.048,share per year,148,table 3.6
+pag-2023,bonus_late,JP,starting-work/basic+db,2022,0.084,share per year,148,table 3.6
+pag-2023,scheme_age_normal,NL,starting-work/basic,2022,70,years,148,table 3.6
+pag-2023,bonus_late,NL,starting-work/basic,2022,0,share per year,148,table 3.6
+pag-2023,scheme_age_normal,SE,starting-work/t,2022,70,years,148,table 3.6
+pag-2023,bonus_late,SE,starting-work/t,2022,0,share per year,148,table 3.6
+pag-2023,scheme_age_early,SE,starting-work/ndc+fdc,2022,66,years,148,table 3.6
+pag-2023,scheme_age_early,SE,starting-work/fdc+occ,2022,55,years,148,table 3.6
+pag-2023,scheme_age_normal,SE,starting-work/fdc+occ,2022,70,years,148,table 3.6
+pag-2023,scheme_age_normal,UK,starting-work/basic,2022,67,years,148,table 3.6
+pag-2023,bonus_late,UK,starting-work/basic,2022,0.058,share per year,148,table 3.6
+pag-2023,scheme_age_early,UK,starting-work/fdc+occ,2022,57,years,148,table 3.6
+pag-2023,scheme_age_normal,UK,starting-work/fdc+occ,2022,67,years,148,table 3.6
+pag-2023,scheme_age_early,US,starting-work/db,2022,62,years,148,table 3.6
+pag-2023,scheme_age_normal,US,starting-work/db,2022,67,years,148,table 3.6
+pag-2023,penalty_early,US,starting-work/db/low,2022,0.05,share per year,148,table 3.6; depends on years or length
+pag-2023,penalty_early,US,starting-work/db/high,2022,0.067,share per year,148,table 3.6; depends on years or length
+pag-2023,bonus_late,US,starting-work/db,2022,0.08,share per year,148,table 3.6
+pag-2023,assumption_price_growth,OECD,all-countries,2022,0.02,share,150,same in all countries
+pag-2023,assumption_real_pay_growth,OECD,all-countries,2022,0.0125,share,150,same in all countries
+pag-2023,assumption_pay_growth,OECD,all-countries,2022,0.03275,share,150,same in all countries
+pag-2023,assumption_real_discount,OECD,all-countries,2022,0.015,share,150,same in all countries
+pag-2023,assumption_real_return,OECD,all-countries,2022,0.025,share,150,same in all countries
+pag-2023,assumption_annuity_factor,OECD,all-countries,2022,0.9,share,150,same in all countries
+pag-2023,career_start_age,OECD,all-countries,2022,22,years,150,same in all countries
+pag-2023,birth_year,OECD,all-countries,2022,2000,year,150,same in all countries
+pag-service,tax_share_pensioner,DE,mandatory/pay-1/men,2024,0.216,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,DE,average-worker,2024,0.38,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,DE,retiring-now/men,2024,66.2,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,DE,men,2024,83.4,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,DE,men,2065,88,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,DE,retiring-now/women,2024,66.2,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,DE,women,2024,86.5,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,DE,women,2065,90.1,age reached,-,"measure LE, age 65"
+pag-service,tax_share_pensioner,AT,mandatory/pay-1/men,2024,0.207,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,AT,average-worker,2024,0.323,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,AT,retiring-now/men,2024,65,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,AT,men,2024,83.7,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,AT,men,2065,88.1,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,AT,retiring-now/women,2024,60.5,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,AT,women,2024,86.8,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,AT,women,2065,90.6,age reached,-,"measure LE, age 65"
+pag-service,tax_share_pensioner,NL,mandatory/pay-1/men,2024,0.174,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,NL,average-worker,2024,0.357,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,NL,retiring-now/men,2024,67,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,NL,men,2024,84,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,NL,men,2065,88.4,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,NL,retiring-now/women,2024,67,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,NL,women,2024,86.4,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,NL,women,2065,90.1,age reached,-,"measure LE, age 65"
+pag-service,tax_share_pensioner,FR,mandatory/pay-1/men,2024,0.172,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,FR,average-worker,2024,0.331,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,FR,retiring-now/men,2024,64.3,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,FR,men,2024,85.2,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,FR,men,2065,88.9,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,FR,retiring-now/women,2024,64.3,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,FR,women,2024,88.9,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,FR,women,2065,92.5,age reached,-,"measure LE, age 65"
+pag-service,tax_share_pensioner,SE,mandatory/pay-1/men,2024,0.2,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,SE,average-worker,2024,0.231,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,SE,retiring-now/men,2024,66,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,SE,men,2024,84.7,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,SE,men,2065,88.8,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,SE,retiring-now/women,2024,66,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,SE,women,2024,87.3,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,SE,women,2065,90.9,age reached,-,"measure LE, age 65"
+pag-service,tax_share_pensioner,DK,mandatory/pay-1/men,2024,0.321,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,DK,average-worker,2024,0.359,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,DK,retiring-now/men,2024,67,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,DK,men,2024,83.8,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,DK,men,2065,88.1,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,DK,retiring-now/women,2024,67,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,DK,women,2024,86.5,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,DK,women,2065,90,age reached,-,"measure LE, age 65"
+pag-service,tax_share_pensioner,US,mandatory/pay-1/men,2024,0.022,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,US,average-worker,2024,0.244,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,US,retiring-now/men,2024,66.7,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,US,men,2024,83.7,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,US,men,2065,87.9,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,US,retiring-now/women,2024,66.7,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,US,women,2024,86.2,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,US,women,2065,89.6,age reached,-,"measure LE, age 65"
+pag-service,tax_share_pensioner,JP,mandatory/pay-1/men,2024,0.11,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,JP,average-worker,2024,0.234,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,JP,retiring-now/men,2024,65,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,JP,men,2024,85.1,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,JP,men,2065,89.2,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,JP,retiring-now/women,2024,65,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,JP,women,2024,89.9,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,JP,women,2065,94.2,age reached,-,"measure LE, age 65"
+pag-service,tax_share_pensioner,IT,mandatory/pay-1/men,2024,0.221,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,IT,average-worker,2024,0.304,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,IT,retiring-now/men,2024,64.8,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,IT,men,2024,84.8,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,IT,men,2065,88.8,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,IT,retiring-now/women,2024,63.8,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,IT,women,2024,87.9,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,IT,women,2065,91.7,age reached,-,"measure LE, age 65"
+pag-service,tax_share_pensioner,UK,mandatory/pay-1/men,2024,0.09,share,-,measure ATRAEP; tax and contributions
+pag-service,tax_share_worker,UK,average-worker,2024,0.249,share,-,"worked out: ATRAEP plus ATRW, see README.md"
+pag-service,retirement_age_normal,UK,retiring-now/men,2024,66,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,UK,men,2024,83.8,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,UK,men,2065,88.2,age reached,-,"measure LE, age 65"
+pag-service,retirement_age_normal,UK,retiring-now/women,2024,66,years,-,measure CRPLF22; same as the highest normal age in table 3.5
+pag-service,life_expectancy_65,UK,women,2024,86.3,age reached,-,"measure LE, age 65"
+pag-service,life_expectancy_65,UK,women,2065,89.8,age reached,-,"measure LE, age 65"

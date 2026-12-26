@@ -1,0 +1,8 @@
+figure,unit,min,max,about
+basic_pension,own currency a year,10000,300000,full basic pension of one person
+basic_pension_supplement,own currency a year,10000,300000,full supplement to the basic pension for a person living alone; falls with other income
+supplement_free_income,own currency a year,10000,300000,other income of a person living alone that does not lower the supplement
+supplement_withdrawal,share,0,1,how much of each krone above the free income is taken off the supplement; person living alone
+tax_on_pension_returns,share,0,1,tax on the yearly return of pension savings
+income_base_amount,own currency a year,40000,120000,Swedish amount that follows pay; limits on insured pay are multiples of it
+pay_ceiling_base_amounts,income base amounts,1,20,limit on insured pay as a multiple of the income base amount

@@ -1,0 +1,919 @@
+doc,figure,place,variant,about,value,unit,page,note
+ecb-exr,exchange_rate_euro,DK,average,1999,7.4355177606178,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2000,7.4538168627451,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2001,7.4520665354331,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2002,7.430517254902,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2003,7.4306929411765,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2004,7.4398625482625,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2005,7.4518459143969,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2006,7.4590952941177,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2007,7.4506458823529,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2008,7.45599375,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2009,7.446240234375,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2010,7.4472965116279,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2011,7.4506470817121,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2012,7.443683984375,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2013,7.4579239215686,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2014,7.4548239215686,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2015,7.4586953125,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2016,7.4451887159533,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2017,7.4386290196078,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2018,7.4531678431373,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2019,7.4660639215686,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2020,7.454213618677,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2021,7.4370282945737,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2022,7.4395642023346,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2023,7.4509352941177,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2024,7.458913671875,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,average,2025,7.4633949019608,own currency per euro,-,EXR.A.DKK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,DK,end-of-year,1999,7.4433,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2000,7.4631,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2001,7.4365,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2002,7.4288,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2003,7.445,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2004,7.4388,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2005,7.4605,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2006,7.456,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2007,7.4583,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2008,7.4506,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2009,7.4418,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2010,7.4535,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2011,7.4342,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2012,7.461,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2013,7.4593,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2014,7.4453,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2015,7.4626,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2016,7.4344,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2017,7.4449,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2018,7.4673,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2019,7.4715,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2020,7.4409,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2021,7.4364,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2022,7.4365,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2023,7.4529,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2024,7.4578,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,DK,end-of-year,2025,7.4689,own currency per euro,-,EXR.A.DKK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,average,1999,0.6587353281853,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2000,0.6094776470588,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2001,0.621874015748,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2002,0.628831372549,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2003,0.6919933333333,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2004,0.6786586872587,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2005,0.6837963035019,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2006,0.6817303921569,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2007,0.6843367843137,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2008,0.7962845703125,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2009,0.8909395703125,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2010,0.8578439147287,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2011,0.8678844357977,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2012,0.8108705859375,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2013,0.849255254902,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2014,0.8061203137255,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2015,0.725835390625,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2016,0.81948307393,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2017,0.8766743529412,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2018,0.8847057647059,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2019,0.8777705882353,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2020,0.8897040856031,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2021,0.8596035658915,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2022,0.8527608560311,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2023,0.8697865098039,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2024,0.8466166015625,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,average,2025,0.8567923137255,own currency per euro,-,EXR.A.GBP.EUR.SP00.A
+ecb-exr,exchange_rate_euro,UK,end-of-year,1999,0.6217,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2000,0.6241,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2001,0.6085,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2002,0.6505,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2003,0.7048,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2004,0.70505,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2005,0.6853,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2006,0.6715,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2007,0.73335,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2008,0.9525,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2009,0.8881,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2010,0.86075,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2011,0.8353,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2012,0.8161,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2013,0.8337,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2014,0.7789,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2015,0.73395,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2016,0.85618,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2017,0.88723,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2018,0.89453,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2019,0.8508,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2020,0.89903,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2021,0.84028,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2022,0.88693,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2023,0.86905,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2024,0.82918,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,UK,end-of-year,2025,0.8726,own currency per euro,-,EXR.A.GBP.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,average,1999,121.3170656370656,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2000,99.4748235294118,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2001,108.6823622047245,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2002,118.0625490196078,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2003,130.9712156862746,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2004,134.4445945945946,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2005,136.8491828793774,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2006,146.0153333333334,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2007,161.2526274509804,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2008,152.4540624999998,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2009,130.3366015625,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2010,116.2385658914729,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2011,110.9585992217899,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2012,102.491875,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2013,129.6626666666666,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2014,140.3061176470589,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2015,134.3140234375001,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2016,120.1966536964981,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2017,126.7111764705882,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2018,130.3958823529412,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2019,122.0057647058824,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2020,121.8457587548639,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2021,129.8767054263566,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2022,138.027392996109,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2023,151.9902745098038,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2024,163.8519140625,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,average,2025,169.0434509803921,own currency per euro,-,EXR.A.JPY.EUR.SP00.A
+ecb-exr,exchange_rate_euro,JP,end-of-year,1999,102.73,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2000,106.92,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2001,115.33,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2002,124.39,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2003,135.05,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2004,139.65,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2005,138.9,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2006,156.93,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2007,164.93,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2008,126.14,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2009,133.16,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2010,108.65,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2011,100.2,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2012,113.61,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2013,144.72,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2014,145.23,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2015,131.07,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2016,123.4,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2017,135.01,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2018,125.85,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2019,121.94,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2020,126.49,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2021,130.38,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2022,140.66,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2023,156.33,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2024,163.06,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,JP,end-of-year,2025,184.09,own currency per euro,-,EXR.A.JPY.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,average,1999,8.807522007722,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2000,8.4451882352941,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2001,9.2551106299213,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2002,9.161071372549,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2003,9.1242266666667,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2004,9.1243480694981,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2005,9.282193385214,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2006,9.2543866666667,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2007,9.2501074509804,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2008,9.6152375,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2009,10.619054296875,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2010,9.537265503876,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2011,9.0298447470817,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2012,8.704066015625,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2013,8.6515376470588,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2014,9.0985243137255,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2015,9.3534609375,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2016,9.4689007782101,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2017,9.6350929411765,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2018,10.2582584313725,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2019,10.5890807843137,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2020,10.484753307393,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2021,10.1464631782946,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2022,10.6295750972763,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2023,11.4787584313725,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2024,11.432519140625,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,average,2025,11.0663058823529,own currency per euro,-,EXR.A.SEK.EUR.SP00.A
+ecb-exr,exchange_rate_euro,SE,end-of-year,1999,8.5625,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2000,8.8313,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2001,9.3012,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2002,9.1528,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2003,9.08,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2004,9.0206,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2005,9.3885,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2006,9.0404,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2007,9.4415,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2008,10.87,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2009,10.252,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2010,8.9655,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2011,8.912,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2012,8.582,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2013,8.8591,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2014,9.393,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2015,9.1895,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2016,9.5525,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2017,9.8438,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2018,10.2548,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2019,10.4468,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2020,10.0343,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2021,10.2503,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2022,11.1218,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2023,11.096,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2024,11.459,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,SE,end-of-year,2025,10.8215,own currency per euro,-,EXR.A.SEK.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,average,1999,1.0657764478764,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2000,0.9236125490196,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2001,0.8956295275591,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2002,0.9455737254902,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2003,1.1311603921569,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2004,1.2439023166023,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2005,1.2440902723735,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2006,1.2555988235294,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2007,1.3704780392157,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2008,1.47075546875,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2009,1.394782421875,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2010,1.3257166666667,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2011,1.3919552529183,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2012,1.284788671875,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2013,1.3281180392157,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2014,1.3285007843137,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2015,1.109512890625,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2016,1.1069031128405,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2017,1.1296811764706,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2018,1.1809545098039,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2019,1.1194745098039,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2020,1.1421961089494,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2021,1.1827403100775,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2022,1.0530486381323,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2023,1.081268627451,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2024,1.08238046875,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,average,2025,1.1299831372549,own currency per euro,-,EXR.A.USD.EUR.SP00.A
+ecb-exr,exchange_rate_euro,US,end-of-year,1999,1.0046,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2000,0.9305,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2001,0.8813,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2002,1.0487,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2003,1.263,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2004,1.3621,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2005,1.1797,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2006,1.317,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2007,1.4721,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2008,1.3917,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2009,1.4406,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2010,1.3362,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2011,1.2939,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2012,1.3194,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2013,1.3791,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2014,1.2141,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2015,1.0887,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2016,1.0541,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2017,1.1993,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2018,1.145,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2019,1.1234,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2020,1.2271,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2021,1.1326,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2022,1.0666,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2023,1.105,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2024,1.0389,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+ecb-exr,exchange_rate_euro,US,end-of-year,2025,1.175,own currency per euro,-,EXR.A.USD.EUR.SP00.E
+eurostat-ppp,ppp_household,DE,EU27-is-1,1999,1.11046,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2000,1.11107,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2001,1.10709,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2002,1.10585,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2003,1.09662,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2004,1.07994,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2005,1.07314,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2006,1.06919,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2007,1.06161,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2008,1.05878,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2009,1.06906,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2010,1.06111,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2011,1.04891,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2012,1.04903,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2013,1.06118,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2014,1.05974,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2015,1.06995,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2016,1.07068,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2017,1.0652,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2018,1.05699,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2019,1.06961,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2020,1.06811,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2021,1.07123,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2022,1.08323,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2023,1.08908,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2024,1.08653,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DE,EU27-is-1,2025,1.06936,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,1999,1.08842,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2000,1.07131,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2001,1.09519,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2002,1.08296,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2003,1.06268,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2004,1.06191,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2005,1.04907,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2006,1.0455,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2007,1.04691,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2008,1.05346,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2009,1.0676,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2010,1.06647,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2011,1.07447,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2012,1.08041,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2013,1.08495,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2014,1.09335,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2015,1.09249,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2016,1.10394,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2017,1.11625,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2018,1.1206,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2019,1.1314,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2020,1.11625,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2021,1.08429,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2022,1.07829,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2023,1.11143,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2024,1.12734,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,AT,EU27-is-1,2025,1.12758,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,1999,1.06897,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2000,1.04901,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2001,1.07029,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2002,1.07068,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2003,1.10167,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2004,1.08217,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2005,1.06864,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2006,1.05946,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2007,1.04412,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2008,1.04878,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2009,1.0789,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2010,1.09677,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2011,1.1097,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2012,1.11439,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2013,1.12007,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2014,1.14001,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2015,1.14126,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2016,1.15823,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2017,1.14757,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2018,1.1426,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2019,1.16992,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2020,1.16042,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2021,1.15408,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2022,1.14104,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2023,1.15347,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2024,1.1436,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,NL,EU27-is-1,2025,1.16231,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,1999,1.13323,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2000,1.103,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2001,1.07849,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2002,1.07543,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2003,1.10977,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2004,1.12066,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2005,1.09816,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2006,1.10461,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2007,1.10414,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2008,1.11769,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2009,1.12312,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2010,1.11712,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2011,1.11466,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2012,1.11916,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2013,1.10508,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2014,1.11129,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2015,1.12008,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2016,1.12397,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2017,1.13005,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2018,1.13834,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2019,1.13349,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2020,1.12841,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2021,1.14267,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2022,1.12093,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2023,1.11769,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2024,1.12552,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,FR,EU27-is-1,2025,1.11835,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,1999,11.224,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2000,10.9979,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2001,11.2612,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2002,11.3736,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2003,11.5023,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2004,11.3198,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2005,11.2624,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2006,11.0412,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2007,10.7859,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2008,10.7842,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2009,11.2251,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2010,11.3869,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2011,11.3982,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2012,11.3131,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2013,11.6166,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2014,11.7955,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2015,11.9483,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2016,12.371,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2017,12.6408,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2018,12.8229,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2019,13.032,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2020,13.0769,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2021,13.0487,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2022,13.034,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2023,13.2195,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2024,13.4572,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,SE,EU27-is-1,2025,13.5419,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,1999,10.5146,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2000,10.504,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2001,10.825,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2002,10.7855,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2003,10.8533,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2004,10.6695,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2005,10.7153,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2006,10.5491,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2007,10.3218,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2008,10.3235,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2009,10.4501,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2010,10.4364,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2011,10.5577,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2012,10.6151,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2013,10.6025,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2014,10.709,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2015,10.65,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2016,10.8772,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2017,10.6431,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2018,10.5305,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2019,10.7007,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2020,10.6211,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2021,10.4658,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2022,10.8771,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2023,10.8937,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2024,10.5608,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,DK,EU27-is-1,2025,10.5829,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,1999,1.17307,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2000,1.17939,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2001,1.18363,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2002,1.18767,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2003,1.18099,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2004,1.18783,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2005,1.18199,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2006,1.19062,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2007,1.19224,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2008,1.2081,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2009,1.23728,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2010,1.24417,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2011,1.26288,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2012,1.26252,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2013,1.28341,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2014,1.29308,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2015,1.2847,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2016,1.32694,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2017,1.33309,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2018,1.35492,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2019,1.40472,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2020,1.42486,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2021,1.4434,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2022,1.50697,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2023,1.55222,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2024,1.55093,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,US,EU27-is-1,2025,1.50621,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,1999,218.925,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2000,208.504,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2001,202.407,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2002,193.679,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2003,183.555,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2004,179.094,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2005,168.949,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2006,163.604,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2007,159.188,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2008,155.918,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2009,154.718,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2010,150.585,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2011,146.624,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2012,142.241,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2013,136.799,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2014,141.181,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2015,139.984,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2016,152.504,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2017,154.616,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2018,154.892,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2019,163.03,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2020,160.993,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2021,157.972,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2022,156.24,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2023,153.966,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2024,154.139,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,JP,EU27-is-1,2025,155.646,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,1999,0.991194,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2000,1.00155,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2001,1.02149,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2002,1.04246,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2003,1.03921,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2004,1.05781,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2005,1.05346,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2006,1.04847,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2007,1.04441,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2008,1.02326,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2009,1.03302,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2010,1.01912,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2011,1.0349,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2012,1.04678,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2013,1.05178,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2014,1.06717,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2015,1.06437,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2016,1.04318,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2017,1.03651,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2018,1.03214,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2019,1.0155,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2020,1.01613,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2021,1.00958,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2022,0.994564,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2023,0.977852,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2024,0.974924,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,IT,EU27-is-1,2025,0.980103,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,1999,0.948059,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2000,0.916869,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2001,0.894706,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2002,0.907304,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2003,0.897781,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2004,0.882374,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2005,0.901691,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2006,0.892588,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2007,0.90465,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2008,0.922286,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2009,0.967786,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2010,0.968362,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2011,0.982079,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2012,0.993824,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2013,1.01755,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2014,1.03248,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2015,1.03512,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2016,1.04629,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2017,1.04868,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2018,1.05762,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2019,1.06065,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2020,1.06947,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2021,1.06167,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2022,1.04807,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2023,1.04594,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2024,1.05182,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,UK,EU27-is-1,2025,1.07476,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,1999,1.04188,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2000,1.03577,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2001,1.03528,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2002,1.03596,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2003,1.04209,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2004,1.04515,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2005,1.03679,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2006,1.03597,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2007,1.03697,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2008,1.03678,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2009,1.04975,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2010,1.04525,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2011,1.04681,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2012,1.04957,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2013,1.04832,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2014,1.05104,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2015,1.05284,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2016,1.05401,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2017,1.0524,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2018,1.05356,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2019,1.0551,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2020,1.05736,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2021,1.05308,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2022,1.04978,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2023,1.04376,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2024,1.04247,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA20,EU27-is-1,2025,1.03595,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,1999,1.03773,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2000,1.03147,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2001,1.03098,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2002,1.0314,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2003,1.03722,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2004,1.04018,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2005,1.03164,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2006,1.03113,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2007,1.0318,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2008,1.03192,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2009,1.04522,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2010,1.04058,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2011,1.0418,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2012,1.04417,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2013,1.04305,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2014,1.04535,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2015,1.04706,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2016,1.04813,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2017,1.04666,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2018,1.04781,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2019,1.0494,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2020,1.05156,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2021,1.04703,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2022,1.04396,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2023,1.03811,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2024,1.03678,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_household,EA21,EU27-is-1,2025,1.03061,own currency per EU euro,-,category E011
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,1999,1.11945,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2000,1.11868,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2001,1.11536,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2002,1.11166,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2003,1.08599,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2004,1.07124,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2005,1.06415,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2006,1.06078,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2007,1.05076,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2008,1.04741,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2009,1.05904,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2010,1.05116,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2011,1.04239,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2012,1.04486,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2013,1.05514,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2014,1.05677,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2015,1.06783,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2016,1.06512,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2017,1.06429,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2018,1.0614,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2019,1.07573,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2020,1.07871,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2021,1.08106,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2022,1.08907,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2023,1.09692,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2024,1.09386,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DE,EU27-is-1,2025,1.08252,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,1999,1.1243,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2000,1.10725,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2001,1.12859,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2002,1.11556,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2003,1.0924,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2004,1.08829,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2005,1.07608,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2006,1.07439,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2007,1.09227,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2008,1.09753,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2009,1.11303,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2010,1.11383,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2011,1.1224,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2012,1.12454,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2013,1.1231,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2014,1.13667,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2015,1.14025,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2016,1.15172,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2017,1.16431,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2018,1.17078,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2019,1.18163,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2020,1.18772,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2021,1.15347,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2022,1.13978,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2023,1.1759,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2024,1.19091,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,AT,EU27-is-1,2025,1.19263,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,1999,1.06547,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2000,1.04533,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2001,1.06573,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2002,1.06851,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2003,1.10875,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2004,1.09255,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2005,1.07811,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2006,1.07262,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2007,1.06635,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2008,1.06866,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2009,1.09864,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2010,1.14532,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2011,1.14895,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2012,1.14943,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2013,1.15118,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2014,1.16512,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2015,1.16495,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2016,1.18653,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2017,1.17681,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2018,1.17605,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2019,1.2079,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2020,1.20827,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2021,1.20556,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2022,1.18836,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2023,1.19688,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2024,1.19357,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,NL,EU27-is-1,2025,1.20813,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,1999,1.12296,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2000,1.09794,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2001,1.07701,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2002,1.07497,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2003,1.11072,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2004,1.12609,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2005,1.10347,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2006,1.11111,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2007,1.11099,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2008,1.12033,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2009,1.12595,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2010,1.12063,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2011,1.11801,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2012,1.12255,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2013,1.1007,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2014,1.10429,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2015,1.10533,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2016,1.10196,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2017,1.10567,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2018,1.10848,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2019,1.09549,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2020,1.08773,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2021,1.10311,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2022,1.09171,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2023,1.09213,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2024,1.09159,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,FR,EU27-is-1,2025,1.08155,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,1999,11.6402,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2000,11.4571,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2001,11.7637,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2002,11.8949,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2003,12.0228,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2004,11.8938,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2005,11.8437,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2006,11.6335,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2007,11.4305,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2008,11.4013,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2009,11.7756,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2010,12.1206,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2011,12.129,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2012,12.0724,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2013,12.5041,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2014,12.6603,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2015,12.8128,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2016,13.2979,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2017,13.4887,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2018,13.7241,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2019,13.88,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2020,14.023,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2021,13.8717,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2022,13.9632,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2023,14.2194,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2024,14.4148,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,SE,EU27-is-1,2025,14.2995,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,1999,10.8603,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2000,10.8624,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2001,11.1028,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2002,11.0501,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2003,11.1695,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2004,11.0791,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2005,11.1017,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2006,10.9102,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2007,10.5869,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2008,10.5817,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2009,10.6869,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2010,10.632,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2011,10.6252,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2012,10.7651,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2013,10.6885,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2014,10.756,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2015,10.7024,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2016,10.8698,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2017,10.6648,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2018,10.6018,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2019,10.7101,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2020,10.6601,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2021,10.527,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2022,10.852,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2023,10.8852,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2024,10.6283,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,DK,EU27-is-1,2025,10.6491,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,1999,1.21761,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2000,1.26548,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2001,1.26977,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2002,1.31259,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2003,1.28129,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2004,1.28885,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2005,1.25823,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2006,1.26451,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2007,1.27069,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2008,1.28171,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2009,1.29086,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2010,1.31101,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2011,1.31626,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2012,1.33843,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2013,1.36275,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2014,1.36646,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2015,1.36504,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2016,1.41231,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2017,1.41974,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2018,1.43341,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2019,1.50217,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2020,1.53727,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2021,1.55878,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2022,1.62391,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2023,1.65914,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2024,1.6551,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,US,EU27-is-1,2025,1.62056,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,1999,208.896,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2000,203.229,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2001,197.342,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2002,192.33,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2003,179.474,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2004,174.787,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2005,162.514,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2006,158.799,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2007,154.787,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2008,152.633,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2009,150.454,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2010,148.003,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2011,143.604,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2012,141.095,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2013,134.804,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2014,138.111,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2015,137.566,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2016,150.283,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2017,149.65,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2018,148.807,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2019,155.906,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2020,155.052,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2021,152.617,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2022,151.185,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2023,148.223,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2024,148.423,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,JP,EU27-is-1,2025,150.067,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,1999,1.02055,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2000,1.02792,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2001,1.04495,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2002,1.06575,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2003,1.06715,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2004,1.08129,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2005,1.0796,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2006,1.07045,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2007,1.05968,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2008,1.03823,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2009,1.04884,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2010,1.02409,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2011,1.03498,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2012,1.04413,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2013,1.0522,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2014,1.06816,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2015,1.06677,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2016,1.05265,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2017,1.04669,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2018,1.04302,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2019,1.02867,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2020,1.02491,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2021,1.02191,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2022,0.999657,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2023,0.981518,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2024,0.976742,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,IT,EU27-is-1,2025,0.979079,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,1999,0.922405,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2000,0.894585,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2001,0.877028,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2002,0.886065,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2003,0.885468,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2004,0.869306,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2005,0.895181,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2006,0.897444,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2007,0.915833,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2008,0.932213,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2009,0.970462,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2010,0.974392,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2011,0.984955,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2012,0.993853,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2013,1.02281,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2014,1.03747,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2015,1.03981,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2016,1.06203,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2017,1.06478,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2018,1.08084,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2019,1.09935,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2020,1.08889,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2021,1.11095,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2022,1.08031,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2023,1.07178,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2024,1.07923,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,UK,EU27-is-1,2025,1.112,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,1999,1.04855,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2000,1.0415,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2001,1.04125,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2002,1.04169,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2003,1.04687,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2004,1.04948,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2005,1.04164,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2006,1.04068,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2007,1.04191,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2008,1.04124,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2009,1.05417,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2010,1.05114,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2011,1.05144,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2012,1.05314,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2013,1.05049,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2014,1.05334,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2015,1.05485,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2016,1.05545,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2017,1.05474,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2018,1.05659,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2019,1.05843,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2020,1.06179,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2021,1.05875,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2022,1.05342,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2023,1.0499,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2024,1.04763,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA20,EU27-is-1,2025,1.04154,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,1999,1.04359,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2000,1.03658,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2001,1.03634,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2002,1.03661,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2003,1.04137,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2004,1.04387,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2005,1.03595,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2006,1.03528,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2007,1.03621,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2008,1.03573,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2009,1.04901,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2010,1.04573,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2011,1.04577,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2012,1.04716,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2013,1.04461,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2014,1.04708,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2015,1.04854,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2016,1.04913,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2017,1.04859,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2018,1.05042,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2019,1.05232,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2020,1.05565,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2021,1.0523,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2022,1.04737,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2023,1.0439,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2024,1.04166,own currency per EU euro,-,category A01
+eurostat-ppp,ppp_actual_consumption,EA21,EU27-is-1,2025,1.03582,own currency per EU euro,-,category A01

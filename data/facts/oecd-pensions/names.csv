@@ -1,0 +1,27 @@
+figure,unit,min,max,about
+replacement_gross,share,0,1.5,first pension after a full career as a share of the last pay; both before taxes and contributions
+replacement_net,share,0,1.5,the same after taxes and contributions of the pensioner and of the worker
+pension_wealth_gross,years of pay,0,40,value at retirement of all pensions still to come; divided by one year of own pay before taxes
+pension_wealth_net,years of pay,0,40,the same after taxes and contributions
+retirement_age_normal,years,55,80,age at which a full career from 22 gives a pension without deductions in every scheme together
+scheme_age_normal,years,55,80,the same for one scheme of the country
+scheme_age_early,years,50,80,first age at which the scheme pays; usually with deductions
+penalty_early,share per year,0,0.15,lasting deduction for each year of retiring early
+bonus_late,share per year,0,0.15,lasting addition for each year of retiring late
+accrual_nominal,share per year,0,0.05,pension earned per year as a share of insured pay; by the rules of the scheme
+accrual_effective,share per year,0,0.05,what a man on average pay earns per year in the OECD's calculation; share of pay
+contribution_rate_accounts,share,0,0.5,contribution paid into a personal account; saved or notional
+pay_ceiling,times average pay,0,20,highest insured pay
+first_tier_value,share,0,1,basic or minimum benefit for new pensioners as a share of average pay before taxes
+average_pay,own currency a year,1000,100000000,average full-time pay before taxes used by the OECD (average worker; sectors B to N)
+life_expectancy_65,age reached,75,100,average age reached by people who are 65 in that year
+assumption_price_growth,share,0,0.1,prices per year; the same in all countries
+assumption_real_pay_growth,share,0,0.1,pay per year above prices
+assumption_pay_growth,share,0,0.1,pay per year including prices
+assumption_real_return,share,0,0.1,return on savings above prices after costs
+assumption_real_discount,share,0,0.1,interest above prices used to turn savings and later pensions into one value
+assumption_annuity_factor,share,0,1,part of the savings that is turned into a pension; the rest covers costs and fees
+career_start_age,years,15,30,age at which the career starts
+birth_year,year,1950,2050,year of birth of the model worker
+tax_share_pensioner,share,0,0.6,income tax and contributions of a pensioner who worked a full career on average pay; share of the pension
+tax_share_worker,share,0,0.6,income tax and contributions paid by a worker on average pay; share of pay

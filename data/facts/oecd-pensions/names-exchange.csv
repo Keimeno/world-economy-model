@@ -1,0 +1,4 @@
+figure,unit,min,max,about
+exchange_rate_euro,own currency per euro,0.4,250,reference rate of the European Central Bank; average of the year or rate at its end
+ppp_household,own currency per EU euro,0.3,300,money that buys what 1 euro buys on average in the EU; spending of households on consumption
+ppp_actual_consumption,own currency per EU euro,0.3,300,the same including what the state provides to persons such as schools and health care

@@ -1,0 +1,30 @@
+{
+  "about": [
+    "Benefits, contributions of low pay and child allowances of 2024, only what benefits-trial.mjs needs to explain ZEW's example households. Not a full law file for the calculator.",
+    "Lists by number of people or children start with one. page: page of the PDF as tools/source.mjs counts it. Statutes were read in the version in force on 26 December 2026, not in the version of 2024;",
+    "they are used here only for rules whose amounts stand in the sources of 2021 to 2024 or are repeated by the fit."
+  ],
+  "standardRate": { "single": 563, "partner": 506, "child6to13": 390, "unit": "euros a month", "source": "https://dserver.bundestag.de/brd/2023/0454-23.pdf", "page": 8 },
+  "extraNeedLoneParent": { "byChildren": [0.12, 0.36], "unit": "share of the standard rate", "about": "one child from 7, two under 16",
+    "source": "https://www.bmbfsfj.bund.de/resource/blob/178442/d66f5babac13f4cf5f8106a670a16b38/einleger-leistungen-fuer-alleinerziehende-2024-data.pdf", "page": 1 },
+  "payKept": { "free": 100, "steps": [[520, 0.2], [1000, 0.3], [1200, 0.1]], "lastStepWithChild": 1500, "unit": "euros a month",
+    "source": "https://www.gesetze-im-internet.de/sgb_2/__11b.html", "page": 1 },
+  "childBenefit": { "value": 250, "unit": "euros a month",
+    "source": "https://www.bmbfsfj.bund.de/resource/blob/178442/d66f5babac13f4cf5f8106a670a16b38/einleger-leistungen-fuer-alleinerziehende-2024-data.pdf", "page": 2 },
+  "maintenanceAdvance": { "child6to11": 301, "unit": "euros a month",
+    "source": "https://www.bmbfsfj.bund.de/resource/blob/178442/d66f5babac13f4cf5f8106a670a16b38/einleger-leistungen-fuer-alleinerziehende-2024-data.pdf", "page": 2 },
+  "childSupplement": { "highest": 292, "falls": 0.45, "unit": "euros a month",
+    "source": "https://www.bmbfsfj.bund.de/resource/blob/178442/d66f5babac13f4cf5f8106a670a16b38/einleger-leistungen-fuer-alleinerziehende-2024-data.pdf", "page": 2 },
+  "parentsShareOfRent": { "lone": [0.77, 0.63], "couple": [0.83, 0.71], "unit": "share", "source": "https://www.arbeitsagentur.de/datei/fw-bkgg_ba013284.pdf", "page": 42 },
+  "childAllowance": { "eachParent": 3306, "careEachParent": 1464, "unit": "euros a year", "about": "care and education: section 32 (6) EStG, today's version",
+    "source": "https://www.recht.bund.de/bgbl/1/2024/386/regelungstext.pdf?__blob=publicationFile&v=2", "page": 1 },
+  "loneParentAllowance": { "firstChild": 4260, "eachFurther": 240, "unit": "euros a year",
+    "source": "https://www.bmbfsfj.bund.de/resource/blob/178442/d66f5babac13f4cf5f8106a670a16b38/einleger-leistungen-fuer-alleinerziehende-2024-data.pdf", "page": 3 },
+  "rentCap": { "byPeople": [438, 530, 631, 736], "unit": "euros a month", "about": "rent level III, 2022 to 2024", "source": "https://dserver.bundestag.de/brd/2021/0270-21.pdf", "page": 8 },
+  "heatingRelief": { "byPeople": [110.4, 142.6, 170.2, 197.8], "unit": "euros a month", "source": "https://dserver.bundestag.de/btd/20/039/2003936.pdf", "page": 8 },
+  "climatePart": { "byPeople": [19.2, 24.8, 29.6, 34.4], "unit": "euros a month", "source": "https://dserver.bundestag.de/btd/20/039/2003936.pdf", "page": 8 },
+  "housingFormula": { "byPeople": [[4e-2, 4.991e-4, 4.62e-5], [3e-2, 3.716e-4, 3.45e-5], [2e-2, 3.035e-4, 2.78e-5], [1e-2, 2.251e-4, 2e-5]], "factor": 1.15, "least": 10,
+    "about": "a, b, c; page 13 has the steps; under 10 euros nothing is paid (section 21 WoGG)", "source": "https://dserver.bundestag.de/btd/20/039/2003936.pdf", "page": 12 },
+  "housingIncome": { "offForEach": 0.1, "loneParentOff": 1320, "about": "10% off for income tax, for health and care, for pension insurance, each only if it is paid (section 16); 1320 a year (section 17)",
+    "source": "https://www.gesetze-im-internet.de/wogg/__16.html", "page": 1 }
+}
