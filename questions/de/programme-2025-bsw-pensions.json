@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "id": "DE-programme-2025-bsw-pensions",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2060,
+  "changes": [
+    {
+      "lever": "pension_level_floor",
+      "place": "DE",
+      "from": 0.48,
+      "to": 0.75,
+      "unit": "share",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    },
+    {
+      "lever": "early_full_pension_age",
+      "place": "DE",
+      "from": 64.66666666666667,
+      "to": 63,
+      "unit": "years",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    },
+    {
+      "lever": "pension_covers_civil_servants",
+      "place": "DE",
+      "from": 0,
+      "to": 1,
+      "unit": "yes or no",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    },
+    {
+      "lever": "pension_covers_self_employed",
+      "place": "DE",
+      "from": 0,
+      "to": 1,
+      "unit": "yes or no",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    },
+    {
+      "lever": "pension_sustainability_weight",
+      "place": "DE",
+      "from": 0.25,
+      "to": 0,
+      "unit": "share",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    }
+  ],
+  "question": "What would the plans of BSW for the election of 2025 change for pensions, as two blind readers understood them?",
+  "sources": {
+    "programme": {
+      "what": "BSW, programme for the federal election of February 2025, pages 15, 23 of the file",
+      "published": "2025",
+      "url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf"
+    }
+  }
+}

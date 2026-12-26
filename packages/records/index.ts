@@ -230,7 +230,7 @@ function* readRows<Column extends string>(folder: string, pattern: string, colum
 }
 
 /** The cells of one line, or undefined if its quotes do not add up. Commas count as text inside quotes, and two quotes there stand for one. */
-export function readLine(line: string): string[] | undefined {
+function readLine(line: string): string[] | undefined {
   const cell = /(?:"((?:[^"]|"")*)"|([^",]*))(,|$)/y, cells: string[] = [];
   for (;;) {
     const hit = cell.exec(line);

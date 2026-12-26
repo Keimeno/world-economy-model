@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { join, readRows, type Row, type Verdict } from "./readings.ts";
+import { ends, join, readRows, type Point, type Row, type Verdict } from "./readings.ts";
 
 const row = (lever: string, low: number | string, middle = low, high = low): Row =>
   ({ lever, low, middle, high, kind: "number", starts: "not given", condition: "", page: 3, quote: "some words", reason: "" });
@@ -41,7 +41,25 @@ describe("a table of readings", () => {
       [{ lever: "rate", low: 0.1, middle: 0.2, high: "none", kind: "words", starts: "2026", condition: "in steps, later", page: 7, quote: `so, "bald"`, reason: "why" }]);
   });
   it("refuses other columns and broken lines", () => {
-    assert.throws(() => readRows("lever,low\n"), /the columns have to be/);
-    assert.throws(() => readRows(`${HEAD}rate,1,2\n`), /line 2 does not have 10 cells/);
+    assert.throws(() => readRows("lever,low\nrate,1\n"), /the columns have to be/);
+    assert.throws(() => readRows(`${HEAD}rate,1,2\n`), /line 2 names no lever, page or quote/);
+  });
+});
+
+describe("the ends of a vague text", () => {
+  const VALUES = { low: 1, middle: 2, high: 4 };
+  const value = (point: Point): number => VALUES[point];
+  it("takes for each change the reading that is worth least or most, whichever way it works", () => {
+    const { least, middle, most } = ends(["gives", "takes"], ({ gives, takes }) => 10 * value(gives) - value(takes));
+    assert.deepEqual([least.worth, middle, most.worth], [6, 18, 39]);
+    assert.deepEqual([least.points, most.points], [{ gives: "low", takes: "high" }, { gives: "high", takes: "low" }]);
+  });
+  it("stays in the middle where the ends make no difference, and without any change", () => {
+    assert.deepEqual(ends(["still"], () => 7), { least: { worth: 7, points: { still: "middle" } }, middle: 7, most: { worth: 7, points: { still: "middle" } } });
+    assert.equal(ends([], () => 3).most.worth, 3);
+  });
+  it("finds an end that lies in the middle", () => {
+    const { most } = ends(["peak"], ({ peak }) => (peak === "middle" ? 5 : 1));
+    assert.deepEqual([most.worth, most.points], [5, { peak: "middle" }]);
   });
 });

@@ -1,0 +1,164 @@
+// Party programmes as two blind readers turned them into changes. Joins the readings and hands them to the calculators that exist: money of the state
+// (tax-money.ts), households, pensions. Rules, fixed beforehand: questions/programmes/RULES.md.
+import { readFileSync } from "node:fs";
+import { join, readRows, type Dropped, type Joined, type Point, type Verdict } from "../../packages/questions/readings.ts";
+import { readTable, type CheckedChange } from "../../packages/questions/index.ts";
+import type { Sources } from "./forecast.ts";
+import { householdOf, monthOf, plannedRules, type Home } from "./households.ts";
+import { LEVERS } from "./levers/index.ts";
+import type { Setting } from "./levers/types.ts";
+import { middleDraw, uncertainInputs } from "./uncertain.ts";
+import { modelFor, settingOn } from "./what-if.ts";
+
+const FOLDER = new URL("../../questions/programmes/readings/", import.meta.url);
+/** By the alphabet, as every page shows them. */
+export const PARTIES = { "afd": "AfD", "bsw": "BSW", "cdu-csu": "CDU/CSU", "die-linke": "Die Linke", "fdp": "FDP", "gruene": "Grüne", "spd": "SPD" } as const;
+export type Party = keyof typeof PARTIES;
+
+/** Another promise about public money, in the words of the first reader; `both`: the second one named something on the same page as well. */
+export type Other = { readonly what: string; readonly page: string; readonly both: boolean };
+export type Programme = { readonly party: Party; readonly changes: readonly Joined[]; readonly dropped: readonly Dropped[]; readonly others: readonly Other[] };
+
+export function programmeOf(party: Party): Programme {
+  const text = (file: string) => readFileSync(new URL(file, FOLDER), "utf8");
+  const third = readTable(text("third.csv")).filter((row) => row.party === party).map((row): Verdict => ({
+    lever: row.lever!, supported: row.supported === "yes", low: value(row.low!), middle: value(row.middle!), high: value(row.high!), reason: row.reason!,
+  }));
+  const [first, second] = [readTable(text(`${party}-1-others.csv`)), readTable(text(`${party}-2-others.csv`))];
+  const others = first.map(({ what, page }): Other => ({ what: what!, page: page!, both: second.some((other) => other.page === page) }));
+  return { party, ...join(readRows(text(`${party}-1.csv`)), readRows(text(`${party}-2.csv`)), third), others };
+}
+const value = (text: string): number | string => (text !== "" && Number.isFinite(Number(text)) ? Number(text) : text);
+
+// --- From a reading to the numbers of the calculators ---
+
+/** Rule 20: what comes instead has no amount, so neither side is counted. */
+const REPLACED: Readonly<Partial<Record<Party, readonly string[]>>> = {
+  "die-linke": ["commuter_allowance_near", "commuter_allowance_far"],
+  "fdp": ["commuter_allowance_near", "commuter_allowance_far", "housing_benefit_exists"],
+};
+export const isReplaced = (party: Party, lever: string): boolean => REPLACED[party]?.includes(lever) ?? false;
+
+/** Rule 19: how the form writes a curve that is made straight. */
+export const STRAIGHT = 0.167;
+/** For these a rule that is abolished is one with the number 0. */
+const NOTHING_LEFT: readonly string[] = ["solidarity_rate", "pension_sustainability_weight"];
+
+export type Values = ReadonlyMap<string, number>;
+export type Points = Readonly<Record<string, Point>>;
+
+/**
+ * The numbers of a programme for one point of each reading, in the units of our levers. The curve is made straight at the very end, between the corners that the
+ * programme itself has by then. `literal`: take 0.167 as it stands.
+ */
+export function valuesAt({ party, changes }: Programme, points: Points, today: (lever: string) => number, literal = false): Values {
+  const values = new Map<string, number>();
+  for (const change of changes) {
+    const read = change[points[change.lever] ?? "middle"], number = read === "none" && NOTHING_LEFT.includes(change.lever) ? 0 : read;
+    if (typeof number === "number" && !isReplaced(party, change.lever)) values.set(change.lever, number);
+  }
+  const at = (lever: string) => values.get(lever) ?? today(lever), extra = values.get("extra_rate");
+  // The form asks for the rate that holds from there on, our lever for what the step adds.
+  if (extra !== undefined) values.set("extra_rate", rounded(extra - (at("extra_rate_from") >= at("highest_rate_from") ? at("highest_rate") : at("top_rate"))));
+  if (!literal && values.get("second_zone_rate") === STRAIGHT) values.set("second_zone_rate", straight(at));
+  return values;
+}
+/** Shares are written with a few decimals: 0.75 less 0.6 is 0.15. */
+const rounded = (share: number): number => Number(share.toFixed(9));
+
+function straight(at: (lever: string) => number): number {
+  const [from, corner, to] = [at("basic_allowance"), at("second_zone_from"), at("top_rate_from")];
+  return at("lowest_income_tax_rate") + ((at("top_rate") - at("lowest_income_tax_rate")) * (corner - from)) / (to - from);
+}
+
+// --- Households ---
+
+/** The law that everything is compared with (rule 11), and the year of the answer. */
+export const LAW_OF = "2025-01-01", YEAR = 2025;
+
+/** Our own choice of eight households, the same for every party. Pay in euros a year, rent and pension a month. */
+export const HOMES: readonly Home[] = [
+  { adults: 1, pay: 30_000, rent: 430, heating: 80, rentLevel: 3 },
+  { adults: 1, pay: 60_000, rent: 430, heating: 80, rentLevel: 3 },
+  { adults: 1, pay: 150_000, rent: 430, heating: 80, rentLevel: 3 },
+  { adults: 1, pay: 35_000, ages: [7], rent: 530, heating: 100, rentLevel: 3 },
+  { adults: 2, pay: 50_000, secondPay: 25_000, ages: [5, 9], rent: 730, heating: 140, rentLevel: 3 },
+  { adults: 2, pay: 60_000, ages: [5, 9], rent: 730, heating: 140, rentLevel: 3 },
+  { adults: 2, pay: 200_000, rent: 530, heating: 100, rentLevel: 3 },
+  { adults: 1, pay: 0, pensions: [{ amount: 2000, since: 2020 }], rent: 430, heating: 80, rentLevel: 3 },
+];
+
+export const partOf = (lever: string): keyof Setting | undefined => LEVERS.get(lever)?.part;
+
+/** The setting with these numbers from one day on. Values that no calculator knows are left out; the page names them. */
+export function settingWith(setting: Setting, values: Values, part: keyof Setting, day: string): Setting {
+  return [...values].filter(([lever]) => partOf(lever) === part).reduce((soFar, [lever, to]) => {
+    const { now, apply } = LEVERS.get(lever)!, change: CheckedChange = { lever, place: "DE", from: now(setting, day), to, unit: "", starts: day, fullFrom: day,
+      moves: "", source: "the programme" };
+    return apply(soFar, change);
+  }, setting);
+}
+
+/** What a household has left in a year, euros. */
+export function leftOver(home: Home, values: Values): number {
+  return 12 * monthOf(plannedRules(settingWith(settingOn(LAW_OF), values, "households", LAW_OF), YEAR), householdOf(home)).disposable;
+}
+
+// --- Pensions, for all who read on: they are not part of the test (rule 17) ---
+
+/** The texts, all from the party's own site. `published`: as exactly as the text or its address says. */
+export const TEXTS: Readonly<Record<Party, { readonly url: string; readonly published: string }>> = {
+  "afd": { url: "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf", published: "2025-01-12" },
+  "bsw": { url: "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf", published: "2025" },
+  "cdu-csu": { url: "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf", published: "2025-01" },
+  "die-linke": { url: "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf", published: "2025" },
+  "fdp": { url: "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf", published: "2024-12" },
+  "gruene": { url: "https://cms.gruene.de/uploads/assets/20250205_Regierungsprogramm_DIGITAL_DINA5.pdf", published: "2025-02-05" },
+  "spd": { url: "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf", published: "2025" },
+};
+/** Pensions are compared with today's law like every other question about them. `starts`: the first 1 July after it. */
+const PENSIONS = { known: "2026-12-25", starts: "2027-07-01", guaranteeEnds: "2032-01-01", until: 2060, made: "2026-12-26" } as const;
+/** The calculator has no pension before this age. */
+const EARLIEST = 63;
+const UNITS: Readonly<Record<string, string>> = {
+  pension_level_floor: "share", pension_sustainability_weight: "share", retirement_age: "years", early_full_pension_age: "years",
+  pension_covers_civil_servants: "yes or no", pension_covers_self_employed: "yes or no", pension_federal_extra: "billion euros a year",
+};
+
+/** What a programme changes in the pension insurance, as a question that the pension calculator takes. Undefined if it moves none of its levers. */
+export function pensionQuestion(programme: Programme): object | undefined {
+  const { party } = programme, name = PARTIES[party], today = settingOn(PENSIONS.known), { url, published } = TEXTS[party];
+  const mine = programme.changes.filter(({ lever }) => partOf(lever) === "pensions" && !isReplaced(party, lever));
+  if (mine.length === 0) return undefined;
+  const changes = mine.map(({ lever, low, middle, high, rows }) => {
+    const [least, usual, most] = [low, middle, high].map((read) => numberFor(lever, read)) as [number, number, number], { now } = LEVERS.get(lever)!;
+    // A guarantee of today's 48% changes something only once today's own guarantee has ended.
+    const starts = usual === now(today, PENSIONS.starts) ? PENSIONS.guaranteeEnds : PENSIONS.starts, reason = rows.find((row) => row.reason)?.reason ?? "";
+    const to = least === most ? usual : { low: least, middle: usual, high: most, reason: `two readers; ${reason}` };
+    return { lever, place: "DE", from: now(today, starts), to, unit: UNITS[lever], starts, "full from": "", ends: "",
+      moves: lever === "pension_federal_extra" ? "with pay" : "", source: "programme" };
+  });
+  const pages = [...new Set(mine.flatMap(({ rows }) => rows.map(({ page }) => page)))].sort((a, b) => a - b).join(", ");
+  return {
+    format: 1, id: `DE-programme-2025-${party}-pensions`, made: PENSIONS.made, place: "DE", known: PENSIONS.known, until: PENSIONS.until, changes,
+    question: `What would the plans of ${name} for the election of 2025 change for pensions, as two blind readers understood them?`,
+    sources: { programme: { what: `${name}, programme for the federal election of February 2025, pages ${pages} of the file`, published, url } },
+  };
+}
+function numberFor(lever: string, read: number | string): number {
+  const number = read === "none" && NOTHING_LEFT.includes(lever) ? 0 : read;
+  if (typeof number !== "number") throw new Error(`${lever} needs a number, not "${read}"`);
+  return lever === "early_full_pension_age" ? Math.max(EARLIEST, number) : number;
+}
+
+/** One run without surprises for one point of every reading: what the page shows about pensions. */
+export function pensionsAt(sources: Sources, programme: Programme, points: Points, year: number): Pick<Record<string, number>, "rateOfFiveYears" | "level" | "federal"> {
+  const setting = settingOn(PENSIONS.known), question = pensionQuestion(programme) as { readonly changes: readonly PensionChange[] } | undefined;
+  const changes = (question?.changes ?? []).map(({ lever, from, to, unit, starts, moves }): CheckedChange =>
+    ({ lever, place: "DE", from, to: typeof to === "number" ? to : to[points[lever] ?? "middle"], unit, starts, fullFrom: starts, moves, source: "programme" }));
+  const inputs = Object.fromEntries(Object.entries(uncertainInputs(sources)).map(([name, { input }]) => [name, input]));
+  const run = modelFor(sources, setting, [year], false)(changes, middleDraw(inputs)), at = (name: string) => run[`${name} ${year}`]!;
+  return { rateOfFiveYears: at("rateOfFiveYears"), level: at("level"), federal: at("federal") };
+}
+type PensionChange = { readonly lever: string; readonly from: number | "none"; readonly to: number | Record<Point, number>; readonly unit: string;
+  readonly starts: string; readonly moves: string };

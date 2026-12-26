@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "id": "DE-programme-2025-afd-pensions",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2060,
+  "changes": [
+    {
+      "lever": "pension_level_floor",
+      "place": "DE",
+      "from": 0.48,
+      "to": {
+        "low": 0.504,
+        "middle": 0.667,
+        "high": 0.7,
+        "reason": "two readers; The text gives its own hint in another measure: from 53% to a good 70% of the last net income; the same ratio on 0.48 gives 0.634 as the middle. Low and high are plus 5% and plus 40% for the 'significant' raise of pensions."
+      },
+      "unit": "share",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    },
+    {
+      "lever": "early_full_pension_age",
+      "place": "DE",
+      "from": 64.66666666666667,
+      "to": {
+        "low": 63,
+        "middle": 63,
+        "high": 64,
+        "reason": "two readers; Full pension depends on 45 contribution years only, no age is named. 'none' means no minimum age, not the end of this pension."
+      },
+      "unit": "years",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    },
+    {
+      "lever": "pension_covers_civil_servants",
+      "place": "DE",
+      "from": 0,
+      "to": 1,
+      "unit": "yes or no",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    },
+    {
+      "lever": "pension_federal_extra",
+      "place": "DE",
+      "from": 0,
+      "to": {
+        "low": 44,
+        "middle": 46,
+        "high": 48,
+        "reason": "two readers; The federal budget takes over all benefits not covered by contributions; the text's own hint is almost 12% more money. 12% of about 370, 385 and 400 billion a year; this total is my assumption, not in the text."
+      },
+      "unit": "billion euros a year",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "with pay",
+      "source": "programme"
+    }
+  ],
+  "question": "What would the plans of AfD for the election of 2025 change for pensions, as two blind readers understood them?",
+  "sources": {
+    "programme": {
+      "what": "AfD, programme for the federal election of February 2025, pages 18, 19 of the file",
+      "published": "2025-01-12",
+      "url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf"
+    }
+  }
+}

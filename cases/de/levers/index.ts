@@ -18,6 +18,7 @@ import { extraRateFrom } from "./extra_rate_from.ts";
 import { highestRate } from "./highest_rate.ts";
 import { highestRateFrom } from "./highest_rate_from.ts";
 import { housingBenefitExists } from "./housing_benefit_exists.ts";
+import { lowestIncomeTaxRate } from "./lowest_income_tax_rate.ts";
 import { netMigration } from "./net_migration.ts";
 import { paymentPerPerson } from "./payment_per_person.ts";
 import { pensionContributionRateCap } from "./pension_contribution_rate_cap.ts";
@@ -64,6 +65,7 @@ export const LEVERS: ReadonlyMap<string, PensionLever> = new Map(Object.entries(
   pensions_follow_prices: pensionsFollowPrices,
   rehab_budget_follows_ageing: rehabBudgetFollowsAgeing,
   basic_allowance: basicAllowance,
+  lowest_income_tax_rate: lowestIncomeTaxRate,
   second_zone_from: secondZoneFrom,
   second_zone_rate: secondZoneRate,
   top_rate_from: topRateFrom,

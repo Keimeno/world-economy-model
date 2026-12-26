@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "DE-programme-2025-spd-pensions",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2060,
+  "changes": [
+    {
+      "lever": "pension_level_floor",
+      "place": "DE",
+      "from": "none",
+      "to": 0.48,
+      "unit": "share",
+      "starts": "2032-01-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    },
+    {
+      "lever": "pension_covers_self_employed",
+      "place": "DE",
+      "from": 0,
+      "to": 1,
+      "unit": "yes or no",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    },
+    {
+      "lever": "pension_covers_civil_servants",
+      "place": "DE",
+      "from": 0,
+      "to": 1,
+      "unit": "yes or no",
+      "starts": "2027-07-01",
+      "full from": "",
+      "ends": "",
+      "moves": "",
+      "source": "programme"
+    }
+  ],
+  "question": "What would the plans of SPD for the election of 2025 change for pensions, as two blind readers understood them?",
+  "sources": {
+    "programme": {
+      "what": "SPD, programme for the federal election of February 2025, pages 25 of the file",
+      "published": "2025",
+      "url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf"
+    }
+  }
+}

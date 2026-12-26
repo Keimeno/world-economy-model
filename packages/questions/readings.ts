@@ -1,6 +1,6 @@
 // Two readers turn the same text into changes without seeing each other. This joins what they wrote down by a rule and not by taste:
 // questions/programmes/RULES.md, rules 2 and 10. It knows no country and no lever.
-import { readLine } from "../records/index.ts";
+import { readTable } from "./index.ts";
 
 /** A number, "none" for a rule that ends or does not exist, or words for a rule that has no number. */
 export type Written = number | string;
@@ -31,12 +31,11 @@ const COLUMNS = ["lever", "low", "middle", "high", "kind", "starts", "condition"
 
 /** The rows of a table of readings. */
 export function readRows(csv: string): Row[] {
-  const [head, ...lines] = csv.trimEnd().split("\n");
-  if (head !== COLUMNS.join()) throw new Error(`the columns have to be ${COLUMNS.join()}`);
-  return lines.map((line, i) => {
-    const cells = readLine(line);
-    if (cells?.length !== COLUMNS.length) throw new Error(`line ${i + 2} does not have ${COLUMNS.length} cells`);
-    const row = Object.fromEntries(COLUMNS.map((column, k) => [column, cells[k]!])) as Record<(typeof COLUMNS)[number], string>;
+  return readTable(csv).map((cells, i) => {
+    const missing = COLUMNS.filter((column) => cells[column] === undefined);
+    if (missing.length > 0 || Object.keys(cells).length !== COLUMNS.length) throw new Error(`the columns have to be ${COLUMNS.join()}`);
+    const row = cells as Record<(typeof COLUMNS)[number], string>;
+    if (!row.lever || !row.quote || !(Number(row.page) > 0)) throw new Error(`line ${i + 2} names no lever, page or quote`);
     return { ...row, low: written(row.low), middle: written(row.middle), high: written(row.high), page: Number(row.page) };
   });
 }
@@ -73,4 +72,23 @@ const alike = (a: Read, b: Read): boolean => sameValues(a, b) || (inNumbers(a) &
 function between(a: Read, b: Read): Read {
   if (sameValues(a, b) || !inNumbers(a) || !inNumbers(b)) return valuesOf(a);
   return { low: Math.min(a.low, b.low), middle: (a.middle + b.middle) / 2, high: Math.max(a.high, b.high) };
+}
+
+export type Point = "low" | "middle" | "high";
+export type End<Name extends string> = { readonly worth: number; readonly points: Readonly<Record<Name, Point>> };
+export type Ends<Name extends string> = { readonly least: End<Name>; readonly middle: number; readonly most: End<Name> };
+
+/**
+ * What a vague text can come to: every change at the reading that is worth least, and every change at the one that is worth most. Which end of a change that is
+ * gets tried out with all others in the middle. `worth` is asked with one point for each name.
+ */
+export function ends<Name extends string>(names: readonly Name[], worth: (points: Readonly<Record<Name, Point>>) => number): Ends<Name> {
+  const inTheMiddle = Object.fromEntries(names.map((name) => [name, "middle"])) as Record<Name, Point>, middle = worth(inTheMiddle);
+  const tried = names.map((name) => ({ name, low: worth({ ...inTheMiddle, [name]: "low" }), high: worth({ ...inTheMiddle, [name]: "high" }) }));
+  const all = (better: (a: number, b: number) => boolean) => {
+    const points = Object.fromEntries(tried.map(({ name, low, high }): [Name, Point] =>
+      [name, better(low, middle) && !better(high, low) ? "low" : better(high, middle) ? "high" : "middle"])) as Record<Name, Point>;
+    return { worth: worth(points), points };
+  };
+  return { least: all((a, b) => a < b), middle, most: all((a, b) => a > b) };
 }
