@@ -39,6 +39,36 @@ All amounts are in money of the year itself. Prices rise too, so 63 euros in 204
 
 The file also holds the government's forecast and "no change" (rates stay, the pension value grows as in the ten years before) for every open figure.
 
+## A second version of our method
+
+**It is untested. The outcomes decide.** It stands next to the first and never replaces it; all rows made before stay as they were. In the file its method is called "ours second version".
+
+**Why there is one.** After the failed test we looked for causes. The rules for that were written down before the new results, but with the German outcomes known ([rules and results](../../replays/work/RULES.md)). Two things
+in our method turned out worse than what can be had, and we changed only these:
+
+- **People.** The statistics office was closer than we were on people of 65 and older, and nobody was good at migration. So births and death rates now come from its newest projection, of December 2025. Net
+  migration lies halfway between our path and the office's: about 370,000 more people coming than leaving every year from 2030 on, instead of our 497,000 or its 250,000.
+- **Contributors.** Our index of contributors grows faster than the official number. One learned number corrected that; now it is made of parts that can be looked up. Today that slows the index by 0.12 instead of 0.03 points a year.
+
+Shares of people at work, pay, law and points per person are the same as before.
+
+| Year | Pension value on 1 July, euros | Contribution rate, % | Pension level, % |
+| --- | --- | --- | --- |
+| 2028 | 45.44 (44.96 to 46.76) | 19.7 (18.6 to 20.2) | 48, guaranteed by law |
+| 2029 | not predicted | 19.8 (18.6 to 20.5) | 48, guaranteed by law |
+| 2030 | 48.18 (47.46 to 50.19) | 19.9 (18.7 to 20.6) | 48, guaranteed by law |
+| 2035 | 54.29 (53.08 to 57.76) | 20.8 (19.1 to 21.9) | 46.9 (45.6 to 49.0) |
+| 2040 | 62.21 (no range) | 21.0 (no range) | 46.4 (no range) |
+
+- **What it says:** a rate 0.1 to 0.4 points higher than the first version and a pension value up to 1.3% lower, mostly because fewer migrants pay in.
+- **It says nearly the same as the government:** 0.03 euros or less apart in the pension value and 0.1 points or less in the rate. So the outcomes can show whether the first or the second version is closer, but hardly
+  whether the second beats the government. What it adds is again the range.
+- **The ranges** are made in the same way as for the first version, from the misses this version would have had in the reports of 2005 to 2025. They are not proven either, and probably too narrow.
+- **Looking back it would have been slightly closer** than the first version: 0.81 instead of 0.90 points for the costs after ten years, 3.7 instead of 3.8% for the pension value
+  ([all numbers](../../replays/de-pensions/SECOND.md)). That proves nothing, because its parts were chosen on the same years.
+- **When we will know:** the two versions also differ by less than either usually misses. The rate of 2028, set in December 2027, is the first sign, but it will not settle it.
+- **The next rise, July 2027, is not touched.** Its parts use no forecast of people, and the second version gives the same 44.26 euros as the first.
+
 ## How good such forecasts were
 
 Average distance from what came, reports of 2005 to 2025. For the contribution rate we compare the rate that would have covered the costs of a year, because a law held the real one at 18.6% or above from 2019 to 2025:

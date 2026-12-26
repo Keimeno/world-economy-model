@@ -4,10 +4,14 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { openLedger } from "../../cases/de/facts.ts";
 import { forecast, openSources, startAt, type Choice, type Sources, type Start } from "../../cases/de/forecast.ts";
+import { startSecond } from "../../cases/de/second.ts";
 import type { Figure, Ledger } from "../../packages/records/index.ts";
-import { average, closest, expected, longest, METHODS, NO_CHANGE, only, OURS, pastMisses, quantiles, REPORT, t90, widened, type Method, type Miss, type Misses }
+import type { Target } from "../../replays/de-pensions/outcomes.ts";
+import { average, closest, expected, longest, NO_CHANGE, only, OURS, pastMisses, quantiles, REPORT, t90, widened }
   from "../../replays/de-pensions/past-misses.ts";
+import type { Method, Miss, Misses, Way } from "../../replays/de-pensions/past-misses.ts";
 import { noChange, reportSays, type Said } from "../../replays/de-pensions/rivals.ts";
+import { said, secondMisses } from "../../replays/de-pensions/second.ts";
 import type { ValueInputs } from "../../rules/de/pension/types.ts";
 import { pensionValue } from "../../rules/de/pension/value.ts";
 import { longRun } from "../../views/long-run.ts";
@@ -17,6 +21,8 @@ const REPORT_YEAR = 2026;
 export const HEAD = "id,made,figure,about,low,middle,high,method,known_when,source,outcome";
 /** The same calculation with the people of the statistics office: 250,000 migrants a year instead of 497,000. Not the tested method, so without a range. */
 export const OFFICE = "ours with official migration";
+/** Other people and another correction of contributors (cases/de/second.ts), decided by written rules after the first had been made. Untested. */
+export const SECOND = "ours second version";
 export const CORRECTED = "ours corrected", PARTS = "ours from parts", SET = "already set";
 type Bounds = { readonly low?: number; readonly middle: number; readonly high?: number };
 export type Row = Bounds & { readonly figure: string; readonly about: string; readonly method: string; readonly known: string; readonly source: string };
@@ -179,40 +185,61 @@ export function ratesIfCostsMiss(start: Start, choice: Choice, off: (ahead: numb
   return new Map(rows.map(({ year, accounts }) => [year, accounts.rate]));
 }
 
-/** Lower and upper rates by year for our method or the report. */
-function rateBounds(sources: Sources, misses: readonly Miss[], method: typeof OURS | typeof REPORT): (year: number) => { low: number; high: number } | undefined {
-  const start = startAt(REPORT_YEAR, sources), way = closest(misses), costs = only(misses, method, "covering"), furthest = longest(costs), wider = widened(costs, way);
-  const off = (ahead: number) => expected(costs, Math.min(ahead, furthest), way, wider)!, choice = method === OURS ? CHOICE : AS_IN_REPORT;
+type Bound = { readonly low: number; readonly high: number };
+/** One method: what it says from the report's year on, how far it was off before (under the name it has there), and its lower and upper rates by year. */
+type Voice = {
+  readonly method: string;
+  readonly says: readonly Said[];
+  readonly seen: (target: Target) => readonly Miss[];
+  readonly rate: (year: number) => Bound | undefined;
+};
+
+/** Lower and upper rates by year, from the misses of the costs. */
+function rateBounds(start: Start, choice: Choice, costs: readonly Miss[], way: Way): Voice["rate"] {
+  const furthest = longest(costs), wider = widened(costs, way), off = (ahead: number) => expected(costs, Math.min(ahead, furthest), way, wider)!;
   const low = ratesIfCostsMiss(start, choice, (ahead) => off(ahead).high), high = ratesIfCostsMiss(start, choice, (ahead) => off(ahead).low);
   return (year) => (year - REPORT_YEAR > furthest ? undefined : { low: low.get(year)!, high: high.get(year)! });
 }
 
+/** The row of one method, and for ours a second one with the average miss taken off. */
+function rowsOf({ method, says, seen, rate }: Voice, figure: FigureName, year: number, way: Way): Row[] {
+  const target = TARGETS[figure], middle = says.find((s) => s.year === year)![target], ahead = year - REPORT_YEAR;
+  const base = { figure, about: figure === "pension_value" ? `${year}-07-01` : String(year), ...KNOWN[figure](year) };
+  if (figure === "contribution_rate") {
+    const bounds = rate(year);
+    return [{ ...base, method, middle, ...(bounds ? around(middle, bounds.low, bounds.high) : {}) }];
+  }
+  const guaranteed = figure === "level_before_tax" && year <= GUARANTEED_UNTIL, own = seen(target);
+  const off = guaranteed ? undefined : expected(own, ahead, way, widened(own, way));
+  // A value is missed by a share of what comes, the others by points.
+  const came = (miss: number) => (target === "value" ? middle / (1 + miss) : middle - miss);
+  const bounds = off ? around(middle, came(off.high), came(off.low)) : {};
+  const rows: Row[] = [{ ...base, method, middle, ...bounds }];
+  if (off && method === OURS && target === "value" && ahead >= CORRECTED_FROM) rows.push({ ...base, method: CORRECTED, ...bounds, middle: came(off.mean) });
+  return rows;
+}
+
+/** The second version, with ranges made in the same way from its own past misses, as replays/de-pensions/second.ts works them out. */
+export function secondRows(sources: Sources, misses: readonly Miss[]): Row[] {
+  const start = startSecond(REPORT_YEAR, sources), way = closest(misses), seen = (target: Target) => only(misses, OURS, target);
+  const voice: Voice = { method: SECOND, says: said(forecast(start, CHOICE)), seen, rate: rateBounds(start, CHOICE, seen("covering"), way) };
+  const rows = (figure: FigureName, wanted: readonly number[]) => wanted.flatMap((year) => rowsOf(voice, figure, year, way));
+  return [
+    ...rows("pension_value", [2028, 2030, 2035, 2040]),
+    ...rows("contribution_rate", [2028, 2029, 2030, 2035, 2040]),
+    ...rows("level_before_tax", [2035, 2040]),
+  ];
+}
+
 export function makeRows(sources: Sources, misses: readonly Miss[], rise: Rise): Row[] {
   const { ledger, world } = sources, way = closest(misses), report = reportSays(ledger, REPORT_YEAR);
-  const own = forecast(startAt(REPORT_YEAR, sources), CHOICE);
-  const rates = { [OURS]: rateBounds(sources, misses, OURS), [REPORT]: rateBounds(sources, misses, REPORT), [NO_CHANGE]: () => undefined };
-  const says: Readonly<Record<Method, readonly Said[]>> = {
-    ours: own.map(({ year, value, covering, accounts, level }) => ({ year, value, covering, rate: accounts.rate, level })),
-    report,
-    "no change": noChange(report, world.facts),
-  };
-  const row = (figure: FigureName, year: number, method: Method): Row[] => {
-    const target = TARGETS[figure], middle = says[method].find((s) => s.year === year)![target], ahead = year - REPORT_YEAR;
-    const base = { figure, about: figure === "pension_value" ? `${year}-07-01` : String(year), ...KNOWN[figure](year) };
-    if (figure === "contribution_rate") {
-      const bounds = rates[method](year);
-      return [{ ...base, method, middle, ...(bounds ? around(middle, bounds.low, bounds.high) : {}) }];
-    }
-    const guaranteed = figure === "level_before_tax" && year <= GUARANTEED_UNTIL, seen = only(misses, method, target);
-    const off = guaranteed ? undefined : expected(seen, ahead, way, widened(seen, way));
-    // A value is missed by a share of what comes, the others by points.
-    const came = (miss: number) => (target === "value" ? middle / (1 + miss) : middle - miss);
-    const bounds = off ? around(middle, came(off.high), came(off.low)) : {};
-    const rows: Row[] = [{ ...base, method, middle, ...bounds }];
-    if (off && method === OURS && target === "value" && ahead >= CORRECTED_FROM) rows.push({ ...base, method: CORRECTED, ...bounds, middle: came(off.mean) });
-    return rows;
-  };
-  const table = (figure: FigureName, wanted: readonly number[]) => wanted.flatMap((year) => METHODS.flatMap((method) => row(figure, year, method)));
+  const start = startAt(REPORT_YEAR, sources), own = forecast(start, CHOICE);
+  const voice = (method: Method, says: readonly Said[], choice?: Choice): Voice => ({
+    method, says, seen: (target) => only(misses, method, target),
+    rate: choice ? rateBounds(start, choice, only(misses, method, "covering"), way) : () => undefined,
+  });
+  const voices = [voice(OURS, said(own), CHOICE), voice(REPORT, report, AS_IN_REPORT), voice(NO_CHANGE, noChange(report, world.facts))];
+  const table = (figure: FigureName, wanted: readonly number[]) => wanted.flatMap((year) => voices.flatMap((v) => rowsOf(v, figure, year, way)));
 
   const office = new Map(longRun(sources).map((r) => [r.year, r]));
   const withOffice = (figure: FigureName, wanted: readonly number[]) => wanted.map((year): Row => ({
@@ -263,7 +290,8 @@ function years(from: number, to: number): number[] {
 }
 
 function main(write: boolean): void {
-  const sources = openSources(), rise = nextRise(openLedger()), lines = makeRows(sources, pastMisses(sources.ledger), rise).map(toLine);
+  const sources = openSources(), rise = nextRise(openLedger());
+  const lines = [...makeRows(sources, pastMisses(sources.ledger), rise), ...secondRows(sources, secondMisses(sources))].map(toLine);
   const file = new URL("predictions.csv", import.meta.url), before = existsSync(file) ? readFileSync(file, "utf8") : `${HEAD}\n`;
   if (write) writeFileSync(file, added(before, lines));
   else console.log([HEAD, ...lines].join("\n"));

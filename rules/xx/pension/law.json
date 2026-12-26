@@ -1,0 +1,17 @@
+{
+  "about": "The pension law of XX, a country that does not exist. Every number is invented; it tests that nothing here needs to know a real country.",
+  "rows": [
+    {"what": "flat_full", "from": "2026-01-01", "to": "", "value": 95000, "unit": "XXX a month", "moves": "with prices", "paragraph": "1", "source": "invented", "page": "", "note": "full flat pension of one person"},
+    {"what": "residence_from_age", "from": "2000-01-01", "to": "", "value": 15, "unit": "years", "moves": "not at all", "paragraph": "2", "source": "invented", "page": "", "note": "years of living in the country count from this age"},
+    {"what": "residence_full", "from": "2000-01-01", "to": "", "value": 50, "unit": "years", "moves": "not at all", "paragraph": "2", "source": "invented", "page": "", "note": "years that give the full flat pension; each year less takes off one part"},
+    {"what": "residence_least", "from": "2000-01-01", "to": "", "value": 5, "unit": "years", "moves": "not at all", "paragraph": "2", "source": "invented", "page": "", "note": "with fewer years there is no flat pension"},
+    {"what": "account_employee", "from": "2000-01-01", "to": "", "value": 0.04, "unit": "share of pay", "moves": "by decision", "paragraph": "3", "source": "invented", "page": "", "note": "paid into the account by the employee"},
+    {"what": "account_employer", "from": "2000-01-01", "to": "", "value": 0.08, "unit": "share of pay", "moves": "by decision", "paragraph": "3", "source": "invented", "page": "", "note": "paid into the account by the employer, on top of pay"},
+    {"what": "account_pay_limit", "from": "2026-01-01", "to": "", "value": 10000000, "unit": "XXX a year", "moves": "with pay", "paragraph": "3", "source": "invented", "page": "", "note": "pay above it is not insured"},
+    {"what": "annuity_interest", "from": "2000-01-01", "to": "", "value": 0.02, "unit": "share a year", "moves": "by decision", "paragraph": "4", "source": "invented", "page": "", "note": "interest counted ahead when the account turns into a pension"},
+    {"what": "age_start", "from": "2000-01-01", "to": "", "value": 732, "unit": "months", "moves": "not at all", "paragraph": "5", "source": "invented", "page": "", "note": "regular age for everybody whose age was set before 2001"},
+    {"what": "age_measured_at", "from": "2000-01-01", "to": "", "value": 61, "unit": "years", "moves": "not at all", "paragraph": "5", "source": "invented", "page": "", "note": "age at which the years still to live are measured"},
+    {"what": "age_share", "from": "2000-01-01", "to": "", "value": 0.75, "unit": "share", "moves": "by decision", "paragraph": "5", "source": "invented", "page": "", "note": "share of every gain in years to live that goes into the regular age"},
+    {"what": "age_set_at", "from": "2000-01-01", "to": "", "value": 55, "unit": "years", "moves": "not at all", "paragraph": "5", "source": "invented", "page": "", "note": "the regular age of a birth year is set in the year in which it gets this old"}
+  ]
+}

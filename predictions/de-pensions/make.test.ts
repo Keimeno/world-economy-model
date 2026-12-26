@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { openLedger } from "../../cases/de/facts.ts";
-import { openSources, startAt } from "../../cases/de/forecast.ts";
+import { forecast, openSources, startAt } from "../../cases/de/forecast.ts";
+import { startSecond } from "../../cases/de/second.ts";
 import { average, METHODS, only, pastMisses } from "../../replays/de-pensions/past-misses.ts";
-import { added, HEAD, nextRise, ratesIfCostsMiss, reserveMisses, toLine, type Row } from "./make.ts";
+import { added, HEAD, nextRise, ratesIfCostsMiss, reserveMisses, SECOND, toLine, type Row } from "./make.ts";
 
 const read = (file: string) => readFileSync(new URL(file, import.meta.url), "utf8");
 const [head, ...lines] = read("predictions.csv").trim().split("\n");
@@ -36,6 +38,33 @@ test("rows that stand in the file are never touched, only missing ones are added
   const before = `${HEAD}\n${toLine(row("2030-07-01", 48))}48.5\n`, after = added(before, [row("2030-07-01", 50), row("2031-07-01", 51)].map(toLine));
   assert.ok(after.startsWith(before));
   assert.equal(after.slice(before.length), `${toLine(row("2031-07-01", 51))}\n`);
+});
+
+test("the 57 rows made before the second version stand first in the file, to the letter apart from outcomes", () => {
+  const before = lines.slice(0, 57).map((line) => line.slice(0, line.lastIndexOf(",") + 1)), file = [head, ...before].map((line) => `${line}\n`).join("");
+  assert.equal(createHash("sha256").update(file).digest("hex"), "aac3eae1a5150f5d81adedf38f15755b614a550d0df48454b5f6a952b5b30f2d");
+  assert.ok(before.every((line) => !line.includes(SECOND)));
+});
+
+test("the second version stands next to the first in the years asked for, and its middle values come from its own calculation", () => {
+  const second = rows.filter((r) => r.method === SECOND), start = startSecond(2026, openSources());
+  const said = new Map(forecast(start, { pay: "report", contributors: "ours", points: "ours" }).map((row) => [String(row.year), row]));
+  assert.deepEqual(second.map((r) => `${r.figure} ${r.about!.slice(0, 4)}`), [
+    ...[2028, 2030, 2035, 2040].map((year) => `pension_value ${year}`), ...[2028, 2029, 2030, 2035, 2040].map((year) => `contribution_rate ${year}`),
+    ...[2035, 2040].map((year) => `level_before_tax ${year}`),
+  ]);
+  for (const { figure, about, middle, low } of second) {
+    const year = about!.slice(0, 4), { value, level, accounts } = said.get(year)!;
+    assert.equal(middle, figure === "pension_value" ? value.toFixed(2) : (figure === "contribution_rate" ? accounts.rate : level).toFixed(3), `${figure} ${year}`);
+    // Fewer than nine of the old reports reach 14 years ahead.
+    assert.equal(low === "", year === "2040", `${figure} ${year}`);
+  }
+});
+
+test("the prediction for July 2027 has nothing of the second version", () => {
+  const next = rows.filter((r) => r.about === "2027-07-01");
+  assert.deepEqual(next.map((r) => [r.method, r.middle]), [["ours from parts", "44.33"], ["ours", "44.26"], ["report", "44.26"], ["no change", "43.96"]]);
+  assert.equal(rise.value.middle.toFixed(2), "44.33");
 });
 
 test("with the government's growth of pay the parts give the government's value, to two cents", () => {
@@ -77,6 +106,12 @@ test("the table in the README shows what stands in the file", () => {
   for (const year of ["2028", "2029", "2030", "2035", "2040"]) assert.ok(readme.includes(rate("ours", year)), rate("ours", year));
   for (const year of ["2035", "2040"]) assert.ok(readme.includes(level("ours", year)), level("ours", year));
   assert.ok(readme.includes(shown("reserve_months", 2, 1)("ours", "2027")));
+  const section = readme.split("## ").find((part) => part.startsWith("A second version"))!;
+  const line = (year: string) => section.split("\n").find((text) => text.startsWith(`| ${year} |`))!;
+  for (const year of ["2028", "2030", "2035", "2040"]) assert.ok(line(year).includes(value(SECOND, year)), value(SECOND, year));
+  for (const year of ["2028", "2029", "2030", "2035", "2040"]) assert.ok(line(year).includes(rate(SECOND, year)), rate(SECOND, year));
+  for (const year of ["2035", "2040"]) assert.ok(line(year).includes(level(SECOND, year)), level(SECOND, year));
+  assert.match(section, /untested/);
 });
 
 test("the README shows how far such forecasts were off", () => {

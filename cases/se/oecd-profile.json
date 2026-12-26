@@ -1,0 +1,6 @@
+{
+  "source": "https://www.oecd.org/content/dam/oecd/en/publications/support-materials/2025/11/pensions-at-a-glance-2025_76510fe4/country-notes/PAG2025-country-profile-Sweden.pdf", "pages": [2, 4, 6],
+  "note": "Country profile to the edition of 2025: first pension before tax against last pay at pay levels that the report itself does not print; age from which works pension is earned; limit of pensionable pay and step of the works pension in 2024, in kronor.",
+  "worksFromAge": 25, "ceiling": 614934, "step": 571500,
+  "shares": { "0.75": 0.637, "1.5": 0.742, "3": 0.824 }
+}

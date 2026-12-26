@@ -1,0 +1,62 @@
+{
+  "ages": {
+    "note": "Pension age for people who reach it in a year, from the forecast of life expectancy at 65 that counted for it (CBS) and the age of the year before. Printed ages in months.",
+    "source": "https://www.cbs.nl/nl-nl/nieuws/2026/46/prognose-levensverwachting-65-jarigen-21-jaar-in-2032", "page": 1,
+    "rows": [
+      { "year": 2026, "life": 20.82, "months": 804, "source": "https://www.cbs.nl/nl-nl/nieuws/2020/45/prognose-levensverwachting-65-jarigen-20-82-jaar-in-2026" },
+      { "year": 2027, "life": 20.93, "months": 804, "source": "https://www.cbs.nl/nl-nl/nieuws/2021/44/prognose-levensverwachting-65-jarigen-20-93-jaar-in-2027" },
+      { "year": 2028, "life": 21.05, "months": 807, "source": "https://www.cbs.nl/nl-nl/nieuws/2022/45/prognose-levensverwachting-65-jarigen-21-05-jaar-in-2028" },
+      { "year": 2029, "life": 20.89, "months": 807, "source": "https://www.cbs.nl/nl-nl/nieuws/2023/45/prognose-levensverwachting-65-jarigen-20-89-jaar-in-2029" },
+      { "year": 2030, "life": 20.96, "months": 807, "source": "https://zoek.officielebekendmakingen.nl/kst-32163-61.pdf" },
+      { "year": 2031, "life": 21.02, "months": 807, "source": "https://zoek.officielebekendmakingen.nl/stcrt-2025-38647.pdf" },
+      { "year": 2032, "life": 21.08, "months": 807, "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/13/aow-leeftijd-stijgt-niet-in-2032" }
+    ]
+  },
+  "lifeAt65": {
+    "note": "Life expectancy at 65 by the forecast of 2026, as published for the pension age. Ours is worked out from the table by age on 31 December.",
+    "source": "https://www.cbs.nl/nl-nl/nieuws/2026/46/prognose-levensverwachting-65-jarigen-21-jaar-in-2032", "page": 1,
+    "rows": [{ "year": 2032, "printed": 21.08 }, { "year": 2038, "printed": 21.86 }]
+  },
+  "ageAtTheEnd": {
+    "note": "At the end of the forecast (2070) the office expects a pension age of 70.",
+    "source": "https://www.cbs.nl/nl-nl/longread/statistische-trends/2026/bevolkingsprognose-2026-2070-tot-2070-minder-geboorten-dan-sterfgevallen/4-resultaten",
+    "page": 6, "year": 2070, "months": 840
+  },
+  "shareOfFull": {
+    "note": "CBS: somebody of 56 who has lived in the Netherlands since 46 has 10 of 40 possible years, a quarter of what was possible.",
+    "source": "https://www.cbs.nl/nl-nl/nieuws/2022/16/aantal-personen-die-actief-aow-aanspraken-opbouwen-iets-gestegen/aow-opbouwpercentage", "page": 1,
+    "years": 10, "possible": 40, "printed": 0.25
+  },
+  "thresholds": {
+    "note": "Threshold of the tax rules. The amounts of the basic pension are those of January for one partner of a couple, in law.json.",
+    "rows": [
+      { "day": "2024-01-01", "printed": 17545, "source": "https://zoek.officielebekendmakingen.nl/stcrt-2023-32714.pdf", "page": 4 },
+      { "day": "2025-01-01", "printed": 18475, "source": "https://zoek.officielebekendmakingen.nl/stcrt-2024-38492.pdf", "page": 4 },
+      { "day": "2026-01-01", "printed": 19172, "source": "https://zoek.officielebekendmakingen.nl/stcrt-2025-40487.pdf", "page": 6 },
+      { "day": "2027-01-01", "printed": 19892, "source": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html", "page": 2 }
+    ]
+  },
+  "insuredPay": {
+    "note": "ABP, examples for the change to the new law: full pay 55,000 euros; and a contribution of 27.1% for a year (pay 69,200 euros).",
+    "source": "https://www.abp.nl/content/dam/abp/documenten/handleidingen-magazines/Voorbeeldberekeningen-compensatie.pdf", "page": 2,
+    "pay": 55000, "printed": 35800,
+    "contribution": {
+      "source": "https://www.abp.nl/content/dam/abp/documenten/presentaties-bijeenkomsten/ABP%20Kennisdag%20SPR%202026%20.pdf", "page": 15, "pay": 69200, "printed": 13550
+    }
+  },
+  "taxLimit": {
+    "note": "Ministry, how the highest contribution of the tax rules was found: 75% of average insured pay after 40 years, from 28 to 68, with a pension for the partner after death. At 1.5% above prices it takes 30%. Pay starts at 20,000 euros and rises by 3, 2, 1 and 0% a year; the ages of the steps (35, 45, 55) are printed in blg-290396. Without any return the figure shows 48% (read by eye); that fixes how many yearly pensions have to be paid.",
+    "source": "https://zoek.officielebekendmakingen.nl/kst-36067-3.pdf", "pages": [139, 140],
+    "from": 28, "until": 68, "aim": 0.75, "firstPay": 20000, "threshold": 14167, "rises": [[28, 0.03], [35, 0.02], [45, 0.01], [55, 0]],
+    "withoutReturn": 0.48, "return": 0.015, "printed": 0.3
+  },
+  "promised": {
+    "note": "Ministry, explanation of the law of 2023: 1.313% a year (then the highest rate for a partner's pension) of pay above 14,167 euros for 42 years, in whole euros.",
+    "source": "https://zoek.officielebekendmakingen.nl/kst-36067-3.pdf", "page": 200, "accrual": 0.01313, "threshold": 14167, "years": 42,
+    "rows": [{ "pay": 22000, "printed": 4320 }, { "pay": 35000, "printed": 11489 }]
+  },
+  "lowPay": {
+    "note": "ABP: up to this pay the lower rate with the lower threshold gives more, above it the full rate. The page is a picture.",
+    "source": "https://abp.nl/content/dam/abp/documenten/juridisch/bijlage-3-bedragen-en-percentages.pdf", "page": 1, "printed": 56837.07
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "source": "https://www.oecd.org/content/dam/oecd/en/publications/support-materials/2025/11/pensions-at-a-glance-2025_76510fe4/country-notes/PAG2025-country-profile-Netherlands.pdf", "pages": [2, 4],
+  "note": "Country profile to the edition of 2025: first pension before tax against last pay, at pay levels that the report itself does not print; and the basic pension it takes for 2024, a month.",
+  "basicMonth": 1569.75,
+  "shares": { "0.75": 0.787, "1.5": 0.707, "3": 0.478 }
+}

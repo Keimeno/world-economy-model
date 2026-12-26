@@ -1,5 +1,5 @@
 // Amounts of money that say what they are. Mixing is refused twice: by the compiler and when running (STANDARDS.md, section 4).
-// There are no exchange rates yet, so amounts in two currencies never meet.
+// Amounts in two currencies never meet here. The three ways to convert one, and the old currencies of the euro area, are in currencies.ts.
 
 const KINDS = ["per year", "per month", "at year end"] as const;
 const SCOPES = ["per person", "per point", "total"] as const;
@@ -14,7 +14,12 @@ export type Label = {
   /** "per point" is for the pension value: euros a month for one point. */
   readonly scope: (typeof SCOPES)[number];
   readonly place: string;
+  /** Written by convert() alone, for example "average rate of 2025". Without it the amount is as its source has it. */
+  readonly converted?: string | undefined;
 };
+
+/** Not converted. Without it the compiler would let a converted amount pass for one that is not. */
+export type Own = { readonly converted?: undefined };
 
 /** Only amounts in the prices of their own year are taken in and added up. */
 export type Current = Label & { readonly prices: "current" };
@@ -36,35 +41,35 @@ type Real<L extends Label, Name extends string, Year extends number> = {
 };
 
 /** The door for labels and numbers from files, where no compiler has looked. */
-const admit = (label: Label, from: number, amounts: readonly number[] | Float64Array): void => {
-  const { currency, prices, kind, scope, place } = label;
+const admit = <L extends Current>(label: L, from: number, amounts: readonly number[] | Float64Array): L & Own => {
+  const { currency, prices, kind, scope, place, converted } = label;
   if (!currency || !place || !KINDS.includes(kind) || !SCOPES.includes(scope)) throw new Error(`label with gaps: ${JSON.stringify(label)}`);
   if (prices !== "current") throw new Error(`amounts come in at the prices of their own year, not in ${prices}`);
+  if (converted !== undefined) throw new Error(`amounts come in as their source has them, not converted at the ${converted}`);
   if (!Number.isInteger(from)) throw new Error(`not a year: ${from}`);
   const gap = amounts.findIndex((amount) => !Number.isFinite(amount));
   if (gap >= 0) throw new Error(`no amount for ${from + gap}`);
+  return label as L & Own;
 };
 
-export const money = <const L extends Current>(amount: number, label: L, year: number): Money<L> => {
-  admit(label, year, [amount]);
-  return { label, year, amount };
+export const money = <const L extends Current>(amount: number, label: L, year: number): Money<L & Own> => {
+  return { label: admit(label, year, [amount]), year, amount };
 };
 
-export const column = <const L extends Current>(amounts: Iterable<number>, label: L, from: number): Column<L> => {
+export const column = <const L extends Current>(amounts: Iterable<number>, label: L, from: number): Column<L & Own> => {
   const values = Float64Array.from(amounts);
-  admit(label, from, values);
-  return { label, from, values };
+  return { label: admit(label, from, values), from, values };
 };
 
 /** Label and years in words. Two amounts fit together when their words are the same. */
-const say = (x: Money | Column): string => {
-  const { currency, prices, kind, scope, place } = x.label;
+export const say = (x: Money | Column): string => {
+  const { currency, prices, kind, scope, place, converted } = x.label;
   const years = "values" in x ? `${x.from} to ${x.from + x.values.length - 1}` : x.year;
-  return `[${currency}, ${prices}, ${kind}, ${scope}, ${place}, ${years}]`;
+  return `[${currency}${converted ? ` at ${converted}` : ""}, ${prices}, ${kind}, ${scope}, ${place}, ${years}]`;
 };
 
 /** Changes a single amount, or every year of a column. */
-const each = <T extends Money | Column>(x: T, change: (amount: number, year: number) => number): T =>
+export const each = <T extends Money | Column>(x: T, change: (amount: number, year: number) => number): T =>
   "values" in x ? { ...x, values: x.values.map((amount, i) => change(amount, x.from + i)) } : { ...x, amount: change(x.amount, x.year) };
 
 const combine = <T extends Money | Column>(a: T, b: T, how: (x: number, y: number) => number): T => {
@@ -128,14 +133,15 @@ const worth = (index: PriceIndex, from: number, to: number): number => price(ind
 
 /** Inflation comes out once, and with prices of the same place. */
 const checkIndex = (label: Label, index: PriceIndex): void => {
+  if (label.converted !== undefined) throw new Error(`take inflation out first, then convert: it is already converted at the ${label.converted}`);
   if (label.prices !== "current") throw new Error(`inflation is already out: ${label.prices}`);
   if (label.place !== index.place) throw new Error(`${index.name} of ${index.place} on an amount from ${label.place}`);
 };
 
 /** Takes inflation out: what an amount is in prices of `year`, for example today's. */
-export function inPricesOf<L extends Current, Name extends string, Year extends number>(
+export function inPricesOf<L extends Current & Own, Name extends string, Year extends number>(
   amount: Money<L>, year: Year, index: PriceIndex<Name, L["place"]>): Money<Real<L, Name, Year>>;
-export function inPricesOf<L extends Current, Name extends string, Year extends number>(
+export function inPricesOf<L extends Current & Own, Name extends string, Year extends number>(
   amounts: Column<L>, year: Year, index: PriceIndex<Name, L["place"]>): Column<Real<L, Name, Year>>;
 export function inPricesOf(x: Money<Current> | Column<Current>, year: number, index: PriceIndex): Money | Column {
   checkIndex(x.label, index);

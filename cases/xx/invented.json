@@ -1,0 +1,8 @@
+{
+  "about": "XX does not exist. Every number here is invented: people, work, pay and exchange rates.",
+  "economy": {"year": 2026, "averagePay": 5400000, "payGrowth": 0.03, "priceGrowth": 0.02, "savingsReturn": 0.04},
+  "people": {"first": 1990, "last": 2026, "birthsAtFirst": 200000, "birthsGrowth": 0.008, "wave": {"height": 0.2, "peakAge": 25, "years": 50}, "death": {"always": 0.0003, "newborn": 0.004, "at60": {"men": 0.011, "women": 0.007}, "rise": 0.095, "fall": 0.015}, "birthsPerWoman": 1.7, "boys": 0.512, "aliveAtYearEnd": 0.997, "migration": {"net": 20000, "age": 27, "width": 7}},
+  "work": {"first": 2005, "last": 2025, "most": {"men": 0.82, "women": 0.6}, "womenRise": 0.003, "growsUntil": 24, "leaving": {"perYear": 1.1, "halfBefore": 1}, "end": 75},
+  "pay": {"men": 1.08, "women": 0.9, "young": 0.55, "fullAge": 45},
+  "euro": {"from": 2026, "unit": "XXX for one euro", "average": [2500], "yearEnd": [2600], "parity": {"XX": [1700], "DE": [1.0625]}}
+}

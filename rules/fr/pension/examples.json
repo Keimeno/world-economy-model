@@ -1,0 +1,120 @@
+{
+ "pension": {
+  "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34117",
+  "page": 2,
+  "note": "Born in 1964, average pay of 38,400 euros. The page prints a year and a month.",
+  "cases": [ { "averagePay": 38400, "rate": 0.5, "quarters": 170, "full": 170, "year": 19200, "month": 1600 }, { "averagePay": 38400, "rate": 0.5, "quarters": 120, "full": 170, "year": 13552.94, "month": 1129.41 }, { "averagePay": 38400, "rate": 0.5, "quarters": 158, "full": 170, "year": 17844.71, "month": 1487.06 }, { "averagePay": 38400, "rate": 0.45, "quarters": 158, "full": 170, "year": 16060.24, "month": 1338.35 }, { "averagePay": 38400, "rate": 0.45, "quarters": 120, "full": 170, "year": 12197.65, "month": 1016.47 }
+ ]
+ },
+ "missing": {
+  "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19666",
+  "page": 2,
+  "note": "Born on 1 July 1964, starts at 63 with 159 quarters; and at 65 with 158 (F34117, page 2).",
+  "cases": [ { "age": 756, "quarters": 159, "full": 170, "missing": 11, "rate": 0.43125 }, { "age": 780, "quarters": 158, "full": 170, "missing": 8, "rate": 0.45 }, { "age": 804, "quarters": 158, "full": 170, "missing": 0, "rate": 0.5 }
+ ]
+ },
+ "rates": {
+  "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19666",
+  "page": 2,
+  "note": "Table: rate for 1 to 20 missing quarters.",
+  "cases": [ 0.49375, 0.4875, 0.48125, 0.475, 0.46875, 0.4625, 0.45625, 0.45, 0.44375, 0.4375, 0.43125, 0.425, 0.41875, 0.4125, 0.40625, 0.4, 0.39375, 0.3875, 0.38125, 0.375
+ ]
+ },
+ "minimum": {
+  "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34117",
+  "page": 3,
+  "note": "Euros a month in 2026, for a full duration of 170 quarters. The third person has fewer than 120 paid-in quarters.",
+  "cases": [ { "all": 170, "paidIn": 170, "month": 903.94 }, { "all": 170, "paidIn": 135, "month": 873.54 }, { "all": 140, "paidIn": 0, "month": 622.83 }, { "all": 170, "paidIn": 0, "month": 756.29 }
+ ]
+ },
+ "highest": {
+  "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34117",
+  "page": 3,
+  "note": "Highest pension of 2026 without bonus, euros a month.",
+  "month": 2002.5
+ },
+ "quarter": {
+  "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1761",
+  "page": 2,
+  "note": "Pay that brings one quarter in 2026.",
+  "pay": 1803
+ },
+ "bonus": {
+  "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19643",
+  "page": 1,
+  "note": "Born on 15 April 1965, 63 on 15 April 2028, works until 30 June 2029. Months are counted from 1 January 2028.",
+  "reached": 3.5,
+  "stops": 18,
+  "quarters": 4,
+  "share": 0.05
+ },
+ "points": {
+  "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15396",
+  "page": 1,
+  "note": "Pay of 75,500 euros in 2026.",
+  "pay": 75500,
+  "months": 12,
+  "year": 2026,
+  "points": 378.67
+ },
+ "pointShares": {
+  "source": "https://www.cor-retraites.fr/sites/default/files/2019-06/doc-1073.pdf",
+  "page": 14,
+  "note": "Table of the pension council: share left by missing quarters.",
+  "cases": [ { "missing": 20, "share": 0.78 }, { "missing": 19, "share": 0.7925 }, { "missing": 18, "share": 0.805 }, { "missing": 17, "share": 0.8175 }, { "missing": 16, "share": 0.83 }, { "missing": 15, "share": 0.8425 }, { "missing": 14, "share": 0.855 }, { "missing": 13, "share": 0.8675 }, { "missing": 12, "share": 0.88 }, { "missing": 11, "share": 0.89 }, { "missing": 10, "share": 0.9 }, { "missing": 9, "share": 0.91 }, { "missing": 8, "share": 0.92 }, { "missing": 7, "share": 0.93 }, { "missing": 6, "share": 0.94 }, { "missing": 5, "share": 0.95 }, { "missing": 4, "share": 0.96 }, { "missing": 3, "share": 0.97 }, { "missing": 2, "share": 0.98 }, { "missing": 1, "share": 0.99 }
+ ]
+ },
+ "secondAgent": {
+  "note": "Examples that the writer of the law did not use. They were calculated by the agent that attacked it.",
+  "missing": {
+   "source": "https://www.lassuranceretraite.fr/portail-info/hors-menu/actualites-nationales/actif/2025/la-decote-quels-effets.html",
+   "page": 1,
+   "note": "Marie, born on 8 November 1961, starts on 1 April 2024 (62 years and nearly 5 months) with 160 of 169 quarters.",
+   "age": 748.8,
+   "quarters": 160,
+   "full": 169,
+   "missing": 9,
+   "rate": 0.44375
+  },
+  "bonus": {
+   "source": "https://www.lassuranceretraite.fr/portail-info/hors-menu/actualites-nationales/actif/2025/surcote-prolongez-votre-activite.html",
+   "page": 1,
+   "note": "Brigitte, born on 2 March 1962, reaches 62 years and 6 months on 2 September 2024 and works until 64. Months are counted from 1 January 2024.",
+   "reached": 8.03,
+   "stops": 27,
+   "quarters": 6,
+   "month": 1750,
+   "more": 131.25
+  },
+  "parentBonus": {
+   "source": "https://www.info-retraite.fr/portail-info/sites/PortailInformationnel/home/mes-droits-a-la-retraite/ma-vie-personnelle-1/famille/droits-lies-aux-enfants.html",
+   "page": 10,
+   "note": "Anne, born in 1969, one child, has 172 quarters at 63 years and 3 months and works until 64.",
+   "born": 1969,
+   "full": 759,
+   "start": 768,
+   "share": 0.0375
+  },
+  "quarters": {
+   "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1761",
+   "page": 2,
+   "note": "Quarters for the pay of 2026. In the last row the pension starts on 1 September: two quarters, although the pay is enough for four.",
+   "cases": [
+    { "pay": 1803, "months": 12, "quarters": 1 }, { "pay": 3606, "months": 12, "quarters": 2 }, { "pay": 5409, "months": 12, "quarters": 3 },
+    { "pay": 7212, "months": 12, "quarters": 4 }, { "pay": 7211, "months": 12, "quarters": 3 }, { "pay": 30000, "months": 8, "quarters": 2 }
+   ]
+  },
+  "longCareer": {
+   "source": "https://www.lassuranceretraite.fr/portail-info/hors-menu/actualites-nationales/actif/2026/carriere-longue-quels-changement.html",
+   "page": 2,
+   "note": "Work before 20: months of age and quarters by birth year, first of January, for pensions from 1 September 2026.",
+   "cases": [ [1964, 726, 170], [1965, 729, 170], [1966, 729, 172], [1967, 732, 172], [1968, 735, 172], [1969, 738, 172], [1970, 741, 172] ]
+  },
+  "raisedPay": {
+   "source": "https://www.ipp.eu/baremes-ipp/regimes-de-retraites/retraites.secteur_prive.regime_general_cnav.reval_s/table",
+   "page": 1,
+   "note": "Factors of 1 January 2024, 2025 and 2026, each named with its circular. Pay of the year before gets the last one only.",
+   "factors": { "2024": 1.053, "2025": 1.022, "2026": 1.009 }
+  }
+ }
+}

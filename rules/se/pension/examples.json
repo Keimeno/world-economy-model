@@ -1,0 +1,85 @@
+{
+  "guarantee": {
+    "source": "https://www.pensionsmyndigheten.se/forsta-din-pension/sa-fungerar-pensionen/garantipension", "pages": [1, 3],
+    "note": "Amounts of 2026 in kronor a month. `counted` is the income pension the guarantee looks at.",
+    "year": 2026,
+    "cases": [
+      { "who": "nothing earned, not married", "counted": 0, "married": false, "yearsLived": 40, "pension": 11988 },
+      { "who": "nothing earned, married", "counted": 0, "married": true, "yearsLived": 40, "pension": 10853 },
+      { "who": "nothing earned, 24 years in the country", "counted": 0, "married": false, "yearsLived": 24, "pension": 7193 },
+      { "who": "Peter", "counted": 9840, "married": false, "yearsLived": 40, "pension": 4032 },
+      { "who": "Anders", "counted": 7854, "married": true, "yearsLived": 40, "pension": 4159 },
+      { "who": "Pedro", "counted": 10750, "married": false, "yearsLived": 40, "pension": 3596 },
+      { "who": "limit, not married", "counted": 18241, "married": false, "yearsLived": 40, "pension": 0 },
+      { "who": "limit, married", "counted": 16518, "married": true, "yearsLived": 40, "pension": 0 },
+      { "who": "limit after 24 years", "counted": 10945, "married": false, "yearsLived": 24, "pension": 0 }
+    ]
+  },
+  "supplement": {
+    "source": "https://www.pensionsmyndigheten.se/forsta-din-pension/sa-fungerar-pensionen/inkomstpensionstillagg", "pages": [1, 2],
+    "note": "Kronor a month in 2026. Linnéa, 82, was born before 1945, so her 35 years count as 40 here.",
+    "year": 2026, "firstLimit": 10166, "lastLimit": 19202,
+    "cases": [
+      { "who": "Linnéa", "counted": 13100, "years": 40, "supplement": 600 },
+      { "who": "Axel before the cut for his years", "counted": 16700, "years": 40, "supplement": 425 },
+      { "who": "Axel", "counted": 16700, "years": 20, "supplement": 213 }
+    ]
+  },
+  "highestIncome": {
+    "source": "https://www.pensionsmyndigheten.se/forsta-din-pension/om-pensionssystemet/sa-beraknas-din-pension-basbelopp-berakningsfaktorer-och-varderegler", "page": 1,
+    "year": 2027, "pay": 698862, "contribution": 48900, "income": 649500
+  },
+  "children": {
+    "source": "https://www.pensionsmyndigheten.se/orange-bloggen/orange-bloggen/pensionstank-mitt-i-smabarnslivet", "pages": [1, 2],
+    "note": "Methods 1 and 2 alone, before the comparison with one income base amount. The first example leaves out the rise with prices, so the income before the birth goes in as it is. The income of the second has 28,200 kronor from abroad.",
+    "year": 2023,
+    "cases": [
+      { "who": "Anna", "income": 300000, "beforeBirth": 360000, "average": 0, "credit": 60000 },
+      { "who": "Almira", "income": 208700, "beforeBirth": 0, "average": 314000, "credit": 26800 }
+    ]
+  },
+  "before1999": {
+    "source": "https://www.pensionsmyndigheten.se/content/dam/pensionsmyndigheten/blanketter---broschyrer---faktablad/om-pensionsmyndigheten/lagar-och-regler/v%C3%A4gledningar/Allman-pension-for-personer-fodda-1938-eller-senare-2010_1%20Intjanande-pension-version-5.pdf", "pages": [85, 105, 109],
+    "note": "The pension office's guide for its staff. Lisa has 4.5 pension points in 1981: (4.5 + 1) times 16,100. Maria's income of 1996 gives rights of 16.5% and 2%, rounded down.",
+    "lisa": { "year": 1981, "pay": 88550, "income": 88600 }, "maria": { "year": 1996, "income": 156100, "incomeRight": 25756, "premiumRight": 3122 }
+  },
+  "childrenBefore1999": {
+    "source": "https://www.pensionsmyndigheten.se/content/dam/pensionsmyndigheten/blanketter---broschyrer---faktablad/om-pensionsmyndigheten/lagar-och-regler/v%C3%A4gledningar/Allman-pension-for-personer-fodda-1938-eller-senare-2010_1%20Intjanande-pension-version-5.pdf", "pages": [99, 100, 101, 102, 103],
+    "note": "One parent, children born in January 1979 and August 1980: income, income of the year before the birth raised with prices, and the credit, the highest of three methods.",
+    "years": [
+      { "year": 1979, "income": 70000, "beforeBirth": 65300, "credit": 13100 }, { "year": 1980, "income": 64400, "beforeBirth": 69300, "credit": 13900 },
+      { "year": 1981, "income": 54100, "beforeBirth": 80300, "credit": 26200 }, { "year": 1982, "income": 49800, "beforeBirth": 88800, "credit": 39000 },
+      { "year": 1983, "income": 54100, "beforeBirth": 80200, "credit": 26100 }, { "year": 1984, "income": 63700, "beforeBirth": 83900, "credit": 20300 }
+    ]
+  },
+  "indexed": {
+    "source": "https://www.pensionsmyndigheten.se/content/dam/pensionsmyndigheten/blanketter---broschyrer---faktablad/om-pensionsmyndigheten/lagar-och-regler/v%C3%A4gledningar/Allman-pension-for-personer-fodda-1938-eller-senare-2010_1%20Intjanande-pension-version-5.pdf", "page": 74, "note": "An account of 420,000 kronor moves from 2002 to 2003.", "from": 2002, "to": 2003, "before": 420000, "after": 442273.93
+  },
+  "standardCase": {
+    "source": "https://www.pensionsmyndigheten.se/content/dam/pensionsmyndigheten/blanketter---broschyrer---faktablad/publikationer/rapporter/2021/Hur-typiskt-%C3%A4r-ett-typfall.pdf", "pages": [6, 7, 17],
+    "note": "The pension office's standard case: average pay in every year from 23 on (31,700 kronor a month in 2019), born 1958, start at 61 in 2019. The last year of work is not counted, as here. Its premium pension (1,220) rests on what the funds really earned and its works pension on another agreement, so only the income pension is compared.",
+    "birthYear": 1958, "from": 23, "startAge": 61, "monthlyPay": 31700, "year": 2019, "income": 10030
+  },
+  "balance": {
+    "source": "https://www.pensionsmyndigheten.se/statistik/publikationer/orange-rapport-2021/4-sa-fungerar-den-allmanna-pensionen.html", "page": 2,
+    "ratio": 0.99, "indexBefore": 100, "indexAfter": 104, "balanceIndex": 103.66
+  },
+  "account": {
+    "source": "https://www.pensionsmyndigheten.se/statistik/publikationer/orange-rapport-2021/4-sa-fungerar-den-allmanna-pensionen.html", "pages": [2, 3],
+    "note": "The page prints 175,700 a year and 14,646 a month.", "saved": 3000000, "divisor": 17.07, "month": 14646
+  },
+  "incomeDivisors": {
+    "source": "https://www.pensionsmyndigheten.se/statistik/publikationer/orange-rapport-2025/a-berakningsfaktorer.html", "page": 3,
+    "note": "Table A.2: year of birth, age, divisor as set by the pension office from the life tables of Statistics Sweden.",
+    "table": [[1958, 66, 16.54], [1958, 70, 14.18], [1959, 66, 16.67], [1959, 70, 14.30], [1960, 67, 16.15], [1960, 70, 14.37]]
+  },
+  "premiumDivisors": {
+    "source": "https://www.pensionsmyndigheten.se/statistik/publikationer/orange-rapport-2025/a-berakningsfaktorer.html", "page": 4,
+    "note": "Risk of dying at age x: a + b e^(c x), from 97 on a straight line that rises by 0.04 a year (table A.3). Divisors: table A.4, without cover for survivors.",
+    "groups": [
+      { "born": "1960s", "a": 0.00367, "b": 6.965e-8, "c": 0.1574, "divisors": { "63": 20.28, "64": 19.71 } },
+      { "born": "1950s", "a": 0.00427, "b": 1.559e-7, "c": 0.1495,
+        "divisors": { "65": 18.43, "66": 17.86, "67": 17.28, "68": 16.69, "69": 16.10, "70": 15.51, "71": 14.91, "72": 14.31 } }
+    ]
+  }
+}

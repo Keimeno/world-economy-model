@@ -1,0 +1,161 @@
+{
+  "supplementByIncome": {
+    "source": "https://bm.dk/media/11815/oekonomiske-incitamenter-til-at-arbejde-for-modtagere-af-efterloen-og-folkepension_0.pdf",
+    "page": "5 and 6",
+    "document": "Ministry of employment, table 3, one pensioner living alone, amounts of 2019",
+    "note": "Other pensions of 15,000 kroner a year, and pay for work. Until 2022 pay above 100,008 kroner counted as income (page 4), so it is counted here. Printed per year.",
+    "year": 2019,
+    "freeIncome": 87800,
+    "payNotCounted": 100008,
+    "otherPensions": 15000,
+    "cases": [
+      {
+        "pay": 0,
+        "left": 83076
+      },
+      {
+        "pay": 100000,
+        "left": 83076
+      },
+      {
+        "pay": 200000,
+        "left": 74700
+      },
+      {
+        "pay": 400000,
+        "left": 12900
+      },
+      {
+        "pay": 600000,
+        "left": 0
+      }
+    ]
+  },
+  "supplementEnds": {
+    "source": "https://www.borger.dk/pension-og-efterloen/Folkepension-oversigt/naar-du-er-paa-folkepension",
+    "page": 2,
+    "document": "borger.dk, limits for the supplement, living alone; printed in full hundreds",
+    "cases": [
+      {
+        "year": 2026,
+        "startsToFall": 99200,
+        "gone": 438200
+      },
+      {
+        "year": 2027,
+        "startsToFall": 100800,
+        "gone": 448100
+      }
+    ]
+  },
+  "passingExtra": {
+    "source": "https://www.retsinformation.dk/eli/retsinfo/2025/10077/pdf",
+    "page": "table 15, line 7",
+    "document": "Guidance on the rates of 2024 (no. 9883 of 2023, page 11), 2025 (no. 10154 of 2024, page 11) and 2026 (no. 10077 of 2025, page 10)",
+    "cases": [
+      {
+        "year": 2024,
+        "extra": 11300,
+        "free": 82100
+      },
+      {
+        "year": 2025,
+        "extra": 10500,
+        "free": 85300
+      },
+      {
+        "year": 2026,
+        "extra": 9800,
+        "free": 89400
+      }
+    ]
+  },
+  "monthly": {
+    "source": "https://www.borger.dk/pension-og-efterloen/Folkepension-oversigt/naar-du-er-paa-folkepension",
+    "page": 1,
+    "document": "borger.dk, public pension a month before tax, living alone",
+    "cases": [
+      {
+        "year": 2026,
+        "basic": 7544,
+        "supplement": 8729
+      },
+      {
+        "year": 2027,
+        "basic": 7729,
+        "supplement": 8943
+      }
+    ]
+  },
+  "ageDecision": {
+    "source": "https://economy-finance.ec.europa.eu/system/files/2021-05/dk_-_ar_2021_final_pension_fiche.pdf",
+    "page": 4,
+    "document": "Danish ministry of finance, box 1.1, decision of 2015 for 2030",
+    "before": 67,
+    "ageReached": 83.1,
+    "unlimited": 69,
+    "after": 68
+  },
+  "waiting": {
+    "source": "https://www.retsinformation.dk/eli/retsinfo/2021/9003/pdf",
+    "page": 58,
+    "document": "Guidance no. 9003 of 2021: 5 months put off, 105 months to live",
+    "note": "4.8% as printed, before the rounding to full per cent of that time. Since then the law asks for two decimals (section 15 e).",
+    "months": 5,
+    "toLive": 105,
+    "percent": 4.8
+  },
+  "secondReader": {
+    "oecdProfile": {
+      "source": "https://www.oecd.org/content/dam/oecd/en/publications/support-materials/2025/11/pensions-at-a-glance-2025_76510fe4/country-notes/PAG2025-country-profile-Denmark.pdf",
+      "page": 7,
+      "document": "OECD, Pensions at a Glance 2025, country profile Denmark: gross replacement rate at pay levels that the report itself does not print",
+      "levels": [
+        { "pay": 0.75, "share": 0.869 },
+        { "pay": 1.5, "share": 0.586 },
+        { "pay": 3, "share": 0.503 }
+      ]
+    },
+    "guidance2027": {
+      "source": "https://www.retsinformation.dk/eli/retsinfo/2026/10334/pdf",
+      "page": "8 to 10",
+      "document": "Guidance no. 10334 of 25 November 2026, tables 12 and 14, one pensioner living alone, kroner a year",
+      "year": 2027,
+      "basic": 92748,
+      "supplement": 107316,
+      "free": 92000,
+      "extra": 8800
+    },
+    "supplementAt126000": {
+      "source": "https://www.aeldresagen.dk/viden-og-raadgivning/vaerd-at-vide/f/folkepension-og-foertidspension/folkepension/beregning-af-folkepension",
+      "page": 5,
+      "document": "Ældre Sagen (association of older people, not an authority), example with the amounts of 2026: ATP 23,000, life pension 45,000, interest and index contracts",
+      "year": 2026,
+      "income": 126000,
+      "left": 8039
+    },
+    "waiting2026": {
+      "source": "https://www.aeldresagen.dk/viden-og-raadgivning/vaerd-at-vide/f/folkepension-og-foertidspension/folkepension/opsat-folkepension",
+      "page": 5,
+      "document": "Ældre Sagen, pension put off by whole years from 67 on",
+      "tableSource": "https://www.retsinformation.dk/eli/retsinfo/2025/10077/pdf",
+      "tablePage": 11,
+      "note": "Months still to live from table 16 of guidance no. 10077 of 2025. The example at 71: 7,544 kroner become 9,523.",
+      "cases": [
+        { "years": 1, "toLive": 210, "percent": 5.71 },
+        { "years": 2, "toLive": 201, "percent": 11.94 },
+        { "years": 3, "toLive": 192, "percent": 18.75 },
+        { "years": 4, "toLive": 183, "percent": 26.23 },
+        { "years": 5, "toLive": 174, "percent": 34.48 },
+        { "years": 6, "toLive": 166, "percent": 43.37 },
+        { "years": 7, "toLive": 157, "percent": 53.5 },
+        { "years": 8, "toLive": 149, "percent": 64.43 },
+        { "years": 9, "toLive": 141, "percent": 76.6 },
+        { "years": 10, "toLive": 133, "percent": 90.23 }
+      ],
+      "basic": 7544,
+      "yearsInExample": 4,
+      "basicAfter": 9523
+    }
+  }
+}

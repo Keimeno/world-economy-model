@@ -2,6 +2,7 @@
 // (money.test.ts goes through this list). Each differs from a right calculation in one thing, named after the directive. The figures are invented.
 import { add, column, inPricesOf, money, priceIndex, realGrowth, subtract, sum } from "./index.ts";
 import type { Current, Money } from "./index.ts";
+import { averageRates, convert, inEuros, purchasingPower, yearEndRates } from "./currencies.ts";
 
 const euros = { currency: "EUR", prices: "current", kind: "per year", scope: "per person", place: "DE" } as const;
 const inflation = [0.03, 0.07, 0.06, 0.02, 0.02, 0.02];
@@ -14,6 +15,19 @@ const someCurrency: Money<Current> = money(50_000, { ...euros, currency: "USD" }
 const payPath = column([48_000, 50_000], euros, 2025);
 const dollarPath = column([48_000, 50_000], { ...euros, currency: "USD" }, 2025);
 const pay2020 = inPricesOf(pay, 2020, prices);
+
+const kronor = { currency: "SEK", prices: "current", kind: "per year", scope: "per person", place: "SE" } as const;
+const swedishPay = money(500_000, kronor, 2026), savings = money(900_000, { ...kronor, kind: "at year end" }, 2026);
+const average = averageRates("SEK", "SE", "EUR", 2025, [11, 10]), yearEnd = yearEndRates("SEK", "SE", "EUR", 2025, [12, 11]);
+const sweden = { currency: "SEK", place: "SE", from: 2025, values: Float64Array.of(13, 14) } as const;
+const power = purchasingPower(sweden, { currency: "EUR", place: "DE", from: 2025, values: Float64Array.of(1, 1) });
+const powerInFrance = purchasingPower(sweden, { currency: "EUR", place: "FR", from: 2025, values: Float64Array.of(1, 1) });
+const converted = convert(swedishPay, "average rate", average), compared = convert(swedishPay, "purchasing power", power);
+const swedishEuros = money(50_000, { ...kronor, currency: "EUR" }, 2026);
+const dollars = averageRates("USD", "SE", "EUR", 2025, [1, 1]), danish = averageRates("SEK", "DK", "EUR", 2025, [11, 10]);
+const swedishPrices = priceIndex("consumer prices", "SE", 2021, inflation), intoDollars = averageRates("EUR", "SE", "USD", 2025, [0.9, 0.9]);
+const marks = { ...euros, currency: "DEM" } as const;
+const germany1990 = inEuros(money(40_000, marks, 1990)).euros, austria1990 = inEuros(money(280_000, { ...marks, currency: "ATS", place: "AT" }, 1990)).euros;
 
 /** What goes wrong, the calculation, and what the refusal must name. */
 export type Mistake = readonly [what: string, calculation: () => unknown, because: RegExp];
@@ -69,4 +83,42 @@ export const mistakes: readonly Mistake[] = [
   ["real growth with French prices for a German part", () => realGrowth([{ amounts: payPath, prices: frenchPrices }]), /FR on an amount from DE/],
   // @ts-expect-error prices
   ["real growth of a part without inflation", () => realGrowth([{ amounts: inPricesOf(payPath, 2020, prices), prices }]), /already out/],
+  // @ts-expect-error currency
+  ["kronor plus euros, not converted", () => add(swedishPay, swedishEuros), /SEK.* does not fit .*EUR/],
+  // @ts-expect-error converted
+  ["a converted amount plus one that was in euros from the start", () => add(converted, swedishEuros), /average rate of 2026.* does not fit .*EUR, current/],
+  // @ts-expect-error converted
+  ["an amount in euros plus a converted one", () => add(swedishEuros, converted), /EUR, current.* does not fit .*average rate of 2026/],
+  // @ts-expect-error converted
+  ["average rate plus purchasing power", () => add(converted, compared), /average rate of 2026.* does not fit .*purchasing power of 2026/],
+  // @ts-expect-error converted
+  ["average rate minus purchasing power", () => subtract(converted, compared), /average rate of 2026.* does not fit .*purchasing power of 2026/],
+  // @ts-expect-error prices
+  ["adding up amounts at purchasing power", () => add(compared, compared), /add up first/],
+  // @ts-expect-error prices
+  ["purchasing power in Germany minus that in France", () => subtract(compared, convert(swedishPay, "purchasing power", powerInFrance)), /in DE.*fit.*in FR/],
+  // @ts-expect-error converted
+  ["converted twice with the same rate", () => convert(converted, "average rate", average), /converted twice/],
+  // @ts-expect-error converted
+  ["converted into euros and on into dollars", () => convert(converted, "average rate", intoDollars), /converted twice/],
+  // @ts-expect-error way
+  ["pay at the rate of the end of the year", () => convert(swedishPay, "year-end rate", yearEnd), /year-end rate is not for amounts per year/],
+  // @ts-expect-error way
+  ["savings at the average rate", () => convert(savings, "average rate", average), /average rate is not for amounts at year end/],
+  // @ts-expect-error way
+  ["savings at purchasing power", () => convert(savings, "purchasing power", power), /purchasing power is not for amounts at year end/],
+  // @ts-expect-error way
+  ["year-end rates handed in as average rates", () => convert(swedishPay, "average rate", yearEnd), /asked for the average rate, but handed the year-end rate/],
+  // @ts-expect-error currency
+  ["a dollar rate on kronor", () => convert(swedishPay, "average rate", dollars), /of USD in SE on .*SEK/],
+  // @ts-expect-error place
+  ["a rate of Denmark on pay in Sweden", () => convert(swedishPay, "average rate", danish), /in DK on an amount from SE/],
+  // @ts-expect-error converted
+  ["inflation taken out after converting", () => inPricesOf(converted, 2025, swedishPrices), /already converted at the average rate of 2026/],
+  // @ts-expect-error place
+  ["Germany plus Austria before the euro, both at their fixed rates", () => add(germany1990, austria1990), /DE.* does not fit .*AT/],
+  // @ts-expect-error currency
+  ["a fixed euro rate for a currency that has none", () => inEuros(swedishPay), /SEK is no old currency/],
+  // @ts-expect-error prices
+  ["marks turned into euros after inflation was taken out", () => inEuros(inPricesOf(money(9, marks, 2024), 2020, prices)), /only for figures as they are/],
 ];

@@ -4,6 +4,9 @@ import { add, column, continueIndex, growth, inPricesOf, money, priceIndex, real
 import type { Part, PriceIndex } from "./index.ts";
 import { mistakes } from "./mistakes.ts";
 import type { Mistake } from "./mistakes.ts";
+import { averageRates, convert, inEuros, purchasingPower, yearEndRates } from "./currencies.ts";
+import old from "./old-currencies.json" with { type: "json" };
+import { open } from "../records/index.ts";
 
 // Figures are invented unless a test says official.
 const euros = { currency: "EUR", prices: "current", kind: "per year", scope: "per person", place: "DE" } as const;
@@ -41,7 +44,32 @@ const onlyWhenRunning: readonly Mistake[] = [
   ["growth from zero", () => growth(column([0, 5], euros, 2025)), /no growth for 2026/],
 ];
 
-for (const [what, calculation, because] of [...mistakes, ...onlyWhenRunning]) test(`refused when running: ${what}`, () => assert.throws(calculation, because));
+const kronor = { currency: "SEK", prices: "current", kind: "per year", scope: "per person", place: "SE" } as const;
+const average = averageRates("SEK", "SE", "EUR", 2025, [11, 10]), savings = { ...kronor, kind: "at year end" } as const;
+const parity = <const C extends string, const P extends string>(currency: C, place: P, values: number[], from = 2025) =>
+  ({ currency, place, from, values: Float64Array.from(values) });
+const power = purchasingPower(parity("SEK", "SE", [13, 14]), parity("EUR", "DE", [1, 1.25]));
+
+const whenConverting: readonly Mistake[] = [
+  ["a rate of another year", () => convert(money(100, kronor, 2024), "average rate", average), /no average rate of SEK in SE for 2024/],
+  ["a year after the rates end", () => convert(column([1, 2, 3], kronor, 2025), "average rate", average), /no average rate of SEK in SE for 2027/],
+  ["a missing rate", () => convert(money(1, kronor, 2026), "average rate", averageRates("SEK", "SE", "EUR", 2025, [11, NaN])), /no average rate .* for 2026/],
+  ["a rate of zero", () => convert(money(1, savings, 2025), "year-end rate", yearEndRates("SEK", "SE", "EUR", 2025, [0])), /no year-end rate .* for 2025/],
+  ["a missing parity of the other place", () =>
+    convert(money(1, kronor, 2025), "purchasing power", purchasingPower(parity("SEK", "SE", [13]), parity("EUR", "DE", [NaN]))), /no purchasing power/],
+  ["parities of different years", () => purchasingPower(parity("SEK", "SE", [13]), parity("EUR", "DE", [1], 2026)), /SE and DE have other years/],
+  ["amounts of two years, each at its own rate", () =>
+    add(convert(money(1, kronor, 2025), "average rate", average), convert(money(1, kronor, 2026), "average rate", average)), /2025\] does not fit .*2026\]/],
+  ["a converted amount taken in as data", () =>
+    money(1, convert(money(1, kronor, 2025), "average rate", average).label, 2025), /not converted at the average rate of 2025/],
+  ["marks of another country", () => inEuros(money(1, { ...euros, currency: "DEM", place: "FR" }, 1990)), /DEM was the money of DE, not of FR/],
+  ["prices without a year, from a file", () =>
+    convert(fromFile({ ...money(1, kronor, 2025), label: { ...kronor, prices: "old prices" } }), "average rate", average),
+    /no year in "old prices"/],
+];
+
+for (const [what, calculation, because] of [...mistakes, ...onlyWhenRunning, ...whenConverting])
+  test(`refused when running: ${what}`, () => assert.throws(calculation, because));
 
 test("single amounts: add, subtract, scale, sum", () => {
   const rent = money(12_000, euros, 2026);
@@ -171,4 +199,67 @@ test("round trip: inflation to index and back, and growth with inflation is grow
   const path = column([40_000, 41_000, 43_500, 47_000, 48_000, 49_000, 50_000], euros, 2020);
   const without = growth(inPricesOf(path, 2026, prices)).values;
   close(growth(path).values, inflation.map((rate, i) => (1 + rate) * (1 + without[i]!) - 1));
+});
+
+test("three ways to convert, each with its own label", () => {
+  const pay = convert(money(550_000, kronor, 2025), "average rate", average);
+  assert.deepEqual([pay.amount, pay.year, pay.label], [50_000, 2025, { ...kronor, currency: "EUR", converted: "average rate of 2025" }]);
+  const saved = convert(money(1_200_000, savings, 2025), "year-end rate", yearEndRates("SEK", "SE", "EUR", 2025, [12]));
+  assert.deepEqual([saved.amount, saved.label], [100_000, { ...savings, currency: "EUR", converted: "year-end rate of 2025" }]);
+  const living = convert(money(560_000, kronor, 2026), "purchasing power", power);
+  assert.deepEqual([living.amount, living.label],
+    [50_000, { ...kronor, currency: "EUR", prices: "prices in DE of 2026", converted: "purchasing power of 2026" }]);
+});
+
+test("a column takes the rate of each year, and millions stay millions", () => {
+  const all = convert(column([110, 100], { ...kronor, currency: "million SEK", scope: "total" }, 2025), "average rate", average);
+  assert.deepEqual([[...all.values], all.label.currency, all.label.converted], [[10, 10], "million EUR", "average rate of each year"]);
+  assert.deepEqual([...add(all, all).values], [20, 20], "converted in the same way they can be added up");
+});
+
+test("without inflation the rate is that of the prices, not that of the year of the amount", () => {
+  const swedish = priceIndex("consumer prices", "SE", 2026, Array(40).fill(0.02)), far = money(100_000, kronor, 2060);
+  const real = convert(inPricesOf(far, 2026, swedish), "average rate", average);
+  close([real.amount], [100_000 / 1.02 ** 34 / 10]);
+  assert.deepEqual([real.year, real.label.prices, real.label.converted], [2060, "consumer prices of 2026", "average rate of 2026"]);
+  assert.throws(() => convert(far, "average rate", average), /for 2060/, "in money of 2060 there is no rate");
+});
+
+// Official: data/facts/oecd-pensions, European Central Bank and Eurostat.
+test("official: 1,000 kronor of 2025 are 90 euros at the bank and buy what 79 euros buy in Germany", () => {
+  const ledger = open(new URL("../../data/facts/oecd-pensions", import.meta.url).pathname);
+  const known = (figure: string, place: string, variant: string) => ledger.known(figure, 2025, { place, variant, world: "2026-12-26" })!.value;
+  const amount = money(1_000, kronor, 2025), rate = (variant: string) => known("exchange_rate_euro", "SE", variant);
+  const buys = (place: string) => known("ppp_household", place, "EU27-is-1");
+  close([convert(amount, "average rate", averageRates("SEK", "SE", "EUR", 2025, [rate("average")])).amount], [90.36], 1e-3);
+  const parities = purchasingPower(parity("SEK", "SE", [buys("SE")]), parity("EUR", "DE", [buys("DE")]));
+  close(parities.values, [12.66], 1e-3); // the README of the figures works out the same
+  close([convert(amount, "purchasing power", parities).amount], [78.97], 1e-3);
+  const saved = convert(money(1_000, savings, 2025), "year-end rate", yearEndRates("SEK", "SE", "EUR", 2025, [rate("end-of-year")]));
+  close([saved.amount * rate("end-of-year")], [1_000]);
+});
+
+test("old currencies: 100 marks are 51.13 euros, the original stays, and the sum of two parts is the euro amount of the sum", () => {
+  const marks = { ...euros, currency: "DEM" } as const, { euros: now, original } = inEuros(money(100, marks, 1990));
+  assert.deepEqual([now.amount.toFixed(2), now.label.currency, now.label.converted], ["51.13", "EUR", undefined]);
+  assert.deepEqual(original, money(100, marks, 1990));
+  close([add(now, now).amount], [inEuros(money(200, marks, 1990)).euros.amount]);
+  close([add(money(50, euros, 1990), now).amount, add(now, money(50, euros, 1990)).amount], [50 + 100 / 1.95583, 50 + 100 / 1.95583]); // the same money
+  const west = inEuros(column([1.95583], { ...marks, currency: "million DEM", place: "DE-W" }, 1990)).euros;
+  assert.deepEqual([west.values[0], west.label.currency], [1, "million EUR"]);
+});
+
+test("old currencies: 21 with six digits each, one country per currency", () => {
+  const all = Object.values(old.currencies);
+  assert.deepEqual([all.length, new Set(all.map(({ place }) => place)).size], [21, 21]);
+  // Every country that uses the euro has given up exactly one. As a check of typing: francs of Belgium and Luxembourg, marks and leva were worth the same.
+  assert.equal(old.currencies.BEF.perEuro, old.currencies.LUF.perEuro);
+  assert.equal(old.currencies.DEM.perEuro, old.currencies.BGN.perEuro);
+  for (const { perEuro } of all) assert.equal(Number(perEuro.toPrecision(6)), perEuro);
+});
+
+test("ten times the money, converted: ten times the amount, the same label", () => {
+  const once = convert(money(1_234.5, kronor, 2026), "purchasing power", power), tenTimes = convert(money(12_345, kronor, 2026), "purchasing power", power);
+  close([tenTimes.amount / 10], [once.amount]);
+  assert.deepEqual(tenTimes.label, once.label);
 });
