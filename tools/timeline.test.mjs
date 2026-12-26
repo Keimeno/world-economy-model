@@ -104,7 +104,10 @@ test("the legal value of a day, as known then", () => {
   assert.equal(v("pension_value_east", "DE", "2026-12-01"), "none"); // gone for good, not back to the value before
   assert.equal(v("pension_level_floor", "DE", "2027-01-01", "2024"), undefined);
   assert.deepEqual([v("deposit_insurance_limit", "US", "2010-03-01"), v("deposit_insurance_limit", "US", "2024-01-01")], ["250000", "250000"]); // extended in 2009, permanent since 2010
-  assert.deepEqual([v("us_general_extra_tariff", "JP", "2025-04-09"), v("us_general_extra_tariff", "JP", "2025-04-10")], ["0.24", undefined]); // suspended on 10 April, that decision has no entry yet
+  assert.deepEqual(["2025-04-09", "2025-04-10", "2025-09-01"].map((d) => v("us_general_extra_tariff", "JP", d)), ["0.24", "0.10", "0 to 0.15"]); // one day at 24%, then suspended, then a new rate
+  assert.equal(v("us_general_extra_tariff", "TH", "2025-09-01"), undefined); // later rates of this country are not in the data: no value instead of an old one
+  assert.deepEqual(["1965-07-01", "1972-06-01", "1977-12-01", "1983-03-01"].map((known) => v("pension_contribution_rate", "US", "2011-07-01", known)), ["0.0925", "0.103", "0.119", "0.124"]); // what each law planned for 2011
+  assert.deepEqual([v("minimum_wage", "US", "2008-03-01"), v("minimum_wage", "US-CA", "2008-03-01"), v("minimum_wage", "US-06075", "2008-03-01")], ["5.85", "8.00", "9.36"]); // nation, state, city
   assert.deepEqual([v("policy_rate", "DE", "1992-08-01"), v("policy_rate", "DE", "2023-10-01")], ["0.097", "0.045"]); // its own central bank first, then the rate of the EU
   assert.equal(valueAt(real, "minimum_wage", "US-06037", "2015-06-01").unit, "USD an hour"); // Los Angeles County: the national rate, in dollars
 });

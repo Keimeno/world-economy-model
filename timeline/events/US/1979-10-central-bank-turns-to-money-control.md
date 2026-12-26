@@ -11,6 +11,7 @@ effective: 1979-10
 ended:
 part_of:
 reacts_to: [world-1979-01-oil-shock-after-revolution-in-iran]
+followed_until: 1979-12-31
 clouded_by: []
 research: []
 status: checked
@@ -57,4 +58,5 @@ deposits and borrowings of banks. The committee and the board both decided witho
 The record names the day of the decision, not the first day of the new rates; the month stands in the table. The range of the federal funds rate has no lever of its
 own; the interest rate of each day is in `rates/world-interest-rates.csv`. The staff also changed its forecast because of other news, above all stronger figures for the
 summer of 1979 [fed-oct]. The forecast of the central bank staff was marked confidential, so people and firms could not know it then. What the decision meant for other
-countries has not been looked up. Later steps of this policy are not covered.
+countries has not been looked up. Later steps of this policy are not covered, so the lookup gives no
+value for the two levers after 1979 until a later entry sets one.

@@ -216,3 +216,86 @@ us_extra_tariff_aluminium,trade,share,0,5,,extra tariff the United States charge
 us_extra_tariff_china_list_1,trade,share,0,5,,"extra tariff the United States charges on the first list of goods from China, about 34 billion dollars of imports a year"
 us_extra_tariff_china_list_3,trade,share,0,5,,"extra tariff the United States charges on the third list of goods from China, about 200 billion dollars of imports a year"
 us_general_extra_tariff,trade,share,0,5,,"extra tariff the United States charges on most goods from the place named in the row, on top of the normal tariff"
+income_tax_top_rate_national,income tax,share,0,1,,"highest rate of the national income tax, without states, cities, surcharges and social contributions"
+income_tax_lowest_rate_national,income tax,share,0,1,,"rate of the national income tax on the first unit of taxed income"
+income_tax_top_rate_region,income tax,share,0,1,,"highest rate of the income tax of a state, province or city, on top of the national one"
+income_tax_free_amount_single,income tax,euros a year,0,100000,,"flat amount a single person may take off income before the national income tax, own currency where there is no euro"
+dividend_tax_top_rate,income tax,share,0,1,,"highest rate of the national tax on dividends received by a person"
+capital_gains_tax_top_rate,income tax,share,0,1,,"highest rate of the national tax on gains from selling shares held for a long time"
+child_tax_credit_most,family policy,euros a year,0,20000,,"highest amount taken off the income tax or paid out for one child, own currency where there is no euro"
+write_off_first_year_share,business tax,share,0,1,,"part of the price of a new machine that a firm may take off its taxed profit in the first year on top of the normal write-off"
+estate_free_amount,wealth taxes,euros,0,100000000,,"value of what one dead person leaves that is free of the tax on estates, own currency where there is no euro"
+pension_contribution_ceiling,pensions,euros a year,0,1000000,,"yearly pay up to which contributions to the public pension are due, own currency where there is no euro"
+earliest_pension_age,pensions,years,40,80,,earliest age at which a worker can draw the public old-age pension with a deduction
+pension_rise_follows_prices,pensions,yes or no,0,1,,running public pensions are raised by law again and again in line with consumer prices
+pension_rise_one_off,pensions,share,0,2,,single rise of all running public pensions decided by a law
+pension_taxed_share_most,pensions,share,0,1,,largest share of the public pension that counts as income for the income tax
+old_age_health_insurance,health and care,yes or no,0,1,,people above a legal age have public health insurance because of their age
+old_age_health_contribution_rate,health and care,share,0,1,,"contribution for public health insurance of the old, employer and employee together"
+health_insurance_state_share_poor,health and care,share,0,1,,part of the cost of public health insurance for the poor that the national budget pays to a state or province
+health_insurance_poor_income_limit,health and care,share,0,10,,"highest income for public health insurance for the poor, against the official poverty line, adults without children"
+cash_aid_months_most,benefits,months,0,600,,longest time a family can get means-tested cash aid paid from the national budget
+unemployment_extra_week,benefits,euros a week,0,5000,,"extra payment on top of normal unemployment benefit, own currency where there is no euro"
+federal_spending_limit,public budget,billion euros,0,50000,,"yearly legal limit for the part of national spending that parliament decides anew each year, own currency where there is no euro"
+currency_gold_price,banks and money,euros per ounce of gold,0,100000,,"price at which the state gives gold for its currency to other central banks, own currency where there is no euro; none if it gives none"
+wage_price_freeze,banks and money,yes or no,0,1,,law forbids raising prices and wages
+free_trade_agreement,trade,yes or no,0,1,,"goods from the place named in the row come in under a free trade agreement"
+normal_trade_status_permanent,trade,yes or no,0,1,,goods from the place named in the row get the normal low tariff without a yearly decision
+crude_oil_export_allowed,trade,yes or no,0,1,,firms may export crude oil without a special licence
+property_tax_limit,housing,share,0,1,,highest yearly property tax as share of the taxed value that the law allows
+property_value_rise_limit,housing,share,0,1,,largest yearly rise of the taxed value of a home that has not been sold
+rent_rise_limit_year,housing,share,0,10,,"highest rise of a running rent within one year, before inflation is added if the law adds it"
+sweet_drink_tax,consumption tax,euros per litre,0,100,,"tax on sweetened drinks, own currency where there is no euro"
+pension_formula_low_pay_share,pensions,share,0,2,,"share of the lowest part of average monthly pay that the public pension replaces at the regular retirement age, in a formula with falling shares"
+pension_formula_middle_pay_share,pensions,share,0,2,,"share of the middle part of average monthly pay that the public pension replaces at the regular retirement age, in a formula with falling shares"
+pension_formula_high_pay_share,pensions,share,0,2,,"share of the highest part of average monthly pay that the public pension replaces at the regular retirement age, in a formula with falling shares"
+pension_formula_low_pay_limit,pensions,euros a month,0,100000,,"average monthly pay up to which the highest share of the pension formula holds, own currency where there is no euro"
+pension_formula_middle_pay_limit,pensions,euros a month,0,100000,,"average monthly pay up to which the middle share of the pension formula holds, own currency where there is no euro"
+pension_pay_record_follows_pay,pensions,yes or no,0,1,,pay of earlier years is raised with average pay before a new public pension is calculated from it
+pension_late_bonus_year,pensions,share,0,1,,extra share of the pension for each year it is drawn later than the regular retirement age
+pension_share_at_earliest_age,pensions,share,0,1,,share of the full pension paid for life to a worker who draws it at the earliest possible age
+pension_rise_month,pensions,month of the year,1,12,,month for which the yearly rise of running public pensions counts first
+pension_tax_income_limit_single,pensions,euros a year,0,1000000,,"income above which part of the public pension counts for the income tax, single person, own currency where there is no euro"
+pension_tax_income_limit_couple,pensions,euros a year,0,1000000,,"income above which part of the public pension counts for the income tax, couple taxed together, own currency where there is no euro"
+old_age_health_insurance_age,health and care,years,40,80,,age from which people have public health insurance because of their age
+cash_aid_national_grant,benefits,billion euros a year,0,10000,,"fixed sum the national budget pays each year to all states or provinces together for means-tested cash aid to families, own currency where there is no euro; none if it shares the real cost"
+cash_aid_work_share,benefits,share,0,1,,share of the families on means-tested cash aid that must take part in work or training
+food_aid_months_without_work,benefits,months,0,36,,months within three years for which an adult able to work and without children gets public food aid while not working
+old_age_medicine_insurance,health and care,yes or no,0,1,,people with public health insurance because of their age can also insure prescribed medicines with public money
+old_age_medicine_deductible,health and care,euros a year,0,100000,,"yearly cost of prescribed medicines an insured old person pays alone before the insurance pays, own currency where there is no euro"
+old_age_medicine_own_share,health and care,share,0,1,,part of the cost of prescribed medicines an insured old person pays between the deductible and the first limit
+old_age_medicine_first_limit,health and care,euros a year,0,1000000,,"yearly cost of medicines up to which the normal share holds; above it the insured old person pays all until the highest own cost is reached, own currency where there is no euro"
+old_age_medicine_mostly_paid_from,health and care,euros a year,0,1000000,,"yearly own cost of an insured old person from which the medicine insurance pays nearly all; not a hard limit, that is old_age_medicine_own_cost_limit, own currency where there is no euro"
+health_insurance_penalty_share,health and care,share,0,1,,part of income a person pays as a penalty for a year without the health insurance the law demands
+health_insurance_penalty_flat,health and care,euros a year,0,100000,,"lowest penalty of one adult for a year without the health insurance the law demands, own currency where there is no euro"
+health_premium_income_share_most,health and care,share,0,1,,highest share of income a household pays for a standard private health insurance before the national budget pays the rest
+health_insurance_state_share_poor_new_group,health and care,share,0,1,,part of the cost that the national budget pays to a state or province for people who got public health insurance for the poor only through a later widening
+health_insurance_poor_states_may_refuse,health and care,yes or no,0,1,,a state or province may keep a lower income limit for public health insurance for the poor than the national law names and does not lose its other national money
+income_tax_brackets_follow_prices,income tax,yes or no,0,1,,the income limits of the national income tax are raised by law every year in line with consumer prices
+work_credit_most_two_children,income tax,euros a year,0,50000,,"highest yearly credit for a low-paid worker with two children, paid out where no income tax is due, own currency where there is no euro"
+policy_rate_range_top,banks and money,share,-0.1,10,,"upper end of the range in which the central bank wants its main interest rate to be, for central banks that set a range"
+health_insurance_poor_work_hours,health and care,hours a month,0,300,,"hours an adult without a small child must work, study or volunteer each month to keep public health insurance for the poor"
+us_second_extra_tariff,trade,share,0,5,,"second extra tariff the United States charges on most goods from the place named in the row for a reason of its own such as drugs or oil from Russia, on top of the general extra tariff"
+undocumented_legal_status_offer,migration,yes or no,0,1,,people who live in the country without papers can get legal status under a general rule of the law
+employer_fine_undocumented_worker,migration,euros per worker,0,1000000,,"highest fine for an employer who knowingly hires one person without the right to work, first case, own currency where there is no euro"
+corporate_minimum_tax_rate,business tax,share,0,1,,least national tax large firms owe on the profit shown in their books
+share_buyback_tax,business tax,share,0,1,,tax on the value of own shares a listed firm buys back
+electric_car_tax_credit_most,energy and climate,euros per car,0,100000,,"highest amount taken off the income tax for buying a new electric car, own currency where there is no euro"
+old_age_medicine_own_cost_limit,health and care,euros a year,0,100000,,"most a person with public health insurance for the old pays a year for medicines from the pharmacy, own currency where there is no euro; none if there is no limit"
+insulin_own_cost_most_month,health and care,euros a month,0,10000,,"most a person with public health insurance for the old pays a month for insulin, own currency where there is no euro; none if there is no limit"
+used_electric_car_tax_credit_most,energy and climate,euros per car,0,100000,,"highest amount taken off the income tax for buying a used electric car, own currency where there is no euro"
+electric_car_credit_sales_limit,energy and climate,cars,0,100000000,,number of electric cars one maker may sell before the tax credit for its new cars runs out; none if there is no limit
+clean_power_tax_credit,energy and climate,euros per megawatt hour,0,1000,,"tax credit for each unit of electricity from a new wind or solar plant whose builder meets the rules on pay, amount in the law before it rises with prices, own currency where there is no euro"
+immigration_limit_other_continents,migration,people a year,0,10000000,,"most immigrants a year from other continents who may settle for good, close family of citizens not counted; none if there is no limit"
+immigration_limit_same_continent,migration,people a year,0,10000000,,"most immigrants a year from countries on the same continent who may settle for good, close family of citizens not counted; none if there is no limit"
+immigration_quota_by_origin,migration,yes or no,0,1,,places for immigrants are shared out by the national origin of the people who already live in the country
+income_tax_lowest_rate_region,income tax,share,0,1,,"rate of the income tax of a state, province or city on the first unit of taxed income, on top of the national one"
+income_tax_free_amount_couple_region,income tax,euros a year,0,200000,,"flat amount a married couple may take off income before the income tax of a state or province, own currency where there is no euro"
+small_firm_profit_tax_free_region,business tax,yes or no,0,1,,"profit of firms taxed through their owners, such as sole traders and partnerships, is free of the income tax of a state or province"
+tax_rise_two_thirds_needed,public budget,yes or no,0,1,,a law that raises taxes needs two thirds of the members of parliament instead of a simple majority
+minimum_wage_small_firms,work,euros an hour,0,100,,"lowest legal pay for one hour in firms below a size the event names, while the normal minimum wage is higher, own currency where there is no euro"
+eviction_without_reason_allowed,housing,yes or no,0,1,,a landlord may end the lease of a tenant who has lived there for more than a year without giving a reason
+eviction_payment_months,housing,months,0,60,,monthly rents a landlord must pay a tenant whose lease ends for a reason that lies with the landlord
+health_premium_help_income_limit,health and care,share,0,20,,"highest income with which the state pays part of the premium for private health insurance, against the official poverty line"
+health_insurance_children_income_limit,health and care,share,0,20,,"highest family income for public health insurance of children, against the official poverty line"
+employer_levy_without_health_cover,health and care,euros a year,0,100000,,"yearly payment for each employee owed by firms that do not help pay for their health insurance, own currency where there is no euro"

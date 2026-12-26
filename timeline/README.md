@@ -37,9 +37,26 @@ node tools/timeline.mjs history DE                                              
 limit of the solidarity surcharge between 1995 and 2020. Events without an entry: Treuhand, federalism reform of
 2006, health financing 2010 and 2014, care reforms of 2014 and 2015, stimulus of June 2020 beyond the VAT cut, court rulings on basic payments (2010, 2019), climate law and ruling of 2021, laws of the states apart
 from their rates, later steps of the euro rescue and of the EU budget rules. Before 1990 only pensions and rates are covered.
-Events of other countries: US tariffs after 9 April 2025 (country rates suspended, new rates, end on 20 February 2026) and the later step of the third China list, loans to Ireland, Portugal, Spain and Cyprus, sanctions
+Events of the EU: loans to Ireland, Portugal, Spain and Cyprus, sanctions
 against Russia, EU emissions trading before 2018 beyond its start, a possible later start of the EU market for heating and road fuel. Where later decisions are missing, the entry says `followed_until` and the lookup gives no
 value after that day. The forecasts of the shocks compare two editions of the same forecast, so other news of those months is in the difference, too.
+
+## United States: what is there
+
+47 events from 1935 to 2026 and 345 dated rates in `rates/US-*.csv`; 40 of the events were written and checked on 26 December 2026.
+
+| Check | Result |
+| --- | --- |
+| Second reader, who wrote none of the entries | 904 rows compared, 82 mistakes found and corrected in 40 entries, 20 of them serious |
+| Contributions for pensions and hospital insurance against the table of the actuaries, 1937 to 2026 | all 151 yearly rates right |
+| The same rates as each of nine laws since 1961 had planned them, for every later year | all 821 right; before this check a replay would have missed the steps that earlier laws had planned |
+| Twelve rows drawn at random, looked up by a third reader | 12 right |
+
+**Known gaps.** Laws without an entry: pension laws of 1939, 1950, 1956 and 1961 and the one of January 2025 for people with a second pension; Clean Air Act of 1990; tax laws of 1964, 1997, 2003, 2010 and 2013 (their main rates are in
+`rates/US-money.csv`); bank rules of 1999 and 2010; help of December 2020; bond purchases of 2020 to 2022; spending limits after 2012; quotas and visas after 1978 and 1990. States: only seven decisions; minimum wages
+only for California and San Francisco. Tariffs: rates only for the EU, China, Japan, South Korea, India, Switzerland, Taiwan, Vietnam, Canada and Mexico, nothing on cars, copper, wood, medicines or the second and fourth list of Chinese goods. For some decisions no forecast
+from before could be read: Oregon 2019 has none, Kansas 2012 only the cost for the budget. Four papers of the budget office were read in the web archive of a university library, because its own site refuses automated readers.
+Amounts that rise with prices, such as the free amount for estates, are only right for the years that have a row.
 
 ## The world: what is there
 
@@ -52,7 +69,7 @@ value after that day. The forecasts of the shocks compare two editions of the sa
 | Minimum wage | 35 countries | script |
 | Armed conflicts | 628 in 120 countries, 1946 to 2025 | script |
 | Elections and governments | 37 countries, 1945 to 2023 | script |
-| **Events with their own entry** | Germany 133; the EU and the ECB 21; worldwide shocks and decisions of others 19, among them two oil crises, 2008, the pandemic, Ukraine, US tariffs and Iran 2026. **No other country has its own events yet** | agents, with a second reader |
+| **Events with their own entry** | Germany 133; United States 47, seven of them by states and cities; the EU and the ECB 21; worldwide shocks and decisions of others 12, among them two oil crises, 2008, the pandemic and Ukraine. **No other country has its own events yet** | agents, with a second reader |
 
 `node tools/timeline.mjs country JP` shows everything there is about a country.
 
@@ -63,4 +80,4 @@ Official data have gaps of their own: Romania 2011 and Portugal 2022 do not matc
 
 1. **Trial:** ten German events. Done.
 2. **All of Germany,** in parallel, with second readers. Done on 25 December 2026, with the gaps above.
-3. **The world.** Places, figures, rates and lists: done on 25 December 2026. Events of the EU and worldwide shocks: done on 26 December 2026 (37 entries, 39 mistakes found by second readers, 13 of them serious). Events of single countries: still to come. How: [PARALLEL.md](PARALLEL.md).
+3. **The world.** Places, figures, rates and lists: done on 25 December 2026. Events of the EU and worldwide shocks: done on 26 December 2026 (37 entries, 39 mistakes found by second readers, 13 of them serious). Events of single countries, largest economies first: United States done on 26 December 2026; next China, Japan, India, United Kingdom, France, Italy, Brazil, Canada. How: [PARALLEL.md](PARALLEL.md).

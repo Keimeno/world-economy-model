@@ -60,7 +60,7 @@ Dates are `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if the source says no more.
 | Column | Meaning |
 | --- | --- |
 | `lever`, `unit` | exactly as in `levers.csv` |
-| `from`, `to` | `from` is what would have held without this decision, even if people never saw that value; say so in the text. Numbers; shares as 0.19; `none` if there was no rule. Yes or no is 1 or 0. Amounts from before the euro stay as in the law, `630 DM`; the build converts them. Outside the euro area amounts keep the currency of the law, `7.25 USD`, and are never converted. `55 to 65` if the law itself sets a range |
+| `from`, `to` | `from` is what would have held without this decision, even if people never saw that value; say so in the text. Numbers; shares as 0.19; `none` if there was no rule. Yes or no is 1 or 0. Amounts from before the euro stay as in the law, `630 DM`; the build converts them. Outside the euro area amounts keep the currency of the law, `7.25 USD`, and are never converted. `55 to 65` if the law itself sets a range. With several steps some entries name the step before in `from`, so never calculate with it: see "Without the decision" |
 | `starts`, `full from` | first day somebody is affected, and the day the last group has the new value. For an age that rises by year of birth: when the first group reaches the old age, and when the last group reaches the new one |
 | `ends` | only if the law itself set an end. If a court or a later law ends it, that is an event of its own |
 | `moves` | for money only: `by decision`, `with prices`, `with pay`, `with pensions`, `not at all`, `not given` |
@@ -79,6 +79,12 @@ A war, crisis, election, disaster, court ruling, company decision or technology 
 **Sources:** `key`, `what` (with pages), `published`, `read` (`full`, `part`, or `note` if it rests on our research note), `url`. Rows point to the key; text points to it as `[key]`.
 
 **Not covered:** what is missing, doubtful or has no lever.
+
+## Without the decision
+
+What would have held without a law is the value of a day as known the day before the law was passed: `node tools/timeline.mjs value pension_contribution_rate US 1985-07-01 1977-12-19`.
+For that, the steps an earlier law had planned have to be in the data, also those that never came: give each a row in `rates/` with its day of decision. If the new law takes back a
+planned step, it needs a row for that day, too, or an entry with `replaces`.
 
 ## Levers
 

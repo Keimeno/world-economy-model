@@ -77,7 +77,8 @@ under earlier orders [order].
 
 Only the Yale rows are about the order as signed. The forecasts of May and June were made after a later decision: the Commission assumed that the higher rates of the
 list would not come back and that 10% would stay for the EU and nearly all others [ec-spring]. That later decision of 9 April 2025 suspended the higher rates of the
-list from 10 April on for all but China, whose rate went up [pause]; the order of 20 February 2026 ended the extra tariffs [end]. The table shows only the order of 2
-April, so its rates are wrong for later days until these decisions have entries. They, those on steel, aluminium and cars, the separate tariffs on China, Canada and
-Mexico, and the answers of other countries have no entry. In March 2025 the committee members may already have expected some tariffs, so their change is too small as
+list from 10 April on for all but China, whose rate went up [pause]; the order of 20 February 2026 ended the extra tariffs [end]. Both have entries of their own, and so
+have the lower rate for China of May 2025 and the new country rates of July 2025. For the places in the table above, Canada and Mexico the lookup knows every later step.
+The other countries on the lists of April and July 2025, such as Thailand and Indonesia, have no rows, so the lookup gives no value for them after 9 April 2025. The tariffs
+on cars, copper, wood and medicines and the answers of other countries have no entry. In March 2025 the committee members may already have expected some tariffs, so their change is too small as
 the full effect. The list has more countries than the table of changes.
