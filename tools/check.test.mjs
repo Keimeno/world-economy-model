@@ -193,6 +193,7 @@ const BROKEN = [
   ["no compiler", { node_modules: null }, "types", /cannot run: Error: Cannot find module .*tsc/],
   ["a block that rolls dice", { [BLOCK]: "export const half = (x: number): number => x * Math.random();\n", [TEST]: oneTest("") }, "structure", /run\.ts:1 uses Math\.random/],
   ["a layer without code", { rules: null }, "structure", /rules\/ holds no code, so nothing was checked/],
+  ["a test that fails without a word", { [TEST]: oneTest("throw new Error();") }, "tests", /run\.test\.ts:2 "half": failed without a message/],
   ["a test that fails", { [TEST]: oneTest(`throw new Error("three\\n is not two");`) }, "tests", /run\.test\.ts:2 "half": three is not two/],
   ["a test file that breaks off", { [TEST]: `import "./gone.ts";\n` }, "tests", /run\.test\.ts: Error \[ERR_MODULE_NOT_FOUND\].*gone\.ts/],
   ["a test file without a test", { [TEST]: "export const nothing = 0;\n" }, "tests", /run\.test\.ts: holds no test/],
@@ -241,9 +242,9 @@ describe("the whole check", { concurrency: true }, () => {
   it("lets the register of names change", async () => {
     assert.deepEqual(failedParts((await check(copy({ [NAMES]: "figure,unit\nrate,percent\n" }))).out), []);
   });
-  it("leaves out the tests of other tools", async () => {
+  it("runs the tests of the other tools too", async () => {
     const { exit, out } = await check(copy({ "tools/other.test.mjs": oneTest("throw new Error();") }));
-    assert.deepEqual([exit, /ok +tests .*1 passed in 1 files/.test(out)], [0, true], out);
+    assert.deepEqual([exit, failedParts(out)], [1, ["tests"]], out);
   });
   it("lets figures change until they are published", async () => {
     const fresh = "data/facts/pensions/figures/fresh.csv", folder = copy({ [fresh]: "figure,about,value\nrate,2028,0.199\n" }), changed = { [fresh]: "figure,about,value\nrate,2028,0.2\n" };

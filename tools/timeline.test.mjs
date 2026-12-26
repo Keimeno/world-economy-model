@@ -125,8 +125,8 @@ test("every lever that a calculator can move stands in the table", () => {
 test("an event becomes a question that the calculator takes: the tax law of December 2024 raises take-home pay, more in 2026 than in 2025", () => {
   const q = question(real, "DE-2024-12-income-tax-relief", 2026, "2026-12-26"), result = read(q.question);
   assert.ok(result.ok, JSON.stringify(result.reasons));
-  assert.deepEqual(q.skipped, ["child_benefit_first_child", "child_benefit_third_child", "child_tax_allowance"]);
-  assert.deepEqual([q.question.known, q.question.changes.length, Object.keys(q.question.sources)], ["2024-12-18", 8, ["law", "law2024"]]);
+  assert.deepEqual(q.skipped, ["child_benefit_first_child", "child_benefit_third_child"]);
+  assert.deepEqual([q.question.known, q.question.changes.length, Object.keys(q.question.sources)], ["2024-12-18", 10, ["draft", "committee", "law", "law2024"]]);
   const { outcomes } = answerHouseholds(result.question, { draws: 1, seed: 1 }), [a, b] = [2025, 2026].map((y) => outcomes.filter((x) => x.year === y));
   assert.equal(a.length, b.length);
   a.forEach((x, i) => { assert.ok(x.change > 0); assert.ok(b[i].change > x.change); });
@@ -140,7 +140,7 @@ test("a question keeps the columns of the event: steps follow each other, and a 
 test("a question goes on until the last day it names, or until a year; what starts later is left out", () => {
   assert.equal(question(real, "DE-2025-12-pension-level-until-2031").question.until, 2031);
   const early = question(real, "DE-2024-12-income-tax-relief", 2025, "2026-12-26").question;
-  assert.ok(early.until === 2025 && early.changes.length === 4 && early.changes.every((c) => c.starts === "2025-01-01"));
+  assert.ok(early.until === 2025 && early.changes.length === 5 && early.changes.every((c) => c.starts === "2025-01-01"));
   assert.ok(read(early).ok);
   assert.throws(() => question(real, "DE-2024-12-income-tax-relief", 2024), /starts by 2024/);
 });

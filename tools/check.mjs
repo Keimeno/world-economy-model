@@ -12,8 +12,8 @@ import { promisify } from "node:util";
  * not fail the check.
  */
 const PARTS = { types, structure, tests, "add-only": addOnly, facts };
-/** Of the tools only this check: the other tools and their tests belong to other work. */
-const TESTS = ["{packages,rules,blocks,cases,paths,replays,views,experiments}/**/*.test.{ts,mjs}", "predictions/de-pensions/*.test.ts", "tools/check.test.mjs"];
+/** The tests of the tools belong here too: a new lever in cases/ once broke a test of the timeline, and nobody saw it. */
+const TESTS = ["{packages,rules,blocks,cases,paths,predictions,replays,views,experiments}/**/*.test.{ts,mjs}", "tools/*.test.mjs"];
 const ADD_ONLY = ["data/facts", "DECISIONS.md"];
 /** How the figures were read, the words around them, and the register of names: its limits and explanations are ours, not published figures. */
 const MAY_CHANGE = /^data\/.*(\/extract\/|\/names[^/]*\.csv$|\.(md|py|mjs|gitignore)$)/;
@@ -59,7 +59,7 @@ function whyNotPassed(type, { name, file, skip, details: { error } }, printed) {
   if (skip !== undefined) return "skipped, so it proves nothing";
   if (type === "test:pass") return name === file ? "holds no test" : undefined;
   if (error.failureType === "subtestsFailed") return undefined; // the test inside is listed itself
-  return (name === file && errorLine(printed)) || (error.cause?.message ?? error.message);
+  return (name === file && errorLine(printed)) || error.cause?.message || error.message || "failed without a message"; // an empty reason would count as none
 }
 
 /**
