@@ -116,7 +116,7 @@ write("world-taxes.csv", tax, dict.fromkeys(["corporate_tax_rate", "corporate_ta
 wage = {}
 for r in csv.DictReader(open(RAW / "oecd-minimum-wage.csv", encoding="utf-8-sig")):
     lever = {"H": "minimum_wage", "M": "minimum_wage_month"}.get(r["PAY_PERIOD"])
-    if lever and r["REF_AREA"] in three and r["OBS_VALUE"]:
+    if lever and r["REF_AREA"] in three and r["REF_AREA"] != "USA" and r["OBS_VALUE"]:  # the United States have exact days in US-work.csv; yearly averages would hide them
         v = num(round(float(r["OBS_VALUE"]) * 10 ** int(r["UNIT_MULT"] or 0), 2))
         wage.setdefault((lever, three[r["REF_AREA"]]), {})[r["TIME_PERIOD"]] = v if r["UNIT_MEASURE"] == "EUR" else f"{v} {r['UNIT_MEASURE']}"
 write("world-minimum-wages.csv", wage, {"minimum_wage": "euros an hour", "minimum_wage_month": "euros a month"}, "OECD, statutory minimum wages at current prices, yearly", "https://data-explorer.oecd.org/?fs[0]=Topic%2C1%7CEmployment%23JOB%23")
