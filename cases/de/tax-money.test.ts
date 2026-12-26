@@ -106,3 +106,17 @@ test("a further step of the rate adds to the rate before it, and the form of the
     { law: 2025, people }).total;
   assert.ok(near(step, moved, 1e-3), `${step}, ${moved}`);
 });
+
+test("steps above one million euros follow Pareto's rule in the open classes, to within 5% up to two million", () => {
+  // Each open class by the formula: from the mean follows the power, from the power what lies above any income.
+  const people = taxpayersOf(sources, 2022, 2022), open = classesOf(facts, 2022).filter(({ to }) => to === Infinity);
+  const above = (from: number) => open.reduce((all, c) => {
+    const persons = c.table === "couple" ? 2 : 1, mean = c.sum / c.count, power = mean / (mean - c.from);
+    return all + (c.count * persons * (c.from / persons / from) ** power * from) / (power - 1);
+  }, 0);
+  for (const from of [1_000_000, 2_000_000]) {
+    const step = [{ lever: "extra_rate_from", to: from }, { lever: "extra_rate", to: 0.01 }], formula = (0.01 * above(from)) / 1e6;
+    const { incomeTax } = taxMoney(step, { law: 2025, people }).parts[0]!;
+    assert.ok(near(incomeTax, formula, 0.05), `${from}: ${incomeTax}, by the formula ${formula}`);
+  }
+});

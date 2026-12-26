@@ -1,0 +1,15 @@
+id,year,law_before,before,changes,billion_euros,doc,page,note
+2015-top-rate-steeper,2015,2014,,top_rate=0.43;highest_rate=0.46,3.5,bmf-2014,87,"the footnote names both rates, 42 to 43% and 45 to 46%"
+2015-top-rate-same-slope,2015,2014,,top_rate=0.43;top_rate_same_slope=1;highest_rate=0.46,1.8,bmf-2014,87,"the footnote names both rates, 42 to 43% and 45 to 46%"
+2016-top-rate-steeper,2016,2016,,top_rate=0.43;highest_rate=0.46,3.8,bmf-2015,87,"the footnote names both rates, 42 to 43% and 45 to 46%"
+2016-top-rate-same-slope,2016,2016,,top_rate=0.43;top_rate_same_slope=1;highest_rate=0.46,1.9,bmf-2015,87,"the footnote names both rates, 42 to 43% and 45 to 46%"
+2016-highest-rate,2016,2016,,highest_rate=0.46,0.5,bmf-2015,87,
+2018-top-rate-steeper,2018,2018,,top_rate=0.43;highest_rate=0.46,3.7,bmf-2018,87,"the footnote names both rates, 42 to 43% and 45 to 46%"
+2018-top-rate-same-slope,2018,2018,,top_rate=0.43;top_rate_same_slope=1;highest_rate=0.46,1.6,bmf-2018,87,"the footnote names both rates, 42 to 43% and 45 to 46%"
+2018-highest-rate,2018,2018,,highest_rate=0.46,0.6,bmf-2018,87,
+2020-top-rate-steeper,2020,2020,,top_rate=0.43;highest_rate=0.46,4.1,bmf-2019,87,"the footnote names both rates, 42 to 43% and 45 to 46%"
+2020-top-rate-same-slope,2020,2020,,top_rate=0.43;top_rate_same_slope=1;highest_rate=0.46,1.7,bmf-2019,87,"the footnote names both rates, 42 to 43% and 45 to 46%"
+2020-highest-rate,2020,2020,,highest_rate=0.46,0.6,bmf-2019,87,
+2023-top-rate-steeper,2023,2022,basic_allowance=9984;work_expenses=1000;child_tax_allowance=8388,top_rate=0.43;highest_rate=0.46,4.4,bmf-2022,89,"the footnote names both rates, 42 to 43% and 45 to 46%; worked out in autumn 2021"
+2023-top-rate-same-slope,2023,2022,basic_allowance=9984;work_expenses=1000;child_tax_allowance=8388,top_rate=0.43;top_rate_same_slope=1;highest_rate=0.46,1.9,bmf-2022,89,"the footnote names both rates, 42 to 43% and 45 to 46%; worked out in autumn 2021"
+2023-highest-rate,2023,2022,basic_allowance=9984;work_expenses=1000;child_tax_allowance=8388,highest_rate=0.46,0.8,bmf-2022,89,

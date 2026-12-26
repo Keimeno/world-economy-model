@@ -50,3 +50,14 @@ reader and moves nothing. Three points turned up that the rules above leave open
     promised.
 21. **A goal without a lever stays a goal.** Where a text says that top incomes shall pay more or 95% shall pay less, and names no rate, amount or bracket, nothing is counted. The institutes put numbers in there. If our range misses theirs for that
     reason, it is a miss, and the page says so.
+
+## Added on 26 December 2026, after the test of the money calculator and before any programme was calculated
+
+The calculator is usable by rule 14: on laws passed from 2021 on, which it had not seen, it misses the printed effects by 2.5% on average and 7.9% at most ([test](../../replays/tax-laws/README.md)). A second agent worked it out again with a program
+of its own.
+
+22. **The mark stays as fixed, with 2.5% as our own miss (rule 15). But that test held no change of a tax rate,** because no law since 2010 changed one. Against the ministry's rules of thumb and its draft of September 2026, higher rates at the top and an
+    end of the solidarity surcharge come out 15 to 25% too large here. So the page shows a second range next to the one that is marked: the same, with the share that comes from the top rate, the highest rate, further steps and the surcharge up to a
+    quarter smaller. It is for information and not for the mark.
+23. **What the open tables carry (rule 13):** the curve, the surcharge, child benefit and child allowance, relief for single parents, the flat deduction for work expenses. Not carried, and left out on both sides: how couples are taxed, children in
+    the split of family income, the way to work, child care, overtime, work past the pension age, income from capital.

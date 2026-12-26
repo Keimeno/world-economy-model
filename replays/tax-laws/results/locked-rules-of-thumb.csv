@@ -1,0 +1,11 @@
+id,about,printed_billion,ours_billion
+top-rate-steeper,"top rate one point higher by a steeper second zone",5,5.76
+top-rate-same-slope,"top rate one point higher with the slope of the second zone as it is",2.1,2.60
+all-corners,"all corners of the curve 1% higher",-2.6,-2.63
+highest-rate,"highest rate one point higher",1.2,1.44
+basic-allowance,"basic allowance 100 euros higher",-0.9,-0.89
+child-benefit,"child benefit 10 euros a month higher",-1.6,-1.61
+child-allowance,"tax allowance for children 100 euros higher",-0.2,-0.18
+child-both,"allowance 100 euros a year and child benefit 3 euros a month higher",-0.6,-0.66
+work-expenses,"flat deduction for work expenses 100 euros higher",-0.6,-0.64
+surcharge-rate,"surcharge one point higher",2,2.37

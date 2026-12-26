@@ -23,7 +23,7 @@ work-2011,open,Tax simplification act 2011,2012,work expenses,2012,work_expenses
 2018-shift-2020,open,Family relief act 2018,2020,moving the curve,,,other_corners_up=0.0195,-2130,btd-19-5583,21,
 2019-surcharge,open,Act to cut back the surcharge,2021,surcharge,2020,,solidarity_free_tax=16956;solidarity_phase_in=0.119,-10890,btd-19-14103,10,compared with the free amount of 972 euros of tax
 2020-single-parents,open,Second corona tax act,2020,single parents,2020,single_parent_tax_relief=1908,single_parent_tax_relief=4008,-490,btd-19-20058,17,page is a picture; two years only at first
-2020-child-allowance-2021,open,Second family relief act,2021,children,2020,,child_tax_allowance=8388,-1205,btd-19-21988,14,page is a picture; the draft
+2020-child-allowance-2021,open,Second family relief act,2021,children,2020,solidarity_free_tax=16956;solidarity_phase_in=0.119,child_tax_allowance=8388,-1205,btd-19-21988,14,page is a picture; the draft
 2020-child-benefit-2021,open,Second family relief act,2021,children,,,child_benefit_more=15,-2170,btd-19-21988,14,page is a picture; the draft
 2020-basic-2021,open,Second family relief act,2021,basic allowance,,,basic_allowance=9696,-2400,btd-19-21988,14,"page is a picture; the draft, passed with 9,744"
 2020-shift-2021,open,Second family relief act,2021,moving the curve,,,other_corners_up=0.0152,-1755,btd-19-21988,15,page is a picture; the draft
@@ -50,3 +50,10 @@ work-2011,open,Tax simplification act 2011,2012,work expenses,2012,work_expenses
 2024-child-benefit-2026,locked,Tax development act (draft),2026,children,,,child_benefit_more=4,-635,btd-20-12778,39,
 2024-basic-2026,locked,Tax development act (draft),2026,basic allowance,,,basic_allowance=12336,-2240,btd-20-12778,39,
 2024-shift-2026,locked,Tax development act (draft),2026,moving the curve,,,middle_corners_up=0.02,-2825,btd-20-12778,40,without the start of the highest rate
+2027-work,draft,Income tax reform act 2027 (draft of 28 September 2026),2027,work expenses,2026,,work_expenses=1430,-1130,btd-21-8235,15,"1,230 to 1,430 euros"
+2027-child-allowance,draft,Income tax reform act 2027 (draft of 28 September 2026),2027,children,,,child_tax_allowance=10056,-540,btd-21-8235,16,
+2027-child-benefit,draft,Income tax reform act 2027 (draft of 28 September 2026),2027,children,,,child_benefit_more=8,-1245,btd-21-8235,17,
+2027-basic,draft,Income tax reform act 2027 (draft of 28 September 2026),2027,basic allowance,,,basic_allowance=12564,-1945,btd-21-8235,17,
+2027-second-zone,draft,Income tax reform act 2027 (draft of 28 September 2026),2027,top rate begins later,,,top_rate_from=70600,-690,btd-21-8235,18,only the end of the second zone moves
+2027-highest-rate-earlier,draft,Income tax reform act 2027 (draft of 28 September 2026),2027,rates at the top,,,highest_rate_from=250000,250,btd-21-8235,19,"45% from 250,000 instead of 277,826 euros"
+2027-new-highest-rate,draft,Income tax reform act 2027 (draft of 28 September 2026),2027,rates at the top,,,extra_step=280000:0.02,2360,btd-21-8235,19,"47% from 280,000 euros"

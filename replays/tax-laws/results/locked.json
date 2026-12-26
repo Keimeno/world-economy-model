@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-26T07:11:11.257Z",
+  "choice": {
+    "spread": "two flat parts",
+    "steps": 12,
+    "growth": "pay and jobs"
+  },
+  "marked": 12,
+  "averageMiss": 0.02475853701148061,
+  "largestMiss": 0.07869059572134662,
+  "usable": true,
+  "averageMissOfAllParts": 0.03521623936684539,
+  "largestMissOfAllParts": 0.09114698964702439
+}

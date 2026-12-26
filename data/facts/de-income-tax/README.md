@@ -1,6 +1,8 @@
 # German income tax: who pays it, by which law, and what laws were expected to cost
 
-For the calculator [cases/de/tax-money.ts](../../../cases/de/tax-money.ts), tested in [replays/tax-laws/](../../../replays/tax-laws/README.md). Read on 26 December 2026. Nobody has checked the rows a second time.
+For the calculator [cases/de/tax-money.ts](../../../cases/de/tax-money.ts), tested in [replays/tax-laws/](../../../replays/tax-laws/README.md). Read on 26 December 2026. A second agent read the statistics of 2018 to 2022 again from the office's tables, with a
+program of its own: all 4,832 cells by income and 840 on work expenses are the same. For 2013, 2015 and
+2016 it compared one of the two tables with the page by eye, and it opened every page named in `estimates.csv`. The tables of 2012, 2014 and 2017 have no second reading.
 
 | File | What it holds | From |
 | --- | --- | --- |
@@ -12,7 +14,8 @@ For the calculator [cases/de/tax-money.ts](../../../cases/de/tax-money.ts), test
 | `figures/money.csv` | cash receipts of the taxes, the surcharge on income tax alone, what joint taxation of couples costs | finance ministry |
 | `estimates.csv` | what the finance ministry printed for the effect of a law **in a full year**, step by step | Bundestag papers |
 | `whole-laws.csv` | the same for whole laws as they were passed | Bundestag papers |
-| `rules-of-thumb.csv` | the ministry's rules of thumb for 2027 | finance ministry |
+| `rules-of-thumb.csv` | the ministry's rules of thumb for 2027. It also prints 100 euros more basic allowance with a higher first rate (-0.7), which is not in the file | finance ministry |
+| `rules-of-thumb-earlier.csv` | its rules for higher rates in 2015, 2016, 2018, 2020 and 2023 | finance ministry |
 
 `extract/statistics.mjs` reads the statistics, `extract/papers.mjs` the rest. The second one also looks up every estimate on the page it names.
 
@@ -32,7 +35,7 @@ For the calculator [cases/de/tax-money.ts](../../../cases/de/tax-money.ts), test
 ## The estimates
 
 - `million_euros`: minus is less money for the state, as printed, all levels of government together, the surcharge included.
-- `group`: `open` for laws passed up to 2020, `locked` from 2021 on (questions/programmes/RULES.md, rule 14).
+- `group`: `open` for laws passed up to 2020, `locked` from 2021 on (questions/programmes/RULES.md, rule 14), `draft` for the draft of September 2026, which is part of neither.
 - `changes`: what the step changed. `other_corners_up=0.0165` moves all corners of the curve but the basic allowance up by 1.65%; `middle_corners_up` leaves the start of the highest rate where it is.
 - `law_before` and `before` stand in the first step of a law: whose year's law it changes, and what was different then.
 - Many steps are printed only in the draft. Parliament then changed some numbers: the act on inflation of 2022 went from 18.5 to 33.1 billion euros. So each step is compared with the numbers of the paper that priced it, and

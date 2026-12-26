@@ -14,7 +14,7 @@ export type Estimate = {
   readonly lawBefore: number; readonly before: string;
   readonly changes: string; readonly printed: number; readonly source: string;
 };
-export const estimates = (group: "open" | "locked"): Estimate[] => table("estimates.csv").filter((row) => row["group"] === group).map((row) => ({
+export const estimates = (group: "open" | "locked" | "draft"): Estimate[] => table("estimates.csv").filter((row) => row["group"] === group).map((row) => ({
   id: row["id"]!, group, law: row["law"]!, year: Number(row["year"]), part: row["part"]!, lawBefore: Number(row["law_before"]), before: row["before"]!,
   changes: row["changes"]!, printed: Number(row["million_euros"]), source: `${row["doc"]}, page ${row["page"]}`,
 }));
@@ -67,6 +67,11 @@ const CHANGES: Readonly<Record<string, Apply>> = {
   second_zone_from: curve((_, value) => ({ secondZoneFrom: value })), top_rate_from: curve((_, value) => ({ topRateFrom: value })),
   highest_rate_from: curve((_, value) => ({ highestRateFrom: value })), highest_rate: curve((_, value) => ({ highestRate: value })),
   top_rate: curve((_, value) => ({ topRate: value })),
+  /** "280000:0.02": two points more from there, for one person. */
+  extra_step: (law, value) => {
+    const [from, rate] = value.split(":").map(Number) as [number, number];
+    return { ...law, steps: [...law.steps, { from, to: Infinity, rate }] };
+  },
   /** After `top_rate`: the second zone rises no faster than before, so the new top rate begins later. */
   top_rate_same_slope: curve(({ secondZoneFrom, secondZoneRate, topRateFrom, topRate }, points) =>
     ({ topRateFrom: secondZoneFrom + ((topRateFrom - secondZoneFrom) * (topRate - secondZoneRate)) / (topRate - points / 100 - secondZoneRate) })),
@@ -105,6 +110,21 @@ export function rulesOfThumb(sources: Sources): Rule[] {
     id: row["id"]!, about: row["about"]!, printed: Number(row["billion_euros"]),
     ours: moneyBetween(people, law, changed(law, row["changes"]!, year, sources)).reduce((sum, { total }) => sum + total, 0) / 10 ** 3,
   }));
+}
+
+/** The ministry's rules of thumb for rates in earlier years, each with the law and the incomes of its time; `sameYear`: with the statistic of that year. */
+export type EarlierRule = Rule & { readonly year: number; readonly sameYear: number; readonly source: string };
+export function earlierRules(sources: Sources): EarlierRule[] {
+  return table("rules-of-thumb-earlier.csv").map((row) => {
+    const year = Number(row["year"]), law = changed(moneyLawOf(sources.facts, Number(row["law_before"])), row["before"]!, year, sources);
+    const next = changed(law, row["changes"]!, year, sources);
+    const money = (age: number) => {
+      const people = taxpayersOf(sources, year, statisticFor(year, age));
+      return (totalOf(moneyBy(people, next)) - totalOf(moneyBy(people, law))) / 10 ** 3;
+    };
+    return { id: row["id"]!, about: row["changes"]!, year, printed: Number(row["billion_euros"]), ours: money(AGE), sameYear: money(0),
+      source: `${row["doc"]}, page ${row["page"]}` };
+  });
 }
 
 /** What rule 14 marks: the curve, the surcharge and the flat deduction for work expenses. */
