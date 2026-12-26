@@ -38,3 +38,15 @@
     The width of our range stands next to the distance between the institutes: if it is more than three times as wide, covering them says little, and the page says so.
 17. **Pensions and benefits** (lists B and C) go through the calculators that exist. They are shown on the page and are not part of the test.
 18. **Order of work:** this text and the form are committed first. Then the readings. The institutes' parts are collected by an agent that does not see our readings, and our numbers are calculated and committed before the two are put side by side.
+
+## Added on 26 December 2026, after the readings and before any money was calculated
+
+The 14 readings stand unchanged in [readings/](readings/), the 13 sentences for the third agent in [readings/third.csv](readings/third.csv). 564 of 565 quotes stand word for word on the page they name; the one that does not is on the second list of a
+reader and moves nothing. Three points turned up that the rules above leave open. They are settled here before anybody has seen a sum:
+
+19. **A straight line stays a straight line.** The form gives 0.167 for a curve that is made straight, worked out with today's corners. Where a programme moves the corners too, the straight line runs between its own corners. The first reader of the FDP
+    programme pointed this out himself. The page shows what 0.167 taken literally would change.
+20. **A rule that is replaced by something without an amount is not counted at all,** neither what ends nor what comes. Otherwise the end of the commuter allowance (Die Linke, FDP) or of housing benefit (FDP) would look like a tax rise or a cut that nobody
+    promised.
+21. **A goal without a lever stays a goal.** Where a text says that top incomes shall pay more or 95% shall pay less, and names no rate, amount or bracket, nothing is counted. The institutes put numbers in there. If our range misses theirs for that
+    reason, it is a miss, and the page says so.

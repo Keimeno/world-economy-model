@@ -1,0 +1,25 @@
+lever,low,middle,high,kind,starts,condition,page,quote,reason
+basic_allowance,16800,16800,16800,number,not given,,11,Alle zu versteuernden Einkommen unter 16.800 Euro im Jahr bleiben steuerfrei,The text names the number.
+top_rate_from,85000,85000,85000,number,not given,,11,Ab 85.000 Euro Einkommen im Jahr (betrifft die top 5 Prozent),The text names the number.
+top_rate,0.53,0.53,0.53,number,not given,,11,beträgt der Steuersatz 53 Prozent,The text names the number.
+highest_rate_from,250000,250000,250000,number,not given,,11,60 Prozent für Einkommen oberhalb von einer Viertelmillion Euro,"A quarter of a million euros is 250,000."
+highest_rate,0.6,0.6,0.6,number,not given,,11,60 Prozent für Einkommen oberhalb von einer Viertelmillion Euro,First of the two steps of the Reichensteuer; the text names the number.
+extra_rate_from,1000000,1000000,1000000,number,not given,,11,75 Prozent für Einkommen oberhalb von 1 Million Euro,Second step of the Reichensteuer; the text names the number.
+extra_rate,0.75,0.75,0.75,number,not given,,11,75 Prozent für Einkommen oberhalb von 1 Million Euro,Second step of the Reichensteuer; the text names the number.
+couples_taxed,alone with a transfer,alone with a transfer,alone with a transfer,words,not given,,46,Individualbesteuerung mit übertragbarem Grundfreibetrag,"The value is one of the form's own words, so no scale is used: joint taxation is replaced by individual taxation, and the unused basic allowance can be passed to the partner (also page 16)."
+capital_income_by_curve,1,1,1,yes,not given,,11,dass Einkommen aus Kapital mit den gleichen Sätzen besteuert wird wie Einkommen aus Arbeit,The flat 25% tax ends and capital income is taxed at the same rates as pay.
+commuter_allowance_near,none,none,none,abolished,not given,replaced by a mobility money (Mobilitätsgeld) of unnamed amount,36,Die Pendlerpauschale wollen wir durch ein Mobilitätsgeld ersetzen,The deduction is replaced as a whole; the text gives no amount for the mobility money.
+commuter_allowance_far,none,none,none,abolished,not given,replaced by a mobility money (Mobilitätsgeld) of unnamed amount,36,Die Pendlerpauschale wollen wir durch ein Mobilitätsgeld ersetzen,The deduction is replaced as a whole; the text gives no amount for the mobility money.
+pension_level_floor,0.53,0.53,0.53,number,not given,,15,Wir wollen das Rentenniveau wieder auf 53 Prozent anheben,The text names the number.
+pension_contribution_ceiling,193200,193200,193200,number,not given,,15,anheben und die Beitragsbemessungsgrenze verdoppeln,"The text says the ceiling is doubled: 2 times today's 96,600."
+retirement_age,65,65,65,number,not given,,15,Wir fordern eine Regelaltersgrenze von 65 Jahren,The text names the number.
+early_full_pension_age,60,60,60,number,not given,"after 40 years of work with contributions, instead of 45",15,soll ab 60 abschlagsfrei in Rente gehen können,"The text names the age; it also shortens the years needed from 45 to 40, which the lever cannot show."
+pension_covers_civil_servants,1,1,1,yes,not given,,15,"auch Beamt*innen, Selbstständige, Freiberufler*innen, Manager*innen und Abgeordnete","Everybody with earned income, civil servants included, pays into one insurance."
+pension_covers_self_employed,1,1,1,yes,not given,,15,"auch Beamt*innen, Selbstständige, Freiberufler*innen, Manager*innen und Abgeordnete","Everybody with earned income, the self-employed and freelancers included, pays into one insurance."
+child_benefit_each_child,350,350,350,number,not given,part of a new basic child support; not counted against Bürgergeld,16,Kindergeld für alle Kinder in Höhe von 350 Euro monatlich,The text names the number.
+basic_income_support_single,813,813,813,number,not given,,15,Regelsatz bei mindestens 813 Euro liegen müsste,"The only amount without rent in the text; 'at least' counts as the number. The goal of about 1,400 euros a month includes rent and is on the second list."
+payment_per_person,320,320,320,number,"1 January 2025, backdated",the payment is taxed; later it moves with the CO2 price,7,ein soziales Klimageld von 320 Euro jährlich pro Person,The text names the number.
+minimum_wage,16,16,16,number,2026 at the latest,"in steps: about 15 euros in 2025; afterwards it follows the median wage, at least prices",26,2026 einen Mindestlohn von 16 Euro,The text names the number; 15 euros is only the step before.
+vat_basic_food_rate,none,none,none,abolished,not given,,42,Wir fordern eine Abschaffung der Mehrwertsteuer auf Grundnahrungsmittel,"Value added tax on basic food is abolished, so the rate is zero; plant-based substitutes count as basic food."
+corporate_tax_rate,0.25,0.25,0.25,number,not given,,12,dass die Körperschaftsteuer auf 25 Prozent erhöht wird,The text names the number.
+wealth_tax_rate,0.01,0.05,0.12,number,not given,"free: 1 million euros per person after debts, 5 million for business assets",10,1 Prozent bei einem Vermögen von 1 Million Euro auf bis zu 5 Prozent,Scale from 1% at 1 million to 5% at 50 million euros; a special rate of 12% holds above 1 billion (same page). The programme expects 108 billion euros a year.

@@ -1,0 +1,16 @@
+lever,low,middle,high,kind,starts,condition,page,quote,reason
+basic_allowance,12337.92,13063.68,14515.2,words,not given,,14,ab und erhöhen den Grundfreibetrag.,"A raise with no word of size for the allowance ('spürbar' belongs to flattening the curve), so 2, 8 and 20% above 12096."
+second_zone_rate,0.167,0.20335,0.22516,words,not given,in steps,14,Dazu flachen wir den Einkommensteuertarif schrittweise spürbar,"The curve is flattened noticeably ('spürbar'), so 20, 50 and 100% of the way from 0.2397 to the straight-line value 0.167."
+top_rate_from,71904,78752,95872,words,not given,,14,Die Einkommensgrenze für den Spitzensteuersatz,"The text says the threshold is raised clearly ('deutlich'), so 5, 15 and 40% above 68480."
+tax_curve_follows_prices,1,1,1,yes,not given,regularly ('regelmäßig'); a law making it automatic is not mentioned,14,passen wir den Einkommensteuertarif regelmäßig,
+solidarity_rate,none,none,none,abolished,not given,,16,Wir schaffen den restlichen Solidaritätszuschlag ab.,
+commuter_allowance_near,0.306,0.324,0.36,words,not given,,14,Die Pendlerpauschale erhöhen wir.,"A raise with no word of size, so 2, 8 and 20% above 0.30."
+commuter_allowance_far,0.3876,0.4104,0.456,words,not given,,14,Die Pendlerpauschale erhöhen wir.,"A raise with no word of size, so 2, 8 and 20% above 0.38."
+child_tax_allowance,9849.6,10224,11097.6,words,not given,long run (page 8: 'perspektivisch'),63,den Kinderfreibetrag in Richtung des Grundfreibetrags der Eltern zu entwickeln,"The goal has a natural end, the adult basic allowance of 12096; with no word of size, 10, 25 and 60% of the way from 9600."
+child_benefit_each_child,260.1,275.4,306,words,not given,in line with the child allowance ('Entsprechend'),63,"Entsprechend heben wir auch das Kindergeld an,","A raise with no word of size, so 2, 8 and 20% above 255."
+single_parent_tax_relief,4345.2,4600.8,5112,words,not given,,63,Deshalb erhöhen wir den steuerlichen Entlastungsbetrag.,"A raise with no word of size, so 2, 8 and 20% above 4260."
+childcare_deduction_most,4896,5184,5760,words,not given,,63,Zudem verbessern wir die steuerliche Absetzbarkeit von Kinderbetreuungskosten.,"Better deductibility with no word of size, so 2, 8 and 20% above 4800."
+childcare_deduction_share,0.816,0.864,0.96,words,not given,,9,Zudem erhöhen wir die,"Higher deductibility of care costs with no word of size, so 2, 8 and 20% above 0.8."
+tax_free_pay_after_pension_age,2000,2000,2000,number,not given,up to; for those who reach the statutory retirement age and keep working voluntarily,35,bekommt sein Gehalt bis zu 2.000 Euro im Monat steuerfrei.,
+overtime_extra_tax_free,1,1,1,yes,not given,only overtime supplements in full-time work,14,Wir stellen Überstundenzuschläge bei Vollzeitbeschäftigung steuerfrei.,
+vat_restaurant_rate,0.07,0.07,0.07,number,not given,meals in restaurants,16,Wir reduzieren die Umsatzsteuer auf Speisen in der Gastronomie,

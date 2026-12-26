@@ -1,0 +1,18 @@
+lever,low,middle,high,kind,starts,condition,page,quote,reason
+basic_allowance,15000,15000,15000,number,not given,,59,Der einkommensteuerliche Grundfreibetrag soll auf 15.000 Euro erhöht werden,
+tax_curve_follows_prices,1,1,1,yes,not given,,59,Die Freibeträge sollen indexiert werden,
+second_zone_from,20347,20989,21631,words,not given,,59,Verschiebung von weiteren Tarifeckwerten bis hin zum Spitzensteuersatz,"The text's hint is a shift 'corresponding' to the basic allowance: low adds the same 2904 euros, high raises by the same proportion (15000/12096), middle is halfway."
+top_rate_from,71384,78153,84921,words,not given,,59,Verschiebung von weiteren Tarifeckwerten bis hin zum Spitzensteuersatz,"Same hint of a 'corresponding' shift: low adds 2904 euros, high raises in proportion to the basic allowance, middle is halfway."
+lowest_income_tax_rate,0.112,0.1288,0.1372,words,not given,,57,Die Steuersätze werden wir senken,"Direction without a word of size: today's 0.14 lowered by 20%, 8% and 2%."
+second_zone_rate,0.19176,0.220524,0.234906,words,not given,,57,Die Steuersätze werden wir senken,"Direction without a word of size: today's 0.2397 lowered by 20%, 8% and 2%."
+top_rate,0.336,0.3864,0.4116,words,not given,,57,Die Steuersätze werden wir senken,"Direction without a word of size: today's 0.42 lowered by 20%, 8% and 2%."
+highest_rate,0.36,0.414,0.441,words,not given,,57,Die Steuersätze werden wir senken,"Direction without a word of size: today's 0.45 lowered by 20%, 8% and 2%."
+solidarity_rate,none,none,none,abolished,not given,,15,Abschaffung des Solidaritätszuschlags für alle,
+tax_split_weight_child,1,1,1,number,not given,,60,durch die Zahl der Familienmitglieder geteilt wird,
+child_tax_allowance,9792,10368,11520,words,not given,,149,einer Anhebung des Kinderfreibetrages,"Direction without a word of size: today's 9600 raised by 2%, 8% and 20%."
+tax_free_pay_after_pension_age,1000,1000,1000,number,not given,"additional tax-free allowance of 12,000 euros a year for working pensioners",21,zusätzlichen Steuergrundfreibetrag in Höhe von 12.000 €,
+saver_allowance,6672,6672,6672,number,not given,linked to the marginal-employment (Geringfügigkeit) limit,61,Die AfD will den Sparerpauschbetrag auf 6.672 Euro erhöhen,
+pension_level_floor,0.7,0.7,0.7,number,not given,"long run, in several steps; the 70% is Eurostat's share of last net income",18,derzeit bei gut 70 Prozent des letzten Nettoeinkommens,
+early_full_pension_age,62,63,64,words,not given,"full pension after 45 contribution years, no age named",19,abschlagsfrei nach 45 beitragsberechtigten Arbeitsjahren,"Hint in the text: only the 45 years count, no age; careers starting at about 17 to 19 reach them at 62 to 64."
+pension_covers_civil_servants,1,1,1,yes,not given,"civil-servant status only for sovereign tasks, so most state staff pay in; politicians too",19,"Verbeamtungen nur noch für diejenigen vorsehen, die mit Hoheitsaufgaben betraut sind",
+vat_restaurant_rate,0.07,0.07,0.07,number,not given,,58,einen einheitlichen Mehrwertsteuersatz für die Gastronomie von 7 %,

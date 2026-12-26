@@ -1,0 +1,8 @@
+lever,low,middle,high,kind,starts,condition,page,quote,reason
+overtime_extra_tax_free,1,1,1,yes,not given,only extra pay for work beyond full-time hours set by collective agreement,24,"werden Zuschläge für Mehrarbeit, die über die tariflich vereinbarte Vollzeitarbeit hinausgehen, steuerfrei gestellt",The rule is switched on.
+capital_income_by_curve,1,1,1,yes,not given,,19,Außerdem wollen wir Einkommen aus Kapital über den Einkommensteuertarif besteuern,The flat tax ends and capital income is taxed by the income tax curve.
+pension_level_floor,0.48,0.48,0.48,number,not given,permanent (the text notes that today's guarantee ends on 1 July 2025),25,dauerhaft bei mindestens 48 Prozent gesichert wird,The text names the number.
+pension_covers_self_employed,1,1,1,yes,not given,first step,25,Wir wollen zunächst alle Selbstständigen absichern,All self-employed people are to be covered as the first step.
+pension_covers_civil_servants,1,1,1,yes,not given,long run,25,Wir wollen mehr und langfristig alle Erwerbstätigen in die Solidarität der gesetzlichen Rentenversicherung einbeziehen,"All people in work are to join in the long run, which includes civil servants, although the text does not name them."
+minimum_wage,15,15,15,number,2026,at the latest from 2026,23,Dementsprechend muss der Mindestlohn spätestens ab 2026 bei 15 Euro liegen,The text names the number.
+vat_basic_food_rate,0.05,0.05,0.05,number,not given,,24,ermäßigten Mehrwertsteuersatz für Lebensmittel von sieben Prozent auf fünf Prozent senken,"The text names the number; it is for food only, not for books and other goods at the reduced rate."

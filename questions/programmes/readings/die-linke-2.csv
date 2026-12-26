@@ -1,0 +1,26 @@
+lever,low,middle,high,kind,starts,condition,page,quote,reason
+basic_allowance,16800,16800,16800,number,not given,,11,Alle zu versteuernden Einkommen unter 16.800 Euro im Jahr bleiben steuerfrei,The text names the tax-free amount.
+top_rate_from,85000,85000,85000,number,not given,,11,Ab 85.000 Euro Einkommen im Jahr,The text names the income at which the 53 percent rate begins.
+top_rate,0.53,0.53,0.53,number,not given,,11,beträgt der Steuersatz 53 Prozent,The text names the rate.
+highest_rate_from,250000,250000,250000,number,not given,,11,60 Prozent für Einkommen oberhalb von einer Viertelmillion Euro,The first of the two rich-tax steps begins at a quarter of a million euros.
+highest_rate,0.6,0.6,0.6,number,not given,,11,60 Prozent für Einkommen oberhalb von einer Viertelmillion Euro,The text names the rate of the first rich-tax step.
+extra_rate_from,1000000,1000000,1000000,number,not given,,11,75 Prozent für Einkommen oberhalb von 1 Million Euro,The second rich-tax step is one step more than today's schedule.
+extra_rate,0.75,0.75,0.75,number,not given,,11,75 Prozent für Einkommen oberhalb von 1 Million Euro,The text names the rate of the added step.
+capital_income_by_curve,1,1,1,yes,not given,,11,dass Einkommen aus Kapital mit den gleichen Sätzen besteuert wird wie Einkommen aus Arbeit,The flat tax on capital income ends and the tax curve applies.
+couples_taxed,alone with a transfer,alone with a transfer,alone with a transfer,number,not given,unused subsistence allowance can be transferred between spouses or partners,16,Das Ehegattensplitting wollen wir durch eine Individualbesteuerung ersetzen,The text names individual taxation with a transferable basic allowance.
+commuter_allowance_near,none,none,none,abolished,not given,replaced by a mobility payment of unnamed size,36,Die Pendlerpauschale wollen wir durch ein Mobilitätsgeld ersetzen.,The commuter deduction is replaced.
+commuter_allowance_far,none,none,none,abolished,not given,replaced by a mobility payment of unnamed size,36,Die Pendlerpauschale wollen wir durch ein Mobilitätsgeld ersetzen.,The commuter deduction is replaced.
+vat_basic_food_rate,none,none,none,abolished,not given,"the cut must be passed on in prices, by law",6,"Grundnahrungsmittel, Hygieneprodukte, Bus und Bahn (Regional- und Fernverkehr) wollen wir von der Mehrwertsteuer befreien",Value added tax on basic food is removed altogether.
+corporate_tax_rate,0.25,0.25,0.25,number,not given,,12,"Wir fordern, dass die Körperschaftsteuer auf 25 Prozent erhöht wird.",The text names the rate.
+wealth_tax_rate,0.01,0.05,0.12,number,not given,"allowance 1 million private, 5 million business assets; 1% rising to 5% at 50 million; 12% above 1 billion",10,von 1 Prozent bei einem Vermögen von 1 Million Euro auf bis zu 5 Prozent,"Lowest rate as low, the billionaire rate as high, the top of the linear scale as middle."
+health_and_pension_ceiling_same,1,1,1,yes,not given,"the health ceiling is removed altogether, which goes further than the lever",18,Die Beitragsbemessungsgrenze fällt weg.,Health contributions are to be levied on all income.
+pension_contribution_ceiling,193200,193200,193200,number,not given,,15,die Beitragsbemessungsgrenze verdoppeln,Double today's 96600.
+pension_level_floor,0.53,0.53,0.53,number,not given,,15,Wir wollen das Rentenniveau wieder auf 53 Prozent anheben,The text names the level.
+pension_covers_civil_servants,1,1,1,yes,not given,,15,"zahlen alle Menschen mit Erwerbseinkommen – auch Beamt*innen, Selbstständige,",Civil servants pay into one insurance for all who earn.
+pension_covers_self_employed,1,1,1,yes,not given,,15,"zahlen alle Menschen mit Erwerbseinkommen – auch Beamt*innen, Selbstständige,",The self-employed pay into one insurance for all who earn.
+retirement_age,65,65,65,number,not given,,15,Wir fordern eine Regelaltersgrenze von 65 Jahren.,The text names the age.
+early_full_pension_age,60,60,60,number,not given,"after 40 years of work and own contributions, not 45",15,soll ab 60 abschlagsfrei in Rente gehen können,The text names the age for a pension without deductions.
+child_benefit_each_child,350,350,350,number,not given,part of a child basic security; no longer counted against basic income support,16,Kindergeld für alle Kinder in Höhe von 350 Euro monatlich,The text names the amount.
+basic_income_support_single,813,813,813,number,not given,rebuilt as a minimum security without sanctions; oriented to the poverty line of about 1400 euros including rent,15,dass der Regelsatz bei mindestens 813 Euro liegen müsste,The text cites 813 euros as the least the standard rate without rent should be.
+payment_per_person,320,320,320,number,retroactively from 1 January 2025,"paid directly, itself taxed, later adjusted to CO2 prices",7,ein soziales Klimageld von 320 Euro jährlich pro Person,The text names the yearly amount.
+minimum_wage,16,16,16,number,2026 at the latest,"about 15 already in 2025; then follows the median wage, at least inflation every year",26,fordern wir spätestens bis 2026 einen Mindestlohn von 16 Euro,The text names the wage.
