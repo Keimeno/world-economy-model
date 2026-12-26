@@ -1,0 +1,107 @@
+doc,figure,place,variant,about,value,unit,page,note
+ba-2022,child_benefit,DE,first child,2015,188,euros a month,26,
+ba-2022,child_benefit,DE,second child,2015,188,euros a month,26,
+ba-2022,child_benefit,DE,third child,2015,194,euros a month,26,
+ba-2022,child_benefit,DE,fourth child,2015,219,euros a month,26,
+ba-2022,child_benefit,DE,first child,2016,190,euros a month,26,
+ba-2022,child_benefit,DE,second child,2016,190,euros a month,26,
+ba-2022,child_benefit,DE,third child,2016,196,euros a month,26,
+ba-2022,child_benefit,DE,fourth child,2016,221,euros a month,26,
+ba-2022,child_benefit,DE,first child,2017,192,euros a month,26,
+ba-2022,child_benefit,DE,second child,2017,192,euros a month,26,
+ba-2022,child_benefit,DE,third child,2017,198,euros a month,26,
+ba-2022,child_benefit,DE,fourth child,2017,223,euros a month,26,
+ba-2022,child_benefit,DE,first child,2018,194,euros a month,26,
+ba-2022,child_benefit,DE,second child,2018,194,euros a month,26,
+ba-2022,child_benefit,DE,third child,2018,200,euros a month,26,
+ba-2022,child_benefit,DE,fourth child,2018,225,euros a month,26,
+ba-2022,child_benefit,DE,first child,2019,204,euros a month,26,from 1 July
+ba-2022,child_benefit,DE,second child,2019,204,euros a month,26,from 1 July
+ba-2022,child_benefit,DE,third child,2019,210,euros a month,26,from 1 July
+ba-2022,child_benefit,DE,fourth child,2019,235,euros a month,26,from 1 July
+ba-2022,child_benefit,DE,first child,2010,184,euros a month,25,
+ba-2022,child_benefit,DE,second child,2010,184,euros a month,25,
+ba-2022,child_benefit,DE,third child,2010,190,euros a month,25,
+ba-2022,child_benefit,DE,fourth child,2010,215,euros a month,25,
+bmf-2026,child_benefit_children,DE,first child,2010,10563,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,second child,2010,5158,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,third child,2010,1300,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,fourth child,2010,443,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,all children,2010,17464,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_paid,DE,actual,2010,38820,million euros,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,first child,2015,10498,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,second child,2015,5120,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,third child,2015,1297,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,fourth child,2015,430,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,all children,2015,17344,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_paid,DE,actual,2015,39385,million euros,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,first child,2020,10584,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,second child,2020,5217,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,third child,2020,1370,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,fourth child,2020,482,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,all children,2020,17653,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit,DE,first child,2020,204,euros a month,56,
+bmf-2026,child_benefit,DE,second child,2020,204,euros a month,56,
+bmf-2026,child_benefit,DE,third child,2020,210,euros a month,56,
+bmf-2026,child_benefit,DE,fourth child,2020,235,euros a month,56,
+bmf-2026,child_benefit_paid,DE,actual,2020,49145,million euros,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,first child,2021,10643,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,second child,2021,5246,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,third child,2021,1377,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,fourth child,2021,485,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,all children,2021,17750,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit,DE,first child,2021,219,euros a month,56,
+bmf-2026,child_benefit,DE,second child,2021,219,euros a month,56,
+bmf-2026,child_benefit,DE,third child,2021,225,euros a month,56,
+bmf-2026,child_benefit,DE,fourth child,2021,250,euros a month,56,
+bmf-2026,child_benefit_paid,DE,actual,2021,49775,million euros,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,first child,2022,10529,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,second child,2022,5305,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,third child,2022,1429,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,fourth child,2022,508,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,all children,2022,17771,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit,DE,first child,2022,219,euros a month,56,
+bmf-2026,child_benefit,DE,second child,2022,219,euros a month,56,
+bmf-2026,child_benefit,DE,third child,2022,225,euros a month,56,
+bmf-2026,child_benefit,DE,fourth child,2022,250,euros a month,56,
+bmf-2026,child_benefit_paid,DE,actual,2022,48875,million euros,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,first child,2023,10668,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,second child,2023,5384,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,third child,2023,1442,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,fourth child,2023,512,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,all children,2023,18006,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit,DE,first child,2023,250,euros a month,56,
+bmf-2026,child_benefit,DE,second child,2023,250,euros a month,56,
+bmf-2026,child_benefit,DE,third child,2023,250,euros a month,56,
+bmf-2026,child_benefit,DE,fourth child,2023,250,euros a month,56,
+bmf-2026,child_benefit_paid,DE,actual,2023,54020,million euros,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,first child,2024,10658,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,second child,2024,5391,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,third child,2024,1445,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,fourth child,2024,511,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,all children,2024,18006,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit,DE,first child,2024,250,euros a month,56,
+bmf-2026,child_benefit,DE,second child,2024,250,euros a month,56,
+bmf-2026,child_benefit,DE,third child,2024,250,euros a month,56,
+bmf-2026,child_benefit,DE,fourth child,2024,250,euros a month,56,
+bmf-2026,child_benefit_paid,DE,actual,2024,54015,million euros,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,first child,2025,10613,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,second child,2025,5368,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,third child,2025,1439,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,fourth child,2025,509,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,all children,2025,17929,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit,DE,first child,2025,255,euros a month,56,
+bmf-2026,child_benefit,DE,second child,2025,255,euros a month,56,
+bmf-2026,child_benefit,DE,third child,2025,255,euros a month,56,
+bmf-2026,child_benefit,DE,fourth child,2025,255,euros a month,56,
+bmf-2026,child_benefit_paid,DE,actual,2025,54865,million euros,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,first child,2026,10542,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,second child,2026,5333,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,third child,2026,1429,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,fourth child,2026,506,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit_children,DE,all children,2026,17810,thousand children,56,estimate of Fraunhofer FIT
+bmf-2026,child_benefit,DE,first child,2026,259,euros a month,56,
+bmf-2026,child_benefit,DE,second child,2026,259,euros a month,56,
+bmf-2026,child_benefit,DE,third child,2026,259,euros a month,56,
+bmf-2026,child_benefit,DE,fourth child,2026,259,euros a month,56,
+bmf-2026,child_benefit_paid,DE,actual,2026,55355,million euros,56,estimate of Fraunhofer FIT

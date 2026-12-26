@@ -1,0 +1,11 @@
+id,about,changes,billion_euros,doc,page,note
+top-rate-steeper,top rate one point higher by a steeper second zone,top_rate=0.43,5.0,bmf-2026,90,
+top-rate-same-slope,top rate one point higher with the slope of the second zone as it is,top_rate=0.43;top_rate_same_slope=1,2.1,bmf-2026,90,
+all-corners,all corners of the curve 1% higher,all_corners_up=0.01,-2.6,bmf-2026,90,
+highest-rate,highest rate one point higher,highest_rate=0.46,1.2,bmf-2026,90,
+basic-allowance,basic allowance 100 euros higher,basic_allowance_more=100,-0.9,bmf-2026,90,without a higher first rate
+child-benefit,child benefit 10 euros a month higher,child_benefit_more=10,-1.6,bmf-2026,90,
+child-allowance,tax allowance for children 100 euros higher,child_tax_allowance_more=100,-0.2,bmf-2026,90,
+child-both,allowance 100 euros a year and child benefit 3 euros a month higher,child_tax_allowance_more=100;child_benefit_more=3,-0.6,bmf-2026,90,
+work-expenses,flat deduction for work expenses 100 euros higher,work_expenses_more=100,-0.6,bmf-2026,90,
+surcharge-rate,surcharge one point higher,solidarity_rate=0.065,2.0,bmf-2026,90,income tax and company tax together

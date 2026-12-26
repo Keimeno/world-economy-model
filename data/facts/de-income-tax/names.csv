@@ -1,0 +1,60 @@
+figure,unit,min,max,about
+taxpayers,taxpayers,0,50000000,"people taxed alone and couples taxed together (each couple once), without those with a taxable income of exactly 0"
+taxable_income,million euros,-20000,2500000,zu versteuerndes Einkommen; after the tax allowances for children where these are worth more than child benefit
+taxpayers_with_curve_tax,taxpayers,0,50000000,those with a tax by the curve
+curve_tax,million euros,0,600000,tarifliche Einkommensteuer
+taxpayers_with_tax,taxpayers,0,50000000,those with a tax due
+tax_due,million euros,0,600000,festzusetzende Einkommensteuer; for people without a tax return the wage tax withheld
+tax_reduction_taxpayers,taxpayers,0,50000000,those with reductions of the tax
+tax_reductions,million euros,0,60000,"Steuerermäßigungen, mostly for local business tax (section 35 EStG)"
+child_allowance_taxpayers,taxpayers,0,10000000,those for whom the tax allowances for children are worth more than child benefit
+child_allowances,million euros,0,100000,"allowances taken off for children, section 32 (6) EStG"
+child_benefit_added_taxpayers,taxpayers,0,10000000,those whose child benefit is added to the tax because they have the allowances
+child_benefit_added,million euros,0,50000,"hinzuzurechnendes Kindergeld, section 31 EStG"
+single_parent_taxpayers,taxpayers,0,5000000,those with the relief for single parents
+single_parent_relief,million euros,0,20000,"Entlastungsbetrag für Alleinerziehende, section 24b EStG"
+employment_taxpayers,taxpayers,0,50000000,"those with income from employment, pensions of civil servants and company pensions included"
+employment_income,million euros,-2000,3000000,"Einkünfte aus nichtselbstständiger Arbeit, after work expenses; only positive ones where classes are printed"
+capital_income_taxpayers,taxpayers,0,20000000,those with capital income taxed by the curve
+capital_income,million euros,0,100000,"Einkünfte aus Kapitalvermögen in the assessment, a small part of all"
+flat_capital_tax_taxpayers,taxpayers,0,20000000,those with flat tax on capital income in the assessment
+flat_capital_tax,million euros,0,100000,Steuer nach section 32d EStG in the assessment; most of it is withheld by banks and not in here
+pay_cases,cases,0,60000000,"people with pay or a civil or company pension, both partners of a couple count"
+gross_pay,million euros,0,3000000,Bruttolohn
+work_expense_cases,cases,0,60000000,cases with work expenses of any kind
+work_expenses,million euros,0,200000,Werbungskosten
+flat_deduction_cases,cases,0,60000000,cases with the flat deduction (Arbeitnehmer-Pauschbetrag)
+flat_deduction,million euros,0,100000,sum of the flat deductions
+higher_expense_cases,cases,0,60000000,cases that claim more than the flat deduction
+higher_expenses,million euros,0,200000,what they claim
+commuting_cases,cases,0,60000000,of these: cases with the way to work
+commuting,million euros,0,100000,what they claim for the way to work; not printed by distance
+civil_pension_cases,cases,0,20000000,cases with the flat deduction for civil and company pensions
+civil_pension_deduction,million euros,0,5000,their sum
+basic_allowance,euros a year,5000,30000,"Grundfreibetrag, section 32a EStG"
+second_zone_from,euros a year,5000,50000,end of the first taxed zone
+top_rate_from,euros a year,30000,150000,end of the second taxed zone
+highest_rate_from,euros a year,100000,1000000,end of the zone with the top rate
+lowest_income_tax_rate,share,0.1,0.3,rate on the first euro above the basic allowance
+second_zone_rate,share,0.1,0.4,rate where the second zone begins
+top_rate,share,0.3,0.6,top rate
+highest_rate,share,0.3,0.6,highest rate
+curve_taken_off_top,euros a year,1000,30000,amount taken off in the zone of the top rate; checks the corners
+work_expenses_flat,euros a year,500,3000,"Arbeitnehmer-Pauschbetrag, section 9a EStG"
+single_parent_tax_relief,euros a year,500,10000,Entlastungsbetrag for a single parent with one child
+solidarity_rate,share,0.01,0.1,solidarity surcharge on the income tax
+solidarity_free_tax,euros a year,500,50000,income tax up to which one person pays no surcharge
+solidarity_phase_in,share,0.05,0.3,the surcharge is at most this share of the tax above the free amount
+child_tax_allowance,euros a year,5000,20000,"for each child, both parents together, with the part for care and education"
+child_care_allowance,euros a year,1000,6000,"the part for care and education, both parents together"
+child_benefit,euros a month,100,400,"Kindergeld, by the order of the children"
+child_benefit_children,thousand children,100,30000,children for whom child benefit is paid
+child_benefit_paid,million euros,20000,100000,child benefit paid
+wage_tax,million euros,100000,500000,"cash receipts of the wage tax, after child benefit is taken off"
+assessed_income_tax,million euros,10000,200000,cash receipts of the assessed income tax
+dividend_tax,million euros,5000,60000,nicht veranlagte Steuern vom Ertrag
+interest_tax,million euros,3000,60000,Abgeltungsteuer on interest and capital gains
+corporation_tax,million euros,5000,80000,Körperschaftsteuer
+solidarity_surcharge,million euros,5000,40000,cash receipts of the surcharge on all taxes
+surcharge_on_income_tax,million euros,3000,30000,surcharge of people on wage and income tax alone
+splitting_effect,million euros,10000,40000,"how much less couples pay than if each partner were taxed alone, by the law of the year"

@@ -1,0 +1,71 @@
+doc,figure,place,variant,about,value,unit,page,note
+bmf-2026,wage_tax,DE,actual,2010,127904,million euros,12,
+bmf-2026,assessed_income_tax,DE,actual,2010,31179,million euros,12,
+bmf-2026,dividend_tax,DE,actual,2010,12982,million euros,12,
+bmf-2026,interest_tax,DE,actual,2010,8709,million euros,12,
+bmf-2026,corporation_tax,DE,actual,2010,12041,million euros,12,
+bmf-2026,solidarity_surcharge,DE,actual,2010,11713,million euros,12,
+bmf-2026,wage_tax,DE,actual,2015,178891,million euros,12,
+bmf-2026,assessed_income_tax,DE,actual,2015,48580,million euros,12,
+bmf-2026,dividend_tax,DE,actual,2015,17945,million euros,12,
+bmf-2026,interest_tax,DE,actual,2015,8259,million euros,12,
+bmf-2026,corporation_tax,DE,actual,2015,19583,million euros,12,
+bmf-2026,solidarity_surcharge,DE,actual,2015,15930,million euros,12,
+bmf-2026,wage_tax,DE,actual,2020,209286,million euros,12,
+bmf-2026,assessed_income_tax,DE,actual,2020,58982,million euros,12,
+bmf-2026,dividend_tax,DE,actual,2020,21498,million euros,12,
+bmf-2026,interest_tax,DE,actual,2020,6763,million euros,12,
+bmf-2026,corporation_tax,DE,actual,2020,24268,million euros,12,
+bmf-2026,solidarity_surcharge,DE,actual,2020,18676,million euros,12,
+bmf-2026,wage_tax,DE,actual,2021,218407,million euros,12,
+bmf-2026,assessed_income_tax,DE,actual,2021,72342,million euros,12,
+bmf-2026,dividend_tax,DE,actual,2021,27394,million euros,12,
+bmf-2026,interest_tax,DE,actual,2021,10029,million euros,12,
+bmf-2026,corporation_tax,DE,actual,2021,42124,million euros,12,
+bmf-2026,solidarity_surcharge,DE,actual,2021,11028,million euros,12,
+bmf-2026,wage_tax,DE,actual,2022,227205,million euros,12,
+bmf-2026,assessed_income_tax,DE,actual,2022,77411,million euros,12,
+bmf-2026,dividend_tax,DE,actual,2022,32602,million euros,12,
+bmf-2026,interest_tax,DE,actual,2022,6559,million euros,12,
+bmf-2026,corporation_tax,DE,actual,2022,46334,million euros,12,
+bmf-2026,solidarity_surcharge,DE,actual,2022,11978,million euros,12,
+bmf-2026,wage_tax,DE,actual,2023,236227,million euros,12,
+bmf-2026,assessed_income_tax,DE,actual,2023,73388,million euros,12,
+bmf-2026,dividend_tax,DE,actual,2023,36442,million euros,12,
+bmf-2026,interest_tax,DE,actual,2023,8362,million euros,12,
+bmf-2026,corporation_tax,DE,actual,2023,44852,million euros,12,
+bmf-2026,solidarity_surcharge,DE,actual,2023,12239,million euros,12,
+bmf-2026,wage_tax,DE,actual,2024,248920,million euros,12,
+bmf-2026,assessed_income_tax,DE,actual,2024,74845,million euros,12,
+bmf-2026,dividend_tax,DE,actual,2024,34023,million euros,12,
+bmf-2026,interest_tax,DE,actual,2024,19267,million euros,12,
+bmf-2026,corporation_tax,DE,actual,2024,39758,million euros,12,
+bmf-2026,solidarity_surcharge,DE,actual,2024,12634,million euros,12,
+bmf-2026,wage_tax,DE,actual,2025,262100,million euros,12,official forecast of October 2025
+bmf-2026,assessed_income_tax,DE,actual,2025,79400,million euros,12,official forecast of October 2025
+bmf-2026,dividend_tax,DE,actual,2025,31850,million euros,12,official forecast of October 2025
+bmf-2026,interest_tax,DE,actual,2025,24200,million euros,12,official forecast of October 2025
+bmf-2026,corporation_tax,DE,actual,2025,39000,million euros,12,official forecast of October 2025
+bmf-2026,solidarity_surcharge,DE,actual,2025,13000,million euros,12,official forecast of October 2025
+bmf-2026,wage_tax,DE,actual,2026,275850,million euros,12,official forecast of October 2025
+bmf-2026,assessed_income_tax,DE,actual,2026,81950,million euros,12,official forecast of October 2025
+bmf-2026,dividend_tax,DE,actual,2026,31450,million euros,12,official forecast of October 2025
+bmf-2026,interest_tax,DE,actual,2026,21050,million euros,12,official forecast of October 2025
+bmf-2026,corporation_tax,DE,actual,2026,40750,million euros,12,official forecast of October 2025
+bmf-2026,solidarity_surcharge,DE,actual,2026,13100,million euros,12,official forecast of October 2025
+bmf-2026,wage_tax,DE,actual,2027,292100,million euros,12,official forecast of October 2025
+bmf-2026,assessed_income_tax,DE,actual,2027,85200,million euros,12,official forecast of October 2025
+bmf-2026,dividend_tax,DE,actual,2027,31950,million euros,12,official forecast of October 2025
+bmf-2026,interest_tax,DE,actual,2027,19050,million euros,12,official forecast of October 2025
+bmf-2026,corporation_tax,DE,actual,2027,41150,million euros,12,official forecast of October 2025
+bmf-2026,solidarity_surcharge,DE,actual,2027,13450,million euros,12,official forecast of October 2025
+bmf-2026,surcharge_on_income_tax,DE,actual,2020,16142,million euros,65,estimate of Fraunhofer FIT; sum of those who pay all and those who pay a part
+bmf-2026,surcharge_on_income_tax,DE,actual,2021,7106,million euros,65,estimate of Fraunhofer FIT; sum of those who pay all and those who pay a part
+bmf-2026,surcharge_on_income_tax,DE,actual,2022,7562,million euros,65,estimate of Fraunhofer FIT; sum of those who pay all and those who pay a part
+bmf-2026,surcharge_on_income_tax,DE,actual,2023,7560,million euros,65,estimate of Fraunhofer FIT; sum of those who pay all and those who pay a part
+bmf-2026,splitting_effect,DE,actual,2018,21825,million euros,45,estimate of Fraunhofer FIT; with the surcharge
+bmf-2026,splitting_effect,DE,actual,2020,22367,million euros,45,estimate of Fraunhofer FIT; with the surcharge
+bmf-2026,splitting_effect,DE,actual,2022,22051,million euros,45,estimate of Fraunhofer FIT; with the surcharge
+bmf-2026,splitting_effect,DE,actual,2024,24172,million euros,45,estimate of Fraunhofer FIT; with the surcharge
+bmf-2026,splitting_effect,DE,actual,2025,24916,million euros,45,estimate of Fraunhofer FIT; with the surcharge
+bmf-2026,splitting_effect,DE,actual,2026,25253,million euros,45,estimate of Fraunhofer FIT; with the surcharge

@@ -1,0 +1,52 @@
+id,group,law,year,part,law_before,before,changes,million_euros,doc,page,note
+work-2011,open,Tax simplification act 2011,2012,work expenses,2012,work_expenses=920,work_expenses=1000,-330,btd-17-6146,20,"920 to 1,000 euros"
+2015-child-allowance-2015,open,Basic allowance act 2015,2015,children,2014,,child_tax_allowance=7152,-220,btd-18-4649,14,
+2015-child-benefit-2015,open,Basic allowance act 2015,2015,children,,,child_benefit_more=4,-645,btd-18-4649,14,4 euros a month for each child
+2015-basic-2015,open,Basic allowance act 2015,2015,basic allowance,,,basic_allowance=8472,-915,btd-18-4649,15,
+2015-child-allowance-2016,open,Basic allowance act 2015,2016,children,,,child_tax_allowance=7248,-150,btd-18-4649,14,
+2015-child-benefit-2016,open,Basic allowance act 2015,2016,children,,,child_benefit_more=2,-320,btd-18-4649,15,
+2015-basic-2016,open,Basic allowance act 2015,2016,basic allowance,,,basic_allowance=8652,-1420,btd-18-4649,15,
+2016-child-allowance-2017,open,Act on EU administrative assistance 2016,2017,children,2016,,child_tax_allowance=7356,-190,btd-18-10506,89,
+2016-child-benefit-2017,open,Act on EU administrative assistance 2016,2017,children,,,child_benefit_more=2,-320,btd-18-10506,90,
+2016-basic-2017,open,Act on EU administrative assistance 2016,2017,basic allowance,,,basic_allowance=8820,-1370,btd-18-10506,91,
+2016-shift-2017,open,Act on EU administrative assistance 2016,2017,moving the curve,,,other_corners_up=0.0073,-715,btd-18-10506,92,
+2016-child-allowance-2018,open,Act on EU administrative assistance 2016,2018,children,,,child_tax_allowance=7428,-135,btd-18-10506,90,
+2016-child-benefit-2018,open,Act on EU administrative assistance 2016,2018,children,,,child_benefit_more=2,-310,btd-18-10506,91,
+2016-basic-2018,open,Act on EU administrative assistance 2016,2018,basic allowance,,,basic_allowance=9000,-1485,btd-18-10506,92,
+2016-shift-2018,open,Act on EU administrative assistance 2016,2018,moving the curve,,,other_corners_up=0.0165,-1675,btd-18-10506,93,
+2018-child-allowance-2019,open,Family relief act 2018,2019,children,2018,,child_tax_allowance=7620,-370,btd-19-5583,19,
+2018-child-benefit-2019,open,Family relief act 2018,2019,children,,,child_benefit_more=10,-1510,btd-19-5583,19,"from 1 July 2019, printed for twelve months"
+2018-basic-2019,open,Family relief act 2018,2019,basic allowance,,,basic_allowance=9168,-1380,btd-19-5583,20,
+2018-shift-2019,open,Family relief act 2018,2019,moving the curve,,,other_corners_up=0.0184,-1945,btd-19-5583,20,
+2018-child-allowance-2020,open,Family relief act 2018,2020,children,,,child_tax_allowance=7812,-380,btd-19-5583,19,
+2018-basic-2020,open,Family relief act 2018,2020,basic allowance,,,basic_allowance=9408,-2030,btd-19-5583,20,
+2018-shift-2020,open,Family relief act 2018,2020,moving the curve,,,other_corners_up=0.0195,-2130,btd-19-5583,21,
+2019-surcharge,open,Act to cut back the surcharge,2021,surcharge,2020,,solidarity_free_tax=16956;solidarity_phase_in=0.119,-10890,btd-19-14103,10,compared with the free amount of 972 euros of tax
+2020-single-parents,open,Second corona tax act,2020,single parents,2020,single_parent_tax_relief=1908,single_parent_tax_relief=4008,-490,btd-19-20058,17,page is a picture; two years only at first
+2020-child-allowance-2021,open,Second family relief act,2021,children,2020,,child_tax_allowance=8388,-1205,btd-19-21988,14,page is a picture; the draft
+2020-child-benefit-2021,open,Second family relief act,2021,children,,,child_benefit_more=15,-2170,btd-19-21988,14,page is a picture; the draft
+2020-basic-2021,open,Second family relief act,2021,basic allowance,,,basic_allowance=9696,-2400,btd-19-21988,14,"page is a picture; the draft, passed with 9,744"
+2020-shift-2021,open,Second family relief act,2021,moving the curve,,,other_corners_up=0.0152,-1755,btd-19-21988,15,page is a picture; the draft
+2020-basic-2022,open,Second family relief act,2022,basic allowance,,,basic_allowance=9984,-2400,btd-19-21988,15,page is a picture; the draft
+2020-shift-2022,open,Second family relief act,2022,moving the curve,,,other_corners_up=0.015,-1785,btd-19-21988,16,page is a picture; the draft
+2022-work,locked,Tax relief act 2022,2022,work expenses,2022,work_expenses=1000;basic_allowance=9984,work_expenses=1200,-1140,btd-20-1333,9,"page is a picture; 1,000 to 1,200 euros"
+2022-basic-2022,locked,Tax relief act 2022,2022,basic allowance,,,basic_allowance=10347,-3020,btd-20-1333,9,"page is a picture; 9,984 to 10,347 euros"
+2022-child-allowance-2022,locked,Inflation compensation act (draft),2022,children,2022,child_tax_allowance=8388,child_tax_allowance=8548,-270,btd-20-3496,12,
+2022-child-allowance-2023,locked,Inflation compensation act (draft),2023,children,,,child_tax_allowance=8688,-285,btd-20-3496,13,
+2022-child-benefit-2023,locked,Inflation compensation act (draft),2023,children,,,child_benefit_by_order=237/237/237/250,-2545,btd-20-3496,14,"219, 219, 225 and 250 euros before, by order of the children"
+2022-basic-2023,locked,Inflation compensation act (draft),2023,basic allowance,,,basic_allowance=10632,-2415,btd-20-3496,15,
+2022-shift-2023,locked,Inflation compensation act (draft),2023,moving the curve,,,middle_corners_up=0.0576,-6830,btd-20-3496,16,without the start of the highest rate
+2022-child-allowance-2024,locked,Inflation compensation act (draft),2024,children,,,child_tax_allowance=8916,-390,btd-20-3496,17,
+2022-basic-2024,locked,Inflation compensation act (draft),2024,basic allowance,,,basic_allowance=10932,-2545,btd-20-3496,18,
+2022-shift-2024,locked,Inflation compensation act (draft),2024,moving the curve,,,middle_corners_up=0.0249,-3055,btd-20-3496,19,without the start of the highest rate
+2024-child-allowance-2024,locked,Act on the subsistence minimum 2024,2024,children,2024,child_tax_allowance=9312;basic_allowance=11604,child_tax_allowance=9540,-390,btd-20-12783,8,
+2024-basic-2024,locked,Act on the subsistence minimum 2024,2024,basic allowance,,,basic_allowance=11784,-1560,btd-20-12783,9,
+2024-child-allowance-2025,locked,Tax development act (draft),2025,children,2024,,child_tax_allowance=9600,-115,btd-20-12778,37,
+2024-child-benefit-2025,locked,Tax development act (draft),2025,children,,,child_benefit_more=5,-790,btd-20-12778,37,
+2024-basic-2025,locked,Tax development act (draft),2025,basic allowance,,,basic_allowance=12084,-2645,btd-20-12778,38,
+2024-shift-2025,locked,Tax development act (draft),2025,moving the curve,,,middle_corners_up=0.025,-3400,btd-20-12778,38,without the start of the highest rate
+2024-surcharge-2025,locked,Tax development act (draft),2025,surcharge,,,solidarity_free_tax=19950,-525,btd-20-12778,40,"printed for both steps, 19,950 euros in 2025 and 20,350 from 2026; the column of 2025 shows 475, of 2026 655"
+2024-child-allowance-2026,locked,Tax development act (draft),2026,children,,,child_tax_allowance=9756,-295,btd-20-12778,39,
+2024-child-benefit-2026,locked,Tax development act (draft),2026,children,,,child_benefit_more=4,-635,btd-20-12778,39,
+2024-basic-2026,locked,Tax development act (draft),2026,basic allowance,,,basic_allowance=12336,-2240,btd-20-12778,39,
+2024-shift-2026,locked,Tax development act (draft),2026,moving the curve,,,middle_corners_up=0.02,-2825,btd-20-12778,40,without the start of the highest rate
