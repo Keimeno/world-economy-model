@@ -35,6 +35,8 @@ export type Row = {
   readonly year: number;
   readonly rate: number;
   readonly level: number;
+  /** Euros a month for one point on 1 July, in money of that year. */
+  readonly value: number;
   /** Subsidies and refunds of the federal budget without its contributions for children, as a share of all gross wages and salaries. */
   readonly federal: number;
   /** All spending of the pension insurance as a share of all gross wages and salaries. */
@@ -82,13 +84,14 @@ export function longRun(sources: Sources, changes: Partial<Scenario> = {}): Row[
   };
   const rows = forecast({ ...start, input: extended(start, people, scenario), own }, { pay: "report", contributors: "ours", points: "ours" });
   let allPay = payOf2026(sources);
-  return rows.map(({ year, accounts, level }, i) => {
+  return rows.map(({ year, accounts, level, value }, i) => {
     if (i > 0) allPay *= (1 + growthOfPay(start, scenario, year)) * (own.contributors[i]! / own.contributors[i - 1]!);
     const { federalGeneral, federalAdditional, federalRaised, floorRefund, mothersRefund } = accounts.income;
     return {
       year,
       rate: accounts.rate,
       level,
+      value,
       federal: (federalGeneral + federalAdditional + federalRaised + floorRefund + mothersRefund) / allPay,
       spending: Object.values(accounts.spending).reduce((all, item) => all + item, 0) / allPay,
       perOlder: aged(people, i, 20, 67) / aged(people, i, 67),

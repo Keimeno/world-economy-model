@@ -1,6 +1,7 @@
 # Why the forecasts missed
 Calculated on 26 December 2026 by [why.ts](why.ts); `node replays/de-pensions/why.ts` prints all numbers. **This is an explanation, not a forecast:** it puts what really came into each forecast of 2005 to 2025.
 The score in [results/locked.md](results/locked.md) stays as it is, and any rule drawn from this page is untested.
+**Words.** "Report": the government's yearly pension report. "Contributors": people who pay in. "Covering rate": the rate that would have paid for a year's costs. "Pension value": euros a month per year at average pay.
 
 **Answer.** Everybody counted on too few contributors. For the tenth year the reports had 9 to 18% too few, all eleven times. That alone put the covering rate 1.6 points too high (the whole miss was 1.4)
 and the pension value 5.0% too low (the whole miss was 4.5%). Pay was missed in both directions. Slightly fewer pensions were paid than expected. Laws passed later cost money and hid 0.7 points of the miss.
@@ -46,15 +47,14 @@ In percent of what came. "Migration": registered moves against those expected. "
 
 ## Luck or pattern?
 - **Contributors: a pattern, but one long event.** The reports expected -2.1 to +1.4% in ten years; 11 to 19% came. The eleven stretches overlap, so they count as about two cases.
-- That miss is getting smaller: after two years it was 3.7% in the report of 2009 and 0.7% in that of 2023.
+- After two years the miss was 2.9% on average in the reports of 2009 to 2014 and 1.4% in those of 2020 to 2023. But in 2005 it was 1.5% too, so this does not prove that it is shrinking.
 - **Pay: luck.** After ten years between 2.5% too low and 3.0% too high. The largest misses are in the reports just before the crisis of 2009 and before the high pay rises of 2022 to 2024.
 - **Points: a small pattern.** After ten years always too many, by 0.9 to 4.6%. We have not looked for the reason.
 
 ## Does it still hold for 2027 to 2040?
 Only partly. If everybody worked as in 2025 at each age, contributors would fall by 2.3% until 2036 with the 497,000 migrants a year of our people block, and by 6.0% with the 250,000 of the report of 2026.
 The reserve is smaller than it was: women employed as often as men would add 4.3%, and people of 60 to 64 employed like those of 55 to 59 another 2.0%. Together that is less than half of what each past decade brought.
-Longer hours could come on top; we cannot measure them. So the miss may come again but hardly as large, and one in the other direction is possible. For 2036 our own forecast has 0.8% more contributors than in 2026,
-the report 4.1% fewer. Adding the old miss to a new forecast would be a new, untested rule. We do not do it.
+So the miss may come again, but probably smaller, or in the other direction. For 2036 our forecast has 0.8% more contributors than in 2026, the report 4.1% fewer. Adding the old miss to it would be an untested rule.
 
 ## Which input would help most?
 If the report of 2026 were as far off as reports usually were, here with more contributors, higher pay and more points than it says, this would move (rate = covering rate, in points):

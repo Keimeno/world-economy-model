@@ -1,12 +1,15 @@
 # Where today's pension law leads until 2070
 
-Written 25 December 2026. **These are scenarios: "if this goes on, then that follows". They are not forecasts and carry no probability.** Nobody has a tested record at this distance, and our own forecast was
-not better than the government's even over ten years ([locked results](../replays/de-pensions/results/locked.md)).
+Written 26 December 2026. **These are scenarios: "if this goes on, then that follows". They are not forecasts and carry no probability.** Nobody has a tested record at this distance. Our
+own method failed its test over one to ten years: its ranges were too narrow, and it was not better than the government's forecast ([result](../replays/de-pensions/results/locked.md)).
 
-**Result.** In the middle case the contribution rate rises from 18.6% now to 21.0% in 2040 and 22.7% in 2070. The pension level (a standard pension against average pay, both after social contributions, before
-tax) is guaranteed at 48% until 2031 and then falls to 46.5% in 2040 and 44.5% in 2070. The federal budget pays 4.7% of all gross pay today and 6.8% in 2070. Today there are 3.0 people of 20 to 66 for
+**Result.** In the middle case the contribution rate (the share of gross pay that goes to the pension insurance) rises from 18.6% now to 21.0% in 2040 and 22.7% in 2070. The pension level (a standard
+pension against average pay, both after social contributions, before tax) is guaranteed at 48% until 2031 and then falls to 46.5% in 2040 and 44.5% in 2070. The federal budget pays 4.7% of all gross pay today and 6.8% in 2070. Today there are 3.0 people of 20 to 66 for
 each person of 67 or older, in 2070 there are 2.0. With all three assumptions good or all three bad, the rate in 2070 is 21.1% or 24.2% and the level 46.4% or 42.8%. In every scenario the rate ends higher
 and the level lower than today.
+
+**Why our [prediction](../predictions/de-pensions/README.md) for 2040 differs.** It says 20.6% and 46.9%, not 21.0% and 46.5%. It uses our own path of migration, 497,000 a year, because that is the method that was
+tested. The middle case here uses the 250,000 of the statistics office, which the government uses too. The row "our own path" is the prediction, carried on.
 
 ## Scenarios
 
@@ -39,7 +42,7 @@ Each cell shows 2030 / 2040 / 2050 / 2060 / 2070. Only what is named differs fro
   or older by then, and most who will pay, already live here.
 - **More work by older people helps less than it seems.** Whoever works longer also earns a higher pension. The share at work of women below 55 has no trend of its own in our figures: it rose as fast as that of men,
   so the trend here is almost only that of people from 55 on. When pensions start is the same in all scenarios, which understates the gain.
-- **Pay hardly matters.** One point more or less growth a year for 40 years moves rate and level by 0.2 points or less, because pensions follow pay a year later. Pensions in euros do change.
+- **Pay hardly matters.** One point more or less growth a year for 40 years changes rate and level by 0.2 points or less, because pensions follow pay a year later. Pensions in euros do change.
 - **Differences of up to 0.3 points in the rate mean little.** The law moves the rate only when the reserve leaves its limits, so rates go up in steps, a few years earlier or later.
 
 ## Compared with official results
@@ -54,14 +57,16 @@ Each cell shows 2030 / 2040 / 2050 / 2060 / 2070. Only what is named differs fro
 
 Spending against GDP and against pay can only be compared in how fast they grow, and only if pay keeps its share of GDP.
 **On migration the sources disagree.** The council's [working paper](https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/Arbeitspapiere/Arbeitspapier_01_2024.pdf) (page 12) finds at most 0.3 points on the rate for 100,000 people a
-year, fading by 2080, as migrants need years to find work and later draw pensions. In the EU report (page 28) a third more or less migration moves spending in 2070 by 0.6 of 11.4 points, about 5%. Ours is 4 to 5% for 100,000. We
+year, fading by 2080, as migrants need years to find work and later draw pensions. In the EU report (page 28) a third more or less migration moves spending in 2070 by 0.6 of 11.4 points, about 5%. In our calculation 100,000 people a year move it by about 5%. We
 give migrants the same share at work and the same pension as everybody of their age, so our effect is probably too large.
 
 ## Do our blocks hold until 2070?
 
 The books balance every year, people stay within 2% of the office's own results, and nothing breaks after 2045. These things are weak:
 
-- **Pension points per person** (a year at average pay earns one point) go on growing for each birth year as learned from the past. Over the birth years 1980 to 2003 that fits what these people earn in our block work, within 2%. But without that growth the rate of 2070 would be 21.7% instead of 22.7%: as much as migration.
+- **Pension points per person** (a year at average pay earns one point) go on growing for each birth year as learned from the past. Over the birth years 1980 to 2003 that fits what these people earn
+  in our block work, within 2%. But without that growth the rate of 2070 would be 21.7% instead of 22.7%.
+  That is more than 100,000 migrants a year more or less.
 - **Our own path of migration** carries on the high numbers of recent years. It was tested over 20 years at most. Read it as "what if the last years never end".
 - **Older people at work:** with the trend of 2015 to 2025 going on at full speed, nine in ten would work at 66 in 2070. That is no sensible scenario, so in the high one the trend loses 2% a year, in the middle 5%.
 - **Kept as in 2040:** health and care contribution rates, interest, unemployment, the share of mothers' pensions. Births are always the office's middle assumption; they start to matter in the 2050s.

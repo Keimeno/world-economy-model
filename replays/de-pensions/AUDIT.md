@@ -5,6 +5,9 @@
 **Result: the numbers are right, and the forecast is not better than the government's.** The small lead (0.96) should not be quoted alone: it comes from the last target years and turns around with another weighting.
 Ranges from earlier misses, the fallback of the README, would have failed as well.
 
+**Words.** Locked: the reports of 2015 to 2025, kept aside and scored once. Covering rate: the contribution rate that would have paid for all costs of a year. Draws: many calculated futures with chance errors in pay,
+contributors and points; the range holds the middle 80% of them. "No change": the covering rate stays, the pension value grows as in the ten years before.
+
 ## Checked and right
 
 - **Every score in locked.md** comes out the same from the stored forecasts: misses, "better" with its error, ranges, and the part "shown, not counted".

@@ -2,53 +2,60 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { openSources } from "../cases/de/forecast.ts";
+import { END, longRun, START } from "./long-run.ts";
 import { typicalLives } from "../rules/de/pension/points.ts";
 import { GOAL, missFor, outlookFrom, resultFor, results, table, THRESHOLD, type Outlook } from "./pension-lives.ts";
 
 const near = (actual: number, expected: number, tolerance: number): void =>
   assert.ok(Math.abs(actual - expected) <= tolerance, `${actual} instead of ${expected}`);
-const outlook = outlookFrom(openSources()), list = results(outlook);
+const sources = openSources(), outlook = outlookFrom(sources), list = results(outlook);
 const [average1965] = typicalLives();
 
 test("the gross pension by hand: 45 points at the pension value of the last year of work, five years of 2% inflation taken out", () => {
-  near(list[0]!.held.gross, (45 * outlook.at(2031, 0).value) / 1.02 ** 5, 0.01);
+  near(list[0]!.ours.gross, (45 * outlook.at(2031, "ours").value) / 1.02 ** 5, 0.01);
 });
 
 test("the threshold by hand: the income of 2024 grows with average pay, 47,085 euros in that year", () => {
-  near(list[0]!.threshold, (THRESHOLD.euros * outlook.at(2031, 0).pay) / 47_085 / 1.02 ** 5, 0.01);
+  near(list[0]!.threshold, (THRESHOLD.euros * outlook.at(2031, "ours").pay) / 47_085 / 1.02 ** 5, 0.01);
 });
 
-test("both lines are the same up to 2040, then the falling one loses the same each year", () => {
-  assert.deepEqual(outlook.at(2040, 0), outlook.at(2040, outlook.yearlyFall));
-  assert.equal(outlook.at(2076, 0).level, outlook.at(2040, 0).level);
-  near(outlook.at(2040, 0).level - outlook.at(2049, outlook.yearlyFall).level, outlook.at(2031, 0).level - outlook.at(2040, 0).level, 1e-9);
-  assert.ok(outlook.yearlyFall > 0);
+test("both lines are those of the long run, so the two texts cannot contradict each other", () => {
+  const long = { ours: longRun(sources, { migration: "ours" }), office: longRun(sources) };
+  for (const line of ["ours", "office"] as const) {
+    for (const year of [2031, 2046, 2061, END]) {
+      const { rate, level, value } = long[line][year - START]!, now = outlook.at(year, line);
+      assert.deepEqual([now.rate, now.level, now.value], [rate, level, value], `${line}, ${year}`);
+    }
+  }
 });
 
-test("after 2040 the pension value moves with pay as long as the level stays", () => {
-  const [a, b] = [outlook.at(2040, 0), outlook.at(2076, 0)];
-  near(b.value / a.value, b.pay / a.pay, 1e-9);
+test("after the last year of the long run rate and level stay, and the pension value moves with pay", () => {
+  for (const line of ["ours", "office"] as const) {
+    const [a, b] = [outlook.at(END, line), outlook.at(2076, line)];
+    assert.deepEqual([b.rate, b.level], [a.rate, a.level]);
+    near(b.value / a.value, b.pay / a.pay, 1e-9);
+  }
 });
 
 test("low, both lines and high lie in this order, and the law guarantees the level of 2031", () => {
-  for (const { low, falling, held, high } of list) assert.ok(low.net <= falling.net && falling.net <= held.net && held.net < high.net);
-  near(list[0]!.low.gross, (list[0]!.held.gross * outlook.floor(2031)) / outlook.at(2031, 0).level, 0.01);
+  for (const { low, office, ours, high } of list) assert.ok(low.net <= office.net && office.net <= ours.net && ours.net < high.net);
+  near(list[0]!.low.gross, (list[0]!.office.gross * outlook.floor(2031)) / outlook.at(2031, "office").level, 0.01);
 });
 
 test("pension and missing amount together give 70% of the last net pay", () => {
-  for (const { held, falling, lastNetPay } of list) {
-    for (const { net, gap } of [held, falling]) assert.ok(gap === 0 ? net >= GOAL * lastNetPay : Math.abs(net + gap - GOAL * lastNetPay) < 1e-6);
+  for (const { ours, office } of list) {
+    for (const { net, gap, lastNetPay } of [ours, office]) assert.ok(gap === 0 ? net >= GOAL * lastNetPay : Math.abs(net + gap - GOAL * lastNetPay) < 1e-6);
   }
 });
 
 test("brackets and ceilings grow with pay: twice the pay and twice the pension value leave twice as much", () => {
-  const twice: Outlook = { ...outlook, at: (year, fall) => {
-    const now = outlook.at(year, fall), times = year > 2030 ? 2 : 1;
+  const twice: Outlook = { ...outlook, at: (year, line) => {
+    const now = outlook.at(year, line), times = year > 2030 ? 2 : 1;
     return { ...now, pay: now.pay * times, value: now.value * times };
   } };
   const [once, double] = [outlook, twice].map((o) => resultFor(average1965!, o));
-  near(double!.lastNetPay / once!.lastNetPay, 2, 0.001); // the tax is cut down to whole euros
-  near(double!.held.net / once!.held.net, 2, 0.001);
+  near(double!.ours.lastNetPay / once!.ours.lastNetPay, 2, 0.001); // the tax is cut down to whole euros
+  near(double!.ours.net / once!.ours.net, 2, 0.001);
 });
 
 test("past misses count to both sides alike, by years ahead, and from ten years on together", () => {

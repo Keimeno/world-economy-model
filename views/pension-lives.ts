@@ -1,13 +1,14 @@
 // Is it enough? The statutory pension of typical lives by today's law, next to their last net pay and the poverty threshold. Table: node views/pension-lives.ts
 // Everything is compared in the last year of work: its pay, the pension value of its 1 July and the threshold of that year, then put into prices of 2026.
 import { readFileSync } from "node:fs";
-import { forecast, openSources, startAt, type Choice, type ForecastYear, type Sources } from "../cases/de/forecast.ts";
+import { openSources, startAt, type Choice, type Sources } from "../cases/de/forecast.ts";
 import { inPricesOf, money, priceIndex } from "../packages/money/index.ts";
 import { rangeOf } from "../packages/runner/index.ts";
 import { outcomes } from "../replays/de-pensions/outcomes.ts";
 import { grossPension, payFigures, typicalLives, type TypicalLife } from "../rules/de/pension/points.ts";
 import { householdTaxes, type Person } from "../rules/de/tax/household.ts";
 import { pensionTaxableShare, taxLaw } from "../rules/de/tax/law.ts";
+import { END, longRun, MIDDLE, type Scenario } from "./long-run.ts";
 
 const REPORT = 2026, PRICES_OF = 2026;
 /** The last year with contribution rates and ceilings in the tax table. */
@@ -23,12 +24,14 @@ export const THRESHOLD = {
 /** Past misses this many years ahead and more stand for everything later. */
 const FAR_AHEAD = 10;
 
+/** The two ways to go on (LONG-RUN.md): migration as in our forecast, or as the statistics office and the government have it. */
+const LINES = { ours: { migration: "ours" }, office: MIDDLE } as const satisfies Record<string, Partial<Scenario>>;
+export type Line = keyof typeof LINES;
+
 type Year = { readonly pay: number; readonly rate: number; readonly value: number; readonly level: number };
 export type Outlook = {
-  /** Average pay a year, contribution rate, pension value and level. `fall` is how much the level loses each year after the forecast. */
-  readonly at: (year: number, fall: number) => Year;
-  readonly last: number;
-  readonly yearlyFall: number;
+  /** Average pay a year, contribution rate, pension value and level. */
+  readonly at: (year: number, line: Line) => Year;
   /** How far the level can be off, as a share. */
   readonly miss: (year: number) => number;
   readonly floor: (year: number) => number;
@@ -36,49 +39,37 @@ export type Outlook = {
 
 /** Euros a month in prices of 2026. */
 export type Living = {
+  readonly lastNetPay: number;
   readonly gross: number;
   readonly net: number;
   readonly ofLastPay: number;
   readonly ofThreshold: number;
   readonly gap: number;
 };
-export type Result = {
+export type Result = Readonly<Record<Line, Living>> & {
   readonly life: TypicalLife;
   readonly lastYear: number;
-  readonly lastNetPay: number;
   readonly threshold: number;
-  /** The level of 2040 stays, or goes on falling. */
-  readonly held: Living;
-  readonly falling: Living;
-  /** The falling line less a past miss, the held line plus one. */
+  /** The office's line less a past miss, our line plus one. */
   readonly low: Living;
   readonly high: Living;
 };
 
 export function outlookFrom(sources: Sources): Outlook {
   const root = new URL("../replays/de-pensions/", import.meta.url), read = (file: string) => JSON.parse(readFileSync(new URL(file, root), "utf8"));
-  const choice: Choice = read("choice.json"), start = startAt(REPORT, sources), rows = forecast(start, choice);
-  const end = rows.at(-1)!, growth = start.input.path.pay, first = start.input.path.from;
-  const misses = levelMisses([...read("results/open.json").forecasts, ...read("results/locked.json").forecasts], nameOf(choice), sources);
-  const row = (year: number): ForecastYear => {
-    const found = rows[Math.min(year, end.year) - REPORT];
-    if (!found) throw new Error(`no forecast for ${year}`);
-    return found;
-  };
-  /** From the last final average pay on; after the forecast pay grows as in its last year. */
-  const pay = (year: number): number =>
-    span(first + 1, year).reduce((level, y) => level * (1 + growth[Math.min(y, end.year) - first]!), payFigures(first).averagePay);
-  const at = (year: number, fall: number): Year => {
-    const { value, level, accounts: { rate } } = row(year), later = level - fall * Math.max(0, year - end.year);
-    return { pay: pay(year), rate, value: (value * pay(year) * later) / (pay(Math.min(year, end.year)) * level), level: later };
-  };
-  const guaranteed = span(REPORT, end.year).findLast((year) => start.input.law.floorLevel(year) !== undefined)!;
+  const { input: { path, law } } = startAt(REPORT, sources), first = path.from, lastPrinted = first + path.pay.length - 1;
+  const misses = levelMisses([...read("results/open.json").forecasts, ...read("results/locked.json").forecasts], nameOf(read("choice.json")), sources);
+  const rows = { ours: longRun(sources, LINES.ours), office: longRun(sources, LINES.office) };
+  /** From the last final average pay on. */
+  const pay = (year: number): number => span(first + 1, year).reduce(
+    (level, y) => level * (1 + (y > lastPrinted ? MIDDLE.payGrowth : path.pay[y - first]!)), payFigures(first).averagePay);
   return {
-    at,
-    last: end.year,
-    yearlyFall: (row(guaranteed).level - end.level) / (end.year - guaranteed),
+    at: (year, line) => {
+      const known = Math.min(year, END), { rate, level, value } = rows[line][known - REPORT]!;
+      return { pay: pay(year), rate, level, value: year > END ? (value * pay(year)) / pay(END) : value };
+    },
     miss: (year) => missFor(misses, year - REPORT),
-    floor: (year) => start.input.law.floorLevel(year) ?? 0,
+    floor: (year) => law.floorLevel(year) ?? 0,
   };
 }
 
@@ -104,24 +95,26 @@ export function missFor(misses: readonly Miss[], ahead: number): number {
 
 export function resultFor(life: TypicalLife, outlook: Outlook): Result {
   const start = life.birthYear + life.ages.regular / 12, lastYear = start - 1;
-  const held = outlook.at(lastYear, 0), falling = outlook.at(lastYear, outlook.yearlyFall), miss = outlook.miss(lastYear);
+  const ours = outlook.at(lastYear, "ours"), office = outlook.at(lastYear, "office"), miss = outlook.miss(lastYear);
   const childless = life.births.length === 0, age = lastYear - life.birthYear;
   const today = (euros: number): number => inPricesOf(money(euros, EUROS_A_MONTH, lastYear), PRICES_OF, prices(lastYear)).amount;
-  const net = (person: Pick<Person, "salary" | "pension" | "pensionTaxableShare">): number =>
-    today(takeHome({ ...person, childless, age }, held, outlook.at(LAW_YEAR, 0).pay) / 12);
+  const net = (year: Year, person: Pick<Person, "salary" | "pension" | "pensionTaxableShare">): number =>
+    today(takeHome({ ...person, childless, age }, year, outlook.at(LAW_YEAR, "ours").pay) / 12);
 
-  const lastNetPay = net({ salary: held.pay * life.pay.at(-1)!, pension: 0, pensionTaxableShare: 0 });
-  const threshold = today((THRESHOLD.euros * held.pay) / payFigures(THRESHOLD.incomeOf).averagePay);
+  const threshold = today((THRESHOLD.euros * ours.pay) / payFigures(THRESHOLD.incomeOf).averagePay);
   const { total, points: { longService }, factor } = life.atRegularAge;
   /** The supplement for long service is free of tax (section 3 no. 14a EStG). */
   const taxed = pensionTaxableShare(start) * (1 - longService / total);
-  const living = ({ value, level }: Year, realLevel = level): Living => {
-    const pension = grossPension(total, factor!, (value * realLevel) / level), left = net({ salary: 0, pension: 12 * pension, pensionTaxableShare: taxed });
-    return { gross: today(pension), net: left, ofLastPay: left / lastNetPay, ofThreshold: left / threshold, gap: Math.max(0, GOAL * lastNetPay - left) };
+  const living = (year: Year, realLevel = year.level): Living => {
+    const pension = grossPension(total, factor!, (year.value * realLevel) / year.level);
+    const left = net(year, { salary: 0, pension: 12 * pension, pensionTaxableShare: taxed });
+    const lastNetPay = net(year, { salary: year.pay * life.pay.at(-1)!, pension: 0, pensionTaxableShare: 0 });
+    const gap = Math.max(0, GOAL * lastNetPay - left);
+    return { lastNetPay, gross: today(pension), net: left, ofLastPay: left / lastNetPay, ofThreshold: left / threshold, gap };
   };
   return {
-    life, lastYear, lastNetPay, threshold, held: living(held), falling: living(falling),
-    low: living(falling, Math.max(outlook.floor(lastYear), falling.level - miss)), high: living(held, held.level + miss),
+    life, lastYear, threshold, ours: living(ours), office: living(office),
+    low: living(office, Math.max(outlook.floor(lastYear), office.level - miss)), high: living(ours, ours.level + miss),
   };
 }
 
@@ -145,10 +138,10 @@ const SHORT: Readonly<Record<string, string>> = {
 
 export function table(list: readonly Result[]): string {
   const euros = (x: number): string => (Math.round(x / 10) * 10).toLocaleString("en-US"), percent = (x: number): string => `${Math.round(x * 100)}%`;
-  const rows = list.map(({ life, lastYear, lastNetPay, held, falling, low, high }) => {
-    const both = (of: (living: Living) => string): string => [...new Set([of(held), of(falling)])].join(" / ");
+  const rows = list.map(({ life, lastYear, ours, office, low, high }) => {
+    const both = (of: (living: Living) => string): string => [...new Set([of(ours), of(office)])].join(" / ");
     return [
-      life.birthYear, lastYear + 1, SHORT[life.name]!, euros(lastNetPay),
+      life.birthYear, lastYear + 1, SHORT[life.name]!, both((x) => euros(x.lastNetPay)),
       both((x) => euros(x.gross)), both((x) => euros(x.net)), `${euros(low.net)} to ${euros(high.net)}`,
       both((x) => percent(x.ofLastPay)), both((x) => percent(x.ofThreshold)), both((x) => euros(x.gap)),
     ];

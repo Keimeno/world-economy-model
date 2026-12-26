@@ -58,6 +58,13 @@ test("the government's forecast of next year's reserve was too low in 17 of 20 y
   assert.deepEqual([report.length, report.filter((miss) => miss < 0).length], [20, 17]);
 });
 
+test("the README begins with the failed test and its numbers", () => {
+  const { good, ranges } = JSON.parse(read("../../replays/de-pensions/results/locked.json")), top = read("README.md").split("## ")[0]!;
+  assert.equal(good, false);
+  assert.match(top, /failed the test/);
+  for (const { held } of [ranges.value, ranges.covering]) assert.ok(top.includes(`${Math.round(100 * held)}%`), String(held));
+});
+
 test("the table in the README shows what stands in the file", () => {
   const readme = read("README.md"), shown = (figure: string, digits: number, scale: number) => (method: string, about: string) => {
     const row = rows.find((r) => r.figure === figure && r.method === method && r.about!.startsWith(about))!;

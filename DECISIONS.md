@@ -109,3 +109,8 @@ range left out the government's own forecast for 2028.
 The prediction until 2040 uses our own population path, because that is the method that was tested. The view until 2070 uses the statistics office's middle assumption of 250,000 migrants a year; our own path of
 497,000 a year stands there as one scenario, because nobody has tested it over more than 20 years. That is why the rate for 2040 is 20.6% in one and 21.0% in the other.
 
+**25. Correction to decision 23.** The law held the contribution rate at 18.6% or above from 2019 to 2025, not from 2018. The rate was already 18.6% in 2018. Found by the final reviewer.
+
+**26. The prediction is recorded with two paths of migration.** Proposed.
+The tested method counts on 497,000 more people coming than leaving every year, probably too many: in 2025 it was 235,000, and the statistics office expects 250,000. The rows of the tested method stay, because
+it is the one that was tested. The same calculation with the office's number stands next to them, without a range. The outcomes will decide.

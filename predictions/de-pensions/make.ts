@@ -10,10 +10,13 @@ import { average, closest, expected, longest, METHODS, NO_CHANGE, only, OURS, pa
 import { noChange, reportSays, type Said } from "../../replays/de-pensions/rivals.ts";
 import type { ValueInputs } from "../../rules/de/pension/types.ts";
 import { pensionValue } from "../../rules/de/pension/value.ts";
+import { longRun } from "../../views/long-run.ts";
 
 export const MADE = "2026-12-26";
 const REPORT_YEAR = 2026;
 export const HEAD = "id,made,figure,about,low,middle,high,method,known_when,source,outcome";
+/** The same calculation with the people of the statistics office: 250,000 migrants a year instead of 497,000. Not the tested method, so without a range. */
+export const OFFICE = "ours with official migration";
 export const CORRECTED = "ours corrected", PARTS = "ours from parts", SET = "already set";
 type Bounds = { readonly low?: number; readonly middle: number; readonly high?: number };
 export type Row = Bounds & { readonly figure: string; readonly about: string; readonly method: string; readonly known: string; readonly source: string };
@@ -157,7 +160,7 @@ const KNOWN: Readonly<Record<FigureName, (year: number) => Pick<Row, "known" | "
 const CHOICE: Choice = { pay: "report", contributors: "ours", points: "ours" }, AS_IN_REPORT: Choice = { pay: "report", contributors: "report", points: "report" };
 
 /**
- * The rate that the law sets if costs miss the forecast as they did before. Past misses of the rate itself say little, because a law held it from 2018 to 2025.
+ * The rate that the law sets if costs miss the forecast as they did before. Past misses of the rate itself say little, because a law held it from 2019 to 2025.
  * `off` is the miss of the covering rate, above 0 = the forecast was too high. More or fewer contributors bring it about, and the law does the rest.
  */
 export function ratesIfCostsMiss(start: Start, choice: Choice, off: (ahead: number) => number): ReadonlyMap<number, number> {
@@ -211,6 +214,11 @@ export function makeRows(sources: Sources, misses: readonly Miss[], rise: Rise):
   };
   const table = (figure: FigureName, wanted: readonly number[]) => wanted.flatMap((year) => METHODS.flatMap((method) => row(figure, year, method)));
 
+  const office = new Map(longRun(sources).map((r) => [r.year, r]));
+  const withOffice = (figure: FigureName, wanted: readonly number[]) => wanted.map((year): Row => ({
+    figure, about: figure === "pension_value" ? `${year}-07-01` : String(year), ...KNOWN[figure](year), method: OFFICE, middle: office.get(year)![TARGETS[figure]],
+  }));
+
   const next = REPORT_YEAR + 1, off = reserveMisses(ledger), months = (of: number) => own[of]!.reserveMonths;
   const printed = (year: number) => ledger.from(`rvb-${REPORT_YEAR}`).find((f) => f.figure === "reserve_months" && f.year === year && f.variant !== "actual")!.value;
   const reserve = (method: Method, middle: number, { low, high }: Misses): Row => ({
@@ -227,6 +235,9 @@ export function makeRows(sources: Sources, misses: readonly Miss[], rise: Rise):
     reserve(OURS, months(1), quantiles(off.report)),
     reserve(REPORT, printed(next), quantiles(off.report)),
     reserve(NO_CHANGE, printed(REPORT_YEAR), quantiles(off["no change"])),
+    ...withOffice("pension_value", [2028, 2030, 2035, 2040]),
+    ...withOffice("contribution_rate", [2028, 2029, 2030, 2035, 2040]),
+    ...withOffice("level_before_tax", [2035, 2040]),
   ];
 }
 

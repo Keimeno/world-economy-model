@@ -84,6 +84,13 @@ test("LONG-RUN.md shows this table", () => {
   assert.ok(readFileSync(new URL("LONG-RUN.md", import.meta.url), "utf8").includes(table(sources)));
 });
 
+test("the prediction quotes the middle of this view next to its own numbers", () => {
+  const percent = (year: number, item: "rate" | "level") => `${(100 * at(middle, year)[item]).toFixed(1)}%`, rate = (year: number) => percent(year, "rate");
+  const text = readFileSync(new URL("../predictions/de-pensions/README.md", import.meta.url), "utf8").replace(/\s+/g, " ");
+  assert.ok(text.includes(`${rate(2028)} in 2028, ${rate(2030)} in 2030, ${rate(2035)} in 2035 and ${rate(2040)} in 2040`));
+  assert.ok(text.includes(`${percent(2035, "level")} in 2035 and ${percent(2040, "level")} in 2040`));
+});
+
 test("a scenario changes only what it names", () => {
   const names: readonly (keyof Scenario)[] = ["migration", "lives", "workTrendKept", "payGrowth", "pointsGrow"];
   for (const changes of Object.values(SCENARIOS)) assert.ok(Object.keys(changes).every((name) => names.some((n) => n === name)));
