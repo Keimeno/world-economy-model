@@ -8,6 +8,7 @@ asylum_seeker_basic_need,DE,1993-11-01,,,none,184.07,360 DM,euros a month,by dec
 asylum_seeker_cash,DE,1993-11-01,,,none,40.9,80 DM,euros a month,by decision,1993-05-26,,DE-1993-05-asylum-compromise,checked,https://dserver.bundestag.de/btd/12/050/1205008.pdf
 asylum_seeker_cash,DE,2016-03-17,,,145,135,,euros a month,with prices,2016-02-25,,DE-2016-02-asylum-package-2,checked,https://www.gesetze-im-internet.de/asylblg_3abs4bek/BJNR179300015.html
 bank_guarantees,DE,2008-10-18,,2009-12-31,none,400,,billion euros,not at all,2008-10-17,,DE-2008-10-bank-rescue,checked,https://dserver.bundestag.de/btd/16/106/1610600.pdf
+bank_rescue_purchases,US,2008-10-03,,,0,700,700 USD,billion euros,not at all,2008-10-03,,US-2008-10-bank-rescue-law,checked,https://www.congress.gov/110/plaws/publ343/PLAW-110publ343.pdf
 basic_allowance,DE,1958-01-01,,,,858.97,1680 DM,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 basic_allowance,DE,1975-01-01,,,,1548.7,3029 DM,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 basic_allowance,DE,1978-01-01,,,,1702.09,3329 DM,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
@@ -104,6 +105,15 @@ care_contribution_rate,DE,2023-07-01,,,,0.034,,share,,,,,checked,https://lohn-in
 care_contribution_rate,DE,2025-01-01,,,,0.036,,share,,,,,checked,https://lohn-info.de/pflegeversicherung_entwicklung_beitragssatz.html
 care_discount_per_child,DE,2023-07-01,,,none,0.0025,,share,,2023-05-26,,DE-2023-05-care-rate-by-children,checked,https://dserver.bundestag.de/btd/20/065/2006544.pdf
 care_spouse_extra,DE,2028-01-01,,,none,0.0052,,share,,2026-12-11,,DE-2026-12-care-reform,checked,https://dserver.bundestag.de/brd/2026/0727-26.pdf
+central_bank_bond_purchases,EURO,2020-03-26,,2020-12-31,none,750,,billion euros,not at all,2020-03-18,,EU-2020-03-ecb-pandemic-purchases,checked,https://www.ecb.europa.eu/press/pr/date/2020/html/ecb.pr200318_1~3949d6f266.en.html
+central_bank_bond_purchases,US,2008-12,,,0,600,600 USD,billion euros,not at all,2008-11-25,,US-2008-11-first-bond-purchases,checked,https://www.federalreserve.gov/newsevents/pressreleases/monetary20081125b.htm
+central_bank_buying_month,EURO,2015-03-09,,,none,60,,billion euros a month,not at all,2015-01-22,,EU-2015-01-ecb-bond-purchases,checked,https://www.ecb.europa.eu/press/pr/date/2015/html/pr150122_1.en.html
+central_bank_buys_state_bonds,EURO,2010-05-10,,,0,1,,yes or no,,2010-05-10,,EU-2010-05-ecb-buys-state-bonds,checked,https://www.ecb.europa.eu/press/pr/date/2010/html/pr100510.en.html
+central_bank_buys_state_bonds,EURO,2012-09-06,,,1,0,,yes or no,,2012-09-06,,EU-2012-09-ecb-omt,checked,https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html
+central_bank_buys_state_bonds,EURO,2015-03-09,,,0,1,,yes or no,,2015-01-22,,EU-2015-01-ecb-bond-purchases,checked,https://www.ecb.europa.eu/press/pr/date/2015/html/pr150122_1.en.html
+central_bank_deposit_rate,EURO,2014-06-11,,,0,-0.001,,share,,2014-06-05,,EU-2014-06-ecb-negative-rate,checked,https://www.ecb.europa.eu/press/pr/date/2014/html/pr140605.en.html
+central_bank_deposit_rate,EURO,2022-07-27,,,-0.005,0,,share,,2022-07-21,,EU-2022-07-ecb-ends-negative-rates,checked,https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.mp220721~53e5bdd317.en.html
+central_bank_rescue_bond_offer,EURO,2012-09-06,,,0,1,,yes or no,,2012-09-06,,EU-2012-09-ecb-omt,checked,https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html
 child_benefit_first_child,DE,1975-01-01,,,,25.56,50 DM,euros a month,,,,,checked,https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/famka/famka-jz/famka-jz-d-0-202212-pdf.pdf
 child_benefit_first_child,DE,1992-01-01,,,,35.79,70 DM,euros a month,,,,,checked,https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/famka/famka-jz/famka-jz-d-0-202212-pdf.pdf
 child_benefit_first_child,DE,1996-01-01,,,,102.26,200 DM,euros a month,,,,,checked,https://statistik.arbeitsagentur.de/Statistikdaten/Detail/202212/famka/famka-jz/famka-jz-d-0-202212-pdf.pdf
@@ -238,6 +248,7 @@ declining_write_off_rate,DE,2025-01-01,,,0.20,none,,share,,2024-02-23,,DE-2024-0
 declining_write_off_rate,DE,2025-07-01,,2027-12-31,none,0.30,,share,,2025-06-26,,DE-2025-06-investment-tax-law,checked,https://dserver.bundestag.de/btd/21/003/2100323.pdf
 declining_write_off_rate,DE,2028-01-01,,,0.30,none,,share,,2025-06-26,,DE-2025-06-investment-tax-law,checked,https://dserver.bundestag.de/btd/21/003/2100323.pdf
 defence_outside_debt_rule_from,DE,2025-03,,,none,0.01,,share,,2025-03-18,,DE-2025-03-debt-rule-change,checked,https://dserver.bundestag.de/btd/20/151/2015117.pdf
+deposit_insurance_limit,US,2008-10-03,,2009-12-31,100000,250000,250000 USD,euros,not at all,2008-10-03,,US-2008-10-bank-rescue-law,checked,https://www.congress.gov/110/plaws/publ343/PLAW-110publ343.pdf
 diesel_tax,DE,1999-04-01,,,317,347.68,680 DM,euros per 1000 litres,by decision,1999-03-03,,DE-1999-03-ecological-tax-reform,checked,https://dserver.bundestag.de/btd/14/004/1400408.pdf
 diesel_tax,DE,2000-01-01,,,347.68,378.36,740 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 diesel_tax,DE,2001-01-01,,,378.36,409.03,800 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf
@@ -270,6 +281,7 @@ disability_pension_counted_to_age,DE,2028-01-01,,,66.33,66.5,,years,,2018-11-08,
 disability_pension_counted_to_age,DE,2029-01-01,,,66.5,66.67,,years,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
 disability_pension_counted_to_age,DE,2030-01-01,,,66.67,66.83,,years,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
 disability_pension_counted_to_age,DE,2031-01-01,,,66.83,67,,years,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+discount_rate,US,1979-10,,,0.11,0.12,,share,,1979-10-06,,US-1979-10-central-bank-turns-to-money-control,checked,https://www.federalreserve.gov/monetarypolicy/files/fomcropa19791006.pdf
 dismissal_protection_from_staff,DE,1996-10-01,,,5,10,,employees,,1996-09-13,,DE-1996-09-sick-pay-cut,checked,https://dserver.bundestag.de/btd/13/051/1305107.pdf
 dismissal_protection_from_staff,DE,1999-01-01,,,10,5,,employees,,1998-12-10,,DE-1998-12-sick-pay-restored,checked,https://dserver.bundestag.de/btd/14/001/1400151.pdf
 dismissal_protection_from_staff,DE,2004-01-01,,,5,10,,employees,,2003-12-19,,DE-2003-12-labour-market-law,checked,https://dserver.bundestag.de/btd/15/022/1502245.pdf
@@ -306,6 +318,61 @@ electricity_tax,DE,2002-01-01,,,15.34,17.90,,euros per megawatt hour,by decision
 electricity_tax,DE,2003-01-01,,,17.90,20.50,,euros per megawatt hour,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 ethnic_german_quota,DE,1993-01-01,,,none,225000,,people a year,,1992-12-11,,DE-1992-12-ethnic-german-quota,checked,https://dserver.bundestag.de/btd/12/039/1203966.pdf
 ethnic_german_quota,DE,2000-01-01,,,225000,100000,,people a year,,1992-12-11,,DE-1992-12-ethnic-german-quota,checked,https://dserver.bundestag.de/btd/14/020/1402016.pdf
+eu_debt_limit,EU,1994-01-01,1999-01-01,,none,0.60,,share,,1992-02-07,,EU-1992-02-maastricht-treaty,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:11992M/TXT
+eu_deficit_deposit_most,EURO,1999-01-01,,,none,0.005,,share,,1997-07-07,,EU-1997-07-stability-pact,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31997R1467
+eu_deficit_excused_gdp_fall,EU,1999-01-01,,,none,0.02,,share,,1997-07-07,,EU-1997-07-stability-pact,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31997R1467
+eu_deficit_excused_gdp_fall,EU,2005-07-27,,,0.02,0,,share,,2005-06-27,,EU-2005-06-stability-pact-reform,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32005R1056
+eu_deficit_limit,EU,1994-01-01,1999-01-01,,none,0.03,,share,,1992-02-07,,EU-1992-02-maastricht-treaty,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:11992M/TXT
+eu_emissions_cut_per_year,EU,2021-01-01,,,0.0174,0.022,,share,,2018-03-14,,EU-2018-03-emissions-trading-reform,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018L0410
+eu_emissions_cut_per_year,EU,2024-01-01,,,0.022,0.043,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_emissions_cut_per_year,EU,2028-01-01,,,0.043,0.044,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_emissions_free_share_least,EU,2005-01-01,,,none,0.95,,share,,2003-10-13,,EU-2003-10-emissions-trading,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003L0087
+eu_emissions_free_share_least,EU,2008-01-01,,2012-12-31,0.95,0.90,,share,,2003-10-13,,EU-2003-10-emissions-trading,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003L0087
+eu_emissions_penalty,EU,2005-01-01,,,none,40,,euros per tonne of CO2,not given,2003-10-13,,EU-2003-10-emissions-trading,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003L0087
+eu_emissions_penalty,EU,2008-01-01,,,40,100,,euros per tonne of CO2,not given,2003-10-13,,EU-2003-10-emissions-trading,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003L0087
+eu_emissions_target_2030,EU,2021-01-01,2030,,none,0.43,,share,,2018-03-14,,EU-2018-03-emissions-trading-reform,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018L0410
+eu_emissions_target_2030,EU,2024-01-01,2030,,0.43,0.62,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_emissions_trading_heat_transport,EU,2027-01-01,,,0,1,,yes or no,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_emissions_trading_industry,EU,2005-01-01,,,0,1,,yes or no,,2003-10-13,,EU-2003-10-emissions-trading,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003L0087
+eu_farm_payments_new_members,EU,2004-05-01,,,none,0.25,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_farm_payments_new_members,EU,2005-01-01,,,0.25,0.30,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_farm_payments_new_members,EU,2006-01-01,,,0.30,0.35,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_farm_payments_new_members,EU,2007-01-01,,,0.35,0.40,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_farm_payments_new_members,EU,2008-01-01,,,0.40,0.50,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_farm_payments_new_members,EU,2009-01-01,,,0.50,0.60,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_farm_payments_new_members,EU,2010-01-01,,,0.60,0.70,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_farm_payments_new_members,EU,2011-01-01,,,0.70,0.80,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_farm_payments_new_members,EU,2012-01-01,,,0.80,0.90,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_farm_payments_new_members,EU,2013-01-01,,,0.90,1,,share,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_free_permits_border_goods,EU,2026-01-01,,,1,0.975,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_free_permits_border_goods,EU,2027-01-01,,,0.975,0.95,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_free_permits_border_goods,EU,2028-01-01,,,0.95,0.90,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_free_permits_border_goods,EU,2029-01-01,,,0.90,0.775,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_free_permits_border_goods,EU,2030-01-01,,,0.775,0.515,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_free_permits_border_goods,EU,2031-01-01,,,0.515,0.39,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_free_permits_border_goods,EU,2032-01-01,,,0.39,0.265,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_free_permits_border_goods,EU,2033-01-01,,,0.265,0.14,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_free_permits_border_goods,EU,2034-01-01,,,0.14,0,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_heat_transport_price_brake,EU,2027-01-01,,2029-12-31,none,45,,euros per tonne of CO2,with prices,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_member,CY,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_member,CZ,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_member,EE,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_member,HU,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_member,LT,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_member,LV,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_member,MT,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_member,PL,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_member,SI,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_member,SK,2004-05-01,,,0,1,,yes or no,,2003-04-16,,EU-2003-04-enlargement-ten-countries,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12003T/TXT
+eu_recovery_digital_share_least,EU,2021-02-19,,2026-08-31,none,0.20,,share,,2020-12-14,,EU-2020-12-recovery-fund,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0241
+eu_recovery_green_share_least,EU,2021-02-19,,2026-08-31,none,0.37,,share,,2020-12-14,,EU-2020-12-recovery-fund,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0241
+eu_russian_crude_by_sea_allowed,EU,2022-12-05,,,1,0,,yes or no,,2022-06-03,,EU-2022-06-ban-on-russian-oil,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0879
+eu_russian_oil_products_allowed,EU,2023-02-05,,,1,0,,yes or no,,2022-06-03,,EU-2022-06-ban-on-russian-oil,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0879
+eu_shipping_emissions_covered,EU,2024-01-01,,,none,0.40,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_shipping_emissions_covered,EU,2025-01-01,,,0.40,0.70,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_shipping_emissions_covered,EU,2026-01-01,,,0.70,1,,share,,2023-05-10,,EU-2023-05-emissions-trading-heat-transport,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0959
+eu_structural_deficit_limit,EURO,2013-01-01,2014-01-01,,none,0.005,,share,,2012-03-02,,EU-2012-03-fiscal-compact,checked,https://dserver.bundestag.de/btd/17/090/1709046.pdf
+eu_yearly_deficit_cut,EURO,2005-07-27,,,none,0.005,,share,,2005-06-27,,EU-2005-06-stability-pact-reform,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32005R1055
 family_reunion_subsidiary,DE,2016-03-17,,2018-03-16,1,0,,yes or no,,2016-02-25,,DE-2016-02-asylum-package-2,checked,https://dserver.bundestag.de/btd/18/075/1807538.pdf
 federal_law_in_east,DE-EAST,1990-10-03,,,0,1,,yes or no,,1990-09-20,,DE-1990-09-unification-treaty,checked,https://dserver.bundestag.de/btd/11/077/1107760.pdf
 federal_net_borrowing,DE,2020,,2020-12-31,0,155.987,,billion euros,not at all,2020-03-25,,DE-2020-03-pandemic-budget-and-rescue-fund,checked,https://dserver.bundestag.de/btd/19/181/1918100.pdf
@@ -362,6 +429,8 @@ home_owner_subsidy_used,DE,1996-01-01,,,none,1278.23,2500 DM,euros a year,not at
 home_owner_subsidy_used,DE,2004-01-01,,,1278,1250,,euros a year,not at all,2003-12-19,,DE-2003-12-tax-cut-brought-forward,checked,https://dserver.bundestag.de/btd/15/022/1502261.pdf
 home_owner_subsidy_used,DE,2004-01-01,,,,1250,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/eigzulg/BJNR178310995.html
 home_owner_subsidy_used,DE,2006-01-01,,,1250,none,,euros a year,not at all,2005-12-15,,DE-2005-12-end-of-home-owner-subsidy,checked,https://dserver.bundestag.de/btd/16/001/1600108.pdf
+import_tariff_bound_farm,CN,2001-12-11,2010,,none,0.15,,share,,2001-11-10,,world-2001-11-china-joins-wto,checked,https://www.wto.org/english/news_e/pres01_e/pr243_e.htm
+import_tariff_bound_industry,CN,2001-12-11,2010,,none,0.089,,share,,2001-11-10,,world-2001-11-china-joins-wto,checked,https://www.wto.org/english/news_e/pres01_e/pr243_e.htm
 inheritance_allowance_child,DE,1996-01-01,,,46016.27,204516.75,400000 DM,euros,by decision,1996-12-12,,DE-1996-12-annual-tax-law-1997,checked,https://dserver.bundestag.de/btd/13/059/1305951.pdf
 inheritance_allowance_child,DE,2009-01-01,,,205000,400000,,euros,by decision,2008-11-27,,DE-2008-11-inheritance-tax-reform,checked,https://dserver.bundestag.de/brd/2008/0888-08.pdf
 inheritance_business_exempt_limit,DE,2016-07-01,,,none,26000000,,euros,by decision,2016-09-29,,DE-2016-09-inheritance-tax-on-firms,checked,https://dserver.bundestag.de/btd/18/089/1808911.pdf
@@ -401,6 +470,7 @@ lowest_income_tax_rate,DE,2005-01-01,,,0.17,0.15,,share,,2000-07-06,,DE-2000-07-
 lowest_income_tax_rate,DE,2005-01-01,,,,0.15,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 lowest_income_tax_rate,DE,2009-01-01,,,0.15,0.14,,share,,2009-02-13,,DE-2009-02-second-stimulus-package,checked,https://dserver.bundestag.de/brd/2009/0120-09.pdf
 lowest_income_tax_rate,DE,2009-01-01,,,,0.14,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
+marginal_reserve_requirement,US,1979-10,,,none,0.08,,share,,1979-10-06,,US-1979-10-central-bank-turns-to-money-control,checked,https://www.federalreserve.gov/monetarypolicy/files/fomcropa19791006.pdf
 marks_per_euro,DE,1999-01-01,,,none,1.95583,,marks per euro,not at all,1998-05-03,,EU-1998-05-euro,checked,https://eur-lex.europa.eu/eli/reg/1998/2866/oj/eng
 medicine_copayment_most,DE,2027-01-01,,,10,15,,euros per item,by decision,2026-07-10,,DE-2026-07-health-contributions-law,checked,https://www.gesetze-im-internet.de/sgb_5/__61.html
 minijob_contribution_rate,DE,1999-04-01,,,none,0.22,,share,,1999-03-04,,DE-1999-03-small-jobs,checked,https://dserver.bundestag.de/btd/14/004/1400441.pdf
@@ -767,6 +837,13 @@ rent_cap_highest,DE-BE,2021-04-15,,,9.80,none,,euros per square metre and month,
 rent_freeze,DE-BE,2020-02-23,,2025-02-22,0,1,,yes or no,,2020-01-30,,DE-2020-01-berlin-rent-cap,checked,https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2020/ausgabe-nr-6-vom-22-2-2020-s-49-56.pdf
 rent_freeze,DE-BE,2021-04-15,,,1,0,,yes or no,,2021-03-25,,DE-2021-03-berlin-rent-cap-ruling,checked,https://www.servat.unibe.ch/dfr/bv157223.html
 rent_rise_limit_three_years,DE,2001-09-01,,,,0.20,,share,,,,,checked,https://dserver.bundestag.de/btd/14/045/1404553.pdf
+rescue_loan_margin,GR,2010-05-18,,,none,0.03,,share,,2010-05-02,,EU-2010-05-greek-loans,checked,https://ec.europa.eu/economy_finance/publications/occasional_paper/2010/pdf/ocp61_en.pdf
+rescue_loan_margin,GR,2013-05-18,,,0.03,0.04,,share,,2010-05-02,,EU-2010-05-greek-loans,checked,https://ec.europa.eu/economy_finance/publications/occasional_paper/2010/pdf/ocp61_en.pdf
+rescue_loans_eu_budget,EU,2010-05-13,,,none,60,,billion euros,not at all,2010-05-09,,EU-2010-05-euro-rescue-fund,checked,https://data.consilium.europa.eu/doc/document/ST-9596-2010-INIT/en/pdf
+rescue_loans_euro_states,EURO,2010-06-07,,,none,440,,billion euros,not at all,2010-05-09,,EU-2010-05-euro-rescue-fund,checked,https://data.consilium.europa.eu/doc/document/ST-9596-2010-INIT/en/pdf
+rescue_loans_euro_states,EURO,2012-10-08,,,440,500,,billion euros,not at all,2012-02-02,,EU-2012-02-esm-treaty,checked,https://www.esm.europa.eu/sites/default/files/20150203_-_esm_treaty_-_en.pdf
+rescue_loans_euro_states,GR,2010-05-18,,,none,80,,billion euros,not at all,2010-05-02,,EU-2010-05-greek-loans,checked,https://ec.europa.eu/economy_finance/publications/occasional_paper/2010/pdf/ocp61_en.pdf
+rescue_loans_imf,GR,2010-05-09,,,none,30,,billion euros,not at all,2010-05-02,,EU-2010-05-greek-loans,checked,https://ec.europa.eu/economy_finance/publications/occasional_paper/2010/pdf/ocp61_en.pdf
 retirement_age,DE,2012-01-01,2031,,65,67,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://media.offenegesetze.de/bgbl1/2007/bgbl1_2007_16.pdf
 saver_allowance,DE,2004-01-01,,,1550,1370,,euros a year,by decision,2003-12-19,,DE-2003-12-tax-cut-brought-forward,checked,https://dserver.bundestag.de/btd/15/022/1502261.pdf
 saver_allowance,DE,2007-01-01,,,1370,750,,euros a year,by decision,2006-06-29,,DE-2006-06-highest-income-tax-rate,checked,https://dserver.bundestag.de/btd/16/015/1601545.pdf
@@ -816,9 +893,11 @@ special_fund_size,DE,2020-03,,2021-12-31,none,200,,billion euros,not at all,2020
 special_fund_size,DE,2022-07-01,,,none,100,,billion euros,not at all,2022-06-03,,DE-2022-06-armed-forces-fund,checked,https://dserver.bundestag.de/btd/20/014/2001409.pdf
 special_fund_size,DE,2022-10,,2024-06-30,none,200,,billion euros,not at all,2022-10-21,,DE-2022-10-energy-crisis-fund,checked,https://dserver.bundestag.de/btd/20/039/2003937.pdf
 special_fund_size,DE,2025-03,,,none,500,,billion euros,not at all,2025-03-18,,DE-2025-03-debt-rule-change,checked,https://dserver.bundestag.de/btd/20/151/2015117.pdf
+special_fund_size,EU,2021-06-01,,2026-12-31,none,750,,billion euros,with prices,2020-12-14,,EU-2020-12-recovery-fund,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020D2053
 stay_home_benefit,DE,2013-08-01,,,none,100,,euros a month,by decision,2012-11-09,,DE-2012-11-stay-home-benefit,checked,https://dserver.bundestag.de/btd/17/114/1711404.pdf
 stay_home_benefit,DE,2014-08-01,,,100,150,,euros a month,by decision,2012-11-09,,DE-2012-11-stay-home-benefit,checked,https://dserver.bundestag.de/btd/17/114/1711404.pdf
 stay_home_benefit,DE,2015-07-21,,,150,none,,euros a month,not given,2015-07-21,,DE-2015-07-stay-home-benefit-ruling,checked,https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2015/bvg15-057.html
+stimulus_package_size,US,2009-02-17,,,0,787,787 USD,billion euros,not at all,2009-02-13,,US-2009-02-stimulus-law,checked,https://www.federalreserve.gov/monetarypolicy/files/FOMC20090318gbpt120090312.pdf
 structural_deficit_limit_federal,DE,2011-01-01,2016-01-01,,none,0.0035,,share,,2009-05-29,,DE-2009-05-debt-rule,checked,https://dserver.bundestag.de/btd/16/124/1612410.pdf
 structural_deficit_limit_states,DE,2011-01-01,2020-01-01,,none,0,,share,,2009-05-29,,DE-2009-05-debt-rule,checked,https://dserver.bundestag.de/btd/16/124/1612410.pdf
 structural_deficit_limit_states,DE,2025-03,,,0,0.0035,,share,,2025-03-18,,DE-2025-03-debt-rule-change,checked,https://dserver.bundestag.de/btd/20/151/2015117.pdf
@@ -907,6 +986,20 @@ unemployment_contribution_rate,DE,2011,,,,0.03,,share,,,,,checked,https://www.so
 unemployment_contribution_rate,DE,2019,,,,0.025,,share,,,,,checked,https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_Politikfelder/Finanzierung/Datensammlung/PDF-Dateien/abbII8_09_25.pdf
 unemployment_contribution_rate,DE,2020,,,,0.024,,share,,,,,checked,https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_Politikfelder/Finanzierung/Datensammlung/PDF-Dateien/abbII8_09_25.pdf
 unemployment_contribution_rate,DE,2023,,,,0.026,,share,,,,,checked,https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_Politikfelder/Finanzierung/Datensammlung/PDF-Dateien/abbII8_09_25.pdf
+us_extra_tariff_aluminium,US,2018-03-23,,,0,0.10,,share,,2018-03-08,,US-2018-03-tariffs-on-metals-and-chinese-goods,checked,https://www.govinfo.gov/content/pkg/FR-2018-03-15/pdf/2018-05477.pdf
+us_extra_tariff_china_list_1,US,2018-07-06,,,0,0.25,,share,,2018-03-08,,US-2018-03-tariffs-on-metals-and-chinese-goods,checked,https://www.govinfo.gov/content/pkg/FR-2018-06-20/pdf/2018-13248.pdf
+us_extra_tariff_china_list_3,US,2018-09-24,,,0,0.10,,share,,2018-03-08,,US-2018-03-tariffs-on-metals-and-chinese-goods,checked,https://www.govinfo.gov/content/pkg/FR-2018-09-21/pdf/2018-20610.pdf
+us_extra_tariff_china_list_3,US,2019-01-01,,,0.10,0.25,,share,,2018-03-08,,US-2018-03-tariffs-on-metals-and-chinese-goods,checked,https://www.govinfo.gov/content/pkg/FR-2018-09-21/pdf/2018-20610.pdf
+us_extra_tariff_steel,US,2018-03-23,,,0,0.25,,share,,2018-03-08,,US-2018-03-tariffs-on-metals-and-chinese-goods,checked,https://www.govinfo.gov/content/pkg/FR-2018-03-15/pdf/2018-05478.pdf
+us_general_extra_tariff,CH,2025-04-09,,,0,0.31,,share,,2025-04-02,,US-2025-04-tariffs-on-almost-all-imports,checked,https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf
+us_general_extra_tariff,CN,2025-04-09,,,0,0.34,,share,,2025-04-02,,US-2025-04-tariffs-on-almost-all-imports,checked,https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf
+us_general_extra_tariff,EU,2025-04-09,,,0,0.20,,share,,2025-04-02,,US-2025-04-tariffs-on-almost-all-imports,checked,https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf
+us_general_extra_tariff,IN,2025-04-09,,,0,0.26,,share,,2025-04-02,,US-2025-04-tariffs-on-almost-all-imports,checked,https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf
+us_general_extra_tariff,JP,2025-04-09,,,0,0.24,,share,,2025-04-02,,US-2025-04-tariffs-on-almost-all-imports,checked,https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf
+us_general_extra_tariff,KR,2025-04-09,,,0,0.25,,share,,2025-04-02,,US-2025-04-tariffs-on-almost-all-imports,checked,https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf
+us_general_extra_tariff,TW,2025-04-09,,,0,0.32,,share,,2025-04-02,,US-2025-04-tariffs-on-almost-all-imports,checked,https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf
+us_general_extra_tariff,VN,2025-04-09,,,0,0.46,,share,,2025-04-02,,US-2025-04-tariffs-on-almost-all-imports,checked,https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf
+us_general_extra_tariff,world,2025-04-05,,,0,0.10,,share,,2025-04-02,,US-2025-04-tariffs-on-almost-all-imports,checked,https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf
 vat_hotel_rate,DE,2010-01-01,,,0.19,0.07,,share,,2009-12-04,,DE-2009-12-growth-law-hotels,checked,https://dserver.bundestag.de/brd/2009/0865-09.pdf
 vat_reduced_rate,DE,1968-01-01,,,,0.05,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 vat_reduced_rate,DE,1968-07-01,,,,0.055,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
@@ -949,6 +1042,7 @@ women_pension_age,DE,2000-01-01,2009-12,,60,65,,years,,1996-09-13,,DE-1996-09-ea
 women_pension_age,DE,2001-01-01,2017,,60,65,,years,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://dserver.bundestag.de/btd/11/041/1104124.pdf
 work_expenses,DE,2022-01-01,,,1000,1200,,euros a year,by decision,2022-05-12,,DE-2022-05-tax-relief-for-high-prices,checked,https://dserver.bundestag.de/brd/2022/0205-22.pdf
 work_expenses,DE,2023-01-01,,,,1230,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
+worker_tax_credit_single,US,2009-01-01,,2010-12-31,0,400,400 USD,euros a year,not at all,2009-02-13,,US-2009-02-stimulus-law,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ5/html/PLAW-111publ5.htm
 years_until_citizenship,DE,1993-07-01,,,,15,,years,,1993-05-26,,,checked,https://dserver.bundestag.de/btd/14/005/1400533.pdf
 years_until_citizenship,DE,2000-01-01,,,15,8,,years,,1999-05-07,,DE-1999-05-citizenship-law,checked,https://dserver.bundestag.de/btd/14/005/1400533.pdf
 years_until_citizenship,DE,2024-06-27,,,8,5,,years,,2024-01-19,,DE-2024-01-citizenship-law,checked,https://dserver.bundestag.de/btd/20/090/2009044.pdf

@@ -1,6 +1,6 @@
 """Imports legal rates of many countries, one row per change.   python3 tools/rates-world.py
 
-world-interest-rates.csv  central bank rates, daily since 1946 where known      BIS (free with credit to the BIS)
+world-interest-rates.csv  central bank rates, daily since 1946 where known      BIS (free with credit to the BIS), deposit rate: ECB
 world-taxes.csv           company tax and highest income tax rate, yearly       OECD (CC BY 4.0)
 world-minimum-wages.csv   lowest legal pay per hour and per month, yearly       OECD (CC BY 4.0)
 
@@ -15,6 +15,7 @@ RAW.mkdir(parents=True, exist_ok=True)
 O = "https://sdmx.oecd.org/public/rest/data/"
 FILES = {
     "bis-policy-rates.zip": "https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip",
+    "ecb-deposit-rate.csv": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata",
     "oecd-company-tax.csv": f"{O}OECD.CTP.TPS,DSD_TAX_CIT@DF_CIT,2.0/all?format=csvfile",
     "oecd-income-tax.csv": f"{O}OECD.CTP.TPS,DSD_TAX_PIT@DF_PIT_TOP_EARN_THRESH,1.0/all?format=csvfile",
     "oecd-minimum-wage.csv": f"{O}OECD.ELS.SAE,DSD_EARNINGS@MW_CURP,1.0/all?format=csvfile",
@@ -80,6 +81,10 @@ with zipfile.ZipFile(RAW / "bis-policy-rates.zip") as z, z.open(z.namelist()[0])
             rate.setdefault(("policy_rate", code), {})[r[5]] = num(float(r[6]) / 100)
         elif code != "DE":
             lost.add(r[4])
+for r in csv.DictReader(open(RAW / "ecb-deposit-rate.csv", encoding="utf8")):
+    if r["OBS_VALUE"]:
+        rate.setdefault(("central_bank_deposit_rate", "EURO"), {})[r["TIME_PERIOD"]] = num(float(r["OBS_VALUE"]) / 100)
+SOURCE = {"policy_rate": ("BIS, central bank policy rates, daily", "https://data.bis.org/topics/CBPOL"), "central_bank_deposit_rate": ("ECB data portal, deposit facility, daily", "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV")}
 # Every row ends where the next begins, and the last one where the series stops: after that a euro country has the rate of the euro area.
 newest, n = max(max(p) for p in rate.values()), 0
 with open(OUT / "world-interest-rates.csv", "w", newline="", encoding="utf8") as f:
@@ -91,7 +96,7 @@ with open(OUT / "world-interest-rates.csv", "w", newline="", encoding="utf8") as
         stop = max(rate[lever, place])
         for (_, _, t, v), nxt in zip(rows, rows[1:] + [None]):
             ends = (dt.date.fromisoformat(nxt[2]) - dt.timedelta(1)).isoformat() if nxt else ("" if stop > newest[:4] else stop)
-            w.writerow([lever, place, "", t, ends, v, "share", "BIS, central bank policy rates, daily", "https://data.bis.org/topics/CBPOL"])
+            w.writerow([lever, place, "", t, ends, v, "share", *SOURCE[lever]])
             n += 1
 print(f"world-interest-rates.csv: {n} changes, {len(rate)} countries")
 

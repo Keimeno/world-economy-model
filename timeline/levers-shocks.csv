@@ -1,0 +1,15 @@
+lever,area,unit,min,max,block,about
+discount_rate,banks and money,share,0,1,,rate at which the central bank lends to single banks that ask for it
+marginal_reserve_requirement,banks and money,share,0,1,,part of any increase in certain large deposits and borrowings that banks have to leave with the central bank
+import_tariff_bound_industry,trade,share,0,5,,"average of the highest tariffs a country promises never to exceed, industrial goods"
+import_tariff_bound_farm,trade,share,0,5,,"average of the highest tariffs a country promises never to exceed, farm goods"
+bank_rescue_purchases,banks and money,billion euros,0,10000,,"most the state may spend at one time on assets of banks or shares in them, own currency where there is no euro"
+deposit_insurance_limit,banks and money,euros,0,10000000,,"savings of one person at one bank that are insured, own currency where there is no euro"
+central_bank_bond_purchases,banks and money,billion euros,0,20000,,"most the central bank says it will buy under the programme the event names, own currency where there is no euro; different programmes, so never compare them"
+stimulus_package_size,public budget,billion euros,0,20000,,"tax cuts and spending of one stimulus law over all its years, as estimated when it passed, own currency where there is no euro"
+worker_tax_credit_single,income tax,euros a year,0,20000,,"highest amount taken off the income tax of one person because of work, own currency where there is no euro"
+us_extra_tariff_steel,trade,share,0,5,,extra tariff the United States charges on imported steel
+us_extra_tariff_aluminium,trade,share,0,5,,extra tariff the United States charges on imported aluminium
+us_extra_tariff_china_list_1,trade,share,0,5,,"extra tariff the United States charges on the first list of goods from China, about 34 billion dollars of imports a year"
+us_extra_tariff_china_list_3,trade,share,0,5,,"extra tariff the United States charges on the third list of goods from China, about 200 billion dollars of imports a year"
+us_general_extra_tariff,trade,share,0,5,,"extra tariff the United States charges on most goods from the place named in the row, on top of the normal tariff"
