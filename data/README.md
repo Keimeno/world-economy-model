@@ -29,6 +29,9 @@ About 4.9 million figures from 52 tables, read into one database in 13 seconds.
 
 `node tools/data.mjs check` compares parts with the whole for every country. In 99.9% of the cases people by age in the districts sum to the country.
 
+- **Jumps:** `node tools/data.mjs jumps` lists years in which a country's population leaves its usual path. Some are real (China 1961, Rwanda 1994, Ukraine 2022), others only correct the count: the census of
+  2011 took 1.6 million people out of Germany's figures, those of Saudi Arabia several million. A model must not learn from the second kind. Japan 1970 (growth of 0.4% in the middle of a boom) looks like two
+  joined series, too, and is not confirmed yet.
 - **Different days:** `population` is counted on 1 January, `population_midyear` in the middle of the year. Never mix them.
 - **Connecticut** has new counties since 2022; the figures under the new codes are left out. Regions that changed since 2021 (Netherlands, Portugal, Latvia) lack some older years.
 

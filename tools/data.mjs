@@ -2,6 +2,7 @@
 //   node tools/data.mjs fetch [eurostat/demo_r_gind3]     saves a new copy only if the content has changed
 //   node tools/data.mjs build                             reads the newest copies into data/model.db
 //   node tools/data.mjs check                             do the figures add up, do districts sum to the country, where are gaps
+//   node tools/data.mjs jumps                             where a country's population jumps for one year: often two series joined, sometimes a war
 //   node tools/data.mjs show DE-16054 population          one place, one measure, all years
 // A table is described once in data/sources/<office>/<table>.json. data/copies.csv lists every copy and belongs in git; the copies do not.
 import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, statSync } from "node:fs";
@@ -158,6 +159,12 @@ export function check() {
   return { out, bad };
 }
 
+/** Years in which the growth of a series is far from the years around it, in points. A join of two sources looks like this, and so do wars and flight. */
+export function jumps(series, limit = 1.5) {
+  const t = [...series.keys()].sort((a, b) => a - b), growth = new Map(t.slice(1).filter((y) => series.has(y - 1)).map((y) => [y, 100 * (series.get(y) / series.get(y - 1) - 1)]));
+  return [...growth].map(([y, g]) => { const near = [-3, -2, -1, 1, 2, 3].map((k) => growth.get(y + k)).filter((x) => x !== undefined).sort((a, b) => a - b); return { year: y, growth: g, usual: near[Math.floor(near.length / 2)] }; }).filter((x) => x.usual !== undefined && Math.abs(x.growth - x.usual) > limit);
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const [cmd, a, b] = process.argv.slice(2);
   try {
@@ -167,7 +174,14 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
     }
     else if (cmd === "build") build().forEach((x) => console.log(x));
     else if (cmd === "check") { const { out, bad } = check(); [...out, ...bad.map((x) => `  ${x}`)].forEach((x) => console.log(x)); }
-    else if (cmd === "show") for (const x of new DatabaseSync(DB, { readOnly: true }).prepare("select * from figures where place = ? and measure = ? order by source, detail, year").all(a, b)) console.log(`${x.year}  ${x.detail}${String(x.value).padStart(12)} ${x.unit}${x.flag ? `  flag ${x.flag}` : ""}${x.borders ? "  old borders" : ""}`);
+    else if (cmd === "jumps") {
+      const by = new Map(), names = new Map(places().map((p) => [p.code, p.name])), out = [];
+      for (const x of new DatabaseSync(DB, { readOnly: true }).prepare("select place, year, value from figures where measure = 'population_midyear' and source like 'worldbank/%'").all()) { if (!by.has(x.place)) by.set(x.place, new Map()); by.get(x.place).set(x.year, x.value); }
+      for (const [p, m] of by) for (const j of jumps(m)) out.push({ ...j, p, people: Math.abs(m.get(j.year) * (j.growth - j.usual)) / 100 });
+      out.sort((a, b) => b.people - a.people); console.log(`${out.length} jumps in ${new Set(out.map((x) => x.p)).size} of ${by.size} countries, largest first`);
+      out.slice(0, 40).forEach((x) => console.log(`  ${names.get(x.p).padEnd(28)} ${x.year}  ${x.growth.toFixed(1).padStart(6)}% instead of about ${x.usual.toFixed(1)}%, ${(x.people / 1e6).toFixed(1)} million people`));
+    }
+    else if (cmd === "show") for (const x of new DatabaseSync(DB, { readOnly: true }).prepare("select * from figures where place = ? and measure = ? order by source, detail, year").all(a, b)) console.log(`${x.year}  ${x.detail}${String(Number.isInteger(x.value) ? x.value : +x.value.toPrecision(x.value >= 1000 ? 7 : 4)).padStart(12)} ${x.unit}${x.flag ? `  flag ${x.flag}` : ""}${x.borders ? "  old borders" : ""}`);
     else console.log(readFileSync(fileURLToPath(import.meta.url), "utf8").split("\n").filter((l) => l.startsWith("//")).join("\n"));
   } catch (e) { console.error(e.message); process.exit(1); }
 }
