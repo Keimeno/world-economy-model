@@ -72,3 +72,11 @@ Two suspected causes: the count was too high before each census, and death rates
 - Candidates: death rates learned from 10, 15 or 20 years; the fall kept whole or losing 2% or 4% of itself every year; with or without a drift of the count since the last census. That is 18 versions, the one in use
   included.
 - Choice: lowest average miss at 65 to 84 and 85 and older, 5 to 20 years ahead, each starting year counting once. It replaces the settings in use only if it is also better in the check.
+
+## Additions, 26 December 2026, before the first result
+
+The first try stopped with an error and printed nothing. It showed a gap in part A: at the early starts hardly any miss after 10 years was known yet, so ranges from past misses did not exist there.
+
+1. Where fewer than nine misses after 10 years are known at the start, those after 5 years stand in, times the square root of 2: surprises are taken to add up like a random walk, as in the ranges in use.
+2. The three kinds of range are compared on the cases in which all three exist. Their scores after 5 and after 10 years are each divided by that of the first kind and averaged; the lowest wins.
+3. A range always contains the middle value of its rule, also if past misses all fell on one side.
