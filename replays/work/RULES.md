@@ -112,3 +112,14 @@ chooses the rule in use itself, nothing is run and the matter is closed.
 
 **What I knew when I wrote this:** the first locked result, so that every version expected too few people at work in Europe after 2014. That speaks for rules that go up. The choice is therefore made by the number of the open
 part alone, and the locked part consists of countries that nobody here has looked at. It counts people at work and not employees only; the rule is the same. There will be no third try.
+
+## Result of the second try, 26 December 2026
+
+**Not passed, and closed.** On Europe up to 2014, leaning fully on others with 2% catching up a year had won clearly, by 4% ([open part](results/second-open.md)). Outside Europe it was 1.5% worse than the rule in use after 5
+years and 9% worse after 10 ([locked part](results/second-locked.md), run once). Catching up is what failed: there it expected too many people at work.
+
+- **The rule in use stays.** It has now been compared with "shares stay" on three sets of cases: Europe up to 2014, on which it was chosen (5.6 against 6.4% after 5 years, 8.1 against 9.3% after 10, on the cases of the
+  second try), Europe from 2015 on (5.1 against 6.6%, 6.7 against 8.6%) and eleven countries outside Europe (3.0 against 3.0%, 3.7 against 4.3%). Nobody had seen the last two before.
+- Its ranges held in 84 and 85% of the later European cases, and in 97 and 99% outside Europe, where they are too wide.
+- Leaning on others *without* catching up was a little closer than the rule in use in both parts. It was not the version chosen, so it is not taken over. Whoever wants to try it needs new cases.
+- **What this means for Germany:** no rule we know sees a rise like the German one after 2005 coming. The number of contributors needs a wide range more than it needs a better middle.

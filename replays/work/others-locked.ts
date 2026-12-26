@@ -79,7 +79,8 @@ export function score(cases: readonly Case[], chosen: number) {
   ];
   const all = [...VERSIONS.map(nameOf), "stays"].map((name, i) => [name, ...DECIDING.map((ahead) => percent(missOf(at(cases, ahead), i)))]);
   const verdict = [
-    `${closer ? "Closer" : "Not closer"} than both rivals after 5 and after 10 years;`, `the ranges ${ranges ? "held" : "did not hold"} in 70 to 90% of the cases.`,
+    `${closer ? "Closer" : "Not closer"} than both rivals after 5 and after 10 years;`,
+    `the ranges ${ranges ? "held" : "did not hold"} in 70 to 90% of the cases.`,
     closer && ranges ? "Passed." : "Not passed.",
   ];
   const text = `${["# Share at work, second try, locked part: OECD countries outside Europe", "",
