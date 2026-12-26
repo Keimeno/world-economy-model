@@ -1,0 +1,74 @@
+# How many people work: the rules of the test
+
+Written on 26 December 2026, before any candidate was run and before anybody here loaded a figure after 2014 for other countries. Later changes are new entries at the end, with date and reason.
+
+**Why this test.** For the tenth year the government's reports had 9 to 18% too few contributors, all eleven times, and so had we ([why](../de-pensions/WHY.md)). The number of contributors decides the costs.
+
+## Part A. Share of people at work, in 34 other countries
+
+**Question.** Does a rule that follows people by year of birth beat today's rule, which follows ages?
+
+| Part | Outcomes | Used for |
+| --- | --- | --- |
+| Open | up to 2014, in `data/facts/de-work/abroad.csv` | choosing |
+| Locked | 2015 to 2025, the later columns of the same table (Eurostat `lfsa_egaps`) | scored once, after the choice is committed |
+
+A case is a country and a starting year with ten known years before it. The number of people is the real one, only the share at work is forecast. Germany plays no part: everybody here knows how it went.
+
+**Candidates.** All work on the log odds of the share, by sex and five-year age group, and leave everybody under 25 as they are.
+
+| Name | Rule |
+| --- | --- |
+| Stays | shares stay as they are |
+| By age | the rule in use: each age goes on with its own trend of ten years, which fades by 5% a year; men of 25 to 54 stay |
+| By birth year | the people of 30 to 34 in five years are those of 25 to 29 today, plus the step that others took between these ages. The step is the average of the last `n` years |
+| Both | the average of "by age" and "by birth year" |
+
+"By birth year" has three settings, and no more: `n` is 5 or 10 years; what men of 25 to 54 did on average in the same years is taken out of the steps, or left in; and 100%, 75% or 50% of the distance from "stays" is
+kept. With "both" that is 24 versions. Together with "by age" and "stays" 26 are tried.
+
+**Choice.** The lowest average of the miss after 5 and after 10 years, each divided by the miss of "stays". A miss is the distance from the number of employees that came, in percent. Within an outcome year all
+countries count the same, and every outcome year counts once, because countries share their booms and slumps.
+
+**Ranges.** Three candidates, chosen on the open part by the range score (width plus ten times the distance outside) at 5 and 10 years: the yearly swings of men of 25 to 54, as now; past misses of the chosen rule in
+all other countries whose outcome was known at the start; and the same misses measured in swings of their own country.
+
+**Passed** if both hold on the locked part, after 5 and after 10 years:
+
+1. the average miss is smaller than that of "by age" and smaller than that of "stays",
+2. the 80% ranges hold in 70 to 90% of the cases.
+
+If it passes, the rule goes into the German calculator under a new name. If not, today's rule stays and the result is written down here. The locked part is run once; the script refuses a second run.
+
+**Known before, and not to be used:** the survey changed its questions in 2021, so some countries have a jump there. All years count for the pass mark; the result without starts or outcomes on different sides of 2021 is shown
+next to it. Employment rose in most of Europe after 2014. No candidate was added or left out because of that: the choice is made by the number above. People are today's revised figures.
+
+## Part B. Germany: why our index grows faster than the official one
+
+Our index of contributors has grown about 0.5 points a year faster than the official number. Until now the difference of the last ten years was carried on as one learned number. It is replaced by parts that can be looked up:
+people drawing benefits, hours and part time, small jobs, insured pay against all pay.
+
+- The parts have to multiply to the whole gap in every year. What stays unexplained is shown as a part of its own.
+- Every part goes on in the same way, as the average of the last ten closed years that were known on the day. No part gets a rule of its own because the result looks better.
+- Shown for the reports of 2005 to 2025: the miss of the contributors with the old correction, with the parts, and without any. That explains the past. It proves nothing, because all outcomes are known.
+
+## Part C. The statistics office's old population forecasts against ours
+
+Editions of 2000 to 2022, each against our own forecast from the same 1 January, for 5, 10, 15 and 20 years ahead as far as counted.
+
+- Compared: people of 20 to 64, people of 65 and older, and net migration (yearly average up to the year).
+- The office's middle is the variant it calls moderate or middle. Where it names two, their average.
+- Candidates for the new middle, for each of the three on its own: ours, the office's, and the average of both. The smallest average miss wins; every edition counts once.
+- If the best is less than 5% better than the average of both, the average is taken. Eight overlapping editions cannot tell more.
+
+This was written before the old editions were read, but the German outcomes are known. So it is a reasoned choice, not a test.
+
+## Part D. Too many older people in Germany since 2005
+
+Two suspected causes: the count was too high before each census, and death rates fell more slowly than learned.
+
+- **Open part:** starts of 1980 to 2000 in all countries, outcomes up to 2014. **Check:** starts from 2005 on with outcomes from 2015 on. Their averages stand in [blocks/people](../../blocks/people/README.md) already, so
+  the check is not untouched.
+- Candidates: death rates learned from 10, 15 or 20 years; the fall kept whole or losing 2% or 4% of itself every year; with or without a drift of the count since the last census. That is 18 versions, the one in use
+  included.
+- Choice: lowest average miss at 65 to 84 and 85 and older, 5 to 20 years ahead, each starting year counting once. It replaces the settings in use only if it is also better in the check.
