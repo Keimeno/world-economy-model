@@ -114,3 +114,6 @@ The prediction until 2040 uses our own population path, because that is the meth
 **26. The prediction is recorded with two paths of migration.** Proposed.
 The tested method counts on 497,000 more people coming than leaving every year, probably too many: in 2025 it was 235,000, and the statistics office expects 250,000. The rows of the tested method stay, because
 it is the one that was tested. The same calculation with the office's number stands next to them, without a range. The outcomes will decide.
+
+**27 and 28. Two numbers corrected.** The numbers 21 and 22 were given again on 26 December, after they had gone to the three answers and the measured weights the day before. From now on "The pension forecast is
+published as not better than the government's" is decision 27, and "Ranges for pensions come from real past misses" is decision 28. The texts above stay as they are. The next free number is 29.

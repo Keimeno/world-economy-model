@@ -3,6 +3,9 @@
 - Start with `PLAN.md`, `QUESTIONS.md` and `EXPERIMENTS.md`, then `research/WHAT-IT-MEANS.md`. Search notes with `node tools/find.mjs <words>`; do not read whole
   topic folders.
 - Follow `STANDARDS.md`. Never overwrite a figure, a decision or a prediction: add a new entry with the reason. New decisions go to `DECISIONS.md` with their evidence.
+- **The German pension calculator is built:** read `BUILD.md` (contract, layers, yearly loop) before touching `packages/`, `rules/`, `blocks/`, `cases/`, `replays/` or `views/`. `npm run check` has to pass
+  before every commit. The locked replay in `replays/de-pensions/results/` is never run again and never changed. Rows in `predictions/de-pensions/predictions.csv` are only added to.
+- Several sessions work in this folder at once. Commit only your own files by name, and look up the next free number before writing a decision.
 - Two calculators, one direction: rules and people are built now; the economy and the world are experiments that hand over yearly paths once they pass (`PLAN.md`, section 2).
 - Zenarios is private and this repository is public. Never copy Zenarios code or data in here without asking the owner.
 - Effect sizes come from the notes behind `research/effects.csv`, never from memory. That table is evidence; a calculation uses only a short checked list with ranges. If one is missing, add
