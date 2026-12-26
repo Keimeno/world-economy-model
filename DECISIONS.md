@@ -90,3 +90,22 @@ Why: the German tax and pension rules exist in it, they handle 2.6 million peopl
 
 **21 and 22. Two numbers corrected.** The numbers 18 and 19 were given twice on this day. From now on the three answers for every prediction are decision 21, and the measured weights are decision 22. The texts above stay as they are.
 The log runs since 25 December 2026: [predictions/log](predictions/log/README.md).
+
+## 26 December 2026
+
+**21. The pension forecast is published as "not better than the government's".** Follows the rule fixed before the test.
+Evidence: on the reports of 2015 to 2025, scored once, our average miss was 0.96 of the government's, 1.05 if every pair of years counts the same; the ranges held in 53% and 31% of cases instead of 80%
+([result](replays/de-pensions/results/locked.md), [audit](replays/de-pensions/AUDIT.md)). What would change our mind: new outcomes, the first by May 2027.
+
+**22. Ranges for pensions come from real past misses.** Proposed. Replaces ranges from draws for this forecast (part of decision 9).
+They are widened until they hold in 80% of the cases left out: 1.1 times for the pension value, 1.5 times for the costs. With only the misses known at the time they would have held in 74% and 80%. The way was chosen
+with all outcomes known, so it is untested until new ones arrive.
+
+**23. The range of the contribution rate follows from the costs.** Proposed.
+Costs miss as they did before, then the law sets the rate from the reserve. Why: past misses of the rate itself say little, because a law held it at 18.6% or above from 2018 to 2025. The first version of the
+range left out the government's own forecast for 2028.
+
+**24. Two middle cases for the number of people.** Proposed.
+The prediction until 2040 uses our own population path, because that is the method that was tested. The view until 2070 uses the statistics office's middle assumption of 250,000 migrants a year; our own path of
+497,000 a year stands there as one scenario, because nobody has tested it over more than 20 years. That is why the rate for 2040 is 20.6% in one and 21.0% in the other.
+

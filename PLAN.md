@@ -1,7 +1,10 @@
 # World Economy Model: the plan
 
 Working title. Second version of 25 December 2026, after two outside reviews and our own checks. What changed and why is in
-[DECISIONS.md](DECISIONS.md). Nothing here is built yet, except the first sketch in [engine/](engine/README.md).
+[DECISIONS.md](DECISIONS.md).
+
+**Where we are (26 December 2026).** The German pension calculator is built. The law is right to the cent for all 22 years since 2005, and the government's own forecasts of 22 reports are reproduced from
+their assumptions. Put back to 2015 to 2025 it forecast about as well as the government, not better. The [first dated prediction](predictions/de-pensions/README.md) stands, with ranges from real past misses.
 
 **The goal: any country, any policy, any event.** Change a law, a budget, a price, a technology or a war, and see who gains, who loses, by how much,
 and how sure we are. Every answer is a difference ("against today's law") with a range.
@@ -106,6 +109,13 @@ The party's name has no effect. We do not guess coalitions or which promises wil
 
 ## 5. Build order
 
+| Step | State on 26 December 2026 |
+| --- | --- |
+| 0. Small foundation | done: money labels, figures with two dates, paired runs, scores, `npm run check` |
+| 1. People | works for 39 countries and beats the simple rule; ranges hold in 64 to 72% of later cases, below the target; too many older people in Germany |
+| 2. German pensions | law passed, first prediction published, [typical lives](views/PENSION-LIVES.md) and [the way to 2070](views/LONG-RUN.md) calculated; the five other countries are missing |
+| 3 to 5 | not started; the tax rules needed for step 3 are in `rules/de/tax` |
+
 Each step ends with something usable, and later versions have to pass its tests again.
 
 | Step | What we build | What you can ask then |
@@ -176,8 +186,8 @@ Rules for all of them:
 | --- | --- | --- |
 | Population by single age, 49 countries | step 1 | here, from Eurostat, up to age 99; only in today's revised version, old editions were not kept |
 | Pension value, contribution rate, average pay, life tables since the 1950s | step 2 | in Zenarios. One pay figure was still provisional and made a test look 3 points wrong |
-| Income and spending of the pension system by year | step 2 | published by the pension insurance, to be fetched |
-| German pension and tax rules as code | steps 0, 2, 3 | in Zenarios, which is private. This repository is public, so nothing is copied before the owner agrees |
+| Income and spending of the pension system by year | step 2 | here, 2000 to 2025, from the government's pension reports |
+| German pension and tax rules as code | steps 0, 2, 3 | done, in `rules/de`; the tax and points rules came from Zenarios with the owner's agreement |
 | Benefits | step 3 | missing, the largest piece. The EU's open model EUROMOD could supply some; licence to be confirmed |
 | Effect sizes | experiments | 1,023 rows of evidence, 74% of them without a range and in 54 units; about 70 ranges proposed in two summaries are the start of the checked list |
 | Who buys from whom: 80 economies, 50 industries | experiments | one free OECD file |

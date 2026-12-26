@@ -8,6 +8,16 @@ them.
 **The question, as asked:** demography, rules, development: is it enough? How did it go over time, how do other countries
 do it, and what will happen to Germany and its people?
 
+### The answer so far, 26 December 2026
+
+- **Today's law leads to higher contributions and lower pensions compared with pay.** The contribution rate goes from 18.6% to about 19.5% in 2028 and 20.5% in 2035, the pension level from 48% until 2031 to about
+  47% in 2035. Details, ranges and how far to trust them: [prediction](predictions/de-pensions/README.md).
+- **Until 2070,** in the middle case: rate 22.7%, level 44.5%, and two people of working age for each person of 67 or older instead of three. Good and bad cases: [long run](views/LONG-RUN.md).
+- **Is it enough?** After 45 years at average pay the pension is about as high as the poverty threshold for one person living alone, and 320 to 820 euros a month short of 70% of the last net pay:
+  [typical lives](views/PENSION-LIVES.md).
+- **How sure is it?** Our middle is not better than the government's. Both were too pessimistic for twenty years: rates came out lower, pensions higher.
+- **Still open:** what would change it, one lever at a time, and the same people under the rules of other countries.
+
 ### Broken into parts we can calculate
 
 | Part | Answer looks like |
@@ -42,17 +52,17 @@ So the pressure is real and mostly known. **In past forecasts for Germany the la
 
 | Step | Block | How sure | Have we got it? |
 | --- | --- | --- | --- |
-| 1 | People by age and year: ageing, deaths, births, migration | ageing and life expectancy a narrow range; births and migration a wide one | data yes (Eurostat, UN), block to build |
-| 2 | Work: who works, how much, at what pay | paths from outside: official, low, high | data yes, block to build |
-| 3 | Pension rules: points, pension value, sustainability factor, floor, subsidy | exact, it is law | mostly, in Zenarios, with values since 1955 |
-| 4 | Money: contributions in, pensions out, reserve, federal money | exact bookkeeping | to build |
-| 5 | Lives: pension, tax, health contributions and savings of typical people | exact rules | mostly, in Zenarios |
+| 1 | People by age and year: ageing, deaths, births, migration | ageing and life expectancy a narrow range; births and migration a wide one | built |
+| 2 | Work: who works, how much, at what pay | paths from outside: official, low, high | built |
+| 3 | Pension rules: points, pension value, sustainability factor, floor, subsidy | exact, it is law | built, right to the cent since 2005 |
+| 4 | Money: contributions in, pensions out, reserve, federal money | exact bookkeeping | built |
+| 5 | Lives: pension, tax, health contributions and savings of typical people | exact rules | built for statutory pension, contributions and tax; savings missing |
 | 6 | Other countries' rules on the same people | exact rules, simplified | OECD figures; rules to add |
 
 **Countries to compare:** Austria (nearly everybody in one system), Sweden (accounts that adjust by themselves), the Netherlands
 (large funded part), Denmark (retirement age follows life expectancy), France, the United States and Japan, which is older.
 
-**How we know it works**
+**How we know it works** (state of 26 December 2026: 1 passed for the pension value, 2 open, 3 made)
 
 1. **The law part against every year.** Fed with the real pay, jobs and people, it has to give the yearly rise of the pension value since 2005 within 0.1 points, and the
    contribution rate in the years in which no law fixed it. A [first try](backtests/design-checks/pension_formula.py) with two inputs, average pay and contribution rate, is

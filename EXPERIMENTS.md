@@ -12,7 +12,9 @@ rule, fix the pass mark first, and write the result down even if it is bad.
 | [Longer lives](backtests/design-checks/longevity.py) | Miss for people aged 65 to 84 after 20 years: 9.0% with the old rule, 7.1% when survival keeps improving at half the past speed | The fault is known, not solved. The speed was chosen on the same data |
 | [Tuning](backtests/tuning/blend.py) forecasts of growth, inflation, unemployment | A mix tuned on 2008 to 2014 was up to 3% better there. On 2015 to 2022 it was better in 1 of 6 cases, worse in 4 | Tuning weights finds noise. Better rules and better data help |
 | [Tax rules](backtests/german-households/zew_households.mjs), five German programmes | 7 euros a year off on average, 310 at the lowest pay | Tax rules can be exact. Benefits are missing |
-| [Pension formula](backtests/design-checks/pension_formula.py), 2005 to 2026 | 0.65 points a year off with two inputs | The better test for pensions, still incomplete |
+| [Pension law](rules/de/pension/value.test.ts), 2005 to 2026, with the official inputs | right to the cent in all 22 years | The law can be calculated exactly |
+| [The government's 22 pension reports](replays/de-pensions/REPRODUCE.md), fed with their own assumptions | contribution rate 0.06 points and level 0.11 points off on average | We know how the government calculates |
+| [Pension forecast](replays/de-pensions/results/locked.md), put back to the reports of 2015 to 2025, scored once | miss 0.96 of the government's, 1.05 with equal weights; ranges held in 53 and 31% instead of 80% | Not better than the government. All forecasts were too pessimistic in the same direction |
 | [IMF forecasts](backtests/imf-forecasts/accuracy.py) | 7 to 12% better than a ten-year average | Do not compete on plain growth forecasts |
 | [Budget cuts](backtests/imf-forecasts/policy_test.py) in Europe | 1 point of growth lost per 1% cut in 2010, nothing after 2013 | Effects depend on the situation |
 | [Jobs by district](backtests/local-jobs/granularity.py) | Country known: 65% of the differences between large regions explained, 22% between districts | Numbers for regions, exposure for districts |
@@ -24,8 +26,8 @@ rule, fix the pass mark first, and write the result down even if it is bad.
 
 | Test | Pass mark |
 | --- | --- |
-| Pension value and contribution rate, every year since 2005, with the real inputs | within 0.1 points |
-| People by age in 49 countries, 85 and older included | better score than the simple rule; 80% ranges hold in 70 to 90% of the cases |
+| People by age, Germany above all: too many older people since 2005, ranges too narrow | ranges hold in 70 to 90% of the cases |
+| The first dated pension prediction | the pension value of July 2027, known by May 2027 |
 | Pension of an average earner in five other countries | within 2 points of the OECD |
 | Official calculators for tax, child benefit, basic income support and housing benefit | to the euro |
 | All household types published by ZEW, lowest pay included | less than 25 euros a year off on average |
