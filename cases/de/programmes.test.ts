@@ -61,7 +61,7 @@ describe("pensions in the programmes", () => {
       if (!question) return false;
       const result = read(question);
       assert.ok(result.ok, `${party}: ${result.ok ? "" : JSON.stringify(result.reasons)}`);
-      assert.equal(file(`../../questions/de/programme-2025-${party}-pensions.json`), `${JSON.stringify(question, undefined, 2)}\n`, `${party} is out of date`);
+      assert.equal(file(`../../questions/programmes/pensions/${party}.json`), `${JSON.stringify(question, undefined, 2)}\n`, `${party} is out of date`);
       return true;
     });
     assert.deepEqual(asked, ["afd", "bsw", "die-linke", "gruene", "spd"]);

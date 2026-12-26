@@ -39,10 +39,12 @@ export function standsOn(texts, page, quote) {
 }
 
 if (import.meta.main) {
-  const [task, folder] = process.argv.slice(2), parties = Object.keys(TEXTS), texts = new Map(await Promise.all(parties.map(async (p) => [p, await textOf(p)])));
+  const [task, folder] = process.argv.slice(2), parties = Object.keys(TEXTS);
+  const texts = new Map(await Promise.all(parties.map(async (party) => [party, await textOf(party)])));
   if (task === "write" && folder) {
     mkdirSync(folder, { recursive: true });
-    for (const [party, read] of texts) writeFileSync(join(folder, `${party}.txt`), read.map(({ page, text }) => `\n===== page ${page} =====\n${text.trim()}\n`).join(""));
+    const asPages = (read) => read.map(({ page, text }) => `\n===== page ${page} =====\n${text.trim()}\n`).join("");
+    for (const [party, read] of texts) writeFileSync(join(folder, `${party}.txt`), asPages(read));
   } else if (task === "quotes") {
     let all = 0;
     const lost = [];

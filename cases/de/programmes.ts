@@ -48,8 +48,8 @@ export type Values = ReadonlyMap<string, number>;
 export type Points = Readonly<Record<string, Point>>;
 
 /**
- * The numbers of a programme for one point of each reading, in the units of our levers. The curve is made straight at the very end, between the corners that the
- * programme itself has by then. `literal`: take 0.167 as it stands.
+ * The numbers of a programme for one point of each reading, in the units of our levers. The curve is made straight at the very end, between the corners that
+ * the programme itself has by then. `literal`: take 0.167 as it stands.
  */
 export function valuesAt({ party, changes }: Programme, points: Points, today: (lever: string) => number, literal = false): Values {
   const values = new Map<string, number>();
@@ -152,13 +152,15 @@ function numberFor(lever: string, read: number | string): number {
 }
 
 /** One run without surprises for one point of every reading: what the page shows about pensions. */
-export function pensionsAt(sources: Sources, programme: Programme, points: Points, year: number): Pick<Record<string, number>, "rateOfFiveYears" | "level" | "federal"> {
+export function pensionsAt(sources: Sources, programme: Programme, points: Points, year: number): Pensions {
   const setting = settingOn(PENSIONS.known), question = pensionQuestion(programme) as { readonly changes: readonly PensionChange[] } | undefined;
   const changes = (question?.changes ?? []).map(({ lever, from, to, unit, starts, moves }): CheckedChange =>
-    ({ lever, place: "DE", from, to: typeof to === "number" ? to : to[points[lever] ?? "middle"], unit, starts, fullFrom: starts, moves, source: "programme" }));
+    ({ lever, place: "DE", from, to: typeof to === "number" ? to : to[points[lever] ?? "middle"], unit, starts, fullFrom: starts, moves, source: "" }));
   const inputs = Object.fromEntries(Object.entries(uncertainInputs(sources)).map(([name, { input }]) => [name, input]));
   const run = modelFor(sources, setting, [year], false)(changes, middleDraw(inputs)), at = (name: string) => run[`${name} ${year}`]!;
   return { rateOfFiveYears: at("rateOfFiveYears"), level: at("level"), federal: at("federal") };
 }
+/** Contribution rate as an average of five years, pension level, and federal money in billion euros a year. */
+export type Pensions = { readonly rateOfFiveYears: number; readonly level: number; readonly federal: number };
 type PensionChange = { readonly lever: string; readonly from: number | "none"; readonly to: number | Record<Point, number>; readonly unit: string;
   readonly starts: string; readonly moves: string };
