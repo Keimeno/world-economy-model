@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "DE-retirement-age-follows-life",
+  "question": "What if two thirds of every added year of life went into later retirement?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "retirement_age_follows_life", "place": "DE", "from": 0, "to": 0.666667, "unit": "share", "starts": "2032-01-01", "full from": "2032-01-01", "ends": "", "moves": "", "source": "commission" }
+  ],
+  "sources": {
+    "commission": {
+      "what": "Commission on old-age security, recommendations, pages 22 and 23",
+      "published": "2026-06-23",
+      "url": "https://www.bundesregierung.de/resource/blob/975228/2444780/0fcbf810775351c64007ee6cb2c7cad9/2026-06-24-bericht-alterssicherungskommission-data.pdf?download=1"
+    }
+  }
+}

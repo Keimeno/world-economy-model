@@ -159,6 +159,27 @@ take the ages and no cost. The law module always takes the ages and no cost: a f
 
 **Until 2007 the law let people born from 1950 on start at 62**, not 63 (Bundestag papers 13/8011, page 28, and 16/3794, page 41). `startAges` sees from the regular age for 1964 which law it has.
 
+## Option: whoever works longer retires later (`later.ts`)
+
+Off by default. The tested method above lets pensions start where profile and law put them, whatever happens at work. For a question that is not enough. `points(..., {}, laterStarts(profile, option))` adds:
+
+- **More people at work than usual** at an age have not started yet, apart from the share who draw a pension at work (one share before the regular age, one after). Fewer at work is the exact opposite.
+- **Whoever starts later** has 0.3% less deduction for each month before the regular age, nothing if 45 years already gave a full pension, and 0.5% more for each month after it. The points earned in the meantime are handed in.
+- **A later age in the law:** the share that works on starts later with the deduction it had before. The others start as before with 0.3% more deduction for each month, or stay on a disability pension until the new age.
+
+Simplifications: people who wait count with the average points of their birth year; nobody lacks the 35 years for an early pension; deductions are added to the average pension, which already holds some. With nothing changed
+the option gives the same index to the last digit. **How well it foresees behaviour has not been tested on past years.**
+
+The ages can be moved in two more ways, both off by default: `earlyNow` gives a new deduction for each month by birth year, and an earliest age that rises makes everybody wait who would have started before it.
+
+## Options: new members (`joined.ts`) and pensions that go their own way (`by-start.ts`)
+
+Off by default, for questions only, not tested on past years.
+
+- **New members.** Somebody who has to join earns points like all others. The new pensions are to the old ones of the same birth year as the points of new members are to those of the others: same ages at the start, same share of disability and widows' pensions. New members get a disability
+  pension by what they have earned so far, which is a little too low in the first decades.
+- **Volume by the year of the start.** For a law in which old pensions rise in another way than new ones, the loop needs to know when they started. What one person of a birth year gets more than a year ago counts as started in between; a widow's pension counts as new. The parts add up to the usual volume.
+
 ## Not exactly what was known then
 
 - Population by age is today's figure, revised since. A census moved the count of 2011 and 2023; for "real people" the counts after it are put back on the old footing.

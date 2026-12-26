@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "id": "DE-reform-2026-with-key-points",
+  "question": "What would the draft of 27 November 2026 and the ageing factor of the ministry's key points change together?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "retirement_age_follows_life", "place": "DE", "from": 0, "to": 0.666667, "unit": "share", "starts": "2035-01-01", "full from": "2035-01-01", "ends": "", "moves": "", "source": "ages" },
+    { "lever": "early_pension_years_before_regular", "place": "DE", "from": "none", "to": 3, "unit": "years", "starts": "2031-01-01", "full from": "2031-01-01", "ends": "", "moves": "", "source": "ages" },
+    { "lever": "early_full_pension_years_before_regular", "place": "DE", "from": "none", "to": 2, "unit": "years", "starts": "2033-01-01", "full from": "2033-01-01", "ends": "", "moves": "", "source": "ages" },
+    { "lever": "early_pension_deduction_month", "place": "DE", "from": 0.003, "to": 0.004, "unit": "share", "starts": "2028-07-01", "full from": "2028-07-01", "ends": "", "moves": "", "source": "deduction" },
+    { "lever": "pension_covers_self_employed", "place": "DE", "from": 0, "to": 1, "unit": "yes or no", "starts": "2030-01-01", "full from": "2030-01-01", "ends": "", "moves": "", "source": "covers" },
+    { "lever": "pension_covers_self_employed_since", "place": "DE", "from": "none", "to": 2027, "unit": "year", "starts": "2030-01-01", "full from": "2030-01-01", "ends": "", "moves": "", "source": "covers" },
+    { "lever": "rehab_budget_follows_ageing", "place": "DE", "from": 1, "to": 0, "unit": "yes or no", "starts": "2027-01-01", "full from": "2027-01-01", "ends": "", "moves": "", "source": "rehab" },
+    { "lever": "pension_sustainability_weight", "place": "DE", "from": 0.25, "to": 0.33, "unit": "share", "starts": "2032-01-01", "full from": "2032-01-01", "ends": "", "moves": "", "source": "key" }
+  ],
+  "sources": {
+    "ages": {
+      "what": "Labour ministry, draft of a first law on the proposals of the Commission on old-age security, 27 November 2026, pages 12, 13 and 153 (ages); copy of Portal Sozialpolitik",
+      "published": "2026-11-27",
+      "url": "https://www.portal-sozialpolitik.de/uploads/sopo/pdf/2026/2026-11-27_RefE_Erstes_ASK_Umsetzungsgesetz.pdf"
+    },
+    "deduction": {
+      "what": "The same draft, page 15 (deduction for people born after 30 June 1965)",
+      "published": "2026-11-27",
+      "url": "https://www.portal-sozialpolitik.de/uploads/sopo/pdf/2026/2026-11-27_RefE_Erstes_ASK_Umsetzungsgesetz.pdf"
+    },
+    "covers": {
+      "what": "The same draft, page 113 (self-employed people)",
+      "published": "2026-11-27",
+      "url": "https://www.portal-sozialpolitik.de/uploads/sopo/pdf/2026/2026-11-27_RefE_Erstes_ASK_Umsetzungsgesetz.pdf"
+    },
+    "rehab": {
+      "what": "The same draft, pages 22, 107 and 113 (section 287b goes on 1 January 2027)",
+      "published": "2026-11-27",
+      "url": "https://www.portal-sozialpolitik.de/uploads/sopo/pdf/2026/2026-11-27_RefE_Erstes_ASK_Umsetzungsgesetz.pdf"
+    },
+    "key": {
+      "what": "Labour ministry, key points for a second law, 27 November 2026, page 3",
+      "published": "2026-11-27",
+      "url": "https://www.portal-sozialpolitik.de/uploads/sopo/pdf/2026/2026-11-27_BMAS_Eckpunkte_weitere_Umsetzung_ASK.pdf"
+    }
+  }
+}

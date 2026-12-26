@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "DE-programme-2025-spd",
+  "question": "What would the tax plans of SPD for the election of 2025, as ZEW turned them into numbers, change for typical households?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2024-12-20",
+  "until": 2025,
+  "changes": [
+    { "lever": "basic_allowance", "place": "DE", "from": 11784, "to": 13230, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "second_zone_from", "place": "DE", "from": 17005, "to": 18451, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "top_rate_from", "place": "DE", "from": 66760, "to": 77021, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "top_rate", "place": "DE", "from": 0.42, "to": 0.45, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "highest_rate_from", "place": "DE", "from": 277825, "to": 210000, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "highest_rate", "place": "DE", "from": 0.45, "to": 0.47, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "solidarity_free_tax", "place": "DE", "from": 18130, "to": 21189, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "payment_per_person", "place": "DE", "from": "none", "to": 136, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" }
+  ],
+  "sources": {
+    "zew": {
+      "what": "Stichnoth and Hebsaker, Reformvorschläge der Parteien zur Bundestagswahl 2025, ZEW, page 6 of the PDF (printed 5); a rise is added to the amount of 2024",
+      "published": "2025-01-17",
+      "url": "https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf"
+    }
+  }
+}

@@ -17,11 +17,11 @@
 - Exact where law or bookkeeping decides, drawn from a range where people decide, a switch where nobody can know (`PLAN.md`,
   section 3).
 - Every result is a difference with a range, shown with values drawn separately and moving together, and is compared with "no effect" and a simple rule. Do not quote
-  the ranges of the sketch in `engine/`, they are too narrow.
+  the ranges of the sketch in `experiments/ai-output/`, they are too narrow.
 - Backtests use only what was published at the time, or say that the figures were revised since.
 - All parties and governments are described the same way.
-- `engine/`: a question is data in `questions/`, a mechanism is a block in `modules/`, the runner has no special cases. Run
-  `node --test engine/test.mjs` after every change.
+- A question is data in `questions/<country>/` ([format](questions/README.md)), what it can move is one file each in `cases/<country>/levers/`. After a change of a calculator write its answers
+  again: `node views/what-if.ts <question>`.
 - `predictions/predictions.csv`: never change a row after the day it was made; only fill in `outcome`. New predictions get new
   rows, and their numbers come from tested rules, not from a language model. The one exception is the contest in `predictions/log/`: there the AI answers too, in
   `answers-ai.csv` only, without having seen the other answers.

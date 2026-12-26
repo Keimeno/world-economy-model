@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "DE-pensions-follow-prices",
+  "question": "What if pensions in payment rose with prices and not with pay?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "pensions_follow_prices", "place": "DE", "from": 0, "to": 1, "unit": "yes or no", "starts": "2028-01-01", "full from": "2028-01-01", "ends": "", "moves": "", "source": "assumption: the first day on which a new rule could hold after a law of 2027; the Council of Economic Experts had 2024 (source council)" }
+  ],
+  "sources": {
+    "council": {
+      "what": "Council of Economic Experts, annual report 2023/24, chapter 5, pages 25, 33 and 41",
+      "published": "2023-11-08",
+      "url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/jg202324/JG202324_Kapitel_5.pdf"
+    }
+  }
+}

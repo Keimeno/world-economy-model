@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "DE-migration-100000-lower",
+  "question": "What if 100,000 fewer people a year came to Germany than expected?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "net_migration", "place": "DE", "from": 250000, "to": 150000, "unit": "people a year", "starts": "2030-01-01", "full from": "2030-01-01", "ends": "", "moves": "", "source": "council" }
+  ],
+  "sources": {
+    "council": {
+      "what": "German Council of Economic Experts, working paper 01/2024, page 12",
+      "published": "2024-01-09",
+      "url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/Arbeitspapiere/Arbeitspapier_01_2024.pdf"
+    }
+  }
+}

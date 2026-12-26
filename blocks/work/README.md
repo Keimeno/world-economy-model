@@ -29,6 +29,11 @@ The two numbers (10 years, 95%) were the best of nine pairs in **34 other countr
 | Rule | 1.76 | 4.18 | 5.62 | 8.09 |
 | 80% range held in | 86% | 79% | 76% | 75% |
 
+For questions, `later.ts` moves the way out of work by any number of months for each birth year (so a law can move it by less than one to one), and adds people at work at some ages. The rule above does not use it.
+
+Also for questions, `joining.ts` works out how many people in a kind of work that was outside the system pay in once new ones have to. Their share of every age stays as it was counted; what changes is who of them started since the rule.
+How fast new people take the place of old ones, on top of what the ages show, is handed in. It has not been tested on past years.
+
 ## Germany, starts 2005 to 2014
 
 The number of people is the real one, only participation is forecast. Later starts are locked and were not run.

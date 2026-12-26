@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "id": "DE-reform-2026-self-employed",
+  "question": "What if new self-employed people had to join, as in the draft of 27 November 2026?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "pension_covers_self_employed", "place": "DE", "from": 0, "to": 1, "unit": "yes or no", "starts": "2030-01-01", "full from": "2030-01-01", "ends": "", "moves": "", "source": "covers" },
+    { "lever": "pension_covers_self_employed_since", "place": "DE", "from": "none", "to": 2027, "unit": "year", "starts": "2030-01-01", "full from": "2030-01-01", "ends": "", "moves": "", "source": "covers" }
+  ],
+  "sources": {
+    "covers": {
+      "what": "The same draft, page 113 (self-employed people)",
+      "published": "2026-11-27",
+      "url": "https://www.portal-sozialpolitik.de/uploads/sopo/pdf/2026/2026-11-27_RefE_Erstes_ASK_Umsetzungsgesetz.pdf"
+    }
+  }
+}

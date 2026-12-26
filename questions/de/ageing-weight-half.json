@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "DE-ageing-weight-half",
+  "question": "What if the ageing of the population counted twice as much in the yearly pension rise?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "pension_sustainability_weight", "place": "DE", "from": 0.25, "to": 0.5, "unit": "share", "starts": "2032-01-01", "full from": "2032-01-01", "ends": "", "moves": "", "source": "council" }
+  ],
+  "sources": {
+    "council": {
+      "what": "German Council of Economic Experts, working paper 01/2024, page 26; the start in 2032, after the guaranteed level, is that of the commission of 2026",
+      "published": "2024-01-09",
+      "url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/Arbeitspapiere/Arbeitspapier_01_2024.pdf"
+    },
+    "commission": {
+      "what": "Commission on old-age security, recommendations, page 38, with a weight of 0.33",
+      "published": "2026-06-23",
+      "url": "https://www.bundesregierung.de/resource/blob/975228/2444780/0fcbf810775351c64007ee6cb2c7cad9/2026-06-24-bericht-alterssicherungskommission-data.pdf?download=1"
+    }
+  }
+}

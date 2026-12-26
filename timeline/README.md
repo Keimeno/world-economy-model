@@ -13,7 +13,7 @@ What was decided, when, by how much, and what people expected. It delivers the c
 | [../data](../data/README.md) | population, births, jobs and other figures | fetched by script |
 
 ```bash
-node tools/timeline.mjs question DE-2024-12-income-tax-relief 2026 > /tmp/q.json && node engine/run.mjs /tmp/q.json
+node tools/timeline.mjs question DE-2024-12-income-tax-relief 2026 > /tmp/q.json && node views/what-if.ts /tmp/q.json 1   # 1: print only
 ```
 
 ```bash

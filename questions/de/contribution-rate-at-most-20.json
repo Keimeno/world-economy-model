@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "DE-contribution-rate-at-most-20",
+  "question": "What if the contribution rate could not rise above 20% and the federal budget paid the rest?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "pension_contribution_rate_cap", "place": "DE", "from": "none", "to": 0.2, "unit": "share", "starts": "2028-01-01", "full from": "2028-01-01", "ends": "", "moves": "", "source": "council" }
+  ],
+  "sources": {
+    "council": {
+      "what": "German Council of Economic Experts, working paper 01/2024, page 22, there together with a guaranteed level of 48%",
+      "published": "2024-01-09",
+      "url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/Arbeitspapiere/Arbeitspapier_01_2024.pdf"
+    }
+  }
+}

@@ -83,7 +83,7 @@ A war, crisis, election, disaster, court ruling, company decision or technology 
 ## Levers
 
 `levers.csv` is shared by all countries, so a new name is a small decision: does an existing lever fit? Working in parallel, do not edit that file. Put the lines you need into
-`levers-<your area>.csv` with the same columns; they count at once and are merged later. `block` says which engine block can calculate it. Empty means none yet.
+`levers-<your area>.csv` with the same columns; they count at once and are merged later. A calculator can move a lever once it has a file in `cases/<country>/levers/`; the column `block` is no longer used.
 
 ## Rates
 

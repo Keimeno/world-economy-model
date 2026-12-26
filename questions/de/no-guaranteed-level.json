@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "DE-no-guaranteed-level",
+  "question": "What if no pension level were guaranteed after 2026?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "pension_level_floor", "place": "DE", "from": 0.48, "to": "none", "unit": "share", "starts": "2027-01-01", "full from": "2027-01-01", "ends": "", "moves": "", "source": "assumption: the guarantee of the law of 2025 (source law) ends five years early" }
+  ],
+  "sources": {
+    "law": {
+      "what": "Rentenpaket 2025, Federal Law Gazette 2025 I 362, page 4, section 255e",
+      "published": "2025-12-23",
+      "url": "https://www.recht.bund.de/bgbl/1/2025/362/regelungstext.pdf?__blob=publicationFile&v=2"
+    }
+  }
+}

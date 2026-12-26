@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "DE-retirement-age-68",
+  "question": "What if the regular retirement age rose by one more year, to 68?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "retirement_age", "place": "DE", "from": 67, "to": 68, "unit": "years", "starts": "2032-01-01", "full from": "2044-01-01", "ends": "", "moves": "", "source": "assumption: one month more for each birth year from 1965 to 1976, as the law of 2007 did at first. The commission of 2026 expects about half a year more by 2041 (source commission)" }
+  ],
+  "sources": {
+    "commission": {
+      "what": "Commission on old-age security, recommendations, page 22",
+      "published": "2026-06-23",
+      "url": "https://www.bundesregierung.de/resource/blob/975228/2444780/0fcbf810775351c64007ee6cb2c7cad9/2026-06-24-bericht-alterssicherungskommission-data.pdf?download=1"
+    }
+  }
+}

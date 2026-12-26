@@ -20,18 +20,29 @@ export type MoreWork = { readonly fromAge: number; readonly toAge: number; reado
 /** Everything that decides about the pension system: the law, and assumptions a question may set. Anything left out is as in the middle case. */
 export type PensionSetting = {
   readonly law: KnownPensionLaw;
-  /** Regular age in months by birth year that follows life expectancy: share of every year of longer life at 65 that goes into work, from this year on. */
-  readonly ageFollowsLife?: { readonly share: number; readonly from: number };
+  /** Regular age that follows life expectancy: share of every added year of life that goes into work, by birth year. ../law-in-run.ts turns it into ages. */
+  readonly ageFollowsLife?: (birthYear: number) => number;
+  /** Other ages that keep a distance to the regular age: months before it, by birth year. "none": the age of the law stays. */
+  readonly beforeRegularAge?: { readonly [age in "earliest" | "after45Years"]?: (birthYear: number) => number | "none" };
+  /** Share taken off for each month a pension starts before the regular age, by birth year. Left out: as in the law of today. */
+  readonly earlyDeduction?: (birthYear: number) => number;
   /** Net migration, people a year. */
   readonly netMigration?: (year: number) => number;
   readonly moreWork: readonly MoreWork[];
   /** Federal money on top of the law, million euros a year in money of that year. */
   readonly moreFederal: (year: number) => number;
-  /** New civil servants, and self-employed people without a compulsory scheme of their own, pay in from this year on. */
-  readonly covers: { readonly civilServantsFrom?: number; readonly selfEmployedFrom?: number };
-  /** From this year on pensions in payment follow prices and not the pension value; new pensions still start at the pension value. */
-  readonly followPricesFrom?: number;
+  /** People outside the pension insurance who have to join it: new civil servants, and new self-employed people without a scheme of their own. */
+  readonly covers: {
+    readonly civilServants?: Cover;
+    readonly selfEmployed?: Cover;
+    /** First year of a business that counts as new. Left out: the year in which the self-employed start to pay. */
+    readonly newSince?: number;
+  };
+  /** In these years pensions in payment follow prices and not the pension value; new pensions still start at the pension value. */
+  readonly followPrices?: { readonly from: number; readonly to?: number };
 };
+/** The years in which new people pay in. `share`: only so many of them, for comparison with papers that say so. */
+export type Cover = { readonly from: number; readonly to?: number; readonly share?: number };
 
 export type HouseholdSetting = { readonly tax: TaxLaw };
 export type Setting = { readonly pensions: PensionSetting; readonly households: HouseholdSetting };

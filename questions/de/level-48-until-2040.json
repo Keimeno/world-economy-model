@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "DE-level-48-until-2040",
+  "question": "What if the pension level of 48% stayed guaranteed until 2040?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "pension_level_floor", "place": "DE", "from": "none", "to": 0.48, "unit": "share", "starts": "2032-01-01", "full from": "2032-01-01", "ends": "2040-12-31", "moves": "", "source": "assumption: one year longer than the bill of 2024, which never became law (source bill)" }
+  ],
+  "sources": {
+    "bill": {
+      "what": "Bill Rentenpaket II, Bundestag paper 20/11898, page 12, section 255e",
+      "published": "2024-06-21",
+      "url": "https://dserver.bundestag.de/btd/20/118/2011898.pdf"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "DE-level-48-for-good",
+  "question": "What if the pension level of 48% stayed guaranteed for good, paid by the federal budget as today?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "pension_level_floor", "place": "DE", "from": "none", "to": 0.48, "unit": "share", "starts": "2032-01-01", "full from": "2032-01-01", "ends": "", "moves": "", "source": "council" }
+  ],
+  "sources": {
+    "council": {
+      "what": "German Council of Economic Experts, working paper 01/2024, page 21",
+      "published": "2024-01-09",
+      "url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/Arbeitspapiere/Arbeitspapier_01_2024.pdf"
+    }
+  }
+}

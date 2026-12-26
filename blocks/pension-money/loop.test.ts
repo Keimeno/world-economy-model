@@ -275,3 +275,29 @@ test("the level before 2019: value of the whole year, all pay, and only the part
   assert.ok(Math.abs(first.level / second.level - 1.03) < 0.0002);
   assert.ok(Math.abs(third.level / second.level - (1 + third.value / second.value) / 2) < 0.0002);
 });
+
+test("pensions in payment that rise less than the value: worked out by hand", () => {
+  const start = standstill(), pay = start.path.pay.map((_, i) => (i < 2 ? 0 : 0.03)), path = { ...start.path, pay, insuredPay: pay, valueAddedTax: pay };
+  const byStart = Array.from({ length: 5 }, (_, i) => [90 - 10 * i, ...Array<number>(i + 1).fill(10)]);
+  const ruled = (rise: (year: number) => number | undefined) => run({ ...start, path, ownRise: { from: 2032, rise, byStart } });
+  const plain = run({ ...start, path }), same = ruled(() => undefined), still = ruled(() => 0);
+  plain.forEach((row, i) => {
+    assert.ok(Math.abs(row.accounts.spending.pensions - same[i]!.accounts.spending.pensions) < 1e-6);
+    assert.ok(Math.abs(same[i]!.inPayment! - 1) < 1e-12);
+  });
+  assert.deepEqual(still.slice(0, 2).map(({ inPayment }) => inPayment), [1, 1]);
+  const [before, first, second] = [still[1]!.value, still[2]!.value, still[3]!.value];
+  assert.ok(second > first);
+  // 2032: nine tenths keep the value of 2031 all year, one tenth starts at the values of the year. 2033: the start of 2032 keeps that of 2032.
+  assert.ok(Math.abs(still[2]!.inPayment! - (0.9 * 2 * before + 0.1 * (before + first)) / (before + first)) < 1e-12);
+  assert.ok(Math.abs(still[3]!.inPayment! - (0.8 * 2 * before + 0.1 * 2 * first + 0.1 * (first + second)) / (first + second)) < 1e-12);
+  assert.ok(still.at(-1)!.accounts.rate < plain.at(-1)!.accounts.rate);
+  assert.equal("inPayment" in plain[0]!, false);
+});
+
+test("more contributors who were at work before do not raise the federal amount that follows wages", () => {
+  const start = standstill(), more = start.volumes.contributors.map((_, i) => 1 + 0.01 * i), still = start.volumes.contributors;
+  const raised = (volumes: Partial<LoopInput["volumes"]>) => run({ ...start, volumes: { ...start.volumes, contributors: more, ...volumes } }).at(-1)!.accounts;
+  assert.ok(raised({}).income.federalRaised > 16_000 + 100);
+  assert.ok(Math.abs(raised({ workers: still }).income.federalRaised - 16_000) < 1e-6);
+});

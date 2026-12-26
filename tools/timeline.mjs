@@ -4,7 +4,7 @@
 //   node tools/timeline.mjs value <lever> <place> <day> [known by]   the legal value on that day, as decided by the other day
 //   node tools/timeline.mjs history <place> [years ...]             all legal values of a place at a few points in time
 //   node tools/timeline.mjs country <place>                        what is there about a country: events, lists, latest rates
-//   node tools/timeline.mjs question <event id> [YYYY]      turns an event into an engine question, printed as JSON
+//   node tools/timeline.mjs question <event id> [YYYY]      turns an event into a question (questions/README.md) until that year, printed as JSON
 // The event files are the only source: never edit timeline/built/ by hand. Format: timeline/HOW-TO-ADD.md
 import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join, dirname, basename, relative, resolve } from "node:path";
@@ -216,18 +216,28 @@ export function valueAt(data, lever, place, day, known = "9999") {
   return { value: v.value, unit: v.currency ? v.unit.replace("euros", v.currency) : v.unit, since: v.starts, partly: Boolean(v["full from"] && first(v["full from"]) > day), from: v.event || v.list, url: v.url };
 }
 
-/** The engine question "what did this law change?", with every value the event brings by the end of the given year. */
-export function question(data, id, year) {
-  const e = data.events.find((x) => x.id === id);
+/** The question "what did this decision change?" in the format of questions/README.md, asked from the law of the day before it. Levers without a file in
+ *  cases/<country>/levers/ cannot be moved by any calculator and are listed as skipped. `made` is the day the question is written. */
+export function question(data, id, year, made = new Date().toISOString().slice(0, 10)) {
+  const e = data.events.find((x) => x.id === id), place = id.split("-")[0];
   if (!e) throw new Error(`no event "${id}"`);
-  if (e.status !== "checked") throw new Error(`${id} is a draft: the engine only takes checked events`);
-  const until = `${year ?? e.effective.slice(0, 4)}-12-31`, now = new Map();
-  for (const c of [...e.changes].sort((a, b) => first(a.starts).localeCompare(first(b.starts)))) if (first(c.starts) <= until && data.levers.get(c.lever).block) now.set(c.lever, c);
-  for (const c of now.values()) if (c.to.includes(" to ")) throw new Error(`${c.lever} is a range in the law (${c.to}); choose a value`);
-  if (!now.size) throw new Error(`no engine block handles ${[...new Set(e.changes.map((c) => c.lever))].join(", ") || "this event"} yet`);
-  const changes = [...now.values()].map((c) => ({ block: data.levers.get(c.lever).block, lever: c.lever, value: Number(inEuros(c.to)), source: `${id}: ${e.sources.find((s) => s.key === c.source.split(/,\s*/)[0]).what}` }));
-  const skipped = [...new Set(e.changes.filter((c) => !data.levers.get(c.lever).block).map((c) => c.lever))];
-  return { skipped, question: { id: `${id}-${until.slice(0, 4)}`, question: `What did this change by ${until.slice(0, 4)}: ${e.title}?`, engine: "0.1", context: { households: [{ adults: 1, pay: [40_000, 60_000, 80_000, 120_000] }, { adults: 2, pay: [60_000, 80_000, 120_000, 180_000] }] }, changes, ask: ["take_home_change"] } };
+  if (e.status !== "checked") throw new Error(`${id} is a draft: a question only takes checked events`);
+  const movable = (c) => c.place === place && existsSync(join(ROOT, "cases", place.toLowerCase(), "levers", `${c.lever}.ts`));
+  const rows = e.changes.filter((c) => movable(c) && (!year || first(c.starts).slice(0, 4) <= year)).sort((a, b) => first(a.starts).localeCompare(first(b.starts))), skipped = [...new Set(e.changes.filter((c) => !movable(c)).map((c) => c.lever))];
+  if (!e.changes.some(movable)) throw new Error(`no calculator can move ${skipped.join(", ") || "anything in this event"} yet`);
+  if (!rows.length) throw new Error(`nothing that a calculator can move starts by ${year} in ${id}`);
+  for (const c of rows) if (c.to.includes(" to ")) throw new Error(`${c.lever} is a range in the law (${c.to}); choose a value`);
+  const dayBefore = (d) => new Date(Date.parse(first(d)) - 86_400_000).toISOString().slice(0, 10), number = (v) => (v === "none" ? v : Number(inEuros(v)));
+  const changes = rows.map((c, i) => {
+    const same = (x) => x.lever === c.lever, before = rows.slice(0, i).find(same), next = rows.slice(i + 1).find(same);
+    // A question compares with the law before the event: a later step at one stroke starts from there too, and the step before it ends the day before.
+    const from = before && !c["full from"] ? before.from : c.from, ends = c.ends ? last(c.ends) : next ? dayBefore(next.starts) : "";
+    return { lever: c.lever, place: c.place, from: number(from), to: number(c.to), unit: c.unit, starts: first(c.starts), "full from": c["full from"] && first(c["full from"]), ends, moves: c.moves, source: c.source.split(/,\s*/)[0] };
+  }).filter((c) => c.from !== c.to); // a step back to the value before the event is the end of the step before it
+  const known = [dayBefore(e.decided || e.effective), changes[0].starts].sort()[0], cited = new Set(rows.flatMap((c) => c.source.split(/,\s*/)));
+  const until = Number(year ?? Math.max(...changes.map((c) => Number((c.ends || c["full from"] || c.starts).slice(0, 4))), Number(known.slice(0, 4)) + 1));
+  const sources = Object.fromEntries(e.sources.filter((s) => cited.has(s.key)).map(({ key, what, published, url }) => [key, { what, published, url }]));
+  return { skipped, question: { format: 1, id, question: `What did this change: ${e.title}?`, made, place, known, until, changes, sources } };
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
@@ -255,7 +265,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
     const [, l, p, d, k] = process.argv.slice(2);
     console.log(!data.levers.has(l) ? `no lever "${l}"` : JSON.stringify(valueAt(data, l, p, first(d), k) ?? "no value in the timeline"));
   } else if (cmd === "question") {
-    try { const q = question(data, arg, year); if (q.skipped.length) console.error(`left out, no block yet: ${q.skipped.join(", ")}`); console.log(JSON.stringify(q.question, null, 2)); } catch (e) { console.error(e.message); process.exit(1); }
+    try { const q = question(data, arg, year); if (q.skipped.length) console.error(`skipped, no calculator can move them yet: ${q.skipped.join(", ")}`); console.log(JSON.stringify(q.question, null, 2)); } catch (e) { console.error(e.message); process.exit(1); }
   } else {
     const wanted = process.argv.slice(3), mine = (x) => !arg || cmd !== "check" || (/\.(md|csv)$/.test(arg) ? wanted.some((a) => resolve(ROOT, "timeline", x.file) === resolve(a)) : x.file.startsWith(`events/${arg}/`) || x.file.startsWith(`places/${arg}`) || x.file.includes(`${arg}-`));
     const e = data.errors.filter(mine), w = data.warnings.filter(mine);

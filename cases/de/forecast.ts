@@ -1,6 +1,6 @@
 // Puts the calculator on the day a pension report was published and lets it run for 15 years. It gets the accounts and assumptions of that report, the law as
 // the report counts it, and our own people, contributors and pensioners from what was known then. Rules of the test: replays/de-pensions/README.md.
-import { run } from "../../blocks/pension-money/index.ts";
+import { run, type LoopRow, type OwnRise } from "../../blocks/pension-money/index.ts";
 import { projectWithRanges } from "../../blocks/people/ranges.ts";
 import { points, type AgesInLaw } from "../../blocks/pensioners/points.ts";
 import { contributors } from "../../blocks/work/contributors.ts";
@@ -10,7 +10,7 @@ import { rates } from "../../blocks/work/rates.ts";
 import { counted } from "../../blocks/work/replay.ts";
 import { recording, type Figure, type Ledger } from "../../packages/records/index.ts";
 import { columnName, draws, rangeOf, run as runDraws, value as pointOf, type Draw, type Range, type UncertainPath } from "../../packages/runner/index.ts";
-import type { Accounts, PensionLaw, YearRow } from "../../rules/de/pension/types.ts";
+import type { Accounts, PensionLaw } from "../../rules/de/pension/types.ts";
 import { openLedger } from "./facts.ts";
 import { lawAt, loadWorld, profileAt, type World } from "./pensioners.ts";
 import { reportCase, rules, type ReportCase } from "./report.ts";
@@ -39,12 +39,18 @@ export type Start = {
   /** How much faster a year our index of contributors has grown than the official number. */
   readonly tooFast: number;
   /** Indexes from the year of the report on, 1 in the first. */
-  readonly own: { readonly contributors: readonly number[]; readonly points: readonly number[] };
+  readonly own: {
+    readonly contributors: readonly number[];
+    readonly points: readonly number[];
+    /** Everybody at work for pay, if somebody new has to join the contributors. They were at work before, so wages and taxes do not grow with them. */
+    readonly workers?: readonly number[];
+    readonly ownRise?: OwnRise;
+  };
   /** Every figure of the ledger that went in. */
   readonly used: readonly Figure[];
 };
 
-export type ForecastYear = YearRow & { readonly covering: number };
+export type ForecastYear = LoopRow & { readonly covering: number };
 
 const YEARS_BACK = 10;
 /** The first closed accounts in the ledger are those of 2000. */
@@ -173,15 +179,17 @@ export function forecast({ report, input, past, own }: Start, choice: Choice, dr
   const payOnly = (year: number) => pay.get(year) ?? 1;
   const growthOf = (index: readonly number[], year: number) => index[year - report]! / index[year - report - 1]!;
   /** Value added tax grows like the sum of all wages. */
-  const wages = (year: number) => (year <= report ? 1 : payOnly(year) * (growthOf(contributors, year) / growthOf(volumes.contributors, year)));
+  const wages = (year: number) => (year <= report ? 1 : payOnly(year) * (growthOf(own.workers ?? contributors, year) / growthOf(volumes.contributors, year)));
 
   const rows = run({
     ...input,
     rules,
+    ...(own.ownRise ? { ownRise: own.ownRise } : {}),
     path: { ...path, pay: faster(path.pay, payOnly), insuredPay: faster(path.insuredPay, payOnly), valueAddedTax: faster(path.valueAddedTax, wages) },
     volumes: {
       ...volumes,
       contributors,
+      ...(own.workers ? { workers: own.workers } : {}),
       points,
       pointsAtMiners: (volumes.pointsAtMiners ?? volumes.points).map((x, i) => (x * points[i]!) / volumes.points[i]!),
     },

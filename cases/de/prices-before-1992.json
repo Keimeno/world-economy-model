@@ -1,0 +1,8 @@
+{
+  "about": "Growth of consumer prices over the year before, as a share: all private households in the former West, because there is no figure for the whole country before 1992. Later years are in data/facts/de-pensions (price_growth)",
+  "read": "2026-12-26",
+  "moves": "not at all",
+  "source": "Federal Statistical Office, Verbraucherpreisindex, Lange Reihen ab 1948, December 2022, pages 4 (1986 to 1990) and 5 (1991)",
+  "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Publikationen/Downloads-Verbraucherpreise/verbraucherpreisindex-lange-reihen-pdf-5611103.pdf?__blob=publicationFile",
+  "byYear": { "1986": -0.001, "1987": 0.002, "1988": 0.012, "1989": 0.028, "1990": 0.026, "1991": 0.037 }
+}

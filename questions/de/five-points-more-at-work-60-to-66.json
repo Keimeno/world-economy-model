@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "DE-five-points-more-at-work-60-to-66",
+  "question": "What if five points more of all people aged 60 to 66 were at work?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "share_at_work_60_to_66", "place": "DE", "from": 0, "to": 0.05, "unit": "share", "starts": "2028-01-01", "full from": "2032-01-01", "ends": "", "moves": "", "source": "assumption: a round number to see what more work by older people does, one point more every year" }
+  ],
+  "sources": {}
+}

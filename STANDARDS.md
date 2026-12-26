@@ -69,10 +69,10 @@ Rule 9 does not apply to effect sizes from studies. "A cut of 1% lowers output b
 
 | What | Comes when |
 | --- | --- |
-| Converting currencies, purchasing power | the first country outside the euro area is compared (Sweden and Denmark in step 2) |
+| Converting currencies, purchasing power | **has come on 26 December 2026** with Sweden and Denmark: `packages/money/currencies.ts`, rates in `data/facts/oecd-pensions/` |
 | A store for results: column files on disk, read with DuckDB | the results of one question no longer fit comfortably into memory, or a run takes longer than a minute |
 | Runs repeat by themselves after a correction | more than about 20 saved results depend on shared figures; until then the run records list what has to run again |
-| An invented country with its own currency | the second country is added. It tests runner, money and blocks; laws are tested with official examples |
+| An invented country with its own currency | **has come on 26 December 2026** with the second country: [XX](cases/xx/README.md). It tests runner, money and blocks; laws are tested with official examples |
 | Blocks repeat within a year until nothing moves | a replay shows that feedback makes results better |
 | Answers calculated in advance for sliders | an experiment is joined and too slow to run live |
 
@@ -142,7 +142,7 @@ Rule 9 does not apply to effect sizes from studies. "A cut of 1% lowers output b
 
 - The obvious TypeScript version of "add two amounts" lets euros plus dollars through. The second argument needs `NoInfer`.
 - The first version of the add-only check said "allowed" when it had nothing to compare with. Hence rule 12.
-- The sketch accepts impossible tax brackets and then gives a take-home pay 7,700 euros too high. Hence rule 7.
+- The first sketch accepted impossible tax brackets and then gave a take-home pay 7,700 euros too high. Hence rule 7.
 - One label per column of numbers costs no time, one label per number is about 20 times slower.
 - Writing a million numbers takes 0.5 ms and 8 MB as a column file, 235 ms and 22 MB in an ordinary database (SQLite). DuckDB itself is not tried yet.
 - The same country can mean different areas: for Cyprus, two official sources are about 40% apart ([check 8](backtests/README.md)). Hence "area" in rule 2.

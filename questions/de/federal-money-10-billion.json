@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "DE-federal-money-10-billion",
+  "question": "What if the federal budget paid 10 billion euros a year more to the pension insurance?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "pension_federal_extra", "place": "DE", "from": 0, "to": 10, "unit": "billion euros a year", "starts": "2028-01-01", "full from": "2028-01-01", "ends": "", "moves": "with pay", "source": "assumption: a round number to see what federal money does" }
+  ],
+  "sources": {}
+}

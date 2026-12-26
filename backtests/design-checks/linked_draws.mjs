@@ -1,9 +1,9 @@
 // Are the engine's ranges wide enough? AI's effect by 2030 with uncertain values drawn separately, half linked and fully linked, with low and
 // high as hard limits (as the sketch does it) or as the 10% and 90% points. Also: does the order of the levers matter, and which measure
 // of "what matters most" agrees with the exact share of the spread (Sobol)?      node linked_draws.mjs
-import { answer } from "../../engine/run.mjs"; import { run as ai } from "../../engine/modules/ai-output.mjs"; import { readFileSync } from "node:fs";
-const Q = JSON.parse(readFileSync(new URL("../../engine/questions/ai-2030.json", import.meta.url), "utf8")), L = Object.fromEntries(Q.changes.map((c) => [c.lever, c.value])), names = Object.keys(L), sign = { newWork: -1, work: -1 };
-const val = (d) => Object.fromEntries(ai(d).map((x) => [x.outcome, x.value])), out = ["output", "pay", "labour_share"];
+import { answer } from "../../experiments/ai-output/run.mjs"; import { run as val } from "../../experiments/ai-output/model.mjs"; import { readFileSync } from "node:fs";
+const Q = JSON.parse(readFileSync(new URL("../../experiments/ai-output/ai-2030.json", import.meta.url), "utf8")), L = Object.fromEntries(Q.changes.map((c) => [c.lever, c.value])), names = Object.keys(L), sign = { newWork: -1, work: -1 };
+const out = ["output", "pay", "labour_share"];
 let s = 7; const u = () => { s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 2 ** 32; }, z = () => Math.sqrt(-2 * Math.log(1 - u())) * Math.cos(2 * Math.PI * u());
 const phi = (x) => { const t = 1 / (1 + 0.2316419 * Math.abs(x)), p = 0.3989423 * Math.exp((-x * x) / 2) * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return x > 0 ? 1 - p : p; };
 const tri = ({ low: a, middle: m, high: b }, p) => { const f = (m - a) / (b - a); return p < f ? a + Math.sqrt(p * (b - a) * (m - a)) : b - Math.sqrt((1 - p) * (b - a) * (b - m)); };
@@ -14,7 +14,7 @@ for (const [n, d] of [["modest", { reach: 0.2, use: 0.2, gain: 0.3, automate: 0.
 show("as the engine does it: separate dice, hard limits", sample(6000, 0, "tri")); show("separate dice, low and high as 80% range", sample(6000, 0, "wide")); show("half linked, low and high as 80% range", sample(6000, 0.5, "wide")); show("fully linked, low and high as 80% range", sample(6000, 1, "wide"));
 const w = (() => { const v = Array.from({ length: 20000 }, () => tri({ low: 0, middle: 0.5, high: 1 }, u())).sort((a, b) => a - b); return v[18000] - v[2000]; })(); console.log(`hard limits: the 80% range covers ${(100 * w).toFixed(0)}% of the way from low to high`);
 // order of the levers
-const line = (a) => a.map((x) => `${x.outcome} ${x.middle.toFixed(2)} (${x.low.toFixed(2)} to ${x.high.toFixed(2)})`).join("  "), rev = structuredClone(Q); rev.changes.reverse(); console.log("\nas written      ", line(await answer(Q))); console.log("levers reversed ", line(await answer(rev)));
+const line = (a) => a.map((x) => `${x.outcome} ${x.middle.toFixed(2)} (${x.low.toFixed(2)} to ${x.high.toFixed(2)})`).join("  "), rev = structuredClone(Q); rev.changes.reverse(); console.log("\nas written      ", line(answer(Q))); console.log("levers reversed ", line(answer(rev)));
 // what matters: engine's measure, ranks, and share of the spread (Sobol)
 const rows = sample(4000, 0, "tri"), corr = (a, b) => { const m = (v) => v.reduce((p, q) => p + q, 0) / v.length, x = m(a), y = m(b); let p = 0, q = 0, t = 0; a.forEach((v, i) => { p += (v - x) * (b[i] - y); q += (v - x) ** 2; t += (b[i] - y) ** 2; }); return p / Math.sqrt(q * t); }, rank = (a) => { const o = a.map((v, i) => [v, i]).sort((p, q) => p[0] - q[0]), r = []; o.forEach(([, i], k) => (r[i] = k)); return r; };
 const A = sample(4000, 0, "tri"), B = sample(4000, 0, "tri"); for (const o of out) { const y = rows.map((x) => x.r[o]), va = (() => { const v = [...A, ...B].map((x) => x.r[o]), m = v.reduce((p, q) => p + q, 0) / v.length; return v.reduce((p, q) => p + (q - m) ** 2, 0) / v.length; })();

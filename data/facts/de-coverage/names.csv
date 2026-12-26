@@ -1,0 +1,37 @@
+figure,unit,min,max,about
+civil_servants,persons,0,2500000,"civil servants, judges, professional and fixed-term soldiers on this day"
+civil_servants_net_change,persons,-100000,100000,"change of the same birth years within a year: joined minus left; age at the end of the year"
+civil_servant_appointments,persons a year,0,100000,appointed as civil servant or judge within the year
+public_pay_month,euros a month,500,15000,"average gross pay in June per head, part-time included, before all deductions"
+civil_pension_spending,million euros,0,200000,"pensions of civil servants, judges and soldiers paid in the year, money of the year"
+civil_pension_share_of_output,share,0,0.1,the same as a share of GDP
+civil_pensioners,persons,0,3000000,people who draw a civil-service pension on this day
+civil_pension_month,euros a month,500,10000,average gross civil-service pension
+civil_pension_starts,persons a year,0,200000,civil servants who retired in the year
+civil_pension_start_share,share,0,1,share of them by reason
+civil_pension_start_age,years,40,75,average age by reason
+income_against_employees,ratio,0,5,gross yearly income divided by that of employees with social insurance
+self_employed,persons,0,6000000,"people whose main job is self-employment, average of the year"
+self_employed_insured,persons,0,2000000,self-employed people who have to be in a pension scheme or asked to be
+self_employed_insured_share,share,0,1,the same as a share of all self-employed people of this age
+self_employed_not_insured,persons,0,6000000,self-employed people without a compulsory scheme
+self_employed_side_job,persons,0,3000000,people with self-employment besides their main job
+self_employed_entries,persons a year,0,2000000,"became self-employed within the last twelve months, not self-employed in the job before"
+self_employed_entry_share,share,0,1,share of an age group among them
+self_employed_income_year,euros a year,0,1000000,gross income of a year from the main activity unless the kind says more
+self_employed_income_share,share,0,1,share of the self-employed in a band of gross yearly income; the band stands as the kind
+self_employed_income_month,euros a month,0,100000,"gross income of last month, own statement"
+self_employed_rule,year,2020,2050,years named in the draft law on compulsory insurance
+employees,persons,0,5000000,employees at their place of work on this day; regular is the regular retirement age of that day
+pensioners_at_work,persons,0,3000000,people who draw an old-age pension of the public pension insurance and have a job on this day
+share_drawing_pension,share,0,1,"of all employees of this age and kind, the share that draws an old-age pension; both counted on the same day"
+new_pensioners_at_work,persons,0,1000000,people whose old-age pension started in the year and who have a job on 31 December
+share_new_pensioners_at_work,share,0,1,the same as a share of the new pensions of this kind in the year
+pension_starts,persons a year,0,2000000,new old-age pensions of the year by age at the start or by kind of pension
+share_started_from_job,share,0,1,share of new pensioners who were employees with compulsory pension insurance at the end of the year before
+share_with_deduction,share,0,1,share of new old-age pensions with a deduction for an early start
+months_of_deduction,months,0,60,average number of months of those with a deduction
+deduction,share,0,0.2,average deduction of new pensions of this kind
+pension_start_age,years,55,70,average age at which new old-age pensions start
+years_to_live,years,0,40,"further life expectancy at this age, period tables; about is the middle year of a three-year table"
+age_link,see variant,0,2100,"what a retirement age tied to life expectancy means; share, months, years or a calendar year as the kind says"

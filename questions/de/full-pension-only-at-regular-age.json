@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "DE-full-pension-only-at-regular-age",
+  "question": "What if 45 years of insurance no longer gave a full pension before the regular age?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "early_full_pension_age", "place": "DE", "from": 65, "to": 67, "unit": "years", "starts": "2029-01-01", "full from": "2029-01-01", "ends": "", "moves": "", "source": "commission" }
+  ],
+  "sources": {
+    "commission": {
+      "what": "Commission on old-age security, recommendations, page 25; it says \"as early as possible\", the start with people born in 1964 is ours",
+      "published": "2026-06-23",
+      "url": "https://www.bundesregierung.de/resource/blob/975228/2444780/0fcbf810775351c64007ee6cb2c7cad9/2026-06-24-bericht-alterssicherungskommission-data.pdf?download=1"
+    }
+  }
+}

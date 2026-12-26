@@ -13,7 +13,7 @@ import { promisify } from "node:util";
  */
 const PARTS = { types, structure, tests, "add-only": addOnly, facts };
 /** Of the tools only this check: the other tools and their tests belong to other work. */
-const TESTS = ["{packages,rules,blocks,cases,paths,replays,views,engine}/**/{*.test,test}.{ts,mjs}", "tools/check.test.mjs"];
+const TESTS = ["{packages,rules,blocks,cases,paths,replays,views,experiments}/**/*.test.{ts,mjs}", "tools/check.test.mjs"];
 const ADD_ONLY = ["data/facts", "DECISIONS.md"];
 /** How the figures were read, the words around them, and the register of names: its limits and explanations are ours, not published figures. */
 const MAY_CHANGE = /^data\/.*(\/extract\/|\/names[^/]*\.csv$|\.(md|py|mjs|gitignore)$)/;

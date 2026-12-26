@@ -1,0 +1,4 @@
+lever,area,unit,min,max,block,about
+extra_rate_from,income tax,euros a year,20000,1000000,,"where one more step above the start of the top rate begins; none if there is no such step"
+extra_rate,income tax,share,0,1,,"how much that step adds to the rate before it, until the next rate begins"
+payment_per_person,benefits,euros a year,0,50000,,"the same payment to everybody, free of tax"

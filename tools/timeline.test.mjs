@@ -1,12 +1,13 @@
 // node --test tools/timeline.test.mjs      Plants typical mistakes and expects the check to name each one.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, mkdirSync, readdirSync, readFileSync, writeFileSync, cpSync, rmSync } from "node:fs";
+import { mkdtempSync, mkdirSync, readdirSync, readFileSync, writeFileSync, cpSync, rmSync, globSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 import { load, build, question, sameTime, valueAt } from "./timeline.mjs";
-import { answer, MODULES } from "../engine/run.mjs";
+import { answerHouseholds } from "../cases/de/households.ts";
+import { read } from "../cases/de/what-if.ts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), ".."), REAL = join(ROOT, "timeline"), WAGE = "events/DE/2014-07-minimum-wage.md", TAX = "events/DE/2024-12-income-tax-relief.md", CAP = "events/DE/2020-01-berlin-rent-cap.md";
 const real = load();
@@ -113,18 +114,39 @@ test("lists events at the same time, also across levels of places", () => {
   assert.ok(!has("DE-2003-12-hartz-iv", "DE-2014-07-minimum-wage"));
   assert.ok(sameTime({ events: real.events.map((e) => (e.id === "DE-2018-11-pension-level-floor" ? { ...e, effective: "2020-01-01" } : e)), overlap: real.overlap }).some((n) => n.event === "DE-2020-01-berlin-rent-cap"));
 });
-test("levers fit the blocks of the engine: same name, unit and limits", async () => {
-  for (const name of MODULES) {
-    const block = await import(`../engine/modules/${name}.mjs`), mine = [...real.levers.values()].filter((l) => l.block === name);
-    for (const l of mine) assert.deepEqual([l.lever, l.unit, +l.min, +l.max], [l.lever, block.levers[l.lever]?.unit, block.levers[l.lever]?.min, block.levers[l.lever]?.max]);
-  }
+test("every lever that a calculator can move stands in the table", () => {
+  const files = globSync("cases/*/levers/*_*.ts", { cwd: ROOT }).map((f) => f.split("/").at(-1).replace(".ts", ""));
+  assert.ok(files.length > 20);
+  for (const lever of files) assert.ok(real.levers.has(lever), lever);
 });
-test("an event runs in the engine: the tax law of December 2024 raises take-home pay, more in 2026 than in 2025", async () => {
-  const [a, b] = await Promise.all([2025, 2026].map(async (y) => answer(question(real, "DE-2024-12-income-tax-relief", y).question)));
-  a.forEach((x, i) => { assert.ok(x.middle > 0, x.case); assert.ok(b[i].middle > x.middle, x.case); });
+test("an event becomes a question that the calculator takes: the tax law of December 2024 raises take-home pay, more in 2026 than in 2025", () => {
+  const q = question(real, "DE-2024-12-income-tax-relief", 2026, "2026-12-26"), result = read(q.question);
+  assert.ok(result.ok, JSON.stringify(result.reasons));
+  assert.deepEqual(q.skipped, ["child_benefit_first_child", "child_benefit_third_child", "child_tax_allowance"]);
+  assert.deepEqual([q.question.known, q.question.changes.length, Object.keys(q.question.sources)], ["2024-12-18", 8, ["law", "law2024"]]);
+  const { outcomes } = answerHouseholds(result.question, { draws: 1, seed: 1 }), [a, b] = [2025, 2026].map((y) => outcomes.filter((x) => x.year === y));
+  assert.equal(a.length, b.length);
+  a.forEach((x, i) => { assert.ok(x.change > 0); assert.ok(b[i].change > x.change); });
 });
-test("an event without a block says so, and drafts are refused", () => {
-  assert.throws(() => question(real, "DE-2014-07-minimum-wage"), /no engine block handles minimum_wage/);
+test("a question keeps the columns of the event: steps follow each other, and a slow one keeps its own start", () => {
+  const { changes } = question(real, "DE-2014-05-pension-at-63").question;
+  assert.deepEqual(changes.map((c) => [c.from, c.to, c.starts, c["full from"], c.ends, c.source]), [[65, 63, "2014-07-01", "", "2015-12-31", "draft"], [63, 65, "2016-01-01", "2029-01-01", "", "draft"]]);
+  const steps = question(real, "DE-2024-12-income-tax-relief").question.changes.filter((c) => c.lever === "basic_allowance");
+  assert.deepEqual(steps.map((c) => [c.from, c.to, c.starts, c.ends, c.moves]), [[11784, 12096, "2025-01-01", "2025-12-31", "by decision"], [11784, 12348, "2026-01-01", "", "by decision"]]);
+});
+test("a question goes on until the last day it names, or until a year; what starts later is left out", () => {
+  assert.equal(question(real, "DE-2025-12-pension-level-until-2031").question.until, 2031);
+  const early = question(real, "DE-2024-12-income-tax-relief", 2025, "2026-12-26").question;
+  assert.ok(early.until === 2025 && early.changes.length === 4 && early.changes.every((c) => c.starts === "2025-01-01"));
+  assert.ok(read(early).ok);
+  assert.throws(() => question(real, "DE-2024-12-income-tax-relief", 2024), /starts by 2024/);
+});
+test("an event from before the days whose law we have is refused with the reason", () => {
+  const { ok, reasons } = read(question(real, "DE-2014-05-pension-at-63", undefined, "2026-12-26").question);
+  assert.ok(!ok && reasons.some(({ rule, text }) => rule === 4 && /not of 2014-05-22/.test(text)), JSON.stringify(reasons));
+});
+test("an event that no calculator can follow says so, and drafts are refused", () => {
+  assert.throws(() => question(real, "DE-2014-07-minimum-wage"), /no calculator can move minimum_wage/);
   assert.throws(() => question(planted(TAX, "status: checked", "status: draft"), "DE-2024-12-income-tax-relief"), /is a draft/);
 });
 test("what is in built/ belongs to the event files", () => {

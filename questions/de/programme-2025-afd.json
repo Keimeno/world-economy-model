@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "DE-programme-2025-afd",
+  "question": "What would the tax plans of AfD for the election of 2025, as ZEW turned them into numbers, change for typical households?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2024-12-20",
+  "until": 2025,
+  "changes": [
+    { "lever": "basic_allowance", "place": "DE", "from": 11784, "to": 15000, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "with prices", "source": "zew" },
+    { "lever": "solidarity_rate", "place": "DE", "from": 0.055, "to": 0, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "work_expenses", "place": "DE", "from": 1230, "to": 2000, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" }
+  ],
+  "sources": {
+    "zew": {
+      "what": "Stichnoth and Hebsaker, Reformvorschläge der Parteien zur Bundestagswahl 2025, ZEW, page 10 of the PDF (printed 9); a rise is added to the amount of 2024",
+      "published": "2025-01-17",
+      "url": "https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf"
+    }
+  }
+}

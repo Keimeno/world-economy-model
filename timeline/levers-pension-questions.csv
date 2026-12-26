@@ -1,0 +1,13 @@
+lever,area,unit,min,max,block,about
+net_migration,migration,people a year,-2000000,2000000,,people who come minus people who leave in a year; a course of things that a question may set and no law
+share_at_work_60_to_66,work,share,-1,1,,"people aged 60 to 66 in insured work on top of the usual course, as a share of all people of these ages: 0 is the usual course, 0.05 is five points more"
+pension_federal_extra,pensions,billion euros a year,-1000,1000,,federal money for the pension insurance on top of what the law gives; in money of the year in which it starts
+pension_floor_federal_refund,pensions,yes or no,0,1,,the federal budget pays what a guaranteed pension level costs; if not contributions pay for what is added from then on
+retirement_age_follows_life,pensions,share,0,1,,"share of every added year of life at 67 that raises the regular retirement age, by birth year and in whole months; 2/3 is the rule of two to one"
+early_pension_years_before_regular,pensions,years,0,20,,"earliest pension after 35 insured years, as a distance to the regular retirement age; none if the law names a fixed age"
+early_full_pension_years_before_regular,pensions,years,0,20,,"full pension after 45 insured years, as a distance to the regular retirement age; none if the law names a fixed age"
+pension_covers_civil_servants,pensions,yes or no,0,1,,new civil servants and judges are insured in the public pension
+pension_covers_self_employed,pensions,yes or no,0,1,,new self-employed people without a compulsory scheme of their own are insured in the public pension
+pension_covers_self_employed_since,pensions,year,2000,2100,,first year of a business that counts as new; none if it is the year in which the duty to pay starts
+pensions_follow_prices,pensions,yes or no,0,1,,pensions in payment rise with consumer prices while new pensions still start at the pension value
+rehab_budget_follows_ageing,pensions,yes or no,0,1,,the limit for spending on rehabilitation moves with the age structure on top of pay

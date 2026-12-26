@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "DE-programme-2025-gruene",
+  "question": "What would the tax plans of Grüne for the election of 2025, as ZEW turned them into numbers, change for typical households?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2024-12-20",
+  "until": 2025,
+  "changes": [
+    { "lever": "basic_allowance", "place": "DE", "from": 11784, "to": 12500, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "top_rate_from", "place": "DE", "from": 66760, "to": 73500, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "top_rate", "place": "DE", "from": 0.42, "to": 0.465, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "extra_rate_from", "place": "DE", "from": "none", "to": 100000, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "extra_rate", "place": "DE", "from": "none", "to": 0.015, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "highest_rate_from", "place": "DE", "from": 277825, "to": 250000, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "highest_rate", "place": "DE", "from": 0.45, "to": 0.5, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "solidarity_rate", "place": "DE", "from": 0.055, "to": 0, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "work_expenses", "place": "DE", "from": 1230, "to": 1500, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" },
+    { "lever": "payment_per_person", "place": "DE", "from": "none", "to": 136, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "not given", "source": "zew" }
+  ],
+  "sources": {
+    "zew": {
+      "what": "Stichnoth and Hebsaker, Reformvorschläge der Parteien zur Bundestagswahl 2025, ZEW, page 8 of the PDF (printed 7); a rise is added to the amount of 2024",
+      "published": "2025-01-17",
+      "url": "https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf"
+    }
+  }
+}

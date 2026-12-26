@@ -20,15 +20,15 @@ part is built: a calculator for German pensions, tested against 22 years of offi
 | [replays/de-pensions](replays/de-pensions/README.md) | The test: rules fixed first, locked years scored once |
 | `rules`, `blocks`, `cases`, `packages` | The calculator: law, mechanisms, joined for one country, shared tools ([contract](BUILD.md)) |
 | [predictions](predictions/README.md) | Dated predictions about AI with ranges, to be scored later |
-| [engine](engine/README.md) | First working sketch: blocks, questions as data, tests |
+| [questions](questions/README.md) | What would change it? Questions as data, answers in `views/what-if/`: pension law, and the seven German programmes of 2025 for households |
+| [experiments/ai-output](experiments/ai-output/README.md) | AI and output by 2030, a sketch |
 | [prototypes/ai-dials](prototypes/ai-dials/README.md) | A published AI model, rebuilt and checked |
 | [prototypes/standards-trial](prototypes/standards-trial/README.md) | The rules for money and records, tried with planted mistakes |
 
 ```bash
 npm run check                             # everything: types, structure, facts, tests
 node predictions/de-pensions/make.ts      # the pension prediction
-node engine/run.mjs engine/questions/ai-2030.json   # answer one question
-node --test engine/test.mjs               # the known results
+node views/what-if.ts questions/de/retirement-age-68.json   # answer one question
 node tools/find.mjs minimum wage          # search the notes (add --place DE, --trust A,B, --effects)
 node tools/build-index.mjs                # rebuild the index after adding or changing a note
 node tools/check-links.mjs                # do all source links still answer?

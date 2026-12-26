@@ -2,7 +2,7 @@
 
 Source: Stichnoth and Hebsaker, "Reformvorschläge der Parteien zur Bundestagswahl 2025: Finanzielle Auswirkungen", ZEW Mannheim, 17 January 2025, with additions of 20 January 2025,
 [PDF](https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf). Pages are pages of the PDF as `tools/source.mjs` counts them, one more than the number printed on the page.
-`engine/questions/de-2025-*.json` uses the printed page numbers.
+`questions/de/programme-2025-*.json` names both page numbers.
 
 The study shows five household types with five pay levels each, for seven parties: 25 households, 175 results (figures 33 to 37, pages 47 to 51). Each result is the change of
 disposable income in euros a year against the law of the time. Only the first effect counts: nobody works more or less.
@@ -140,7 +140,7 @@ What the study does not say, so that further gaps are likely:
 4. No figure shows a two-earner couple, although page 14 says how pay is split (67% and 33%). They may have been used in the newspaper only.
 5. Not described: the curve between 16800 and 70000 euros and the solidarity surcharge (Die Linke); how the threshold of 1400 euros works together with the standard rate of 813 (Die Linke); the highest tax
    credit in euros (Grüne); how the lower standard rate is split by age, what happens to the child supplement, and the child allowance or benefit (FDP); weights of the OECD scale (Die Linke).
-   `engine/questions/de-2025-die-linke.json` starts the second zone at 22021 euros: that is our own guess, not ZEW's.
+   `questions/de/programme-2025-die-linke.json` starts the second zone at 22021 euros: that is our own guess, not ZEW's.
 6. Not said for the child allowances of 11000 and 12000 euros: for both parents together or each, with or without the part for care and education. The results fit both parents together, with it.
 7. Two papers ZEW builds on could not be opened, because their sites ask for a browser check: ifo and ZEW for the labour ministry, 2023 (tax credit), and ifo research report 152, 2024 (housing benefit).
    The same holds for the [ifo study](https://www.ifo.de/DocDL/sd-2025-digital-02-bloemer-etal-bundestagswahl-2025-wahlprogramme-ZEIT.pdf) of the same election.

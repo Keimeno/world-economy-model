@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "DE-programme-2025-cdu-csu",
+  "question": "What would the tax plans of CDU/CSU for the election of 2025, as ZEW turned them into numbers, change for typical households?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2024-12-20",
+  "until": 2025,
+  "changes": [
+    { "lever": "basic_allowance", "place": "DE", "from": 11784, "to": 11884, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "with prices", "source": "zew" },
+    { "lever": "second_zone_rate", "place": "DE", "from": 0.2397, "to": 0.21, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" },
+    { "lever": "top_rate_from", "place": "DE", "from": 66760, "to": 80000, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "with prices", "source": "zew" },
+    { "lever": "highest_rate_from", "place": "DE", "from": 277825, "to": 295328, "unit": "euros a year", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "with prices", "source": "zew" },
+    { "lever": "solidarity_rate", "place": "DE", "from": 0.055, "to": 0, "unit": "share", "starts": "2025-01-01", "full from": "", "ends": "", "moves": "", "source": "zew" }
+  ],
+  "sources": {
+    "zew": {
+      "what": "Stichnoth and Hebsaker, Reformvorschläge der Parteien zur Bundestagswahl 2025, ZEW, page 7 of the PDF (printed 6); a rise is added to the amount of 2024",
+      "published": "2025-01-17",
+      "url": "https://ftp.zew.de/pub/zew-docs/gutachten/Bundestagswahlprogramme_ZEW_2025.pdf"
+    }
+  }
+}
