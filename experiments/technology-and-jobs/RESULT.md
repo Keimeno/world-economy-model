@@ -87,7 +87,7 @@ broad, there are no figures for programmers or office clerks under 30 by country
 
 ## Order of work, and how to run it
 
-1. Rules: commits 3a6c86b and 1ca7971. Program, tests, all versions and the three choices: commit 76500b8, 26 December 2026, 03:56:42.
+1. Rules: commits 3a6c86b and 1ca7971. Program, tests, all versions and the three choices: commit e9c62c8, 26 December 2026, 03:56:42. The locked results call it 76500b8, its number before decision 43.
 2. Locked runs: once each, 03:56:47 to 03:56:49 the same day. The time and the commit are in `results/<wave>-locked.json`. The script refuses a second run, a changed program and a choice that is not committed.
 3. `describe.ts` and `ai-description.csv` came after that, because the file holds locked countries too.
 

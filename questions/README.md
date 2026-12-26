@@ -11,7 +11,7 @@ node tools/timeline.mjs question DE-2014-05-pension-at-63          # turns an ev
 
 | Folder | What is in it |
 | --- | --- |
-| `de/` | 19 questions about pension law ([answers](../views/WHAT-IF.md)) and the seven programmes of 2025 as the institute ZEW read them (`programme-2025-*.json`, [answers](../views/HOUSEHOLDS.md)) |
+| `de/` | 20 questions about pension law ([answers](../views/WHAT-IF.md)) and the seven programmes of 2025 as the institute ZEW read them (`programme-2025-*.json`, [answers](../views/HOUSEHOLDS.md)) |
 | `programmes/` | the same seven programmes as our own readers read them: [rules](programmes/RULES.md), [form](programmes/FORM.md), readings, and the pension part as questions ([answers](../views/PROGRAMMES.md)) |
 
 ## The file

@@ -44,7 +44,8 @@ export function counted(compared: readonly Compared[], large = false): { readonl
 /** The questions about pensions, in the order of WHAT-IF.md. */
 const ANSWERED = [
   "reform-2026", "reform-2026-ages", "reform-2026-self-employed", "reform-2026-with-key-points", "retirement-age-follows-life", "retirement-age-68",
-  "full-pension-only-at-regular-age", "civil-servants-join", "self-employed-join", "pensions-follow-prices", "ageing-weight-half", "level-48-until-2040",
+  "retirement-age-69", "full-pension-only-at-regular-age",
+  "civil-servants-join", "self-employed-join", "pensions-follow-prices", "ageing-weight-half", "level-48-until-2040",
   "level-48-for-good", "level-48-for-good-paid-by-contributions", "no-guaranteed-level", "contribution-rate-at-most-20", "federal-money-10-billion",
   "five-points-more-at-work-60-to-66", "migration-100000-lower",
 ];

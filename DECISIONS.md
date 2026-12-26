@@ -165,3 +165,18 @@ the reason is known. The readers were language models. Until people have read th
 did later.
 
 **41. A range that covers by being wide is not a success.** The page prints how wide our range is next to the distance between the institutes. Why: the vaguer a text, the wider the range, and the easier it is to be right.
+
+**29. Tighter checks, unified runner in `engine/`, and paired pension reforms.** Proposed.
+Why: `npm run check` previously left out `predictions/` and `extract/` tests, left locked replay results and published prediction CSVs outside `add-only`, and `engine/run.mjs` still used the first sketch's narrow independent draws without cross-lever validation.
+Changes: `npm run check` now covers `predictions/**` and `data/facts/**/extract/*.test.ts` tests, type-checks and structure-checks `predictions/de-pensions/`, and enforces `add-only` on `replays/de-pensions/results/` and `predictions/**/*.csv` (allowing only an empty trailing `outcome` cell to be filled once); `cases/de/facts.ts` uses an RFC-4180 CSV parser and `cases/de/work.ts` reads regulations through `openLedger()`; `engine/run.mjs` uses `packages/runner` for keyed order-invariant separate and linked draws, rank sensitivity, and block-level `validate()`; and `cases/de/reforms.ts` + `views/PENSION-REFORMS.md` run German pension policy levers paired via `pair()` with `packages/money` real-euro household diffs.
+Evidence: 26 December 2026 platform review and planted-mistake tests in `tools/check.test.mjs`, `engine/test.mjs`, `cases/de/facts.test.ts`, `cases/de/reforms.test.ts`, and `views/pension-reforms.test.ts`. What would change our mind: moving all of `rules/` and `blocks/` onto `packages/money` types once the second country (outside the euro area) is added.
+
+**42. Of decision 29 the pension reforms and the tighter checks are taken over, the runner in `engine/` is not.** Proposed.
+Why: decision 29 was written in another session before `engine/` was removed (decision 33). What its runner does, `packages/questions` and `cases/de/what-if.ts` do for every question now, and its check for impossible tax zones is in `cases/de/levers/tax.ts`.
+Its two ranges for AI and output went to [experiments/ai-output](experiments/ai-output/README.md). The files themselves can be read in the history of this merge.
+Evidence: for a floor of 48% and a cap of 20% the [second calculation](views/PENSION-REFORMS.md) gives the same as ours to two decimals without surprises. For a retirement age of 69 it lowers the rate by 1.2 points in 2050, ours by 0.8. The gap is one
+assumption: there everybody works until the later age, here about half do, as in the studies. With the same assumption ours gives 1.1, and a test holds that. Both use the same law, population and yearly loop, so this is no independent proof.
+What would change our mind: a use of the second calculation that needs its own code no longer. Then its columns after tax belong into the answers of `views/what-if/`.
+
+**43. The numbers of the commits from the night of 26 December 2026 on have changed.** The owner had one line taken out of the messages of 13 commits. Files, authors, dates and order are the same, but git numbers a commit by its message too.
+Locked results are never changed, so they still name the old numbers: 76500b8 is now e9c62c8 (choice for technology and jobs), 5c39d9f is now 5a716f1 (choice for shocks across borders).

@@ -4,6 +4,9 @@ A rule only counts if a machine checks it. Most of sections 1 and 2 is built and
 **Not built yet:** run records, the short list in `effects/`, a machine check for rule 3 (who takes inflation out), and the nightly run of section 7. The rules were first tried in throwaway versions with 33 typical mistakes
 planted on purpose ([trial](prototypes/standards-trial/README.md)), and against real tax and population data ([checks](backtests/README.md)).
 
+Add-only covers `data/facts`, `DECISIONS.md`, every published table in `predictions/` (an empty `outcome` may be filled in once) and the locked results in `replays/` and `experiments/`.
+`packages/money` is used so far where countries or euros of different years are put side by side (`cases/xx`, `views/countries.ts`, `views/pension-lives.ts`, `cases/de/reforms.ts`). The German rules and the yearly loop still pass plain numbers.
+
 ## 1. Structure
 
 | Part | What it holds | May use |

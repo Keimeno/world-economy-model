@@ -17,8 +17,9 @@ do it, and what will happen to Germany and its people?
 - **Is it enough?** After 45 years at average pay the pension is about as high as the poverty threshold for one person living alone, and 320 to 730 euros a month short of 70% of the last net pay:
   [typical lives](views/PENSION-LIVES.md).
 - **How sure is it?** Our forecast did not pass its own test: the middle is not better than the government's, and the ranges were far too narrow ([result](replays/de-pensions/results/locked.md)). Both were too pessimistic for twenty years: rates came out lower, pensions higher.
-- **What would change it?** [Nineteen questions](views/WHAT-IF.md), each against today's law. The labour ministry's draft of November 2026 lowers the contribution rate by about 0.4 points in 2040 and 1.0 in 2060. A level of
+- **What would change it?** [Twenty questions](views/WHAT-IF.md), each against today's law. The labour ministry's draft of November 2026 lowers the contribution rate by about 0.4 points in 2040 and 1.0 in 2060. A level of
   48% for good costs the federal budget about 18 billion euros a year in 2040. No single lever that we tried holds the rate at today's 18.6%.
+  A second calculation with code of its own, among them a retirement age of 69 together with a level of 48%: [reforms](views/PENSION-REFORMS.md).
 - **What do others do?** [Six systems, the same lives](views/COUNTRIES.md): somebody born in 1980 with average pay gets a first pension of about 41% of the last pay in Germany, 58% in France, 71% in Denmark (at 71 and a half),
   72% in Sweden, 75% in Austria and 81% in the Netherlands. Part of that is funded and paid for with higher contributions.
 - **Still open:** private savings in the typical lives, and why the Council of Economic Experts has about 0.2 points more in 2040 than we can explain.

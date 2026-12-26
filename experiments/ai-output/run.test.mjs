@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { run } from "./model.mjs";
-import { answer, check } from "./run.mjs";
+import { answer, bothRanges, check } from "./run.mjs";
 
 const scenario = JSON.parse(readFileSync(new URL("ai-2030.json", import.meta.url), "utf8"));
 
@@ -21,6 +21,14 @@ test("the model gives the three published scenarios within 0.7 points", () => {
 test("the scenario for 2030 still gives the numbers that PLAN.md and DECISIONS.md quote", () => {
   const { low, high } = answer(scenario)[0];
   assert.deepEqual([low.toFixed(1), high.toFixed(1)], ["2.6", "12.6"]);
+});
+
+test("moving together the ranges are wider, and the order of the levers changes nothing", () => {
+  const both = bothRanges(scenario), reversed = bothRanges({ ...scenario, changes: scenario.changes.toReversed() });
+  assert.deepEqual(both.map(({ apart, together }) => [apart, together]), reversed.map(({ apart, together }) => [apart, together]));
+  for (const { outcome, apart, together } of both) assert.ok(together.high - together.low > apart.high - apart.low, outcome);
+  const { low, high } = both[0].together;
+  assert.deepEqual([low.toFixed(1), high.toFixed(1)], ["1.5", "32.7"]);
 });
 
 test("mistakes in a scenario are refused with a reason", () => {

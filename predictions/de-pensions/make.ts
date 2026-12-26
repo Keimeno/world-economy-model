@@ -55,7 +55,10 @@ export type Rise = {
   /** The same with the government's growth of pay. */
   readonly valueByReport: number;
   /** Standard deviation and number of past years of each part. */
-  readonly parts: Readonly<Record<"last quarter" | "state of the data" | "insured pay", { readonly mean: number; readonly spread: number; readonly years: number }>>;
+  readonly parts: Readonly<Record<
+    "last quarter" | "state of the data" | "insured pay",
+    { readonly mean: number; readonly spread: number; readonly years: number }
+  >>;
   readonly past: readonly PastRise[];
 };
 
@@ -163,7 +166,8 @@ const KNOWN: Readonly<Record<FigureName, (year: number) => Pick<Row, "known" | "
   level_before_tax: (year) => ({ known: `December ${year + 1}`, source: `pension report ${year + 1} (Rentenversicherungsbericht)` }),
 };
 
-const CHOICE: Choice = { pay: "report", contributors: "ours", points: "ours" }, AS_IN_REPORT: Choice = { pay: "report", contributors: "report", points: "report" };
+const CHOICE: Choice = { pay: "report", contributors: "ours", points: "ours" };
+const AS_IN_REPORT: Choice = { pay: "report", contributors: "report", points: "report" };
 
 /**
  * The rate that the law sets if costs miss the forecast as they did before. Past misses of the rate itself say little, because a law held it from 2019 to 2025.
@@ -243,11 +247,16 @@ export function makeRows(sources: Sources, misses: readonly Miss[], rise: Rise):
 
   const office = new Map(longRun(sources).map((r) => [r.year, r]));
   const withOffice = (figure: FigureName, wanted: readonly number[]) => wanted.map((year): Row => ({
-    figure, about: figure === "pension_value" ? `${year}-07-01` : String(year), ...KNOWN[figure](year), method: OFFICE, middle: office.get(year)![TARGETS[figure]],
+    figure,
+    about: figure === "pension_value" ? `${year}-07-01` : String(year),
+    ...KNOWN[figure](year),
+    method: OFFICE,
+    middle: office.get(year)![TARGETS[figure]],
   }));
 
   const next = REPORT_YEAR + 1, off = reserveMisses(ledger), months = (of: number) => own[of]!.reserveMonths;
-  const printed = (year: number) => ledger.from(`rvb-${REPORT_YEAR}`).find((f) => f.figure === "reserve_months" && f.year === year && f.variant !== "actual")!.value;
+  const printed = (year: number) =>
+    ledger.from(`rvb-${REPORT_YEAR}`).find((f) => f.figure === "reserve_months" && f.year === year && f.variant !== "actual")!.value;
   const reserve = (method: Method, middle: number, { low, high }: Misses): Row => ({
     figure: "reserve_months", about: `${next}-12-31`, method, middle, ...around(middle, middle - high, middle - low),
     known: `December ${next + 1}`, source: `pension report ${next + 1} (Rentenversicherungsbericht)`,
@@ -255,7 +264,10 @@ export function makeRows(sources: Sources, misses: readonly Miss[], rise: Rise):
   return [
     { figure: "pension_value", about: `${next}-07-01`, method: PARTS, ...rise.value, ...KNOWN.pension_value(next) },
     ...table("pension_value", [2027, 2028, 2030, 2035, 2040]),
-    { figure: "contribution_rate", about: String(next), method: SET, middle: own[1]!.accounts.rate, known: "known when this was made", source: "pension report 2026" },
+    {
+      figure: "contribution_rate", about: String(next), method: SET, middle: own[1]!.accounts.rate,
+      known: "known when this was made", source: "pension report 2026",
+    },
     ...table("contribution_rate", [2028, 2029, 2030, 2035, 2040]),
     ...table("level_before_tax", [2030, 2035, 2040]),
     // Our own past forecasts of the reserve were not stored, so the report's misses stand in for them.

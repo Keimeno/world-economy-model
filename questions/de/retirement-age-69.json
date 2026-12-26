@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "DE-retirement-age-69",
+  "question": "What if the regular retirement age rose by two more years, to 69, and the full pension after 45 years with it?",
+  "made": "2026-12-26",
+  "place": "DE",
+  "known": "2026-12-25",
+  "until": 2070,
+  "changes": [
+    { "lever": "retirement_age", "place": "DE", "from": 67, "to": 69, "unit": "years", "starts": "2032-01-01", "full from": "2057-01-01", "ends": "", "moves": "", "source": "assumption: one month more for each birth year from 1965 to 1988, as in views/PENSION-REFORMS.md" },
+    { "lever": "early_full_pension_age", "place": "DE", "from": 65, "to": 67, "unit": "years", "starts": "2030-01-01", "full from": "2055-01-01", "ends": "", "moves": "", "source": "assumption: the same steps, so that it stays two years before the regular age" }
+  ],
+  "sources": {}
+}

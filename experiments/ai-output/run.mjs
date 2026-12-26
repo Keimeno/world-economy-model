@@ -1,7 +1,9 @@
 // Draws the uncertain values of a scenario many times and gives the middle, the 80% range and what matters most.
 //   node experiments/ai-output/run.mjs [file]      without a file: ai-2030.json
-// Low and high are hard limits here and every value is drawn on its own, so the ranges are too narrow (README.md). packages/runner does it better.
+// answer() is the first way: low and high are hard limits and every value is drawn on its own, so its ranges are too narrow (README.md). It stays because
+// PLAN.md and DECISIONS.md quote it. bothRanges() draws with packages/runner, as every other calculation here does.
 import { readFileSync } from "node:fs";
+import { draws, rangeOf, ranks } from "../../packages/runner/index.ts";
 import { levers, outcomes, run } from "./model.mjs";
 
 /** Everything that is wrong with a scenario. */
@@ -44,6 +46,21 @@ export function answer(scenario) {
   });
 }
 
+/** Low and high are the 10% and 90% points. Once every value is drawn on its own, once those of a theme move together. */
+export function bothRanges(scenario) {
+  const bad = check(scenario), { changes, draws: n, themes } = scenario;
+  if (bad.length) throw new Error(`not a valid scenario:\n  - ${bad.join("\n  - ")}`);
+  const inputs = Object.fromEntries(changes.map(({ lever, value }) => [lever, { ...value, min: levers[lever].min, max: levers[lever].max }]));
+  const [apart, together] = [false, true].map((linked) => {
+    const drawn = draws(inputs, { seed: 20261225, n, together: linked, themes });
+    return { drawn, results: Array.from({ length: n }, (_, i) => run(Object.fromEntries(changes.map(({ lever }) => [lever, drawn[lever][i]])))) };
+  });
+  return outcomes.map((outcome) => {
+    const of = ({ results }) => results.map((r) => r[outcome]), values = of(apart);
+    return { outcome, apart: rangeOf(values), together: rangeOf(of(together)), matters: ranks(apart.drawn, values).slice(0, 3).map(({ name }) => name) };
+  });
+}
+
 function correlation(x, y) {
   const mean = (a) => a.reduce((sum, v) => sum + v, 0) / a.length, mx = mean(x), my = mean(y);
   let both = 0, ofX = 0, ofY = 0;
@@ -53,9 +70,9 @@ function correlation(x, y) {
 
 if (import.meta.main) {
   const scenario = JSON.parse(readFileSync(process.argv[2] ?? new URL("ai-2030.json", import.meta.url), "utf8"));
-  console.log(`${scenario.question}\nA sketch: the ranges are too narrow, do not quote them.\n`);
-  for (const { outcome, middle, low, high, matters } of answer(scenario)) {
-    const decided = matters.map(({ lever }) => lever).join(", ");
-    console.log(`  ${outcome.padEnd(14)}${middle.toFixed(1).padStart(6)}   80% range ${low.toFixed(1)} to ${high.toFixed(1)}   decided by ${decided}`);
+  const span = ({ low, high }) => `${low.toFixed(1)} to ${high.toFixed(1)}`;
+  console.log(`${scenario.question}\nA sketch, never tested on the past. In %, 80% ranges.\n`);
+  for (const { outcome, apart, together, matters } of bothRanges(scenario)) {
+    console.log(`  ${outcome.padEnd(14)}${apart.middle.toFixed(1).padStart(6)}   drawn separately ${span(apart)}   moving together ${span(together)}   decided by ${matters.join(", ")}`);
   }
 }

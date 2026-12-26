@@ -22,7 +22,7 @@ the [party programmes](replays/programmes-2025/RESULT.md). All tests: [EXPERIMEN
 | [backtests/README.md](backtests/README.md) | Our own checks with real data |
 | [predictions/de-pensions](predictions/de-pensions/README.md) | **German pensions: what we predict, and how good such forecasts were** |
 | [views/LONG-RUN.md](views/LONG-RUN.md) | Today's pension law until 2070, and [whether the pension is enough](views/PENSION-LIVES.md) |
-| [views/WHAT-IF.md](views/WHAT-IF.md) | What reforms would change, the government's draft of November 2026 first, next to 49 official estimates |
+| [views/WHAT-IF.md](views/WHAT-IF.md) | What reforms would change, the government's draft of November 2026 first, next to 49 official estimates. A [second calculation](views/PENSION-REFORMS.md) adds pay and pensions after tax for a few of them |
 | [views/COUNTRIES.md](views/COUNTRIES.md) | The same people under the pension rules of six countries |
 | [views/HOUSEHOLDS.md](views/HOUSEHOLDS.md) | Taxes and benefits of one household, today and under a programme (exam not passed) |
 | [views/PROGRAMMES.md](views/PROGRAMMES.md) | Seven party programmes of 2025, each read by two language models that did not see each other (test not passed). [Form and rules](questions/programmes/RULES.md) |
