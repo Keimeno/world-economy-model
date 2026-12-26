@@ -25,43 +25,43 @@ under control, and that the help paid by states and central banks would work [ec
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| European Commission | 2020-05 | event | growth of real GDP, euro area | whole year 2020 | 1.2 | -7.7 | -8.9 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, euro area | 2021 | 1.2 | 6.3 | 5.1 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, European Union | whole year 2020 | 1.4 | -7.4 | -8.8 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, European Union | 2021 | 1.4 | 6.1 | 4.7 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Germany | whole year 2020 | 1.0 | -6.5 | -7.5 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Germany | 2021 | 1.0 | 5.9 | 4.9 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, France | whole year 2020 | 1.3 | -8.2 | -9.5 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, France | 2021 | 1.2 | 7.4 | 6.2 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Italy | whole year 2020 | 0.4 | -9.5 | -9.9 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Italy | 2021 | 0.7 | 6.5 | 5.8 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Spain | whole year 2020 | 1.5 | -9.4 | -10.9 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Spain | 2021 | 1.4 | 7.0 | 5.6 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Poland | whole year 2020 | 3.3 | -4.3 | -7.6 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Poland | 2021 | 3.3 | 4.1 | 0.8 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, United Kingdom | whole year 2020 | 1.4 | -8.3 | -9.7 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, United Kingdom | 2021 | 1.4 | 6.0 | 4.6 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, United States | whole year 2020 | 1.8 | -6.5 | -8.3 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, United States | 2021 | 1.6 | 4.9 | 3.3 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Japan | whole year 2020 | 0.4 | -5.0 | -5.4 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, Japan | 2021 | 0.6 | 2.7 | 2.1 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, China | whole year 2020 | 5.8 | 1.0 | -4.8 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, China | 2021 | 5.6 | 7.8 | 2.2 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, whole world | whole year 2020 | 3.0 | -3.5 | -6.5 | % | ec-spring |
-| European Commission | 2020-05 | event | growth of real GDP, whole world | 2021 | 3.1 | 5.2 | 2.1 | % | ec-spring |
-| European Commission | 2020-05 | event | unemployment rate, euro area | whole year 2020 | 7.4 | 9.6 | 2.2 | % | ec-spring |
-| European Commission | 2020-05 | event | unemployment rate, euro area | 2021 | 7.3 | 8.6 | 1.3 | % | ec-spring |
-| European Commission | 2020-05 | event | unemployment rate, European Union | whole year 2020 | 6.2 | 9.0 | 2.8 | % | ec-spring |
-| European Commission | 2020-05 | event | unemployment rate, European Union | 2021 | 6.2 | 7.9 | 1.7 | % | ec-spring |
-| European Commission | 2020-05 | event | unemployment rate, Germany | whole year 2020 | 3.4 | 4.0 | 0.6 | % | ec-spring |
-| European Commission | 2020-05 | event | unemployment rate, Spain | whole year 2020 | 13.3 | 18.9 | 5.6 | % | ec-spring |
-| European Commission | 2020-05 | event | unemployment rate, Italy | whole year 2020 | 10.0 | 11.8 | 1.8 | % | ec-spring |
-| European Commission | 2020-05 | event | unemployment rate, United States | whole year 2020 | 3.7 | 9.2 | 5.5 | % | ec-spring |
-| European Commission | 2020-05 | event | rise of consumer prices, euro area | whole year 2020 | 1.3 | 0.2 | -1.1 | % | ec-winter, ec-spring |
-| European Commission | 2020-05 | event | rise of consumer prices, euro area | 2021 | 1.4 | 1.1 | -0.3 | % | ec-winter, ec-spring |
-| European Commission | 2020-05 | event | rise of consumer prices, European Union | whole year 2020 | 1.5 | 0.6 | -0.9 | % | ec-winter, ec-spring |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| European Commission | 2020-05 | event | growth of real GDP | EURO | 2020 | 1.2 | -7.7 | -8.9 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | EURO | 2021 | 1.2 | 6.3 | 5.1 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | EU | 2020 | 1.4 | -7.4 | -8.8 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | EU | 2021 | 1.4 | 6.1 | 4.7 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | DE | 2020 | 1.0 | -6.5 | -7.5 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | DE | 2021 | 1.0 | 5.9 | 4.9 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | FR | 2020 | 1.3 | -8.2 | -9.5 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | FR | 2021 | 1.2 | 7.4 | 6.2 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | IT | 2020 | 0.4 | -9.5 | -9.9 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | IT | 2021 | 0.7 | 6.5 | 5.8 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | ES | 2020 | 1.5 | -9.4 | -10.9 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | ES | 2021 | 1.4 | 7.0 | 5.6 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | PL | 2020 | 3.3 | -4.3 | -7.6 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | PL | 2021 | 3.3 | 4.1 | 0.8 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | GB | 2020 | 1.4 | -8.3 | -9.7 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | GB | 2021 | 1.4 | 6.0 | 4.6 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | US | 2020 | 1.8 | -6.5 | -8.3 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | US | 2021 | 1.6 | 4.9 | 3.3 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | JP | 2020 | 0.4 | -5.0 | -5.4 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | JP | 2021 | 0.6 | 2.7 | 2.1 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | CN | 2020 | 5.8 | 1.0 | -4.8 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | CN | 2021 | 5.6 | 7.8 | 2.2 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | world | 2020 | 3.0 | -3.5 | -6.5 | % | ec-spring |
+| European Commission | 2020-05 | event | growth of real GDP | world | 2021 | 3.1 | 5.2 | 2.1 | % | ec-spring |
+| European Commission | 2020-05 | event | unemployment rate | EURO | 2020 | 7.4 | 9.6 | 2.2 | % | ec-spring |
+| European Commission | 2020-05 | event | unemployment rate | EURO | 2021 | 7.3 | 8.6 | 1.3 | % | ec-spring |
+| European Commission | 2020-05 | event | unemployment rate | EU | 2020 | 6.2 | 9.0 | 2.8 | % | ec-spring |
+| European Commission | 2020-05 | event | unemployment rate | EU | 2021 | 6.2 | 7.9 | 1.7 | % | ec-spring |
+| European Commission | 2020-05 | event | unemployment rate | DE | 2020 | 3.4 | 4.0 | 0.6 | % | ec-spring |
+| European Commission | 2020-05 | event | unemployment rate | ES | 2020 | 13.3 | 18.9 | 5.6 | % | ec-spring |
+| European Commission | 2020-05 | event | unemployment rate | IT | 2020 | 10.0 | 11.8 | 1.8 | % | ec-spring |
+| European Commission | 2020-05 | event | unemployment rate | US | 2020 | 3.7 | 9.2 | 5.5 | % | ec-spring |
+| European Commission | 2020-05 | event | rise of consumer prices | EURO | 2020 | 1.3 | 0.2 | -1.1 | % | ec-winter, ec-spring |
+| European Commission | 2020-05 | event | rise of consumer prices | EURO | 2021 | 1.4 | 1.1 | -0.3 | % | ec-winter, ec-spring |
+| European Commission | 2020-05 | event | rise of consumer prices | EU | 2020 | 1.5 | 0.6 | -0.9 | % | ec-winter, ec-spring |
 
 ## Sources
 

@@ -30,14 +30,14 @@ Russia had supplied 52% of the gas Germany imported, in 2022 it was 22%.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bachmann, Baqaee, Bayer, Kuhn, Moll and others | 2022-03 | event | GDP | first year |  |  | -3 to -0.5 | % | note |
-| Deutsche Bundesbank | 2022-04 | event | GDP | first year |  |  | -5.1 | % | note |
-| three IMF studies, upper end | 2022-07 | event | GDP | first year |  |  | -3 | % | note |
-| IMK, a union-funded institute | 2022 | event | GDP | first year |  |  | -6 | % | note |
-| Krebs, paid for by the union federation | 2022 | event | GDP | first year |  |  | -12 to -8 | % | note |
-| Prognos, paid for by a business association | 2022 | event | GDP | first year |  |  | -12.7 | % | note |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bachmann, Baqaee, Bayer, Kuhn, Moll and others | 2022-03 | event | GDP | DE | first year |  |  | -3 to -0.5 | % | note |
+| Deutsche Bundesbank | 2022-04 | event | GDP | DE | first year |  |  | -5.1 | % | note |
+| three IMF studies, upper end | 2022-07 | event | GDP | DE | first year |  |  | -3 | % | note |
+| IMK, a union-funded institute | 2022 | event | GDP | DE | first year |  |  | -6 | % | note |
+| Krebs, paid for by the union federation | 2022 | event | GDP | DE | first year |  |  | -12 to -8 | % | note |
+| Prognos, paid for by a business association | 2022 | event | GDP | DE | first year |  |  | -12.7 | % | note |
 
 ## Sources
 

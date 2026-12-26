@@ -33,11 +33,11 @@ abstention [vote].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2026-04-14 | draft | revenue from the energy tax | 2026 |  |  | -1.45 | billion euros | draft |
-| finance committee | 2026-04-22 | law | revenue from the energy tax | 2026 |  |  | -1.45 | billion euros | committee |
-| governing parties, in the draft | 2026-04-14 | draft | relief for users if the cut is passed on in full | May and June 2026 |  |  | 1.6 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2026-04-14 | draft | revenue from the energy tax | DE | 2026 |  |  | -1.45 | billion euros | draft |
+| finance committee | 2026-04-22 | law | revenue from the energy tax | DE | 2026 |  |  | -1.45 | billion euros | committee |
+| governing parties, in the draft | 2026-04-14 | draft | relief for users if the cut is passed on in full | DE | May and June 2026 |  |  | 1.6 | billion euros | draft |
 
 ## Sources
 

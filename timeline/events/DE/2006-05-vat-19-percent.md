@@ -32,11 +32,11 @@ contributions. The reduced rate stayed. The law was passed seven months before t
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2006-03-17 | draft | budgets of federation, states and municipalities, whole package | 2007 |  |  | 18.417 | billion euros | draft |
-| government, in the draft | 2006-03-17 | draft | budgets of federation, states and municipalities, whole package | 2008 |  |  | 22.062 | billion euros | draft |
-| government, in the draft | 2006-03-17 | draft | budgets of federation, states and municipalities, whole package | 2009 |  |  | 22.433 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2006-03-17 | draft | budgets of federation, states and municipalities, whole package | DE | 2007 |  |  | 18.417 | billion euros | draft |
+| government, in the draft | 2006-03-17 | draft | budgets of federation, states and municipalities, whole package | DE | 2008 |  |  | 22.062 | billion euros | draft |
+| government, in the draft | 2006-03-17 | draft | budgets of federation, states and municipalities, whole package | DE | 2009 |  |  | 22.433 | billion euros | draft |
 
 ## Sources
 

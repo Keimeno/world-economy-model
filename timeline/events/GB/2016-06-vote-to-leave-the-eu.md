@@ -25,26 +25,26 @@ was open. The forecast of the Bank of England of August rests on a pound about 1
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bank of England | 2016-08 | event | growth of real GDP, United Kingdom | 2017 | 2.3 | 0.8 | -1.5 | % | bank |
-| Bank of England | 2016-08 | event | growth of real GDP, United Kingdom | 2018 | 2.3 | 1.8 | -0.5 | % | bank |
-| Bank of England | 2016-08 | event | unemployment rate, United Kingdom | 3rd quarter 2017 | 4.9 | 5.4 | 0.5 | % | bank |
-| Bank of England | 2016-08 | event | unemployment rate, United Kingdom | 3rd quarter 2018 | 4.9 | 5.6 | 0.7 | % | bank |
-| Bank of England | 2016-08 | event | rise of consumer prices, United Kingdom | 3rd quarter 2017, against a year before | 1.5 | 1.9 | 0.4 | % | bank |
-| Bank of England | 2016-08 | event | rise of consumer prices, United Kingdom | 3rd quarter 2018, against a year before | 2.1 | 2.4 | 0.3 | % | bank |
-| Bank of England | 2016-08 | event | growth of business investment, United Kingdom | 2017 | 7.25 | -2 | -9.25 | % | bank |
-| Bank of England | 2016-08 | event | growth of housing investment, United Kingdom | 2017 | 5.25 | -4.75 | -10.00 | % | bank |
-| British Treasury, central case | 2016-05 | event | level of real GDP, United Kingdom | after two years |  |  | -3.6 | % | treasury |
-| British Treasury, severe case | 2016-05 | event | level of real GDP, United Kingdom | after two years |  |  | -6.0 | % | treasury |
-| British Treasury, central case | 2016-05 | event | unemployment rate, United Kingdom | largest effect within two years |  |  | 1.6 | percentage points | treasury |
-| British Treasury, central case | 2016-05 | event | unemployed people, United Kingdom | largest effect within two years |  |  | 520000 | people | treasury |
-| British Treasury, central case | 2016-05 | event | rise of consumer prices, United Kingdom | largest effect within two years |  |  | 2.3 | percentage points | treasury |
-| British Treasury, central case | 2016-05 | event | value of the pound against other currencies | largest effect within two years |  |  | -12 | % | treasury |
-| British Treasury, central case | 2016-05 | event | average pay after inflation, United Kingdom | largest effect within two years |  |  | -2.8 | % | treasury |
-| British Treasury, central case | 2016-05 | event | house prices, United Kingdom | largest effect within two years |  |  | -10 | % | treasury |
-| British Treasury, central case | 2016-05 | event | government borrowing, United Kingdom | budget year 2017-18 |  |  | 24 | billion pounds | treasury |
-| European Central Bank staff | 2016-09 | event | foreign demand for goods from the euro area | 2016 to 2018 together |  |  | -1.3 | percentage points | ecb |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bank of England | 2016-08 | event | growth of real GDP | GB | 2017 | 2.3 | 0.8 | -1.5 | % | bank |
+| Bank of England | 2016-08 | event | growth of real GDP | GB | 2018 | 2.3 | 1.8 | -0.5 | % | bank |
+| Bank of England | 2016-08 | event | unemployment rate | GB | 3rd quarter 2017 | 4.9 | 5.4 | 0.5 | % | bank |
+| Bank of England | 2016-08 | event | unemployment rate | GB | 3rd quarter 2018 | 4.9 | 5.6 | 0.7 | % | bank |
+| Bank of England | 2016-08 | event | rise of consumer prices | GB | 3rd quarter 2017, against a year before | 1.5 | 1.9 | 0.4 | % | bank |
+| Bank of England | 2016-08 | event | rise of consumer prices | GB | 3rd quarter 2018, against a year before | 2.1 | 2.4 | 0.3 | % | bank |
+| Bank of England | 2016-08 | event | growth of business investment | GB | 2017 | 7.25 | -2 | -9.25 | % | bank |
+| Bank of England | 2016-08 | event | growth of housing investment | GB | 2017 | 5.25 | -4.75 | -10.00 | % | bank |
+| British Treasury, central case | 2016-05 | event | level of real GDP | GB | after two years |  |  | -3.6 | % | treasury |
+| British Treasury, severe case | 2016-05 | event | level of real GDP | GB | after two years |  |  | -6.0 | % | treasury |
+| British Treasury, central case | 2016-05 | event | unemployment rate | GB | largest effect within two years |  |  | 1.6 | percentage points | treasury |
+| British Treasury, central case | 2016-05 | event | unemployed people | GB | largest effect within two years |  |  | 520000 | people | treasury |
+| British Treasury, central case | 2016-05 | event | rise of consumer prices | GB | largest effect within two years |  |  | 2.3 | percentage points | treasury |
+| British Treasury, central case | 2016-05 | event | value of the pound against other currencies | GB | largest effect within two years |  |  | -12 | % | treasury |
+| British Treasury, central case | 2016-05 | event | average pay after inflation | GB | largest effect within two years |  |  | -2.8 | % | treasury |
+| British Treasury, central case | 2016-05 | event | house prices | GB | largest effect within two years |  |  | -10 | % | treasury |
+| British Treasury, central case | 2016-05 | event | government borrowing | GB | budget year 2017-18 |  |  | 24 | billion pounds | treasury |
+| European Central Bank staff | 2016-09 | event | foreign demand for goods from the euro area | EURO | 2016 to 2018 together |  |  | -1.3 | percentage points | ecb |
 
 ## Sources
 

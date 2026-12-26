@@ -35,13 +35,13 @@ by large firms counted only in part. From 2009 savers paid a flat 25% on interes
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2007-03-27 | draft | tax revenue, all levels | full year |  |  | -5.015 | billion euros | draft |
-| governing parties, in the draft | 2007-03-27 | draft | tax revenue, all levels | 2008 |  |  | -6.470 | billion euros | draft |
-| governing parties, in the draft | 2007-03-27 | draft | tax revenue, all levels | 2010 |  |  | -6.805 | billion euros | draft |
-| governing parties, in the draft | 2007-03-27 | draft | tax revenue, all levels | 2012 |  |  | -3.550 | billion euros | draft |
-| governing parties, in the draft | 2007-03-27 | draft | tax on kept company profits, local multiplier 400% | 2008 | 38.65 | 29.83 | -8.82 | % of profit | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2007-03-27 | draft | tax revenue, all levels | DE | full year |  |  | -5.015 | billion euros | draft |
+| governing parties, in the draft | 2007-03-27 | draft | tax revenue, all levels | DE | 2008 |  |  | -6.470 | billion euros | draft |
+| governing parties, in the draft | 2007-03-27 | draft | tax revenue, all levels | DE | 2010 |  |  | -6.805 | billion euros | draft |
+| governing parties, in the draft | 2007-03-27 | draft | tax revenue, all levels | DE | 2012 |  |  | -3.550 | billion euros | draft |
+| governing parties, in the draft | 2007-03-27 | draft | tax on kept company profits, local multiplier 400% | DE | 2008 | 38.65 | 29.83 | -8.82 | % of profit | draft |
 
 ## Sources
 

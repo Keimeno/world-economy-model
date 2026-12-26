@@ -36,16 +36,16 @@ with 3 abstentions.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 1990-08-31 | law | extra revenue of federal government, states and municipalities | 1991 |  |  | 35 | billion DM | treaty |
-| governing parties, in the draft | 1990-08-31 | law | extra spending of federal government, states and municipalities | 1991 |  |  | 20 | billion DM | treaty |
-| governing parties, in the draft | 1990-08-31 | law | extra revenue of federal government, states and municipalities | 1992 |  |  | 29 | billion DM | treaty |
-| governing parties, in the draft | 1990-08-31 | law | extra spending of federal government, states and municipalities | 1992 |  |  | 15 | billion DM | treaty |
-| governing parties, in the draft | 1990-08-31 | law | extra revenue of federal government, states and municipalities | 1993 |  |  | 20 | billion DM | treaty |
-| governing parties, in the draft | 1990-08-31 | law | extra spending of federal government, states and municipalities | 1993 |  |  | 13 | billion DM | treaty |
-| governing parties, in the draft | 1990-08-31 | law | extra revenue of federal government, states and municipalities | 1994 |  |  | 10 | billion DM | treaty |
-| governing parties, in the draft | 1990-08-31 | law | extra spending of federal government, states and municipalities | 1994 |  |  | 11 | billion DM | treaty |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 1990-08-31 | law | extra revenue of federal government, states and municipalities | DE-EAST | 1991 |  |  | 35 | billion DM | treaty |
+| governing parties, in the draft | 1990-08-31 | law | extra spending of federal government, states and municipalities | DE-EAST | 1991 |  |  | 20 | billion DM | treaty |
+| governing parties, in the draft | 1990-08-31 | law | extra revenue of federal government, states and municipalities | DE-EAST | 1992 |  |  | 29 | billion DM | treaty |
+| governing parties, in the draft | 1990-08-31 | law | extra spending of federal government, states and municipalities | DE-EAST | 1992 |  |  | 15 | billion DM | treaty |
+| governing parties, in the draft | 1990-08-31 | law | extra revenue of federal government, states and municipalities | DE-EAST | 1993 |  |  | 20 | billion DM | treaty |
+| governing parties, in the draft | 1990-08-31 | law | extra spending of federal government, states and municipalities | DE-EAST | 1993 |  |  | 13 | billion DM | treaty |
+| governing parties, in the draft | 1990-08-31 | law | extra revenue of federal government, states and municipalities | DE-EAST | 1994 |  |  | 10 | billion DM | treaty |
+| governing parties, in the draft | 1990-08-31 | law | extra spending of federal government, states and municipalities | DE-EAST | 1994 |  |  | 11 | billion DM | treaty |
 
 ## Sources
 

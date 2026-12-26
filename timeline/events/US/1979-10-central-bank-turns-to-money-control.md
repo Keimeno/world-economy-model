@@ -32,16 +32,16 @@ deposits and borrowings of banks. The committee and the board both decided witho
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the US central bank | 1979-10-12 | event | growth of real GNP, United States | 1980 | -0.7 | -1.2 | -0.5 | % | fed-sep, fed-oct, fed-nov |
-| staff of the US central bank | 1979-10-12 | event | growth of real GNP, United States | 4th quarter 1979 to 4th quarter 1980 | 0.2 | -0.4 | -0.6 | % | fed-sep, fed-oct, fed-nov |
-| staff of the US central bank | 1979-10-12 | event | rise of the price index for business output, United States | 1980 | 9.5 | 9.6 | 0.1 | % | fed-sep, fed-oct, fed-nov |
-| staff of the US central bank | 1979-10-12 | event | unemployment rate, United States | 1980 | 7.8 | 7.9 | 0.1 | % | fed-sep, fed-oct, fed-nov |
-| staff of the US central bank | 1979-10-12 | event | unemployment rate, United States | 4th quarter 1980 | 8.1 | 8.3 | 0.2 | % | fed-sep, fed-oct, fed-nov |
-| staff of the US central bank | 1979-11-14 | event | growth of real GNP, United States | 1980 | -0.7 | -1.7 | -1.0 | % | fed-sep, fed-nov |
-| staff of the US central bank | 1979-11-14 | event | rise of the price index for business output, United States | 1980 | 9.5 | 9.9 | 0.4 | % | fed-sep, fed-nov |
-| staff of the US central bank | 1979-11-14 | event | unemployment rate, United States | 4th quarter 1980 | 8.1 | 8.4 | 0.3 | % | fed-sep, fed-nov |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the US central bank | 1979-10-12 | event | growth of real GNP | US | 1980 | -0.7 | -1.2 | -0.5 | % | fed-sep, fed-oct, fed-nov |
+| staff of the US central bank | 1979-10-12 | event | growth of real GNP | US | 4th quarter 1979 to 4th quarter 1980 | 0.2 | -0.4 | -0.6 | % | fed-sep, fed-oct, fed-nov |
+| staff of the US central bank | 1979-10-12 | event | rise of the price index for business output | US | 1980 | 9.5 | 9.6 | 0.1 | % | fed-sep, fed-oct, fed-nov |
+| staff of the US central bank | 1979-10-12 | event | unemployment rate | US | 1980 | 7.8 | 7.9 | 0.1 | % | fed-sep, fed-oct, fed-nov |
+| staff of the US central bank | 1979-10-12 | event | unemployment rate | US | 4th quarter 1980 | 8.1 | 8.3 | 0.2 | % | fed-sep, fed-oct, fed-nov |
+| staff of the US central bank | 1979-11-14 | event | growth of real GNP | US | 1980 | -0.7 | -1.7 | -1.0 | % | fed-sep, fed-nov |
+| staff of the US central bank | 1979-11-14 | event | rise of the price index for business output | US | 1980 | 9.5 | 9.9 | 0.4 | % | fed-sep, fed-nov |
+| staff of the US central bank | 1979-11-14 | event | unemployment rate | US | 4th quarter 1980 | 8.1 | 8.4 | 0.3 | % | fed-sep, fed-nov |
 
 ## Sources
 

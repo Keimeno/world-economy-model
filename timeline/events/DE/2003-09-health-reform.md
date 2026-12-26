@@ -34,13 +34,13 @@ Greens brought in the draft together; the Bundestag voted 517 to 54, with 3 abst
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | burden on the health insurers, all measures | 2004 |  |  | -10 | billion euros | draft |
-| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | burden on the health insurers, because patients pay more themselves | 2004 |  |  | -3.2 | billion euros | draft |
-| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | burden on the health insurers, all measures | 2007 |  |  | -15 to -14 | billion euros | draft |
-| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | general contribution rate, because members alone pay for false teeth | from 2005 |  |  | -0.35 | points of pay | draft |
-| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | general contribution rate, because of an extra rate for members alone | from 2006 |  |  | -0.5 | points of pay | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | burden on the health insurers, all measures | DE | 2004 |  |  | -10 | billion euros | draft |
+| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | burden on the health insurers, because patients pay more themselves | DE | 2004 |  |  | -3.2 | billion euros | draft |
+| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | burden on the health insurers, all measures | DE | 2007 |  |  | -15 to -14 | billion euros | draft |
+| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | general contribution rate, because members alone pay for false teeth | DE | from 2005 |  |  | -0.35 | points of pay | draft |
+| SPD, CDU/CSU and Greens, in the draft | 2003-09-08 | draft | general contribution rate, because of an extra rate for members alone | DE | from 2006 |  |  | -0.5 | points of pay | draft |
 
 ## Sources
 

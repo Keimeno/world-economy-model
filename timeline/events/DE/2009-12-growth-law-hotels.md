@@ -34,13 +34,13 @@ time. The draft gave the crisis as the reason.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels | full year |  |  | -8.482 | billion euros | draft |
-| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels | 2010 |  |  | -6.092 | billion euros | draft |
-| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels | 2012 |  |  | -8.972 | billion euros | draft |
-| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels, hotel nights alone | 2010 |  |  | -0.805 | billion euros | draft |
-| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels, hotel nights alone | 2011 |  |  | -0.950 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels | DE | full year |  |  | -8.482 | billion euros | draft |
+| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels | DE | 2010 |  |  | -6.092 | billion euros | draft |
+| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels | DE | 2012 |  |  | -8.972 | billion euros | draft |
+| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels, hotel nights alone | DE | 2010 |  |  | -0.805 | billion euros | draft |
+| governing parties, in the draft | 2009-11-09 | draft | tax revenue, all levels, hotel nights alone | DE | 2011 |  |  | -0.950 | billion euros | draft |
 
 ## Sources
 

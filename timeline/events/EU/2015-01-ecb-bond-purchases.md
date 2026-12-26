@@ -33,14 +33,14 @@ left. Of the additional purchases 20 percent carry a risk shared by all central 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| European Central Bank staff, with the purchases | 2015-03-05 | event | growth of real GDP in the euro area | 2015 |  | 1.5 |  | % | march |
-| European Central Bank staff, with the purchases | 2015-03-05 | event | growth of real GDP in the euro area | 2016 |  | 1.9 |  | % | march |
-| European Central Bank staff, with the purchases | 2015-03-05 | event | growth of real GDP in the euro area | 2017 |  | 2.1 |  | % | march |
-| European Central Bank staff, with the purchases | 2015-03-05 | event | rise of consumer prices in the euro area | 2015 |  | 0.0 |  | % | march |
-| European Central Bank staff, with the purchases | 2015-03-05 | event | rise of consumer prices in the euro area | 2016 |  | 1.5 |  | % | march |
-| European Central Bank staff, with the purchases | 2015-03-05 | event | rise of consumer prices in the euro area | 2017 |  | 1.8 |  | % | march |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| European Central Bank staff, with the purchases | 2015-03-05 | event | growth of real GDP in the euro area | EURO | 2015 |  | 1.5 |  | % | march |
+| European Central Bank staff, with the purchases | 2015-03-05 | event | growth of real GDP in the euro area | EURO | 2016 |  | 1.9 |  | % | march |
+| European Central Bank staff, with the purchases | 2015-03-05 | event | growth of real GDP in the euro area | EURO | 2017 |  | 2.1 |  | % | march |
+| European Central Bank staff, with the purchases | 2015-03-05 | event | rise of consumer prices in the euro area | EURO | 2015 |  | 0.0 |  | % | march |
+| European Central Bank staff, with the purchases | 2015-03-05 | event | rise of consumer prices in the euro area | EURO | 2016 |  | 1.5 |  | % | march |
+| European Central Bank staff, with the purchases | 2015-03-05 | event | rise of consumer prices in the euro area | EURO | 2017 |  | 1.8 |  | % | march |
 
 ## Sources
 

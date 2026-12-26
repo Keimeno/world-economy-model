@@ -32,15 +32,15 @@ Representatives agreed by 246 to 183, with one member present but not voting [vo
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Romer and Bernstein, advisers of the incoming president | 2009-01 | similar plan | unemployment rate, United States | 4th quarter 2010 | 8.8 | 7.0 | -1.8 | % | advisers |
-| Romer and Bernstein, advisers of the incoming president | 2009-01 | similar plan | jobs, United States | 4th quarter 2010 | 133876000 | 137550000 | 3675000 | jobs | advisers |
-| Romer and Bernstein, advisers of the incoming president | 2009-01 | similar plan | real GDP, United States | 4th quarter 2010 |  |  | 3.7 | % | advisers |
-| staff of the US central bank | 2009-03-12 | law | growth of real GDP, United States | whole year 2009 |  |  | 1.1 | percentage points | fed-mar |
-| staff of the US central bank | 2009-03-12 | law | growth of real GDP, United States | 2010 |  |  | 0.8 | percentage points | fed-mar |
-| staff of the US central bank | 2008-12-10 | similar plan | growth of real GDP, United States, package of 500 billion dollars and help against foreclosures | 2009 |  |  | 1 | percentage points | fed-dec |
-| staff of the US central bank | 2008-12-10 | similar plan | growth of real GDP, United States, package of 500 billion dollars and help against foreclosures | 2010 |  |  | 0.5 | percentage points | fed-dec |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Romer and Bernstein, advisers of the incoming president | 2009-01 | similar plan | unemployment rate | US | 4th quarter 2010 | 8.8 | 7.0 | -1.8 | % | advisers |
+| Romer and Bernstein, advisers of the incoming president | 2009-01 | similar plan | jobs | US | 4th quarter 2010 | 133876000 | 137550000 | 3675000 | jobs | advisers |
+| Romer and Bernstein, advisers of the incoming president | 2009-01 | similar plan | real GDP | US | 4th quarter 2010 |  |  | 3.7 | % | advisers |
+| staff of the US central bank | 2009-03-12 | law | growth of real GDP | US | 2009 |  |  | 1.1 | percentage points | fed-mar |
+| staff of the US central bank | 2009-03-12 | law | growth of real GDP | US | 2010 |  |  | 0.8 | percentage points | fed-mar |
+| staff of the US central bank | 2008-12-10 | similar plan | growth of real GDP, package of 500 billion dollars and help against foreclosures | US | 2009 |  |  | 1 | percentage points | fed-dec |
+| staff of the US central bank | 2008-12-10 | similar plan | growth of real GDP, package of 500 billion dollars and help against foreclosures | US | 2010 |  |  | 0.5 | percentage points | fed-dec |
 
 ## Sources
 

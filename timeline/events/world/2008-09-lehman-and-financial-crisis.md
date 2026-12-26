@@ -26,27 +26,27 @@ government bonds [fed-oct].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the US central bank | 2008-10-22 | event | growth of real GDP, United States | 2009 | 1.7 | -0.5 | -2.2 | % | fed-oct |
-| staff of the US central bank | 2008-10-22 | event | growth of real GDP, United States | 2010 | 2.5 | 1.5 | -1.0 | % | fed-oct |
-| staff of the US central bank | 2008-10-22 | event | growth of real GDP, United States | 4th quarter 2008, annual rate | 1.1 | -1.3 | -2.4 | % | fed-oct |
-| staff of the US central bank | 2008-10-22 | event | rise of prices paid by consumers (PCE), United States | 2009 | 2.5 | 1.3 | -1.2 | % | fed-oct |
-| staff of the US central bank | 2008-10-22 | event | unemployment rate, United States | 2009 | 6.2 | 7.0 | 0.8 | % | fed-oct |
-| staff of the US central bank | 2008-10-22 | event | unemployment rate, United States | 2010 | 5.9 | 7.3 | 1.4 | % | fed-oct |
-| European Commission | 2008-10-23 | event | growth of real GDP, euro area | 2009 | 1.6 | 0.1 | -1.5 | % | ec-spring, ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, European Union | 2009 | 1.8 | 0.2 | -1.6 | % | ec-spring, ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, Germany | 2009 | 1.5 | 0.0 | -1.5 | % | ec-spring, ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, France | 2009 | 1.4 | 0.0 | -1.4 | % | ec-spring, ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, Italy | 2009 | 0.8 | 0.0 | -0.8 | % | ec-spring, ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, Spain | 2009 | 1.8 | -0.2 | -2.0 | % | ec-spring, ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, United Kingdom | 2009 | 1.6 | -1.0 | -2.6 | % | ec-spring, ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, United States | 2009 | 0.7 | -0.5 | -1.2 | % | ec-spring, ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, Japan | 2009 | 1.1 | -0.4 | -1.5 | % | ec-spring, ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, China | 2009 |  | 7.9 | -1.2 | % | ec-autumn |
-| European Commission | 2008-10-23 | event | growth of real GDP, whole world | 2009 |  | 2.3 | -1.3 | % | ec-autumn |
-| European Commission | 2008-10-23 | event | unemployment rate, euro area | 2009 |  | 8.4 | 1.1 | % | ec-autumn |
-| European Commission | 2008-10-23 | event | rise of consumer prices, euro area | 2009 |  | 2.2 | 0 | % | ec-autumn |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the US central bank | 2008-10-22 | event | growth of real GDP | US | 2009 | 1.7 | -0.5 | -2.2 | % | fed-oct |
+| staff of the US central bank | 2008-10-22 | event | growth of real GDP | US | 2010 | 2.5 | 1.5 | -1.0 | % | fed-oct |
+| staff of the US central bank | 2008-10-22 | event | growth of real GDP | US | 4th quarter 2008, annual rate | 1.1 | -1.3 | -2.4 | % | fed-oct |
+| staff of the US central bank | 2008-10-22 | event | rise of prices paid by consumers (PCE) | US | 2009 | 2.5 | 1.3 | -1.2 | % | fed-oct |
+| staff of the US central bank | 2008-10-22 | event | unemployment rate | US | 2009 | 6.2 | 7.0 | 0.8 | % | fed-oct |
+| staff of the US central bank | 2008-10-22 | event | unemployment rate | US | 2010 | 5.9 | 7.3 | 1.4 | % | fed-oct |
+| European Commission | 2008-10-23 | event | growth of real GDP | EURO | 2009 | 1.6 | 0.1 | -1.5 | % | ec-spring, ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | EU | 2009 | 1.8 | 0.2 | -1.6 | % | ec-spring, ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | DE | 2009 | 1.5 | 0.0 | -1.5 | % | ec-spring, ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | FR | 2009 | 1.4 | 0.0 | -1.4 | % | ec-spring, ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | IT | 2009 | 0.8 | 0.0 | -0.8 | % | ec-spring, ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | ES | 2009 | 1.8 | -0.2 | -2.0 | % | ec-spring, ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | GB | 2009 | 1.6 | -1.0 | -2.6 | % | ec-spring, ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | US | 2009 | 0.7 | -0.5 | -1.2 | % | ec-spring, ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | JP | 2009 | 1.1 | -0.4 | -1.5 | % | ec-spring, ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | CN | 2009 |  | 7.9 | -1.2 | % | ec-autumn |
+| European Commission | 2008-10-23 | event | growth of real GDP | world | 2009 |  | 2.3 | -1.3 | % | ec-autumn |
+| European Commission | 2008-10-23 | event | unemployment rate | EURO | 2009 |  | 8.4 | 1.1 | % | ec-autumn |
+| European Commission | 2008-10-23 | event | rise of consumer prices | EURO | 2009 |  | 2.2 | 0 | % | ec-autumn |
 
 ## Sources
 

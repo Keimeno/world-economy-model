@@ -37,13 +37,13 @@ for 1999, and child benefit for the first and second child rose to 250 DM.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| finance committee | 1999-03-02 | law | tax revenue, all levels, with the two first laws of 1998 | 1999 |  |  | 0.004 | billion DM | committee |
-| finance committee | 1999-03-02 | law | tax revenue, all levels, with the two first laws of 1998 | 2000 |  |  | -2.080 | billion DM | committee |
-| finance committee | 1999-03-02 | law | tax revenue, all levels, with the two first laws of 1998 | 2001 |  |  | -0.594 | billion DM | committee |
-| finance committee | 1999-03-02 | law | tax revenue, all levels, with the two first laws of 1998 | 2002 |  |  | -20.510 | billion DM | committee |
-| governing parties, in the draft | 1998-11-09 | draft | tax revenue, all levels | 2002 |  |  | -15.283 | billion DM | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| finance committee | 1999-03-02 | law | tax revenue, all levels, with the two first laws of 1998 | DE | 1999 |  |  | 0.004 | billion DM | committee |
+| finance committee | 1999-03-02 | law | tax revenue, all levels, with the two first laws of 1998 | DE | 2000 |  |  | -2.080 | billion DM | committee |
+| finance committee | 1999-03-02 | law | tax revenue, all levels, with the two first laws of 1998 | DE | 2001 |  |  | -0.594 | billion DM | committee |
+| finance committee | 1999-03-02 | law | tax revenue, all levels, with the two first laws of 1998 | DE | 2002 |  |  | -20.510 | billion DM | committee |
+| governing parties, in the draft | 1998-11-09 | draft | tax revenue, all levels | DE | 2002 |  |  | -15.283 | billion DM | draft |
 
 ## Sources
 

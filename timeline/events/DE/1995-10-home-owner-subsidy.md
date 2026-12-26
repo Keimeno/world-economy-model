@@ -33,12 +33,12 @@ high incomes. For a new home it was 5% of the cost, at most 5,000 DM a year, for
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 1995-09-04 | draft | public budgets, all levels | 1996 |  |  | 478 | million DM | draft |
-| government, in the draft | 1995-09-04 | draft | public budgets, all levels | 1999 |  |  | 1145 | million DM | draft |
-| finance committee | 1995-10-26 | law | public budgets, all levels | 1996 |  |  | 754 | million DM | committee |
-| finance committee | 1995-10-26 | law | public budgets, all levels | 1999 |  |  | 1100 | million DM | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 1995-09-04 | draft | public budgets, all levels | DE | 1996 |  |  | 478 | million DM | draft |
+| government, in the draft | 1995-09-04 | draft | public budgets, all levels | DE | 1999 |  |  | 1145 | million DM | draft |
+| finance committee | 1995-10-26 | law | public budgets, all levels | DE | 1996 |  |  | 754 | million DM | committee |
+| finance committee | 1995-10-26 | law | public budgets, all levels | DE | 1999 |  |  | 1100 | million DM | committee |
 
 ## Sources
 

@@ -35,19 +35,19 @@ smaller rises. The Bundestag voted 408 to 169, with 4 abstentions.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate | 2015 | 19.9 | 19.2 | -0.7 | % of pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate | 2020 | 20.7 | 20.0 | -0.7 | % of pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate | 2030 | 22.9 | 21.9 | -1.0 | % of pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, higher age alone | 2015 |  |  | -0.1 | % of pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, higher age alone | 2020 |  |  | -0.2 | % of pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, higher age alone | 2030 |  |  | -0.5 | % of pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, prevented cuts made up for alone | 2015 |  |  | -0.5 | % of pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, prevented cuts made up for alone | 2020 |  |  | -0.5 | % of pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, prevented cuts made up for alone | 2030 |  |  | -0.6 | % of pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension level before tax | 2020 |  | 46.6 |  | % of average pay | draft |
-| governing parties, in the draft | 2006-12-12 | draft | pension level before tax | 2030 |  | 43.5 |  | % of average pay | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate | DE | 2015 | 19.9 | 19.2 | -0.7 | % of pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate | DE | 2020 | 20.7 | 20.0 | -0.7 | % of pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate | DE | 2030 | 22.9 | 21.9 | -1.0 | % of pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, higher age alone | DE | 2015 |  |  | -0.1 | % of pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, higher age alone | DE | 2020 |  |  | -0.2 | % of pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, higher age alone | DE | 2030 |  |  | -0.5 | % of pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, prevented cuts made up for alone | DE | 2015 |  |  | -0.5 | % of pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, prevented cuts made up for alone | DE | 2020 |  |  | -0.5 | % of pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension contribution rate, prevented cuts made up for alone | DE | 2030 |  |  | -0.6 | % of pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension level before tax | DE | 2020 |  | 46.6 |  | % of average pay | draft |
+| governing parties, in the draft | 2006-12-12 | draft | pension level before tax | DE | 2030 |  | 43.5 |  | % of average pay | draft |
 
 ## Sources
 

@@ -33,13 +33,13 @@ left out new fixed-term staff. The Bundestag accepted the result of the mediatio
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2003-06-24 | draft | spending on unemployment benefit, with contributions | 2006 |  |  | -0.2 | billion euros | draft |
-| governing parties, in the draft | 2003-06-24 | draft | spending on unemployment benefit, with contributions | 2007 |  |  | -2.5 | billion euros | draft |
-| governing parties, in the draft | 2003-06-24 | draft | spending on unemployment benefit, with contributions | from 2008 |  |  | -3.9 | billion euros a year | draft |
-| governing parties, in the draft | 2003-06-24 | draft | the same after more aid for the long-term unemployed | 2007 |  |  | -1.4 | billion euros | draft |
-| governing parties, in the draft | 2003-06-24 | draft | the same after more aid for the long-term unemployed | from 2008 |  |  | -2.2 | billion euros a year | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2003-06-24 | draft | spending on unemployment benefit, with contributions | DE | 2006 |  |  | -0.2 | billion euros | draft |
+| governing parties, in the draft | 2003-06-24 | draft | spending on unemployment benefit, with contributions | DE | 2007 |  |  | -2.5 | billion euros | draft |
+| governing parties, in the draft | 2003-06-24 | draft | spending on unemployment benefit, with contributions | DE | from 2008 |  |  | -3.9 | billion euros a year | draft |
+| governing parties, in the draft | 2003-06-24 | draft | the same after more aid for the long-term unemployed | DE | 2007 |  |  | -1.4 | billion euros | draft |
+| governing parties, in the draft | 2003-06-24 | draft | the same after more aid for the long-term unemployed | DE | from 2008 |  |  | -2.2 | billion euros a year | draft |
 
 ## Sources
 

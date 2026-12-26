@@ -13,6 +13,7 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: [us-tariffs-2018]
+followed_until: 2018-12-31
 status: checked
 checked: 2026-12-25
 ---
@@ -36,12 +37,12 @@ billion dollars of imports a year [list1]. A second list covers 16 billion. In S
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Trade Partnership, a US consulting firm | 2018-06 | law | real GDP, United States, metal tariffs with quotas and foreign answers | first one to three years |  |  | -0.2 | % | partner |
-| Trade Partnership, a US consulting firm | 2018-06 | law | jobs in all industries, United States, metal tariffs with quotas and foreign answers | first one to three years |  |  | -402445 | jobs | partner |
-| Trade Partnership, a US consulting firm | 2018-06 | law | jobs in steel and aluminium, United States | first one to three years |  |  | 26280 | jobs | partner |
-| staff of the US central bank, at most | 2018-09-14 | law | prices of imports including tariffs, United States, yearly rate | second half of 2018 |  |  | 1 | percentage points | fed-sep |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Trade Partnership, a US consulting firm | 2018-06 | law | real GDP, metal tariffs with quotas and foreign answers | US | first one to three years |  |  | -0.2 | % | partner |
+| Trade Partnership, a US consulting firm | 2018-06 | law | jobs in all industries, metal tariffs with quotas and foreign answers | US | first one to three years |  |  | -402445 | jobs | partner |
+| Trade Partnership, a US consulting firm | 2018-06 | law | jobs in steel and aluminium | US | first one to three years |  |  | 26280 | jobs | partner |
+| staff of the US central bank, at most | 2018-09-14 | law | prices of imports including tariffs, yearly rate | US | second half of 2018 |  |  | 1 | percentage points | fed-sep |
 
 ## Sources
 

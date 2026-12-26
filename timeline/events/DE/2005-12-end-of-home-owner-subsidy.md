@@ -33,12 +33,12 @@ budgets, a good supply of housing, and research on people who would have bought 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2005-11-29 | law | tax revenue, all levels | 2006 |  |  | 223 | million euros | draft |
-| governing parties, in the draft | 2005-11-29 | law | tax revenue, all levels | 2007 |  |  | 1488 | million euros | draft |
-| governing parties, in the draft | 2005-11-29 | law | tax revenue, all levels | 2010 |  |  | 3713 | million euros | draft |
-| governing parties, in the draft | 2005-11-29 | law | tax revenue, all levels | 2013 |  |  | 5893 | million euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2005-11-29 | law | tax revenue, all levels | DE | 2006 |  |  | 223 | million euros | draft |
+| governing parties, in the draft | 2005-11-29 | law | tax revenue, all levels | DE | 2007 |  |  | 1488 | million euros | draft |
+| governing parties, in the draft | 2005-11-29 | law | tax revenue, all levels | DE | 2010 |  |  | 3713 | million euros | draft |
+| governing parties, in the draft | 2005-11-29 | law | tax revenue, all levels | DE | 2013 |  |  | 5893 | million euros | draft |
 
 ## Sources
 

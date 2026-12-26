@@ -32,11 +32,11 @@ Greens and FDP voted for the law, AfD and the Left abstained.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2022-10-12 | draft | contributions, for every 1,000 people who work more | from 2023 |  |  | 7 | million euros a year | draft |
-| government, in the draft | 2022-10-12 | draft | pension spending, for every 1,000 people who retire earlier | from 2023 |  |  | 15 | million euros a year | draft |
-| government, in the draft | 2022-10-12 | draft | pension spending, higher limits for people too ill to work | from 2023 |  |  | 50 | million euros a year | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2022-10-12 | draft | contributions, for every 1,000 people who work more | DE | from 2023 |  |  | 7 | million euros a year | draft |
+| government, in the draft | 2022-10-12 | draft | pension spending, for every 1,000 people who retire earlier | DE | from 2023 |  |  | 15 | million euros a year | draft |
+| government, in the draft | 2022-10-12 | draft | pension spending, higher limits for people too ill to work | DE | from 2023 |  |  | 50 | million euros a year | draft |
 
 ## Sources
 

@@ -33,9 +33,9 @@ abstentions, as announced [vote].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2014-05-05 | draft | average payment for plants built in that year | 2015 |  | 12 |  | cents per kilowatt hour | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2014-05-05 | draft | average payment for plants built in that year | DE | 2015 |  | 12 |  | cents per kilowatt hour | draft |
 
 ## Sources
 

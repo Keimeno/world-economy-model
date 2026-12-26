@@ -31,13 +31,13 @@ yearly pension rise came half a year earlier, on 1 July instead of 1 January, fo
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 1971-12-08 | draft | extra spending of the pension insurance | 1973 |  |  | 2.8 | billion DM | draft |
-| government, in the draft | 1971-12-08 | draft | extra spending of the pension insurance, all years added up | 1973 to 1985 |  |  | 95 | billion DM | draft |
-| Bundestag committee | 1972-09-13 | draft | extra spending of the workers' and white-collar pension insurance | 1972 |  |  | 2.519 | billion DM | report |
-| Bundestag committee | 1972-09-13 | draft | extra spending of the workers' and white-collar pension insurance | 1973 |  |  | 6.767 | billion DM | report |
-| Bundestag committee | 1972-09-13 | draft | extra spending of the workers' and white-collar pension insurance, all years added up | 1972 to 1986 |  |  | 184.538 | billion DM | report |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 1971-12-08 | draft | extra spending of the pension insurance | DE | 1973 |  |  | 2.8 | billion DM | draft |
+| government, in the draft | 1971-12-08 | draft | extra spending of the pension insurance, all years added up | DE | 1973 to 1985 |  |  | 95 | billion DM | draft |
+| Bundestag committee | 1972-09-13 | draft | extra spending of the workers' and white-collar pension insurance | DE | 1972 |  |  | 2.519 | billion DM | report |
+| Bundestag committee | 1972-09-13 | draft | extra spending of the workers' and white-collar pension insurance | DE | 1973 |  |  | 6.767 | billion DM | report |
+| Bundestag committee | 1972-09-13 | draft | extra spending of the workers' and white-collar pension insurance, all years added up | DE | 1972 to 1986 |  |  | 184.538 | billion DM | report |
 
 ## Sources
 

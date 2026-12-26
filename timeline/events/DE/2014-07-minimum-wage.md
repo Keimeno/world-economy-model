@@ -30,10 +30,10 @@ People who deliver newspapers got 75% in 2015, 85% in 2016 and 8.50 euros in 201
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Knabe, Schöb and Thum, competitive market | 2014-02 | similar plan | jobs | long run |  |  | -910717 | jobs | study |
-| Knabe, Schöb and Thum, employers with power over wages | 2014-02 | similar plan | jobs | long run |  |  | -425676 | jobs | study |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Knabe, Schöb and Thum, competitive market | 2014-02 | similar plan | jobs | DE | long run |  |  | -910717 | jobs | study |
+| Knabe, Schöb and Thum, employers with power over wages | 2014-02 | similar plan | jobs | DE | long run |  |  | -425676 | jobs | study |
 
 ## Sources
 

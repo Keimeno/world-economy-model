@@ -42,12 +42,12 @@ people and firms knew them years ahead. The extra money was meant to lower pensi
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| finance committee | 1999-11-09 | law | revenue from the new steps | 2000 |  |  | 5.1 | billion DM | law |
-| finance committee | 1999-11-09 | law | revenue from the new steps | 2001 |  |  | 10.4 | billion DM | law |
-| finance committee | 1999-11-09 | law | revenue from the new steps | 2002 |  |  | 15.7 | billion DM | law |
-| finance committee | 1999-11-09 | law | revenue from the new steps | 2003 |  |  | 21.1 | billion DM | law |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| finance committee | 1999-11-09 | law | revenue from the new steps | DE | 2000 |  |  | 5.1 | billion DM | law |
+| finance committee | 1999-11-09 | law | revenue from the new steps | DE | 2001 |  |  | 10.4 | billion DM | law |
+| finance committee | 1999-11-09 | law | revenue from the new steps | DE | 2002 |  |  | 15.7 | billion DM | law |
+| finance committee | 1999-11-09 | law | revenue from the new steps | DE | 2003 |  |  | 21.1 | billion DM | law |
 
 ## Sources
 

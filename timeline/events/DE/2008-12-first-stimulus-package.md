@@ -33,13 +33,13 @@ others against [vote].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| finance committee | 2008-12-02 | law | tax revenue, all levels | 2009 |  |  | -2.555 | billion euros | committee |
-| finance committee | 2008-12-02 | law | tax revenue, all levels | 2010 |  |  | -5.730 | billion euros | committee |
-| finance committee | 2008-12-02 | law | tax revenue, all levels | 2011 |  |  | -5.875 | billion euros | committee |
-| finance committee | 2008-12-02 | law | tax revenue, all levels | 2012 |  |  | -3.930 | billion euros | committee |
-| finance committee | 2008-12-02 | law | tax revenue, all levels | 2013 |  |  | -1.350 | billion euros | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| finance committee | 2008-12-02 | law | tax revenue, all levels | DE | 2009 |  |  | -2.555 | billion euros | committee |
+| finance committee | 2008-12-02 | law | tax revenue, all levels | DE | 2010 |  |  | -5.730 | billion euros | committee |
+| finance committee | 2008-12-02 | law | tax revenue, all levels | DE | 2011 |  |  | -5.875 | billion euros | committee |
+| finance committee | 2008-12-02 | law | tax revenue, all levels | DE | 2012 |  |  | -3.930 | billion euros | committee |
+| finance committee | 2008-12-02 | law | tax revenue, all levels | DE | 2013 |  |  | -1.350 | billion euros | committee |
 
 ## Sources
 

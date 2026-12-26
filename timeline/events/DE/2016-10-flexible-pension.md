@@ -32,12 +32,12 @@ insurance for five years. CDU/CSU and SPD voted for it, the Left and the Greens 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2016-09-27 | draft | balance of the pension insurance | 2017 |  |  | 66 | million euros | draft |
-| governing parties, in the draft | 2016-09-27 | draft | balance of the pension insurance | 2020 |  |  | -30 | million euros | draft |
-| governing parties, in the draft | 2016-09-27 | draft | balance of the unemployment insurance | 2017 |  |  | -79 | million euros | draft |
-| governing parties, in the draft | 2016-09-27 | draft | pension contribution rate | medium term |  |  | 0 | % of pay | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2016-09-27 | draft | balance of the pension insurance | DE | 2017 |  |  | 66 | million euros | draft |
+| governing parties, in the draft | 2016-09-27 | draft | balance of the pension insurance | DE | 2020 |  |  | -30 | million euros | draft |
+| governing parties, in the draft | 2016-09-27 | draft | balance of the unemployment insurance | DE | 2017 |  |  | -79 | million euros | draft |
+| governing parties, in the draft | 2016-09-27 | draft | pension contribution rate | DE | medium term |  |  | 0 | % of pay | draft |
 
 ## Sources
 

@@ -35,14 +35,14 @@ capped. The Bundesrat objected; the Bundestag overruled it with 341 to 324 votes
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government parties, in the draft | 1996-05-10 | draft | relief for the pension insurance | 1997 |  |  | 6.05 | billion DM | draft |
-| government parties, in the draft | 1996-05-10 | draft | relief for the pension insurance | 2000 |  |  | 7.7 | billion DM | draft |
-| government parties, in the draft | 1996-05-10 | draft | relief for the pension insurance, all years added up | 1996 to 2000 |  |  | 27 | billion DM | draft |
-| Bundestag committee | 1996-06-26 | law | relief for the pension insurance, all years added up | 1996 to 2000 |  |  | 23.8 | billion DM | report |
-| government parties, in the draft | 1996-05-10 | draft | relief from the higher age for women alone | 2000 |  |  | 2.1 | billion DM | draft |
-| trade union federation DGB, as quoted in the report | 1996-06-12 | draft | rise in the number of people without work per year at first, higher age for women alone | first years |  |  | 60000 | people a year | hearing |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government parties, in the draft | 1996-05-10 | draft | relief for the pension insurance | DE | 1997 |  |  | 6.05 | billion DM | draft |
+| government parties, in the draft | 1996-05-10 | draft | relief for the pension insurance | DE | 2000 |  |  | 7.7 | billion DM | draft |
+| government parties, in the draft | 1996-05-10 | draft | relief for the pension insurance, all years added up | DE | 1996 to 2000 |  |  | 27 | billion DM | draft |
+| Bundestag committee | 1996-06-26 | law | relief for the pension insurance, all years added up | DE | 1996 to 2000 |  |  | 23.8 | billion DM | report |
+| government parties, in the draft | 1996-05-10 | draft | relief from the higher age for women alone | DE | 2000 |  |  | 2.1 | billion DM | draft |
+| trade union federation DGB, as quoted in the report | 1996-06-12 | draft | rise in the number of people without work per year at first, higher age for women alone | DE | first years |  |  | 60000 | people a year | hearing |
 
 ## Sources
 

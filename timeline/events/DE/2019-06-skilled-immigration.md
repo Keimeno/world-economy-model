@@ -32,10 +32,10 @@ insurance or show enough savings for old age; the committee added this [committe
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2019-03-13 | draft | additional skilled workers from outside the EU | each year | 28 | 53 | 25 | thousand people | draft |
-| government, in the draft | 2019-03-13 | draft | additional permits for family members | each year |  |  | 20 | thousand people | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2019-03-13 | draft | additional skilled workers from outside the EU | DE | each year | 28 | 53 | 25 | thousand people | draft |
+| government, in the draft | 2019-03-13 | draft | additional permits for family members | DE | each year |  |  | 20 | thousand people | draft |
 
 ## Sources
 

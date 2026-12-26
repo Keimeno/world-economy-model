@@ -25,10 +25,10 @@ Members of the parliamentary group CDU/CSU had brought the case.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DIW Berlin | 2023-12-14 | event | growth of GDP, effect of the cuts that follow from the ruling and of the uncertainty | 2024 |  |  | -0.3 | percentage points | diw |
-| DIW Berlin | 2023-12-14 | event | growth of GDP, effect of the cuts that follow from the ruling and of the uncertainty | 2025 |  |  | -0.2 | percentage points | diw |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DIW Berlin | 2023-12-14 | event | growth of GDP, effect of the cuts that follow from the ruling and of the uncertainty | DE | 2024 |  |  | -0.3 | percentage points | diw |
+| DIW Berlin | 2023-12-14 | event | growth of GDP, effect of the cuts that follow from the ruling and of the uncertainty | DE | 2025 |  |  | -0.2 | percentage points | diw |
 
 ## Sources
 

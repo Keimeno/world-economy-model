@@ -13,6 +13,7 @@ part_of:
 reacts_to: [EU-1992-02-maastricht-treaty]
 clouded_by: []
 research: []
+followed_until: 2010-12-31
 status: checked
 checked: 2026-12-26
 ---
@@ -34,8 +35,8 @@ exceptional, too.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ## Sources
 

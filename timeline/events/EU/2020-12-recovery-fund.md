@@ -35,16 +35,16 @@ what the EU may ask from its members rises by 0.6 percentage points of national 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| European Commission staff, model QUEST | 2020-05-27 | draft | real GDP of the EU | 2021 |  |  | 1.75 | % | needs |
-| European Commission staff, model QUEST | 2020-05-27 | draft | real GDP of the EU | 2022 |  |  | 1.75 | % | needs |
-| European Commission staff, model QUEST | 2020-05-27 | draft | real GDP of the EU | 2024 |  |  | 2.25 | % | needs |
-| European Commission staff, model QUEST | 2020-05-27 | draft | real GDP of the EU, at least | 2030 |  |  | 1 | % | needs |
-| European Commission staff, model QUEST | 2020-05-27 | draft | people with work in the EU, average | 2021 to 2024 |  |  | 2 | million people | needs |
-| European Commission staff, model QUEST | 2020-05-27 | draft | average public debt in the EU | 2030 |  |  | -3 | percentage points of GDP | needs |
-| European Commission staff, model QUEST | 2020-05-27 | draft | GDP of states with below-average income and high debt | 2024 |  |  | 4.25 | % | needs |
-| European Commission staff, model QUEST | 2020-05-27 | draft | GDP of states with below-average income and low debt | 2024 |  |  | 4.5 | % | needs |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| European Commission staff, model QUEST | 2020-05-27 | draft | real GDP of the EU | EU | 2021 |  |  | 1.75 | % | needs |
+| European Commission staff, model QUEST | 2020-05-27 | draft | real GDP of the EU | EU | 2022 |  |  | 1.75 | % | needs |
+| European Commission staff, model QUEST | 2020-05-27 | draft | real GDP of the EU | EU | 2024 |  |  | 2.25 | % | needs |
+| European Commission staff, model QUEST | 2020-05-27 | draft | real GDP of the EU, at least | EU | 2030 |  |  | 1 | % | needs |
+| European Commission staff, model QUEST | 2020-05-27 | draft | people with work in the EU, average | EU | 2021 to 2024 |  |  | 2 | million people | needs |
+| European Commission staff, model QUEST | 2020-05-27 | draft | average public debt in the EU | EU | 2030 |  |  | -3 | percentage points of GDP | needs |
+| European Commission staff, model QUEST | 2020-05-27 | draft | GDP of states with below-average income and high debt | EU | 2024 |  |  | 4.25 | % | needs |
+| European Commission staff, model QUEST | 2020-05-27 | draft | GDP of states with below-average income and low debt | EU | 2024 |  |  | 4.5 | % | needs |
 
 ## Sources
 

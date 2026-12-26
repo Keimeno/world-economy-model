@@ -34,13 +34,13 @@ of the Western Balkans, who need no qualification, from 25,000 to 50,000, and ma
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2023-04-24 | draft | skilled immigration from outside the EU | each year |  |  | 60 | thousand people | draft |
-| government, in the draft | 2023-04-24 | draft | revenue of social insurance for each 10,000 more workers | each year |  |  | 164 | million euros | draft |
-| government, in the draft regulation | 2023-06-21 | draft | additional workers from the Western Balkans | each year |  |  | 25 | thousand people | regulation |
-| government, in the draft regulation | 2023-06-21 | draft | additional qualified workers through the regulation, at most | each year |  |  | 15 | thousand people | regulation |
-| government, in the draft regulation | 2023-06-21 | draft | workers for a short time within a new quota | each year |  |  | 30 | thousand people | regulation |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2023-04-24 | draft | skilled immigration from outside the EU | DE | each year |  |  | 60 | thousand people | draft |
+| government, in the draft | 2023-04-24 | draft | revenue of social insurance for each 10,000 more workers | DE | each year |  |  | 164 | million euros | draft |
+| government, in the draft regulation | 2023-06-21 | draft | additional workers from the Western Balkans | DE | each year |  |  | 25 | thousand people | regulation |
+| government, in the draft regulation | 2023-06-21 | draft | additional qualified workers through the regulation, at most | DE | each year |  |  | 15 | thousand people | regulation |
+| government, in the draft regulation | 2023-06-21 | draft | workers for a short time within a new quota | DE | each year |  |  | 30 | thousand people | regulation |
 
 ## Sources
 

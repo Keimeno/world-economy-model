@@ -31,12 +31,12 @@ the running programme; together that is 7.3 percent of the GDP of the euro area 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the ECB and the national central banks | 2020-06-04 | event | growth of real GDP in the euro area | 2021 |  | 5.2 |  | % | june |
-| staff of the ECB and the national central banks | 2020-06-04 | event | growth of real GDP in the euro area | 2022 |  | 3.3 |  | % | june |
-| staff of the ECB and the national central banks | 2020-06-04 | event | rise of consumer prices in the euro area | 2021 |  | 0.8 |  | % | june |
-| staff of the ECB and the national central banks | 2020-06-04 | event | rise of consumer prices in the euro area | 2022 |  | 1.3 |  | % | june |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the ECB and the national central banks | 2020-06-04 | event | growth of real GDP in the euro area | EURO | 2021 |  | 5.2 |  | % | june |
+| staff of the ECB and the national central banks | 2020-06-04 | event | growth of real GDP in the euro area | EURO | 2022 |  | 3.3 |  | % | june |
+| staff of the ECB and the national central banks | 2020-06-04 | event | rise of consumer prices in the euro area | EURO | 2021 |  | 0.8 |  | % | june |
+| staff of the ECB and the national central banks | 2020-06-04 | event | rise of consumer prices in the euro area | EURO | 2022 |  | 1.3 |  | % | june |
 
 ## Sources
 

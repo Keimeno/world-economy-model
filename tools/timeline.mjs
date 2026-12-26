@@ -14,11 +14,11 @@ import { list, front, table, csv, readCsv } from "./notes.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const KINDS = ["law", "court", "budget", "central-bank", "treaty", "election", "war", "crisis", "disaster", "technology", "company"];
 const NO_LEVER = ["election", "war", "crisis", "disaster", "technology", "court", "company"]; // may change no legal rate
-const KEYS = ["id", "title", "kind", "areas", "decided_by", "places", "announced", "decided", "effective", "ended", "part_of", "reacts_to", "clouded_by", "research", "status", "checked"], EXTRA = ["replaces"];
+const KEYS = ["id", "title", "kind", "areas", "decided_by", "places", "announced", "decided", "effective", "ended", "part_of", "reacts_to", "clouded_by", "research", "status", "checked"], EXTRA = ["replaces", "followed_until"];
 const NEEDED = ["id", "title", "kind", "areas", "decided_by", "places", "effective", "status"];
 export const COLS = {
   Changes: ["lever", "place", "from", "to", "unit", "starts", "full from", "ends", "moves", "source"],
-  "Expected at the time": ["who", "made", "version", "outcome", "for", "without", "with", "change", "unit", "source"],
+  "Expected at the time": ["who", "made", "version", "outcome", "place", "for", "without", "with", "change", "unit", "source"],
   Sources: ["key", "what", "published", "read", "url"],
 };
 export const MOVES = ["by decision", "with prices", "with pay", "with pensions", "not at all", "not given"]; // how an amount of money in a law goes on after it starts
@@ -76,11 +76,11 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
     if (!KINDS.includes(m.kind)) bad(`unknown kind "${m.kind}" (use ${KINDS.join(", ")})`);
     if (!["draft", "checked"].includes(m.status)) bad("status must be draft or checked");
     if (m.status === "checked" && !m.checked) bad("checked entries need the day of the check");
-    for (const k of ["announced", "decided", "effective", "ended", "checked"]) if (m[k] && !isDate(m[k])) bad(`${k} must be YYYY, YYYY-MM or YYYY-MM-DD`);
+    for (const k of ["announced", "decided", "effective", "ended", "followed_until", "checked"]) if (m[k] && !isDate(m[k])) bad(`${k} must be YYYY, YYYY-MM or YYYY-MM-DD`);
     inOrder(bad, m.announced, m.decided, "announced after it was decided"); inOrder(bad, m.effective, m.ended, "ended before it took effect");
     if (m.decided && m.effective && first(m.decided) > last(m.effective)) odd("decided after it took effect: right only for a law that reaches back");
-    for (const c of [m.decided_by, ...list(m.places)].filter(Boolean)) if (!places.has(c)) bad(`unknown place "${c}"`);
-    if (m.decided_by && !up(m.decided_by).includes(folder)) bad(`lies in ${folder}/, but was decided by ${m.decided_by}`);
+    for (const c of [...String(m.decided_by ?? "").split(/,\s*/), ...list(m.places)].filter(Boolean)) if (!places.has(c)) bad(`unknown place "${c}"`);
+    if (m.decided_by && !up(String(m.decided_by).split(/,\s*/)[0]).includes(folder)) bad(`lies in ${folder}/, but was decided by ${m.decided_by}`);
     const when = String(m.decided || m.effective || "").slice(0, 7);
     if (when && !basename(f).startsWith(when)) bad(`file name must start with ${when}, the month of the decision (or of the event)`);
     for (const n of list(m.research)) if (!noteSet(notes).has(n)) bad(`no research note "${n}"`);
@@ -114,14 +114,14 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
       inOrder(bad, c.starts, c["full from"], `${at}: complete before it starts`); inOrder(bad, c.starts, c.ends, `${at}: ends before it starts`);
       if (/euro|dollar|pound|money/.test(l.unit) ? !MOVES.includes(c.moves) : c.moves) bad(/euro|dollar|pound|money/.test(l.unit) ? `${at}: "moves" must say how the amount goes on (${MOVES.join(", ")})` : `${at}: "moves" is only for amounts of money`);
       cite(c.source, at);
-      values.push({ ...c, value: inEuros(c.to), original: c.to === inEuros(c.to) ? "" : c.to, currency: currencyOf(c.to), decided: m.decided, replaces: list(m.replaces), event: id, status: m.status, url: sources.get(c.source.split(/,\s*/)[0])?.url ?? "" });
+      values.push({ ...c, value: inEuros(c.to), original: c.to === inEuros(c.to) ? "" : c.to, currency: currencyOf(c.to), decided: m.decided, replaces: list(m.replaces), followed: m.followed_until, event: id, status: m.status, url: sources.get(c.source.split(/,\s*/)[0])?.url ?? "" });
     }
     for (const e of t["Expected at the time"]) {
       const at = `expectation of ${e.who}`;
       if (!isDate(e.made)) bad(`${at}: "made" must be a date`);
       else if (first(e.made) > last(m.effective || e.made)) { // late: still a forecast while the change comes in slowly, or if it is about a later year
         const done = [m.effective, ...t.Changes.flatMap((c) => [c.starts, c["full from"]])].filter(isDate).map(last).sort().at(-1);
-        const ahead = /^\d{4}$/.test(e.for) ? e.made.slice(0, 4) < e.for : months(done, first(e.made)) <= 12;
+        const ahead = /^\d{4}$/.test(e.for) ? e.made.slice(0, 4) <= e.for : months(done, first(e.made)) <= 12;
         (first(e.made) > done && !ahead ? bad : odd)(`${at}: made after the event ${first(e.made) <= done ? "began" : ahead ? "was complete, about a later time" : "was complete, so it is no expectation"}`);
       }
       if (!VERSIONS.includes(e.version)) bad(`${at}: version must be ${VERSIONS.join(", ")}`);
@@ -129,6 +129,7 @@ export function load(dir = join(ROOT, "timeline"), notes = join(ROOT, "research"
       if (!e.with && !e.change) bad(`${at}: needs a value in "with" or "change"`);
       if ([e.without, e.with, e.change].every(isNumber) && Math.abs(e.with - e.without - e.change) > 0.051 * Math.max(1, Math.abs(e.change) / 100)) bad(`${at}: with minus without is ${(e.with - e.without).toFixed(2)}, not ${e.change}`);
       if (!e.unit) bad(`${at}: no unit`);
+      if (!places.has(e.place)) bad(`${at}: unknown place "${e.place}"`);
       cite(e.source, at);
       for (const k of e.source.split(/,\s*/)) { const s = sources.get(k); if (s?.published && s.read !== "note" && first(s.published) > last(e.made)) odd(`${at}: the source is younger (${s.published}) than the expectation (${e.made})`); }
     }
@@ -211,7 +212,8 @@ export function valueAt(data, lever, place, day, known = "9999") {
   const gone = (v) => mine.some((w) => w.replaces?.includes(v.event) && made(w) > made(v) && first(v.starts) > made(w));
   const v = mine.filter((v) => first(v.starts) <= day && (!v.ends || last(v.ends) >= day) && !gone(v))
     .sort((a, b) => up.indexOf(a.place) - up.indexOf(b.place) || first(b.starts).localeCompare(first(a.starts)) || made(b).localeCompare(made(a)))[0];
-  return v ? { value: v.value, unit: v.currency ? v.unit.replace("euros", v.currency) : v.unit, since: v.starts, partly: Boolean(v["full from"] && first(v["full from"]) > day), from: v.event || v.list, url: v.url } : null;
+  if (!v || (v.followed && last(v.followed) < day)) return null; // later decisions may be missing: no value is better than an old one
+  return { value: v.value, unit: v.currency ? v.unit.replace("euros", v.currency) : v.unit, since: v.starts, partly: Boolean(v["full from"] && first(v["full from"]) > day), from: v.event || v.list, url: v.url };
 }
 
 /** The engine question "what did this law change?", with every value the event brings by the end of the given year. */
@@ -234,8 +236,15 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
     const p = data.places.get(arg), at = "2026-12-25", inside = [...data.places.values()].filter((x) => x.code.startsWith(`${arg}-`) && !x.to), n = (l) => inside.filter((x) => x.level === l).length;
     if (!p) console.log(`no place "${arg}"`); else {
       console.log(`${p.name}: ${n("region")} regions, ${n("district")} districts`);
-      const ev = data.events.filter((e) => e.places.some((x) => x === arg || x.startsWith(`${arg}-`))); console.log(`\n${ev.length} events with their own entry`); ev.sort((a, b) => a.effective.localeCompare(b.effective)).slice(-15).forEach((e) => console.log(`  ${e.effective.padEnd(10)} ${e.title}`));
-      const li = data.lists.filter((x) => x.places.includes(arg)); for (const k of new Set(li.map((x) => x.kind))) { const mine = li.filter((x) => x.kind === k).sort((a, b) => a.starts.localeCompare(b.starts)); console.log(`\n${mine.length} from lists: ${k}`); mine.slice(-4).forEach((x) => console.log(`  ${x.starts} ${x.ends ? `to ${x.ends} ` : ""}${x.what}`)); }
+      const wide = new Set([...data.places.values()].filter((g) => g.members?.split(" ").includes(arg)).map((g) => g.code).concat(p.parent, "world")), ev = data.events.filter((e) => e.places.some((x) => x === arg || x.startsWith(`${arg}-`))); console.log(`\n${ev.length} events with their own entry`); ev.sort((a, b) => a.effective.localeCompare(b.effective)).slice(-15).forEach((e) => console.log(`  ${e.effective.padEnd(10)} ${e.title}`));
+      const far = data.events.filter((e) => !ev.includes(e) && e.places.some((x) => wide.has(x))), said = data.events.flatMap((e) => e.expected.filter((x) => x.place === arg).map(() => e.id));
+      console.log(`\n${far.length} events that hit it from outside, ${said.length} forecasts for it in ${new Set(said).size} events`); far.sort((a, b) => a.effective.localeCompare(b.effective)).slice(-6).forEach((e) => console.log(`  ${e.effective.padEnd(10)} ${e.title}`));
+      const db = join(ROOT, "data/model.db");
+      if (existsSync(db)) { // the main figures, if the database was built on this machine
+        const { DatabaseSync } = await import("node:sqlite"), q = new DatabaseSync(db, { readOnly: true }).prepare("select year, value, unit from figures where place = ? and measure = ? and source like 'worldbank/%' order by year desc limit 1"), n = (v) => (Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en") : v.toFixed(1));
+        console.log("\nmain figures"); for (const m of ["population_midyear", "share_65_and_older", "births_per_woman", "life_expectancy", "net_migration_midyear", "gdp_per_person_ppp", "gdp_growth", "inflation", "unemployment_rate_ilo", "exports"]) { const x = q.get(arg, m); if (x) console.log(`  ${m.padEnd(38)} ${n(x.value)} ${x.unit} (${x.year})`); }
+      }
+      const li = data.lists.filter((x) => x.places.includes(arg)); for (const k of new Set(li.map((x) => x.kind))) { const mine = li.filter((x) => x.kind === k).sort((a, b) => a.starts.localeCompare(b.starts)); console.log(`\n${mine.length} from lists: ${k}`); mine.slice(-4).forEach((x) => console.log(`  ${x.starts}${x.ends && x.ends !== x.starts ? ` to ${x.ends}` : ""}  ${x.what}`)); }
       console.log("\nrates today"); for (const l of data.levers.keys()) { const v = valueAt(data, l, arg, at); if (v && v.value !== "none") console.log(`  ${l.padEnd(38)} ${v.value} ${v.unit}, since ${v.since}`); }
     }
   } else if (cmd === "history") { // all legal values of a place at a few points in time: the quickest way to see a series that stopped being kept up

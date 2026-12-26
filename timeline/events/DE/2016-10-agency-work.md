@@ -30,9 +30,9 @@ staff, or after 15 months if a collective agreement raises pay step by step. The
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| federal government, in the draft | 2016-07-20 | draft | yearly cost for firms of following the rules, without higher pay | full year |  |  | 0.45 | million euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| federal government, in the draft | 2016-07-20 | draft | yearly cost for firms of following the rules, without higher pay | DE | full year |  |  | 0.45 | million euros | draft |
 
 ## Sources
 

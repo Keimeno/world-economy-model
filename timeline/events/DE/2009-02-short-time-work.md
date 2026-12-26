@@ -31,10 +31,10 @@ of them, and all of them when workers are trained for at least half of that time
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2009-01-27 | draft | spending of the employment agency on short-time work | 2009 |  |  | 1100 | million euros | draft |
-| governing parties, in the draft | 2009-01-27 | draft | spending of the employment agency on short-time work | 2010 |  |  | 1200 | million euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2009-01-27 | draft | spending of the employment agency on short-time work | DE | 2009 |  |  | 1100 | million euros | draft |
+| governing parties, in the draft | 2009-01-27 | draft | spending of the employment agency on short-time work | DE | 2010 |  |  | 1200 | million euros | draft |
 
 ## Sources
 

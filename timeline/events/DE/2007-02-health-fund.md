@@ -35,10 +35,10 @@ by step to 14 billion euros a year. The Bundestag voted 378 to 207, with 8 abste
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2006-10-24 | draft | net spending of public health insurance | 2007 |  |  | -1.4 | billion euros | draft |
-| governing parties, in the draft | 2006-10-24 | draft | net spending of public health insurance | full year |  |  | -1.8 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2006-10-24 | draft | net spending of public health insurance | DE | 2007 |  |  | -1.4 | billion euros | draft |
+| governing parties, in the draft | 2006-10-24 | draft | net spending of public health insurance | DE | full year |  |  | -1.8 | billion euros | draft |
 
 ## Sources
 

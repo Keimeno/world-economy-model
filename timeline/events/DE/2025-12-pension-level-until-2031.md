@@ -32,16 +32,16 @@ contribution payers. The guarantee for the contribution rate is not extended and
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2025-10-01 | draft | pension level before tax | 2031 | 47.0 | 48.0 | 1.0 | % of average pay | draft |
-| government, in the draft | 2025-10-01 | draft | pension level before tax | 2040 | 45.0 | 46.0 | 1.0 | % of average pay | draft |
-| government, in the draft | 2025-10-01 | draft | pension contribution rate | 2031 | 20.4 | 20.3 | -0.1 | % of pay | draft |
-| government, in the draft | 2025-10-01 | draft | pension contribution rate | 2040 | 21.4 | 21.4 | 0 | % of pay | draft |
-| government, in the draft | 2025-10-01 | draft | pension spending | 2031 | 502.7 | 518.3 | 15.6 | billion euros | draft |
-| government, in the draft | 2025-10-01 | draft | federal money for the pension insurance | 2030 |  |  | 14.5 | billion euros | draft |
-| government, in the draft | 2025-10-01 | draft | federal money for the pension insurance | 2040 |  |  | 19.9 | billion euros | draft |
-| employers' federation BDA | 2025-09-02 | draft | extra cost of the package, all years added up | next 15 years |  |  | 200 | billion euros | employers |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2025-10-01 | draft | pension level before tax | DE | 2031 | 47.0 | 48.0 | 1.0 | % of average pay | draft |
+| government, in the draft | 2025-10-01 | draft | pension level before tax | DE | 2040 | 45.0 | 46.0 | 1.0 | % of average pay | draft |
+| government, in the draft | 2025-10-01 | draft | pension contribution rate | DE | 2031 | 20.4 | 20.3 | -0.1 | % of pay | draft |
+| government, in the draft | 2025-10-01 | draft | pension contribution rate | DE | 2040 | 21.4 | 21.4 | 0 | % of pay | draft |
+| government, in the draft | 2025-10-01 | draft | pension spending | DE | 2031 | 502.7 | 518.3 | 15.6 | billion euros | draft |
+| government, in the draft | 2025-10-01 | draft | federal money for the pension insurance | DE | 2030 |  |  | 14.5 | billion euros | draft |
+| government, in the draft | 2025-10-01 | draft | federal money for the pension insurance | DE | 2040 |  |  | 19.9 | billion euros | draft |
+| employers' federation BDA | 2025-09-02 | draft | extra cost of the package, all years added up | DE | next 15 years |  |  | 200 | billion euros | employers |
 
 ## Sources
 

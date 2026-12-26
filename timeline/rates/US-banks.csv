@@ -1,0 +1,3 @@
+lever,place,decided,starts,ends,value,unit,source,url
+deposit_insurance_limit,US,2009-05-20,2009-05-20,2013-12-31,250000 USD,euros,"Public Law 111-22, section 204 (a): the higher limit of October 2008 runs to the end of 2013 instead of 2009",https://www.govinfo.gov/content/pkg/PLAW-111publ22/html/PLAW-111publ22.htm
+deposit_insurance_limit,US,2010-07-21,2010-07-22,,250000 USD,euros,"Public Law 111-203, sections 4 and 335 (a): the higher limit becomes permanent",https://www.govinfo.gov/content/pkg/PLAW-111publ203/html/PLAW-111publ203.htm

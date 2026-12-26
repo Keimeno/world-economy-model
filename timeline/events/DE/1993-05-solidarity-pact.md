@@ -37,16 +37,16 @@ steps, from July 1993 and from 1995, and the wealth tax on private wealth outsid
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 1993-03-04 | draft | effect on the budgets of the eastern states | 1995 |  |  | 53.1 | billion DM | draft |
-| governing parties, in the draft | 1993-03-04 | draft | effect on the federal budget | 1995 |  |  | -43.2 | billion DM | draft |
-| governing parties, in the draft | 1993-03-04 | draft | effect on the budgets of the western states | 1995 |  |  | -28.0 | billion DM | draft |
-| budget committee | 1993-05-18 | law | money to be raised or moved each year | from 1995 |  | 100 |  | billion DM | committee |
-| budget committee | 1993-05-18 | law | federal revenue from the solidarity surcharge | 1995 |  |  | 28.0 | billion DM | committee |
-| budget committee | 1993-05-18 | law | federal revenue from the solidarity surcharge | 1996 |  |  | 31.6 | billion DM | committee |
-| budget committee | 1993-05-18 | law | federal revenue from the higher tax on insurance premiums | 1995 |  |  | 4.05 | billion DM | committee |
-| budget committee | 1993-05-18 | law | federal revenue from the higher tax on insurance premiums | 1996 |  |  | 4.4 | billion DM | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 1993-03-04 | draft | effect on the budgets of the eastern states | DE-EAST | 1995 |  |  | 53.1 | billion DM | draft |
+| governing parties, in the draft | 1993-03-04 | draft | effect on the federal budget | DE | 1995 |  |  | -43.2 | billion DM | draft |
+| governing parties, in the draft | 1993-03-04 | draft | effect on the budgets of the western states | DE | 1995 |  |  | -28.0 | billion DM | draft |
+| budget committee | 1993-05-18 | law | money to be raised or moved each year | DE | from 1995 |  | 100 |  | billion DM | committee |
+| budget committee | 1993-05-18 | law | federal revenue from the solidarity surcharge | DE | 1995 |  |  | 28.0 | billion DM | committee |
+| budget committee | 1993-05-18 | law | federal revenue from the solidarity surcharge | DE | 1996 |  |  | 31.6 | billion DM | committee |
+| budget committee | 1993-05-18 | law | federal revenue from the higher tax on insurance premiums | DE | 1995 |  |  | 4.05 | billion DM | committee |
+| budget committee | 1993-05-18 | law | federal revenue from the higher tax on insurance premiums | DE | 1996 |  |  | 4.4 | billion DM | committee |
 
 ## Sources
 

@@ -37,14 +37,14 @@ draft with one small change, 23 days after it came in.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2025-06-03 | draft | tax revenue, all levels | 2025 |  |  | -0.630 | billion euros | draft |
-| governing parties, in the draft | 2025-06-03 | draft | tax revenue, all levels | 2027 |  |  | -9.840 | billion euros | draft |
-| governing parties, in the draft | 2025-06-03 | draft | tax revenue, all levels | 2029 |  |  | -17.070 | billion euros | draft |
-| DIW institute (Bach) | 2025-06-23 | draft | tax revenue | long run |  |  | -0.6 | % of GDP | diw |
-| IW institute, Cologne | 2025-07-10 | law | GDP after inflation | average 2025 to 2029 |  |  | 0.15 | % | iw |
-| IW institute, Cologne | 2025-07-10 | law | investment in the whole economy | average 2025 to 2029 |  |  | 0.3 | % | iw |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2025-06-03 | draft | tax revenue, all levels | DE | 2025 |  |  | -0.630 | billion euros | draft |
+| governing parties, in the draft | 2025-06-03 | draft | tax revenue, all levels | DE | 2027 |  |  | -9.840 | billion euros | draft |
+| governing parties, in the draft | 2025-06-03 | draft | tax revenue, all levels | DE | 2029 |  |  | -17.070 | billion euros | draft |
+| DIW institute (Bach) | 2025-06-23 | draft | tax revenue | DE | long run |  |  | -0.6 | % of GDP | diw |
+| IW institute, Cologne | 2025-07-10 | law | GDP after inflation | DE | average 2025 to 2029 |  |  | 0.15 | % | iw |
+| IW institute, Cologne | 2025-07-10 | law | investment in the whole economy | DE | average 2025 to 2029 |  |  | 0.3 | % | iw |
 
 ## Sources
 

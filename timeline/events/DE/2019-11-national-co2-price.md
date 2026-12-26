@@ -35,11 +35,11 @@ between 35 and 60 euros. The law passed with the votes of the governing parties 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2019-11-05 | draft | revenue from the CO2 price | 2021 |  |  | 3.6 | billion euros | draft |
-| governing parties, in the draft | 2019-11-05 | draft | revenue from the CO2 price | 2022 |  |  | 6.9 | billion euros | draft |
-| governing parties, in the draft | 2019-11-05 | draft | revenue from the CO2 price | 2023 |  |  | 8.275 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2019-11-05 | draft | revenue from the CO2 price | DE | 2021 |  |  | 3.6 | billion euros | draft |
+| governing parties, in the draft | 2019-11-05 | draft | revenue from the CO2 price | DE | 2022 |  |  | 6.9 | billion euros | draft |
+| governing parties, in the draft | 2019-11-05 | draft | revenue from the CO2 price | DE | 2023 |  |  | 8.275 | billion euros | draft |
 
 ## Sources
 

@@ -51,12 +51,12 @@ from 2013 on [treaty].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| European Commission, department for economy and finance, middle case | 2001-06 | event | yearly growth of GDP in the eight new members of central and eastern Europe | 2000 to 2009 |  |  | 1.3 | percentage points | fiveyears, press |
-| European Commission, department for economy and finance, good case | 2001-06 | event | yearly growth of GDP in the eight new members of central and eastern Europe | 2000 to 2009 |  |  | 2.1 | percentage points | fiveyears, press |
-| European Commission, department for economy and finance | 2001-06 | event | GDP of the fifteen older members, sum over the years | 2000 to 2009 |  |  | 0.7 | % | press |
-| European Commission, department for economy and finance | 2001-06 | event | people leaving the eight countries of central and eastern Europe, net, over fifteen years | not given |  | 2.5 |  | % of the population there | press |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| European Commission, department for economy and finance, middle case | 2001-06 | event | yearly growth of GDP in the eight new members of central and eastern Europe | EU | 2000 to 2009 |  |  | 1.3 | percentage points | fiveyears, press |
+| European Commission, department for economy and finance, good case | 2001-06 | event | yearly growth of GDP in the eight new members of central and eastern Europe | EU | 2000 to 2009 |  |  | 2.1 | percentage points | fiveyears, press |
+| European Commission, department for economy and finance | 2001-06 | event | GDP of the fifteen older members, sum over the years | EU | 2000 to 2009 |  |  | 0.7 | % | press |
+| European Commission, department for economy and finance | 2001-06 | event | people leaving the eight countries of central and eastern Europe, net, over fifteen years | EU | not given |  | 2.5 |  | % of the population there | press |
 
 ## Sources
 

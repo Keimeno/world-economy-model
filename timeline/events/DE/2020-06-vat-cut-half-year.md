@@ -34,14 +34,14 @@ and let firms write off machines faster.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2020-06-16 | draft | tax revenue, all levels, lower value added tax alone | six months |  |  | -19.600 | billion euros | draft |
-| governing parties, in the draft | 2020-06-16 | draft | tax revenue, all levels, lower value added tax alone | 2020 |  |  | -12.970 | billion euros | draft |
-| governing parties, in the draft | 2020-06-16 | draft | tax revenue, all levels, lower value added tax alone | 2021 |  |  | -6.630 | billion euros | draft |
-| ifo institute | 2020-06-25 | draft | GDP after inflation | 2020 |  |  | 6.5 | billion euros | ifo |
-| ifo institute | 2020-06-25 | draft | GDP growth | 2020 |  |  | 0.2 | percentage points | ifo |
-| ifo institute | 2020-06-25 | draft | GDP after inflation | 2021 |  |  | 2.4 | billion euros | ifo |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2020-06-16 | draft | tax revenue, all levels, lower value added tax alone | DE | six months |  |  | -19.600 | billion euros | draft |
+| governing parties, in the draft | 2020-06-16 | draft | tax revenue, all levels, lower value added tax alone | DE | 2020 |  |  | -12.970 | billion euros | draft |
+| governing parties, in the draft | 2020-06-16 | draft | tax revenue, all levels, lower value added tax alone | DE | 2021 |  |  | -6.630 | billion euros | draft |
+| ifo institute | 2020-06-25 | draft | GDP after inflation | DE | 2020 |  |  | 6.5 | billion euros | ifo |
+| ifo institute | 2020-06-25 | draft | GDP growth | DE | 2020 |  |  | 0.2 | percentage points | ifo |
+| ifo institute | 2020-06-25 | draft | GDP after inflation | DE | 2021 |  |  | 2.4 | billion euros | ifo |
 
 ## Sources
 

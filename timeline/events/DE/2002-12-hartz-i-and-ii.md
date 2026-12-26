@@ -34,12 +34,12 @@ work in private homes alone.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2002-11-05 | draft | budget need of the employment agency, by lower spending and more income | 2003 |  |  | -3.39 | billion euros | draft1 |
-| governing parties, in the draft | 2002-11-05 | draft | federal spending on aid for the long-term unemployed | 2003 |  |  | -2.48 | billion euros | draft1 |
-| governing parties, in the draft | 2002-11-05 | draft | unemployed people working in the new agencies, at least | 2003 |  | 50000 |  | people, average of the year | draft1 |
-| Arntz, Feil and Spermann, small jobs and rising contributions | 2004-01 | law | people who newly offer work as their main job, at most | not given |  |  | 41.7 | thousand people | iab |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2002-11-05 | draft | budget need of the employment agency, by lower spending and more income | DE | 2003 |  |  | -3.39 | billion euros | draft1 |
+| governing parties, in the draft | 2002-11-05 | draft | federal spending on aid for the long-term unemployed | DE | 2003 |  |  | -2.48 | billion euros | draft1 |
+| governing parties, in the draft | 2002-11-05 | draft | unemployed people working in the new agencies, at least | DE | 2003 |  | 50000 |  | people, average of the year | draft1 |
+| Arntz, Feil and Spermann, small jobs and rising contributions | 2004-01 | law | people who newly offer work as their main job, at most | DE | not given |  |  | 41.7 | thousand people | iab |
 
 ## Sources
 

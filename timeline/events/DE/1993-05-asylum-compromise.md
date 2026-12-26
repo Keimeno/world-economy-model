@@ -35,10 +35,10 @@ right to citizenship after 15 years of legal stay, where the authorities had had
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 1993-03-02 | draft | yearly cost of benefits for asylum seekers | full year | 8.2 | 5.7 | -2.5 | billion DM | benefitsdraft |
-| governing parties, in the draft, careful figure | 1993-03-02 | draft | yearly cost of benefits for asylum seekers | full year |  |  | -2 | billion DM | benefitsdraft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 1993-03-02 | draft | yearly cost of benefits for asylum seekers | DE | full year | 8.2 | 5.7 | -2.5 | billion DM | benefitsdraft |
+| governing parties, in the draft, careful figure | 1993-03-02 | draft | yearly cost of benefits for asylum seekers | DE | full year |  |  | -2 | billion DM | benefitsdraft |
 
 ## Sources
 

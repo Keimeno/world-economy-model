@@ -25,27 +25,27 @@ before the decision: high production, above all in the United States, weak deman
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| US Energy Information Administration | 2014-12 | event | price of Brent oil | 2015 | 83 | 68 | -15 | dollars a barrel | eia-nov, eia-dec |
-| US Energy Information Administration | 2015-01 | event | price of Brent oil | whole year 2015 | 83 | 58 | -25 | dollars a barrel | eia-nov, eia-jan |
-| European Commission | 2015-01-23 | event | growth of real GDP, euro area | whole year 2015 | 1.1 | 1.3 | 0.2 | % | ec-winter |
-| European Commission | 2015-01-23 | event | growth of real GDP, euro area | 2016 | 1.7 | 1.9 | 0.2 | % | ec-winter |
-| European Commission | 2015-01-23 | event | growth of real GDP, Germany | whole year 2015 | 1.1 | 1.5 | 0.4 | % | ec-winter |
-| European Commission | 2015-01-23 | event | growth of real GDP, Germany | 2016 | 1.8 | 2.0 | 0.2 | % | ec-winter |
-| European Commission | 2015-01-23 | event | growth of real GDP, United States | whole year 2015 | 3.1 | 3.5 | 0.4 | % | ec-winter |
-| European Commission | 2015-01-23 | event | growth of real GDP, Russia | whole year 2015 | 0.3 | -3.5 | -3.8 | % | ec-winter |
-| European Commission | 2015-01-23 | event | growth of real GDP, Russia | 2016 | 1.2 | 0.2 | -1.0 | % | ec-winter |
-| European Commission | 2015-01-23 | event | growth of real GDP, Middle East and North Africa | whole year 2015 | 4.1 | 3.3 | -0.8 | % | ec-winter |
-| European Commission | 2015-01-23 | event | growth of real GDP, whole world | whole year 2015 | 3.8 | 3.6 | -0.2 | % | ec-winter |
-| European Commission | 2015-01-23 | event | rise of consumer prices, euro area | whole year 2015 | 0.8 | -0.1 | -0.9 | % | ec-autumn, ec-winter |
-| European Commission | 2015-01-23 | event | rise of consumer prices, euro area | 2016 | 1.5 | 1.3 | -0.2 | % | ec-autumn, ec-winter |
-| European Commission | 2015-01-23 | event | rise of consumer prices, Germany | whole year 2015 | 1.2 | 0.1 | -1.1 | % | ec-autumn, ec-winter |
-| European Commission | 2015-01-23 | event | rise of consumer prices, United States | whole year 2015 | 2.0 | -0.1 | -2.1 | % | ec-autumn, ec-winter |
-| European Commission, rule of thumb from its model | 2015-01-23 | similar plan | real GDP, European Union, for oil 20 dollars dearer | first year |  |  | -0.35 | % | ec-winter |
-| European Commission, rule of thumb from its model | 2015-01-23 | similar plan | real GDP, European Union, for oil 20 dollars dearer | second year |  |  | -0.65 | % | ec-winter |
-| European Commission, rule of thumb from its model | 2015-01-23 | similar plan | consumer prices, European Union, for oil 20 dollars dearer | first year |  |  | 0.61 | % | ec-winter |
-| European Commission, rule of thumb from its model | 2015-01-23 | similar plan | consumer prices, European Union, for oil 20 dollars dearer | second year |  |  | 0.34 | % | ec-winter |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| US Energy Information Administration | 2014-12 | event | price of Brent oil | world | 2015 | 83 | 68 | -15 | dollars a barrel | eia-nov, eia-dec |
+| US Energy Information Administration | 2015-01 | event | price of Brent oil | world | 2015 | 83 | 58 | -25 | dollars a barrel | eia-nov, eia-jan |
+| European Commission | 2015-01-23 | event | growth of real GDP | EURO | 2015 | 1.1 | 1.3 | 0.2 | % | ec-winter |
+| European Commission | 2015-01-23 | event | growth of real GDP | EURO | 2016 | 1.7 | 1.9 | 0.2 | % | ec-winter |
+| European Commission | 2015-01-23 | event | growth of real GDP | DE | 2015 | 1.1 | 1.5 | 0.4 | % | ec-winter |
+| European Commission | 2015-01-23 | event | growth of real GDP | DE | 2016 | 1.8 | 2.0 | 0.2 | % | ec-winter |
+| European Commission | 2015-01-23 | event | growth of real GDP | US | 2015 | 3.1 | 3.5 | 0.4 | % | ec-winter |
+| European Commission | 2015-01-23 | event | growth of real GDP | RU | 2015 | 0.3 | -3.5 | -3.8 | % | ec-winter |
+| European Commission | 2015-01-23 | event | growth of real GDP | RU | 2016 | 1.2 | 0.2 | -1.0 | % | ec-winter |
+| European Commission | 2015-01-23 | event | growth of real GDP, Middle East and North Africa | world | 2015 | 4.1 | 3.3 | -0.8 | % | ec-winter |
+| European Commission | 2015-01-23 | event | growth of real GDP | world | 2015 | 3.8 | 3.6 | -0.2 | % | ec-winter |
+| European Commission | 2015-01-23 | event | rise of consumer prices | EURO | 2015 | 0.8 | -0.1 | -0.9 | % | ec-autumn, ec-winter |
+| European Commission | 2015-01-23 | event | rise of consumer prices | EURO | 2016 | 1.5 | 1.3 | -0.2 | % | ec-autumn, ec-winter |
+| European Commission | 2015-01-23 | event | rise of consumer prices | DE | 2015 | 1.2 | 0.1 | -1.1 | % | ec-autumn, ec-winter |
+| European Commission | 2015-01-23 | event | rise of consumer prices | US | 2015 | 2.0 | -0.1 | -2.1 | % | ec-autumn, ec-winter |
+| European Commission, rule of thumb from its model | 2015-01-23 | similar plan | real GDP, for oil 20 dollars dearer | EU | first year |  |  | -0.35 | % | ec-winter |
+| European Commission, rule of thumb from its model | 2015-01-23 | similar plan | real GDP, for oil 20 dollars dearer | EU | second year |  |  | -0.65 | % | ec-winter |
+| European Commission, rule of thumb from its model | 2015-01-23 | similar plan | consumer prices, for oil 20 dollars dearer | EU | first year |  |  | 0.61 | % | ec-winter |
+| European Commission, rule of thumb from its model | 2015-01-23 | similar plan | consumer prices, for oil 20 dollars dearer | EU | second year |  |  | 0.34 | % | ec-winter |
 
 ## Sources
 

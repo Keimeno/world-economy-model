@@ -39,13 +39,13 @@ law raised child benefit, which has its own entry.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2022-09-20 | draft | tax revenue, all levels | 2023 |  |  | -12.210 | billion euros | draft |
-| governing parties, in the draft | 2022-09-20 | draft | tax revenue, all levels | 2024 |  |  | -17.950 | billion euros | draft |
-| finance committee | 2022-11-09 | law | tax revenue, all levels | 2023 |  |  | -18.605 | billion euros | committee |
-| finance committee | 2022-11-09 | law | tax revenue, all levels | 2024 |  |  | -31.770 | billion euros | committee |
-| finance committee | 2022-11-09 | law | tax revenue, all levels | full year |  |  | -33.145 | billion euros | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2022-09-20 | draft | tax revenue, all levels | DE | 2023 |  |  | -12.210 | billion euros | draft |
+| governing parties, in the draft | 2022-09-20 | draft | tax revenue, all levels | DE | 2024 |  |  | -17.950 | billion euros | draft |
+| finance committee | 2022-11-09 | law | tax revenue, all levels | DE | 2023 |  |  | -18.605 | billion euros | committee |
+| finance committee | 2022-11-09 | law | tax revenue, all levels | DE | 2024 |  |  | -31.770 | billion euros | committee |
+| finance committee | 2022-11-09 | law | tax revenue, all levels | DE | full year |  |  | -33.145 | billion euros | committee |
 
 ## Sources
 

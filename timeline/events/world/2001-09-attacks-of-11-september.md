@@ -24,15 +24,15 @@ output in the second half of the year into a mild contraction. It expected deare
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the US central bank | 2001-09-27 | event | growth of real GDP, United States | 2002 | 2.0 | 0.7 | -1.3 | % | fed-sep |
-| staff of the US central bank | 2001-09-27 | event | growth of real GDP, United States | 4th quarter 2001, annual rate | 1.5 | -0.7 | -2.2 | % | fed-sep |
-| staff of the US central bank | 2001-09-27 | event | rise of consumer prices, United States | 2002 | 2.0 | 1.7 | -0.3 | % | fed-sep |
-| staff of the US central bank | 2001-09-27 | event | unemployment rate, United States | 2002 | 5.5 | 6.1 | 0.6 | % | fed-sep |
-| staff of the US central bank | 2001-09-27 | event | unemployment rate, United States | 4th quarter 2001 | 5.1 | 5.4 | 0.3 | % | fed-sep |
-| staff of the US central bank | 2001-09-27 | event | growth of real GDP, all other countries together | 2002 |  | 2.5 | -0.5 | % | fed-sep |
-| staff of the US central bank | 2001-09-27 | event | oil price (West Texas) | 4th quarter 2001 |  | 22 | -5 | dollars a barrel | fed-sep |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the US central bank | 2001-09-27 | event | growth of real GDP | US | 2002 | 2.0 | 0.7 | -1.3 | % | fed-sep |
+| staff of the US central bank | 2001-09-27 | event | growth of real GDP | US | 4th quarter 2001, annual rate | 1.5 | -0.7 | -2.2 | % | fed-sep |
+| staff of the US central bank | 2001-09-27 | event | rise of consumer prices | US | 2002 | 2.0 | 1.7 | -0.3 | % | fed-sep |
+| staff of the US central bank | 2001-09-27 | event | unemployment rate | US | 2002 | 5.5 | 6.1 | 0.6 | % | fed-sep |
+| staff of the US central bank | 2001-09-27 | event | unemployment rate | US | 4th quarter 2001 | 5.1 | 5.4 | 0.3 | % | fed-sep |
+| staff of the US central bank | 2001-09-27 | event | growth of real GDP, all other countries together | world | 2002 |  | 2.5 | -0.5 | % | fed-sep |
+| staff of the US central bank | 2001-09-27 | event | oil price (West Texas) | world | 4th quarter 2001 |  | 22 | -5 | dollars a barrel | fed-sep |
 
 ## Sources
 

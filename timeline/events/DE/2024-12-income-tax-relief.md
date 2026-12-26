@@ -44,13 +44,13 @@ than the draft: among other things it left out a faster write-off for machines a
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2024-09-09 | draft | tax revenue, all levels | full year |  |  | -20.920 | billion euros | draft |
-| government, in the draft | 2024-09-09 | draft | tax revenue, all levels | 2026 |  |  | -17.265 | billion euros | draft |
-| finance committee | 2024-12-18 | law | tax revenue, all levels | full year |  |  | -13.725 | billion euros | committee |
-| finance committee | 2024-12-18 | law | tax revenue, all levels | 2025 |  |  | -7.195 | billion euros | committee |
-| finance committee | 2024-12-18 | law | tax revenue, all levels | 2026 |  |  | -13.520 | billion euros | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2024-09-09 | draft | tax revenue, all levels | DE | full year |  |  | -20.920 | billion euros | draft |
+| government, in the draft | 2024-09-09 | draft | tax revenue, all levels | DE | 2026 |  |  | -17.265 | billion euros | draft |
+| finance committee | 2024-12-18 | law | tax revenue, all levels | DE | full year |  |  | -13.725 | billion euros | committee |
+| finance committee | 2024-12-18 | law | tax revenue, all levels | DE | 2025 |  |  | -7.195 | billion euros | committee |
+| finance committee | 2024-12-18 | law | tax revenue, all levels | DE | 2026 |  |  | -13.520 | billion euros | committee |
 
 ## Sources
 

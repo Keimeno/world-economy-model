@@ -32,26 +32,26 @@ abstentions [vote].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | GDP against longer operation | 2015 |  |  | -0.14 | % | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | GDP against longer operation | 2020 |  |  | -0.16 | % | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | GDP against longer operation | 2025 |  |  | -0.24 | % | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | GDP against longer operation | 2030 |  |  | -0.25 | % | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | employees against longer operation | 2015 |  |  | -23.59 | thousand | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | employees against longer operation | 2020 |  |  | -20.50 | thousand | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | employees against longer operation | 2025 |  |  | -33.98 | thousand | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | employees against longer operation | 2030 |  |  | -39.29 | thousand | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | electricity price for households | 2015 | 212 | 216 | 4 | euros of 2008 per megawatt hour | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | electricity price for households | 2020 | 221 | 226 | 5 | euros of 2008 per megawatt hour | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | electricity price for households | 2025 | 227 | 232 | 5 | euros of 2008 per megawatt hour | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | electricity price for households | 2030 | 225 | 230 | 5 | euros of 2008 per megawatt hour | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | wholesale price of electricity | 2015 | 39 | 43 | 4 | euros of 2008 per megawatt hour | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | wholesale price of electricity | 2020 | 40 | 47 | 7 | euros of 2008 per megawatt hour | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | wholesale price of electricity | 2025 | 45 | 54 | 9 | euros of 2008 per megawatt hour | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | wholesale price of electricity | 2030 | 46 | 55 | 9 | euros of 2008 per megawatt hour | study |
-| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | extra cost of producing electricity, sum | until 2030 |  |  | 16.4 | billion euros of 2008 | study |
-| governing parties, in the draft | 2011-06-06 | draft | revenue from the nuclear fuel tax | 2011 to 2016, a year |  |  | -1 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | GDP against longer operation | DE | 2015 |  |  | -0.14 | % | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | GDP against longer operation | DE | 2020 |  |  | -0.16 | % | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | GDP against longer operation | DE | 2025 |  |  | -0.24 | % | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | GDP against longer operation | DE | 2030 |  |  | -0.25 | % | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | employees against longer operation | DE | 2015 |  |  | -23.59 | thousand | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | employees against longer operation | DE | 2020 |  |  | -20.50 | thousand | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | employees against longer operation | DE | 2025 |  |  | -33.98 | thousand | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | employees against longer operation | DE | 2030 |  |  | -39.29 | thousand | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | electricity price for households | DE | 2015 | 212 | 216 | 4 | euros of 2008 per megawatt hour | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | electricity price for households | DE | 2020 | 221 | 226 | 5 | euros of 2008 per megawatt hour | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | electricity price for households | DE | 2025 | 227 | 232 | 5 | euros of 2008 per megawatt hour | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | electricity price for households | DE | 2030 | 225 | 230 | 5 | euros of 2008 per megawatt hour | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | wholesale price of electricity | DE | 2015 | 39 | 43 | 4 | euros of 2008 per megawatt hour | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | wholesale price of electricity | DE | 2020 | 40 | 47 | 7 | euros of 2008 per megawatt hour | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | wholesale price of electricity | DE | 2025 | 45 | 54 | 9 | euros of 2008 per megawatt hour | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | wholesale price of electricity | DE | 2030 | 46 | 55 | 9 | euros of 2008 per megawatt hour | study |
+| Prognos, EWI and GWS, paid by the economics ministry | 2011-07 | similar plan | extra cost of producing electricity, sum | DE | until 2030 |  |  | 16.4 | billion euros of 2008 | study |
+| governing parties, in the draft | 2011-06-06 | draft | revenue from the nuclear fuel tax | DE | 2011 to 2016, a year |  |  | -1 | billion euros | draft |
 
 ## Sources
 

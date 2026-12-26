@@ -35,11 +35,11 @@ mediation committee raised that to 3.5%. The rise of the tax-free income planned
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 1996-06-11 | draft | inheritance tax revenue, states | full year |  |  | 1.6 | billion DM | draft |
-| finance committee | 1996-11-05 | draft | revenue from a rate of 3% on property purchases, states | full year |  |  | 3.4 | billion DM | report |
-| governing parties, in the draft | 1996-06-11 | draft | tax revenue, all levels, later rise of the tax-free income alone | 1997 |  |  | 1.48 | billion DM | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 1996-06-11 | draft | inheritance tax revenue, states | DE | full year |  |  | 1.6 | billion DM | draft |
+| finance committee | 1996-11-05 | draft | revenue from a rate of 3% on property purchases, states | DE | full year |  |  | 3.4 | billion DM | report |
+| governing parties, in the draft | 1996-06-11 | draft | tax revenue, all levels, later rise of the tax-free income alone | DE | 1997 |  |  | 1.48 | billion DM | draft |
 
 ## Sources
 

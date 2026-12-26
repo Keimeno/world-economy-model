@@ -58,6 +58,7 @@ export async function compareRates(file) {
 }
 /** All ways a German or English text may write a number: 13725, 13 725, 13.725, 13,725, and 0.19 as 19. */
 function spellings(value, unit) {
+  value = String(value).replace(/ [A-Z]{3}$/, ""); // "250000 USD" stands as $250,000 in the source
   const out = new Set(), n = Math.abs(Number(value)), add = (x) => {
     for (const d of [0, 1, 2, 3, 4, 5]) { const t = x.toFixed(d); if (Math.abs(+t - x) > 1e-9) continue; const [a, b] = t.split("."); for (const sep of ["", " ", ".", ","]) for (const dot of b ? [",", "."] : [""]) if (!b || sep !== dot) out.add(a.replace(/\B(?=(\d{3})+$)/g, sep) + (b ? dot + b : "")); }
   };

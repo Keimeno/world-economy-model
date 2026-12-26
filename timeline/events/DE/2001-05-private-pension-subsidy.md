@@ -38,12 +38,12 @@ refused a first version; both houses then agreed on a changed one. The Bundestag
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the report | 2001-01-24 | draft | tax revenue | 2002 |  |  | -1.013 | billion DM | report |
-| governing parties, in the report | 2001-01-24 | draft | tax revenue | 2005 |  |  | -10.373 | billion DM | report |
-| governing parties, in the report | 2001-01-24 | draft | tax revenue | 2008 |  |  | -15.513 | billion DM | report |
-| governing parties, in the report | 2001-01-24 | draft | tax revenue for a whole year at the highest step | 2008 |  |  | -20.665 | billion DM | report |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the report | 2001-01-24 | draft | tax revenue | DE | 2002 |  |  | -1.013 | billion DM | report |
+| governing parties, in the report | 2001-01-24 | draft | tax revenue | DE | 2005 |  |  | -10.373 | billion DM | report |
+| governing parties, in the report | 2001-01-24 | draft | tax revenue | DE | 2008 |  |  | -15.513 | billion DM | report |
+| governing parties, in the report | 2001-01-24 | draft | tax revenue for a whole year at the highest step | DE | 2008 |  |  | -20.665 | billion DM | report |
 
 ## Sources
 

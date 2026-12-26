@@ -32,13 +32,13 @@ applies to children born from 2007 on and replaces a child-raising payment that 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2006-06-20 | draft | federal spending on parental benefit | 2007 |  | 1600 |  | million euros | draft |
-| governing parties, in the draft | 2006-06-20 | draft | federal spending on parental benefit | 2008 |  | 4040 |  | million euros | draft |
-| governing parties, in the draft | 2006-06-20 | draft | federal spending on parental benefit | 2009 |  | 4050 |  | million euros | draft |
-| DIW Berlin | 2006-11-29 | law | mothers with a child in its second year who work | second year | 36 | 40 | 4 | % | diw |
-| DIW Berlin | 2006-11-29 | law | average hours of mothers with a child in its second year, almost | second year |  |  | 12 | % | diw |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2006-06-20 | draft | federal spending on parental benefit | DE | 2007 |  | 1600 |  | million euros | draft |
+| governing parties, in the draft | 2006-06-20 | draft | federal spending on parental benefit | DE | 2008 |  | 4040 |  | million euros | draft |
+| governing parties, in the draft | 2006-06-20 | draft | federal spending on parental benefit | DE | 2009 |  | 4050 |  | million euros | draft |
+| DIW Berlin | 2006-11-29 | law | mothers with a child in its second year who work | DE | second year | 36 | 40 | 4 | % | diw |
+| DIW Berlin | 2006-11-29 | law | average hours of mothers with a child in its second year, almost | DE | second year |  |  | 12 | % | diw |
 
 ## Sources
 

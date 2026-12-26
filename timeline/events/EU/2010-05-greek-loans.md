@@ -13,6 +13,7 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: []
+followed_until: 2010-12-31
 status: checked
 checked: 2026-12-26
 ---
@@ -35,17 +36,17 @@ had set out the technical terms for loans. On 2 May the finance ministers of the
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| International Monetary Fund staff, with the programme | 2010-05-05 | law | growth of real GDP in Greece | 2010 |  | -4.0 |  | % | imf |
-| International Monetary Fund staff, with the programme | 2010-05-05 | law | growth of real GDP in Greece | 2011 |  | -2.6 |  | % | imf |
-| International Monetary Fund staff, with the programme | 2010-05-05 | law | growth of real GDP in Greece | 2012 |  | 1.1 |  | % | imf |
-| International Monetary Fund staff, with the programme | 2010-05-05 | law | growth of real GDP in Greece | 2013 |  | 2.1 |  | % | imf |
-| International Monetary Fund staff, with the programme | 2010-05-05 | law | unemployment rate in Greece | 2012 |  | 14.8 |  | % | imf |
-| International Monetary Fund staff, with the programme | 2010-05-05 | law | public deficit of Greece | 2010 |  | 8.1 |  | % of GDP | imf |
-| International Monetary Fund staff, with the programme | 2010-05-05 | law | public deficit of Greece | 2014 |  | 2.6 |  | % of GDP | imf |
-| International Monetary Fund staff, with the programme | 2010-05-05 | law | public debt of Greece at its highest | 2013 |  | 149 |  | % of GDP | imf |
-| International Monetary Fund staff, with the programme | 2010-05-05 | law | public debt of Greece | 2020 |  | 120 |  | % of GDP | imf |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| International Monetary Fund staff, with the programme | 2010-05-05 | law | growth of real GDP in Greece | GR | 2010 |  | -4.0 |  | % | imf |
+| International Monetary Fund staff, with the programme | 2010-05-05 | law | growth of real GDP in Greece | GR | 2011 |  | -2.6 |  | % | imf |
+| International Monetary Fund staff, with the programme | 2010-05-05 | law | growth of real GDP in Greece | GR | 2012 |  | 1.1 |  | % | imf |
+| International Monetary Fund staff, with the programme | 2010-05-05 | law | growth of real GDP in Greece | GR | 2013 |  | 2.1 |  | % | imf |
+| International Monetary Fund staff, with the programme | 2010-05-05 | law | unemployment rate in Greece | GR | 2012 |  | 14.8 |  | % | imf |
+| International Monetary Fund staff, with the programme | 2010-05-05 | law | public deficit of Greece | GR | 2010 |  | 8.1 |  | % of GDP | imf |
+| International Monetary Fund staff, with the programme | 2010-05-05 | law | public deficit of Greece | GR | 2014 |  | 2.6 |  | % of GDP | imf |
+| International Monetary Fund staff, with the programme | 2010-05-05 | law | public debt of Greece at its highest | GR | 2013 |  | 149 |  | % of GDP | imf |
+| International Monetary Fund staff, with the programme | 2010-05-05 | law | public debt of Greece | GR | 2020 |  | 120 |  | % of GDP | imf |
 
 ## Sources
 

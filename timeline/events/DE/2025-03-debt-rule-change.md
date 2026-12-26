@@ -33,12 +33,12 @@ for twelve years. The outgoing Bundestag voted 512 to 206 after the election of 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DIW Berlin | 2025-03-10 | draft | level of GDP, 500 billion euros of extra investment over ten years | 2026 |  |  | 1 | % | diw |
-| DIW Berlin | 2025-03-10 | draft | level of GDP, 500 billion euros of extra investment over ten years | average of ten years |  |  | 2 | % | diw |
-| DIW Berlin | 2025-03-10 | draft | growth of GDP, 500 billion euros of extra investment over ten years | 2027 |  |  | 1.5 | percentage points | diw |
-| DIW Berlin | 2025-03-10 | draft | growth of GDP, 500 billion euros of extra investment over ten years | 2028 |  |  | 0.7 | percentage points | diw |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DIW Berlin | 2025-03-10 | draft | level of GDP, 500 billion euros of extra investment over ten years | DE | 2026 |  |  | 1 | % | diw |
+| DIW Berlin | 2025-03-10 | draft | level of GDP, 500 billion euros of extra investment over ten years | DE | average of ten years |  |  | 2 | % | diw |
+| DIW Berlin | 2025-03-10 | draft | growth of GDP, 500 billion euros of extra investment over ten years | DE | 2027 |  |  | 1.5 | percentage points | diw |
+| DIW Berlin | 2025-03-10 | draft | growth of GDP, 500 billion euros of extra investment over ten years | DE | 2028 |  |  | 0.7 | percentage points | diw |
 
 ## Sources
 

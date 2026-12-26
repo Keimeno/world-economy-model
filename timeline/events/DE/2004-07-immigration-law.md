@@ -34,10 +34,10 @@ Bundesrat struck it out. The Bundestag agreed with almost all votes.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2003-02-07 | draft | newcomers with a right to a course | each year |  | 98000 |  | people | draft |
-| government, in the draft | 2003-02-07 | draft | cost of the courses for them, before their own share | each year |  | 126 |  | million euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2003-02-07 | draft | newcomers with a right to a course | DE | each year |  | 98000 |  | people | draft |
+| government, in the draft | 2003-02-07 | draft | cost of the courses for them, before their own share | DE | each year |  | 126 |  | million euros | draft |
 
 ## Sources
 

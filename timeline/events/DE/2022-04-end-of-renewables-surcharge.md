@@ -31,10 +31,10 @@ become much dearer [draft]. All parties but the AfD voted for it, without a coun
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2022-03-15 | draft | cost to the climate fund | July to December 2022 |  |  | 6.6 | billion euros | draft |
-| governing parties, in the draft | 2022-03-15 | draft | bills of electricity users, with value added tax | 2022 |  |  | -6.6 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2022-03-15 | draft | cost to the climate fund | DE | July to December 2022 |  |  | 6.6 | billion euros | draft |
+| governing parties, in the draft | 2022-03-15 | draft | bills of electricity users, with value added tax | DE | 2022 |  |  | -6.6 | billion euros | draft |
 
 ## Sources
 

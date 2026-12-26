@@ -32,12 +32,12 @@ each asylum seeker while the case is open, and for one more month if it is turne
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2015-09-29 | draft | asylum seekers | 2015 |  | 800 |  | thousand people | draft |
-| governing parties, in the draft | 2015-09-29 | draft | first payment for open cases, 800,000 people for five months | 2016 |  | 2.68 |  | billion euros | draft |
-| governing parties, in the draft | 2015-09-29 | draft | first payment for people whose claim is turned down | 2016 |  | 268 |  | million euros | draft |
-| interior committee | 2015-10-14 | law | federal revenue from value added tax, all payments to the states in this law | 2016 |  |  | -3.637 | billion euros | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2015-09-29 | draft | asylum seekers | DE | 2015 |  | 800 |  | thousand people | draft |
+| governing parties, in the draft | 2015-09-29 | draft | first payment for open cases, 800,000 people for five months | DE | 2016 |  | 2.68 |  | billion euros | draft |
+| governing parties, in the draft | 2015-09-29 | draft | first payment for people whose claim is turned down | DE | 2016 |  | 268 |  | million euros | draft |
+| interior committee | 2015-10-14 | law | federal revenue from value added tax, all payments to the states in this law | DE | 2016 |  |  | -3.637 | billion euros | committee |
 
 ## Sources
 

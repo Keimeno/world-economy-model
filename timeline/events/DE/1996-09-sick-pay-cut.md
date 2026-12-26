@@ -32,11 +32,11 @@ dismissal applied only in firms with more than ten workers instead of more than 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 1996-05-10 | draft | costs of employers from all changes in sick pay and holidays, collective agreements unchanged | not given |  |  | -3.6 | billion DM | draft |
-| governing parties, in the draft | 1996-05-10 | draft | costs of employers from lower sick pay alone, with the choice to give up holiday | not given |  |  | -1.9 | billion DM | draft |
-| governing parties, in the draft | 1996-05-10 | draft | income of the social insurance funds | not given |  |  | -1 | billion DM | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 1996-05-10 | draft | costs of employers from all changes in sick pay and holidays, collective agreements unchanged | DE | not given |  |  | -3.6 | billion DM | draft |
+| governing parties, in the draft | 1996-05-10 | draft | costs of employers from lower sick pay alone, with the choice to give up holiday | DE | not given |  |  | -1.9 | billion DM | draft |
+| governing parties, in the draft | 1996-05-10 | draft | income of the social insurance funds | DE | not given |  |  | -1 | billion DM | draft |
 
 ## Sources
 

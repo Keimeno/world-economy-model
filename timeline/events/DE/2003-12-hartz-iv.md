@@ -32,12 +32,12 @@ moved the start from July 2004 to January 2005; the amounts stayed as in the dra
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Hartz commission | 2002-08-16 | similar plan | registered unemployed, the commission's goal | 2005 |  |  | -2000000 | people | commission |
-| governing parties, in the draft | 2003-09-05 | draft | net cost for the federal budget | 2005 |  |  | -1.6 | billion euros | draft |
-| governing parties, in the draft | 2003-09-05 | draft | net cost for the federal budget | 2007 |  |  | -3.1 | billion euros | draft |
-| governing parties, in the draft | 2003-09-05 | draft | net cost for cities and districts | 2005 |  |  | -2.5 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Hartz commission | 2002-08-16 | similar plan | registered unemployed, the commission's goal | DE | 2005 |  |  | -2000000 | people | commission |
+| governing parties, in the draft | 2003-09-05 | draft | net cost for the federal budget | DE | 2005 |  |  | -1.6 | billion euros | draft |
+| governing parties, in the draft | 2003-09-05 | draft | net cost for the federal budget | DE | 2007 |  |  | -3.1 | billion euros | draft |
+| governing parties, in the draft | 2003-09-05 | draft | net cost for cities and districts | DE | 2005 |  |  | -2.5 | billion euros | draft |
 
 ## Sources
 

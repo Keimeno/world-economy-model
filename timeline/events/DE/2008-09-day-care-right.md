@@ -31,13 +31,13 @@ running them comes through a larger share of value added tax for the states.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2008-05-27 | draft | running cost of more places, all levels | from 2014 |  |  | 2323 | million euros a year | draft |
-| governing parties, in the draft | 2008-05-27 | draft | running cost left to the states | from 2014 |  |  | 1553 | million euros a year | draft |
-| governing parties, in the draft | 2008-05-27 | draft | cost of building the places, all levels | 2008 to 2013 |  |  | 4000 | million euros | draft |
-| governing parties, in the draft | 2008-05-27 | draft | running cost while places are added, all levels | 2008 to 2013 |  |  | 8000 | million euros | draft |
-| governing parties, in the draft | 2008-05-27 | draft | children under three with a place, needed on average | 2013 |  | 35 |  | % | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2008-05-27 | draft | running cost of more places, all levels | DE | from 2014 |  |  | 2323 | million euros a year | draft |
+| governing parties, in the draft | 2008-05-27 | draft | running cost left to the states | DE | from 2014 |  |  | 1553 | million euros a year | draft |
+| governing parties, in the draft | 2008-05-27 | draft | cost of building the places, all levels | DE | 2008 to 2013 |  |  | 4000 | million euros | draft |
+| governing parties, in the draft | 2008-05-27 | draft | running cost while places are added, all levels | DE | 2008 to 2013 |  |  | 8000 | million euros | draft |
+| governing parties, in the draft | 2008-05-27 | draft | children under three with a place, needed on average | DE | 2013 |  | 35 |  | % | draft |
 
 ## Sources
 

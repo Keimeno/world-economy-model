@@ -33,17 +33,17 @@ agreement [usitc].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| World Bank, Ianchovichina and Martin | 2001-06 | draft | China's share of world exports | 2005 | 4.8 | 6.8 | 2.0 | % | bank |
-| World Bank, Ianchovichina and Martin | 2001-06 | draft | China's share of world output of clothing | 2005 | 8.84 | 20.1 | 11.26 | % | bank |
-| World Bank, Ianchovichina and Martin | 2001-06 | draft | growth of China's output of clothing | 1995 to 2005 | 57 | 263.5 | 206.5 | % | bank |
-| World Bank, Ianchovichina and Martin | 2001-06 | draft | growth of China's output of cars | 1995 to 2005 | 189.6 | -3.8 | -193.4 | % | bank |
-| World Bank, Ianchovichina and Martin | 2001-06 | draft | average tariff on China's imports, weighted by trade | 2005 | 21.4 | 7.9 | -13.5 | % | bank |
-| World Bank, Ianchovichina and Martin | 2001-06 | draft | yearly gain in welfare, whole world | 2005 |  |  | 56 | billion dollars | bank |
-| US International Trade Commission | 1999-08 | draft | US exports to China | after all tariff cuts of the offer of April 1999 |  |  | 10.1 | % | usitc |
-| US International Trade Commission | 1999-08 | draft | US imports from China | after all tariff cuts of the offer of April 1999 |  |  | 6.9 | % | usitc |
-| US International Trade Commission | 1999-08 | draft | GDP, United States | after all tariff cuts of the offer of April 1999 |  |  | 1.7 | billion dollars a year | usitc |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| World Bank, Ianchovichina and Martin | 2001-06 | draft | China's share of world exports | world | 2005 | 4.8 | 6.8 | 2.0 | % | bank |
+| World Bank, Ianchovichina and Martin | 2001-06 | draft | China's share of world output of clothing | world | 2005 | 8.84 | 20.1 | 11.26 | % | bank |
+| World Bank, Ianchovichina and Martin | 2001-06 | draft | growth of China's output of clothing | CN | 1995 to 2005 | 57 | 263.5 | 206.5 | % | bank |
+| World Bank, Ianchovichina and Martin | 2001-06 | draft | growth of China's output of cars | CN | 1995 to 2005 | 189.6 | -3.8 | -193.4 | % | bank |
+| World Bank, Ianchovichina and Martin | 2001-06 | draft | average tariff on China's imports, weighted by trade | CN | 2005 | 21.4 | 7.9 | -13.5 | % | bank |
+| World Bank, Ianchovichina and Martin | 2001-06 | draft | yearly gain in welfare | world | 2005 |  |  | 56 | billion dollars | bank |
+| US International Trade Commission | 1999-08 | draft | US exports to China | US | after all tariff cuts of the offer of April 1999 |  |  | 10.1 | % | usitc |
+| US International Trade Commission | 1999-08 | draft | US imports from China | US | after all tariff cuts of the offer of April 1999 |  |  | 6.9 | % | usitc |
+| US International Trade Commission | 1999-08 | draft | GDP | US | after all tariff cuts of the offer of April 1999 |  |  | 1.7 | billion dollars a year | usitc |
 
 ## Sources
 

@@ -13,7 +13,7 @@ node tools/timeline.mjs build                                      # rebuild tim
 - A decision or shock that moves money, prices, jobs, people or rights for many, **and** has something to tell: an expectation, a dispute, a surprise.
 - A yearly routine change of a rate gets no file. It is one row in `timeline/rates/<country>-<area>.csv`.
 - Births, jobs, prices and other figures never go here. Scripts fetch them (`data/README.md`).
-- The folder is the country, union (`EU`) or world that decided. A state or city decides inside its country's folder (`decided_by: DE-BE`).
+- The folder is the country, union (`EU`) or world that decided. A state or city decides inside its country's folder (`decided_by: DE-BE`). Several who decided together: `decided_by: US, IL`, the folder is the first. A state that starts a war decided it. `world` is for shocks nobody decided and for groups without a code of their own, such as OPEC.
 
 ## Rules
 
@@ -43,6 +43,7 @@ All lines must be there; an empty one means "nothing to say" or "not found".
 | `ended` | only if it is over: repealed, struck down, run out |
 | `part_of`, `reacts_to` | ids of a larger event, or of the event it answers |
 | `replaces` | only if this decision cancels steps that an earlier one had planned: ids of those. Otherwise planned steps stay planned |
+| `followed_until` | only if later decisions on the same levers are known or likely but have no entry yet: the last day we vouch for. After it the lookup gives no value instead of an old one. Take it out when the later entries exist |
 | `clouded_by` | ids of events that make its effect hard to see. Everything else nearby is listed by itself in `built/same-time.csv` |
 | `research` | ids of our research notes about the outcome |
 | `status` | `draft` until every row has been compared with its source, then `checked`. The engine ignores drafts |
@@ -72,7 +73,7 @@ A war, crisis, election, disaster, court ruling, company decision or technology 
 | --- | --- |
 | `who`, `made` | who said it and when |
 | `version` | `draft`, `law`, `similar plan` or `event` |
-| `outcome`, `for` | what was forecast, and for which year |
+| `outcome`, `place`, `for` | what was forecast, for which place (a code from `places/`) and which year |
 | `without`, `with`, `change` | number or `low to high`. All three if given: the difference is what the engine calculates |
 
 **Sources:** `key`, `what` (with pages), `published`, `read` (`full`, `part`, or `note` if it rests on our research note), `url`. Rows point to the key; text points to it as `[key]`.

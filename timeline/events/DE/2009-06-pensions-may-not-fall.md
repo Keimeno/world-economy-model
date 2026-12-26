@@ -31,10 +31,10 @@ in 2010. The rule was added to a bill on other matters. CDU/CSU and SPD voted fo
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| German pension insurance, at the hearing | 2009-06-15 | law | extra spending of the pension insurance under the government's forecast | 2010 |  |  | 0 | billion euros | report |
-| Axel Börsch-Supan, at the hearing | 2009-06-15 | law | pension contribution rate | 2010 |  |  | 0.8 | % of pay | report |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| German pension insurance, at the hearing | 2009-06-15 | law | extra spending of the pension insurance under the government's forecast | DE | 2010 |  |  | 0 | billion euros | report |
+| Axel Börsch-Supan, at the hearing | 2009-06-15 | law | pension contribution rate | DE | 2010 |  |  | 0.8 | % of pay | report |
 
 ## Sources
 

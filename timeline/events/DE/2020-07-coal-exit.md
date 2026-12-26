@@ -34,11 +34,11 @@ come in 2035 instead. The Bundestag voted 314 to 237 with 3 abstentions; CDU/CSU
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2020-02-24 | draft | payments to owners of brown coal plants, upper end | whole time |  |  | 4.35 | billion euros | draft |
-| government, in the draft | 2020-02-24 | draft | workers who may ask for the payment until retirement, upper end | whole time |  |  | 40 | thousand people | draft |
-| government, in the draft | 2020-02-24 | draft | public spending on these payments and on pension top-ups, upper end | 2020 to 2048 |  |  | 5 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2020-02-24 | draft | payments to owners of brown coal plants, upper end | DE | whole time |  |  | 4.35 | billion euros | draft |
+| government, in the draft | 2020-02-24 | draft | workers who may ask for the payment until retirement, upper end | DE | whole time |  |  | 40 | thousand people | draft |
+| government, in the draft | 2020-02-24 | draft | public spending on these payments and on pension top-ups, upper end | DE | 2020 to 2048 |  |  | 5 | billion euros | draft |
 
 ## Sources
 

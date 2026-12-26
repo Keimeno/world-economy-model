@@ -37,15 +37,15 @@ people too ill to work are split in two grades and cut. The Bundesrat objected; 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government parties, in the report | 1997-10-02 | law | pension contribution rate | 2010 | 21.3 | 19.1 | -2.2 | % of pay | report |
-| government parties, in the report | 1997-10-02 | law | pension contribution rate | 2020 | 22.8 | 20.1 | -2.7 | % of pay | report |
-| government parties, in the report | 1997-10-02 | law | pension contribution rate | 2030 | 25.5 | 22.6 | -2.9 | % of pay | report |
-| government parties, in the report | 1997-10-02 | law | pension contribution rate, longer lives alone | 2030 |  |  | -1.5 | % of pay | report |
-| government parties, in the report | 1997-10-02 | law | pension level after tax | 2010 | 68.7 | 65.3 | -3.4 | % of average pay after tax | report |
-| government parties, in the report | 1997-10-02 | law | pension level after tax | 2030 | 69.0 | 64.0 | -5.0 | % of average pay after tax | report |
-| government parties, in the report | 1997-10-02 | law | federal subsidy to the pension insurance | 1999 |  |  | 14.6 | billion DM, values of 1996 | report |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government parties, in the report | 1997-10-02 | law | pension contribution rate | DE | 2010 | 21.3 | 19.1 | -2.2 | % of pay | report |
+| government parties, in the report | 1997-10-02 | law | pension contribution rate | DE | 2020 | 22.8 | 20.1 | -2.7 | % of pay | report |
+| government parties, in the report | 1997-10-02 | law | pension contribution rate | DE | 2030 | 25.5 | 22.6 | -2.9 | % of pay | report |
+| government parties, in the report | 1997-10-02 | law | pension contribution rate, longer lives alone | DE | 2030 |  |  | -1.5 | % of pay | report |
+| government parties, in the report | 1997-10-02 | law | pension level after tax | DE | 2010 | 68.7 | 65.3 | -3.4 | % of average pay after tax | report |
+| government parties, in the report | 1997-10-02 | law | pension level after tax | DE | 2030 | 69.0 | 64.0 | -5.0 | % of average pay after tax | report |
+| government parties, in the report | 1997-10-02 | law | federal subsidy to the pension insurance | DE | 1999 |  |  | 14.6 | billion DM, values of 1996 | report |
 
 ## Sources
 

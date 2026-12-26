@@ -48,12 +48,12 @@ under the new border charge on CO2 lose their free permits between 2026 and 2034
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| European Commission staff, energy model PRIMES | 2021-07-14 | draft | price of a permit for power plants and industry, in prices of 2015 | 2030 | 30 | 48 to 52.5 |  | euros per tonne of CO2 | impact |
-| European Commission staff, policy scenarios | 2021-07-14 | draft | price of a permit for power plants and industry, in prices of 2020 | 2030 |  | 50 to 85 |  | euros per tonne of CO2 | impact |
-| European Commission staff, at a price of about 48 euros a tonne | 2021-07-14 | draft | price of petrol | 2030 |  |  | 11 | cents per litre | impact |
-| European Commission staff, at a price of about 48 euros a tonne | 2021-07-14 | draft | price of diesel | 2030 |  |  | 13 | cents per litre | impact |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| European Commission staff, energy model PRIMES | 2021-07-14 | draft | price of a permit for power plants and industry, in prices of 2015 | EU | 2030 | 30 | 48 to 52.5 |  | euros per tonne of CO2 | impact |
+| European Commission staff, policy scenarios | 2021-07-14 | draft | price of a permit for power plants and industry, in prices of 2020 | EU | 2030 |  | 50 to 85 |  | euros per tonne of CO2 | impact |
+| European Commission staff, at a price of about 48 euros a tonne | 2021-07-14 | draft | price of petrol | EU | 2030 |  |  | 11 | cents per litre | impact |
+| European Commission staff, at a price of about 48 euros a tonne | 2021-07-14 | draft | price of diesel | EU | 2030 |  |  | 13 | cents per litre | impact |
 
 ## Sources
 

@@ -31,12 +31,12 @@ depends on age. High rents are capped from the first day. The rule on refusing a
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| federal government, in the draft | 2026-01-12 | draft | public spending, all budgets | 2026 |  |  | -86 | million euros | draft |
-| federal government, in the draft | 2026-01-12 | draft | public spending, all budgets | 2027 |  |  | -70 | million euros | draft |
-| federal government, in the draft | 2026-01-12 | draft | public spending, all budgets | 2028 |  |  | 11 | million euros | draft |
-| federal government, in the draft | 2026-01-12 | draft | public spending, all budgets | 2029 |  |  | 9 | million euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| federal government, in the draft | 2026-01-12 | draft | public spending, all budgets | DE | 2026 |  |  | -86 | million euros | draft |
+| federal government, in the draft | 2026-01-12 | draft | public spending, all budgets | DE | 2027 |  |  | -70 | million euros | draft |
+| federal government, in the draft | 2026-01-12 | draft | public spending, all budgets | DE | 2028 |  |  | 11 | million euros | draft |
+| federal government, in the draft | 2026-01-12 | draft | public spending, all budgets | DE | 2029 |  |  | 9 | million euros | draft |
 
 ## Sources
 

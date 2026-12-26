@@ -34,20 +34,20 @@ parliament of the GDR agreed on the same day with 302 to 82 and one abstention.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DIW institute | 1990-06-28 | event | unemployed people in the GDR | 1990 |  | 300 |  | thousand people | diw |
-| DIW institute | 1990-06-28 | event | unemployed people in the GDR | 1991 |  | 1415 |  | thousand people | diw |
-| DIW institute | 1990-06-28 | event | people in work in the GDR against the year before | 1990 |  |  | -8.0 | % | diw |
-| DIW institute | 1990-06-28 | event | people in work in the GDR against the year before | 1991 |  |  | -16.0 | % | diw |
-| DIW institute | 1990-06-28 | event | GDP of the GDR at current prices against the year before | 1990 |  |  | -7.5 | % | diw |
-| DIW institute | 1990-06-28 | event | GDP of the GDR at current prices against the year before | 1991 |  |  | -3.5 | % | diw |
-| DIW institute | 1990-06-28 | event | GDP of the Federal Republic at current prices against the year before | 1991 |  |  | 7.0 | % | diw |
-| committee for German unity | 1990-06-19 | law | payments of the fund | second half of 1990 |  | 22 |  | billion DM | law |
-| committee for German unity | 1990-06-19 | law | payments of the fund | 1991 |  | 35 |  | billion DM | law |
-| committee for German unity | 1990-06-19 | law | payments of the fund, at most | 1992 |  | 28 |  | billion DM | law |
-| committee for German unity | 1990-06-19 | law | payments of the fund, at most | 1993 |  | 20 |  | billion DM | law |
-| committee for German unity | 1990-06-19 | law | payments of the fund, at most | 1994 |  | 10 |  | billion DM | law |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DIW institute | 1990-06-28 | event | unemployed people in the GDR | DE-EAST | 1990 |  | 300 |  | thousand people | diw |
+| DIW institute | 1990-06-28 | event | unemployed people in the GDR | DE-EAST | 1991 |  | 1415 |  | thousand people | diw |
+| DIW institute | 1990-06-28 | event | people in work in the GDR against the year before | DE-EAST | 1990 |  |  | -8.0 | % | diw |
+| DIW institute | 1990-06-28 | event | people in work in the GDR against the year before | DE-EAST | 1991 |  |  | -16.0 | % | diw |
+| DIW institute | 1990-06-28 | event | GDP of the GDR at current prices against the year before | DE-EAST | 1990 |  |  | -7.5 | % | diw |
+| DIW institute | 1990-06-28 | event | GDP of the GDR at current prices against the year before | DE-EAST | 1991 |  |  | -3.5 | % | diw |
+| DIW institute | 1990-06-28 | event | GDP of the Federal Republic at current prices against the year before | DE | 1991 |  |  | 7.0 | % | diw |
+| committee for German unity | 1990-06-19 | law | payments of the fund | DE | second half of 1990 |  | 22 |  | billion DM | law |
+| committee for German unity | 1990-06-19 | law | payments of the fund | DE | 1991 |  | 35 |  | billion DM | law |
+| committee for German unity | 1990-06-19 | law | payments of the fund, at most | DE | 1992 |  | 28 |  | billion DM | law |
+| committee for German unity | 1990-06-19 | law | payments of the fund, at most | DE | 1993 |  | 20 |  | billion DM | law |
+| committee for German unity | 1990-06-19 | law | payments of the fund, at most | DE | 1994 |  | 10 |  | billion DM | law |
 
 ## Sources
 

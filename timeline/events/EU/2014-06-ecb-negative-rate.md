@@ -31,14 +31,14 @@ home loans [loans]. It gave low inflation as the reason: its aim was just under 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the ECB and the national central banks | 2014-06-05 | event | rise of consumer prices in the euro area | 2014 |  | 0.7 |  | % | conference |
-| staff of the ECB and the national central banks | 2014-06-05 | event | rise of consumer prices in the euro area | 2015 |  | 1.1 |  | % | conference |
-| staff of the ECB and the national central banks | 2014-06-05 | event | rise of consumer prices in the euro area | 2016 |  | 1.4 |  | % | conference |
-| staff of the ECB and the national central banks | 2014-06-05 | event | growth of real GDP in the euro area | 2014 |  | 1.0 |  | % | conference |
-| staff of the ECB and the national central banks | 2014-06-05 | event | growth of real GDP in the euro area | 2015 |  | 1.7 |  | % | conference |
-| staff of the ECB and the national central banks | 2014-06-05 | event | growth of real GDP in the euro area | 2016 |  | 1.8 |  | % | conference |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the ECB and the national central banks | 2014-06-05 | event | rise of consumer prices in the euro area | EURO | 2014 |  | 0.7 |  | % | conference |
+| staff of the ECB and the national central banks | 2014-06-05 | event | rise of consumer prices in the euro area | EURO | 2015 |  | 1.1 |  | % | conference |
+| staff of the ECB and the national central banks | 2014-06-05 | event | rise of consumer prices in the euro area | EURO | 2016 |  | 1.4 |  | % | conference |
+| staff of the ECB and the national central banks | 2014-06-05 | event | growth of real GDP in the euro area | EURO | 2014 |  | 1.0 |  | % | conference |
+| staff of the ECB and the national central banks | 2014-06-05 | event | growth of real GDP in the euro area | EURO | 2015 |  | 1.7 |  | % | conference |
+| staff of the ECB and the national central banks | 2014-06-05 | event | growth of real GDP in the euro area | EURO | 2016 |  | 1.8 |  | % | conference |
 
 ## Sources
 

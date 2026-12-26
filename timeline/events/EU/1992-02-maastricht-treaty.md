@@ -34,11 +34,11 @@ only "endeavour" to avoid excessive deficits; the plain duty and the penalties b
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| European Commission staff | 1990-10 | similar plan | cost of changing money inside the Community that a single currency would save | every year |  |  | 0.3 to 0.4 | % of GDP | onemarket |
-| European Commission staff | 1990-10 | similar plan | same saving in money | every year |  |  | 13 to 19 | billion ecu | onemarket |
-| European Commission staff | 1990-10 | similar plan | GDP in the long run, from saved costs and the investment they bring | not given |  |  | 3.6 to 16.3 | % | onemarket |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| European Commission staff | 1990-10 | similar plan | cost of changing money inside the Community that a single currency would save | EU | every year |  |  | 0.3 to 0.4 | % of GDP | onemarket |
+| European Commission staff | 1990-10 | similar plan | same saving in money | EU | every year |  |  | 13 to 19 | billion ecu | onemarket |
+| European Commission staff | 1990-10 | similar plan | GDP in the long run, from saved costs and the investment they bring | EU | not given |  |  | 3.6 to 16.3 | % | onemarket |
 
 ## Sources
 

@@ -34,13 +34,13 @@ and child benefit only up to the age of 24 instead of 26.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, highest rate alone, before the exception for business profits | 2007 |  |  | 0.650 | billion euros | draft |
-| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, highest rate alone, before the exception for business profits | full year |  |  | 1.300 | billion euros | draft |
-| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, way to work alone | full year |  |  | 2.530 | billion euros | draft |
-| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, whole law | 2007 |  |  | 2.123 | billion euros | draft |
-| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, whole law | 2009 |  |  | 5.596 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, highest rate alone, before the exception for business profits | DE | 2007 |  |  | 0.650 | billion euros | draft |
+| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, highest rate alone, before the exception for business profits | DE | full year |  |  | 1.300 | billion euros | draft |
+| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, way to work alone | DE | full year |  |  | 2.530 | billion euros | draft |
+| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, whole law | DE | 2007 |  |  | 2.123 | billion euros | draft |
+| governing parties, in the draft | 2006-05-18 | draft | tax revenue, all levels, whole law | DE | 2009 |  |  | 5.596 | billion euros | draft |
 
 ## Sources
 

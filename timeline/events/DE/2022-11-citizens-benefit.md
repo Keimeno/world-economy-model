@@ -32,11 +32,11 @@ mediation the Bundestag voted 557 to 98, with 2 abstentions.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| federal government, in the draft | 2022-10-10 | draft | public spending, all budgets | 2023 |  |  | 4769 | million euros | draft |
-| federal government, in the draft | 2022-10-10 | draft | public spending, all budgets | 2024 |  |  | 5137 | million euros | draft |
-| federal government, in the draft | 2022-10-10 | draft | public spending, all budgets | 2026 |  |  | 5866 | million euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| federal government, in the draft | 2022-10-10 | draft | public spending, all budgets | DE | 2023 |  |  | 4769 | million euros | draft |
+| federal government, in the draft | 2022-10-10 | draft | public spending, all budgets | DE | 2024 |  |  | 5137 | million euros | draft |
+| federal government, in the draft | 2022-10-10 | draft | public spending, all budgets | DE | 2026 |  |  | 5866 | million euros | draft |
 
 ## Sources
 

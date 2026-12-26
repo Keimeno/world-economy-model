@@ -54,6 +54,7 @@ const MISTAKES = [
   ["checked without a day", WAGE, /^checked: .*$/m, "checked:", /need the day of the check/],
   ["range upside down", WAGE, "| none | 8.50 |", "| none | 9 to 8 |", /low to high/],
   ["unknown member of a group", "places/DE.csv", "DE-BE DE-BB DE-MV", "DE-BE DE-XX DE-MV", /unknown member/],
+  ["forecast for a place we do not know", WAGE, "| similar plan | jobs | DE |", "| similar plan | jobs | Germany |", /unknown place "Germany"/],
   ["currency where none belongs", "events/DE/2006-05-vat-19-percent.md", "| 0.16 | 0.19 | share | 2007-01-01 |  |  |  | law |", "| 0.16 | 0.19 USD | share | 2007-01-01 |  |  |  | law |", /the lever counts in share/],
   ["list row with an unknown place", "lists/wars.csv", ",war,BO,", ",war,XX,", /unknown place "XX"/],
   ["unknown parent", "places/DE.csv", "DE-BE,Berlin,region,DE,", "DE-BE,Berlin,region,XX,", /unknown parent/],
@@ -81,7 +82,7 @@ test("a range set by the law is allowed, and 8.5 is the same as 8.50", () => {
   assert.ok(planted(WAGE, "| none | 8.50 |", "| 8.5 | 8.50 |").errors.some((e) => /nothing changes/.test(e.text)));
 });
 test("a late forecast about a later year is a warning, a late one about nothing in particular an error", () => {
-  const late = (y) => planted(WAGE, "competitive market | 2014-02 | similar plan | jobs | long run |", `competitive market | 2018-02 | similar plan | jobs | ${y} |`);
+  const late = (y) => planted(WAGE, "competitive market | 2014-02 | similar plan | jobs | DE | long run |", `competitive market | 2018-02 | similar plan | jobs | DE | ${y} |`);
   assert.deepEqual(late("2025").errors, []);
   assert.ok(late("2025").warnings.some((w) => /about a later time/.test(w.text)));
   assert.ok(late("2016").errors.length && late("long run").errors.length);
@@ -101,6 +102,8 @@ test("the legal value of a day, as known then", () => {
   assert.deepEqual([v("east_special_grants", "DE-SN", "2010-06-01"), v("east_special_grants", "DE-BY", "2010-06-01")], ["8.743091", undefined]); // only in the former GDR
   assert.equal(v("pension_value_east", "DE", "2026-12-01"), "none"); // gone for good, not back to the value before
   assert.equal(v("pension_level_floor", "DE", "2027-01-01", "2024"), undefined);
+  assert.deepEqual([v("deposit_insurance_limit", "US", "2010-03-01"), v("deposit_insurance_limit", "US", "2024-01-01")], ["250000", "250000"]); // extended in 2009, permanent since 2010
+  assert.deepEqual([v("us_general_extra_tariff", "JP", "2025-04-09"), v("us_general_extra_tariff", "JP", "2025-04-10")], ["0.24", undefined]); // suspended on 10 April, that decision has no entry yet
   assert.deepEqual([v("policy_rate", "DE", "1992-08-01"), v("policy_rate", "DE", "2023-10-01")], ["0.097", "0.045"]); // its own central bank first, then the rate of the EU
   assert.equal(valueAt(real, "minimum_wage", "US-06037", "2015-06-01").unit, "USD an hour"); // Los Angeles County: the national rate, in dollars
 });

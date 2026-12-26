@@ -32,10 +32,10 @@ February too. The government may extend it to the end of April 2024. The Bundest
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2022-11-29 | draft | public spending on the gas and heat caps | 2023 and 2024 |  |  | 56 | billion euros | gas |
-| governing parties, in the draft | 2022-11-29 | draft | public money set aside for the electricity cap and grid fees | 2023 |  |  | 43 | billion euros | power |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2022-11-29 | draft | public spending on the gas and heat caps | DE | 2023 and 2024 |  |  | 56 | billion euros | gas |
+| governing parties, in the draft | 2022-11-29 | draft | public money set aside for the electricity cap and grid fees | DE | 2023 |  |  | 43 | billion euros | power |
 
 ## Sources
 

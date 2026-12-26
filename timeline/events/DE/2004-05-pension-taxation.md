@@ -36,11 +36,11 @@ first in April and again after talks with the Bundesrat in May 2004.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the report | 2004-04-28 | draft | tax revenue | 2005 |  |  | -1.04 | billion euros | report |
-| governing parties, in the report | 2004-04-28 | draft | tax revenue | 2010 |  |  | -5.795 | billion euros | report |
-| governing parties, in the draft | 2003-12-09 | draft | tax revenue | 2010 |  |  | -4.28 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the report | 2004-04-28 | draft | tax revenue | DE | 2005 |  |  | -1.04 | billion euros | report |
+| governing parties, in the report | 2004-04-28 | draft | tax revenue | DE | 2010 |  |  | -5.795 | billion euros | report |
+| governing parties, in the draft | 2003-12-09 | draft | tax revenue | DE | 2010 |  |  | -4.28 | billion euros | draft |
 
 ## Sources
 

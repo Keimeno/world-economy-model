@@ -30,10 +30,10 @@ Owners may choose any heating system again, also gas and oil. A gas or oil heati
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2026-06-08 | draft | yearly cost for citizens |  |  |  | -5.1 | billion euros | draft |
-| government, in the draft | 2026-06-08 | draft | yearly cost for firms |  |  |  | -2.3 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2026-06-08 | draft | yearly cost for citizens | DE |  |  |  | -5.1 | billion euros | draft |
+| government, in the draft | 2026-06-08 | draft | yearly cost for firms | DE |  |  |  | -2.3 | billion euros | draft |
 
 ## Sources
 

@@ -32,10 +32,10 @@ times the yearly profit, even back to January 2016.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2015-09-07 | draft | inheritance tax revenue, states | 2017 |  |  | 0.085 | billion euros | draft |
-| government, in the draft | 2015-09-07 | draft | inheritance tax revenue, states | 2020 |  |  | 0.200 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2015-09-07 | draft | inheritance tax revenue, states | DE | 2017 |  |  | 0.085 | billion euros | draft |
+| government, in the draft | 2015-09-07 | draft | inheritance tax revenue, states | DE | 2020 |  |  | 0.200 | billion euros | draft |
 
 ## Sources
 

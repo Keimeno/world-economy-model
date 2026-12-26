@@ -34,12 +34,12 @@ euros for the first three. The income free of tax per child rose for 2022, looki
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2022-09-20 | draft | tax revenue, all levels, from child benefit of 237 euros | full year |  |  | -2.545 | billion euros | draft |
-| governing parties, in the draft | 2022-09-20 | draft | tax revenue, all levels, from child benefit of 237 euros | 2023 |  |  | -3.595 | billion euros | draft |
-| governing parties, in the draft | 2022-09-20 | draft | spending on basic support, which counts child benefit as income | each year |  |  | -0.37 | billion euros | draft |
-| finance committee | 2022-11-09 | law | spending on basic support, which counts child benefit as income | each year |  |  | -0.645 | billion euros | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2022-09-20 | draft | tax revenue, all levels, from child benefit of 237 euros | DE | full year |  |  | -2.545 | billion euros | draft |
+| governing parties, in the draft | 2022-09-20 | draft | tax revenue, all levels, from child benefit of 237 euros | DE | 2023 |  |  | -3.595 | billion euros | draft |
+| governing parties, in the draft | 2022-09-20 | draft | spending on basic support, which counts child benefit as income | DE | each year |  |  | -0.37 | billion euros | draft |
+| finance committee | 2022-11-09 | law | spending on basic support, which counts child benefit as income | DE | each year |  |  | -0.645 | billion euros | committee |
 
 ## Sources
 

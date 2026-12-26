@@ -31,12 +31,12 @@ and also lengthens claims that had not run out by then.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2007-12-11 | draft | spending of the employment agency on longer benefit | 2008 |  |  | 755 | million euros | draft |
-| governing parties, in the draft | 2007-12-11 | draft | spending of the employment agency on longer benefit | 2009 |  |  | 1110 | million euros | draft |
-| governing parties, in the draft | 2007-12-11 | draft | spending of the employment agency on longer benefit | from 2010 |  |  | 800 | million euros a year | draft |
-| governing parties, in the draft | 2007-12-11 | draft | federal spending on basic support for jobseekers | from 2010 |  |  | -270 | million euros a year | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2007-12-11 | draft | spending of the employment agency on longer benefit | DE | 2008 |  |  | 755 | million euros | draft |
+| governing parties, in the draft | 2007-12-11 | draft | spending of the employment agency on longer benefit | DE | 2009 |  |  | 1110 | million euros | draft |
+| governing parties, in the draft | 2007-12-11 | draft | spending of the employment agency on longer benefit | DE | from 2010 |  |  | 800 | million euros a year | draft |
+| governing parties, in the draft | 2007-12-11 | draft | federal spending on basic support for jobseekers | DE | from 2010 |  |  | -270 | million euros a year | draft |
 
 ## Sources
 

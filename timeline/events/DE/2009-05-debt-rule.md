@@ -32,9 +32,9 @@ voted 418 to 109 with 48 abstentions; two thirds were needed [vote].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2009-03-24 | law | help for five states with weak budgets, a year, half from the federal state and half from all states | 2011 to 2019 |  |  | 0.8 | billion euros | draft, code |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2009-03-24 | law | help for five states with weak budgets, a year, half from the federal state and half from all states | DE | 2011 to 2019 |  |  | 0.8 | billion euros | draft, code |
 
 ## Sources
 

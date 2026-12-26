@@ -32,13 +32,13 @@ higher tax-free amounts.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, restaurant meals alone | 2026 |  |  | -3.075 | billion euros | draft |
-| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, restaurant meals alone | 2027 |  |  | -3.710 | billion euros | draft |
-| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, way to work alone | 2027 |  |  | -0.940 | billion euros | draft |
-| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, whole law | 2026 |  |  | -3.100 | billion euros | draft |
-| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, whole law | 2030 |  |  | -6.030 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, restaurant meals alone | DE | 2026 |  |  | -3.075 | billion euros | draft |
+| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, restaurant meals alone | DE | 2027 |  |  | -3.710 | billion euros | draft |
+| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, way to work alone | DE | 2027 |  |  | -0.940 | billion euros | draft |
+| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, whole law | DE | 2026 |  |  | -3.100 | billion euros | draft |
+| government, in the draft | 2025-10-06 | draft | tax revenue, all levels, whole law | DE | 2030 |  |  | -6.030 | billion euros | draft |
 
 ## Sources
 

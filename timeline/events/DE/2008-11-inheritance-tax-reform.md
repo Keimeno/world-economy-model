@@ -32,12 +32,12 @@ Husbands, wives and children who lived in the family home themselves for ten yea
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| finance committee | 2008-11-26 | law | inheritance tax revenue, states | full year |  |  | 0.015 | billion euros | committee |
-| finance committee | 2008-11-26 | law | inheritance tax revenue, states | 2009 |  |  | -0.410 | billion euros | committee |
-| finance committee | 2008-11-26 | law | inheritance tax revenue, states | 2013 |  |  | -0.145 | billion euros | committee |
-| finance committee | 2008-11-26 | law | revenue from market values alone, before any relief | full year |  |  | 1.707 | billion euros | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| finance committee | 2008-11-26 | law | inheritance tax revenue, states | DE | full year |  |  | 0.015 | billion euros | committee |
+| finance committee | 2008-11-26 | law | inheritance tax revenue, states | DE | 2009 |  |  | -0.410 | billion euros | committee |
+| finance committee | 2008-11-26 | law | inheritance tax revenue, states | DE | 2013 |  |  | -0.145 | billion euros | committee |
+| finance committee | 2008-11-26 | law | revenue from market values alone, before any relief | DE | full year |  |  | 1.707 | billion euros | committee |
 
 ## Sources
 

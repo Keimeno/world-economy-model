@@ -32,9 +32,9 @@ adult asylum seeker fell by 10 euros to 135 euros. The Bundestag voted 429 to 14
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2016-02-16 | law | spending of states and municipalities on asylum seekers | each year |  |  | -70 | million euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2016-02-16 | law | spending of states and municipalities on asylum seekers | DE | each year |  |  | -70 | million euros | draft |
 
 ## Sources
 

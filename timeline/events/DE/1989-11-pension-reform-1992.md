@@ -37,13 +37,13 @@ SPD had written the draft together; the Bundestag passed it with a large majorit
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | pension contribution rate | 2000 | 22.0 | 20.3 | -1.7 | % of pay | draft |
-| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | pension contribution rate | 2010 | 24.5 | 21.4 | -3.1 | % of pay | draft |
-| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | pension contribution rate, rise after tax alone | 2010 |  |  | -2.1 | % of pay | draft |
-| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | pension contribution rate, higher ages alone | 2010 |  |  | -0.2 | % of pay | draft |
-| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | federal share of pension spending | 2010 | 14.5 | 19.4 | 4.9 | % of pension spending | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | pension contribution rate | DE | 2000 | 22.0 | 20.3 | -1.7 | % of pay | draft |
+| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | pension contribution rate | DE | 2010 | 24.5 | 21.4 | -3.1 | % of pay | draft |
+| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | pension contribution rate, rise after tax alone | DE | 2010 |  |  | -2.1 | % of pay | draft |
+| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | pension contribution rate, higher ages alone | DE | 2010 |  |  | -0.2 | % of pay | draft |
+| CDU/CSU, SPD and FDP, in the draft | 1989-03-07 | draft | federal share of pension spending | DE | 2010 | 14.5 | 19.4 | 4.9 | % of pension spending | draft |
 
 ## Sources
 

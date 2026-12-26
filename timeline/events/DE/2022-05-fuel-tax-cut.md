@@ -33,9 +33,9 @@ after the Russian attack on Ukraine. The governing parties SPD, Greens and FDP v
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2022-05-10 | draft | revenue from the energy tax | 2022 |  |  | -3.15 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2022-05-10 | draft | revenue from the energy tax | DE | 2022 |  |  | -3.15 | billion euros | draft |
 
 ## Sources
 

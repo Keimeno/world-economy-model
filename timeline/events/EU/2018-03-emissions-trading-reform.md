@@ -32,10 +32,10 @@ auctioned the year before; the rest becomes invalid. Free permits for industry s
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| European Commission, in the draft | 2015-07-15 | draft | CO2 from power plants and industry, sum over the years | 2021 to 2030 |  |  | -556 | million tonnes | draft |
-| European Commission staff, assumption for the average | 2015-07-15 | draft | price of a permit | 2021 to 2030 |  | 25 |  | euros per tonne of CO2 | impact |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| European Commission, in the draft | 2015-07-15 | draft | CO2 from power plants and industry, sum over the years | EU | 2021 to 2030 |  |  | -556 | million tonnes | draft |
+| European Commission staff, assumption for the average | 2015-07-15 | draft | price of a permit | EU | 2021 to 2030 |  | 25 |  | euros per tonne of CO2 | impact |
 
 ## Sources
 

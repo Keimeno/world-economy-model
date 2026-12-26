@@ -30,11 +30,11 @@ the health fund. The vote was unanimous.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the text of the health committee | 2012-11-07 | law | money the insurers get from the reserve for the lost fee | 2014 |  |  | 1.78 | billion euros | committee |
-| governing parties, in the report of the health committee | 2012-11-07 | law | what patients pay | not given |  |  | -2 | billion euros | committee |
-| The Left, in its own motion, quoted by the committee | 2012-11-07 | similar plan | income of the public health insurers | not given |  |  | -2 to -1.5 | billion euros | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the text of the health committee | 2012-11-07 | law | money the insurers get from the reserve for the lost fee | DE | 2014 |  |  | 1.78 | billion euros | committee |
+| governing parties, in the report of the health committee | 2012-11-07 | law | what patients pay | DE | not given |  |  | -2 | billion euros | committee |
+| The Left, in its own motion, quoted by the committee | 2012-11-07 | similar plan | income of the public health insurers | DE | not given |  |  | -2 to -1.5 | billion euros | committee |
 
 ## Sources
 

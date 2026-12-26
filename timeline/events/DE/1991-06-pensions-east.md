@@ -32,16 +32,16 @@ now followed the western rules. East and West share one budget. Government parti
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government parties, in the draft | 1991-04-23 | draft | pension contribution rate | 1992 |  | 17.7 |  | % of pay | draft |
-| government parties, in the draft | 1991-04-23 | draft | pension contribution rate | 1993 |  | 18.9 |  | % of pay | draft |
-| government parties, in the draft | 1991-04-23 | draft | pension contribution rate | 1994 |  | 18.8 |  | % of pay | draft |
-| government parties, in the draft | 1991-04-23 | draft | extra spending in the first year, retirement ages | 1992 |  |  | 2 to 2.5 | billion DM, values of 1991 | draft |
-| government parties, in the draft | 1991-04-23 | draft | extra spending in the first year, widows and widowers | 1992 |  |  | 4 | billion DM, values of 1991 | draft |
-| government parties, in the draft | 1991-04-23 | draft | extra spending in the first year, people too ill to work | 1992 |  |  | 1 to 1.5 | billion DM, values of 1991 | draft |
-| government parties, in the draft | 1991-04-23 | draft | federal subsidy to the pension insurance | 1992 |  |  | 1.9 | billion DM | draft |
-| government parties, in the draft | 1991-04-23 | draft | federal subsidy to the pension insurance | 1993 |  |  | 2.2 | billion DM | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government parties, in the draft | 1991-04-23 | draft | pension contribution rate | DE | 1992 |  | 17.7 |  | % of pay | draft |
+| government parties, in the draft | 1991-04-23 | draft | pension contribution rate | DE | 1993 |  | 18.9 |  | % of pay | draft |
+| government parties, in the draft | 1991-04-23 | draft | pension contribution rate | DE | 1994 |  | 18.8 |  | % of pay | draft |
+| government parties, in the draft | 1991-04-23 | draft | extra spending in the first year, retirement ages | DE | 1992 |  |  | 2 to 2.5 | billion DM, values of 1991 | draft |
+| government parties, in the draft | 1991-04-23 | draft | extra spending in the first year, widows and widowers | DE | 1992 |  |  | 4 | billion DM, values of 1991 | draft |
+| government parties, in the draft | 1991-04-23 | draft | extra spending in the first year, people too ill to work | DE | 1992 |  |  | 1 to 1.5 | billion DM, values of 1991 | draft |
+| government parties, in the draft | 1991-04-23 | draft | federal subsidy to the pension insurance | DE | 1992 |  |  | 1.9 | billion DM | draft |
+| government parties, in the draft | 1991-04-23 | draft | federal subsidy to the pension insurance | DE | 1993 |  |  | 2.2 | billion DM | draft |
 
 ## Sources
 

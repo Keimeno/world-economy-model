@@ -30,13 +30,13 @@ before, it rose with average pay and stood at 530 DM in the eastern states. Work
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| labour committee of the Bundestag | 1999-03-01 | law | tax revenue, all levels | 1999 |  |  | -1.37 | billion DM | committee |
-| labour committee of the Bundestag | 1999-03-01 | law | income of the pension insurance | 1999 |  |  | 1.9 | billion DM | committee |
-| labour committee of the Bundestag | 1999-03-01 | law | income of the pension insurance | following years |  |  | 2.85 | billion DM a year | committee |
-| labour committee of the Bundestag | 1999-03-01 | law | income of public health insurance | 1999 |  |  | 1.35 | billion DM | committee |
-| labour committee of the Bundestag | 1999-03-01 | law | income of public health insurance | following years |  |  | 2.0 | billion DM a year | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| labour committee of the Bundestag | 1999-03-01 | law | tax revenue, all levels | DE | 1999 |  |  | -1.37 | billion DM | committee |
+| labour committee of the Bundestag | 1999-03-01 | law | income of the pension insurance | DE | 1999 |  |  | 1.9 | billion DM | committee |
+| labour committee of the Bundestag | 1999-03-01 | law | income of the pension insurance | DE | following years |  |  | 2.85 | billion DM a year | committee |
+| labour committee of the Bundestag | 1999-03-01 | law | income of public health insurance | DE | 1999 |  |  | 1.35 | billion DM | committee |
+| labour committee of the Bundestag | 1999-03-01 | law | income of public health insurance | DE | following years |  |  | 2.0 | billion DM a year | committee |
 
 ## Sources
 

@@ -33,11 +33,11 @@ in the EU may not insure ships that carry Russian oil to other countries, after 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| US Energy Information Administration, with the ban taken into account | 2022-06-02 | event | oil production of Russia, all liquid fuels, last quarter | 2023 |  | 9.3 |  | million barrels a day | outlook |
-| US Energy Information Administration, with the ban taken into account | 2022-06-02 | event | price of Brent crude oil, second half of the year | 2022 |  | 108 |  | dollars per barrel | outlook |
-| US Energy Information Administration, with the ban taken into account | 2022-06-02 | event | price of Brent crude oil, average of the year | 2023 |  | 97 |  | dollars per barrel | outlook |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| US Energy Information Administration, with the ban taken into account | 2022-06-02 | event | oil production of Russia, all liquid fuels, last quarter | EU | 2023 |  | 9.3 |  | million barrels a day | outlook |
+| US Energy Information Administration, with the ban taken into account | 2022-06-02 | event | price of Brent crude oil, second half of the year | EU | 2022 |  | 108 |  | dollars per barrel | outlook |
+| US Energy Information Administration, with the ban taken into account | 2022-06-02 | event | price of Brent crude oil, average of the year | EU | 2023 |  | 97 |  | dollars per barrel | outlook |
 
 ## Sources
 

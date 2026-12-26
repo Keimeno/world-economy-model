@@ -29,7 +29,7 @@
 
 - **1990-07-01** [The Deutsche Mark becomes the currency of the GDR, wages and pensions are changed one to one](../events/DE/1990-06-currency-union.md) (DE, DE-EAST)
   money_exchange_rate_wages none → 1; money_exchange_rate_claims none → 0.5; special_fund_size none → 95 DM. 12 expectations
-- **1990-08-02** [Iraq invades Kuwait and the price of oil jumps](../events/world/1990-08-iraq-invades-kuwait.md) (world, ended 1991-02-28)
+- **1990-08-02** [Iraq invades Kuwait and the price of oil jumps](../events/IQ/1990-08-iraq-invades-kuwait.md) (world, ended 1991-02-28)
   changes no legal rate. 9 expectations
 - **1990-10-03** [The GDR joins the Federal Republic, federal law applies in the east from 3 October 1990](../events/DE/1990-09-unification-treaty.md) (DE-EAST)
   federal_law_in_east 0 → 1; vat_share_eastern_states none → 0.55 from 1991-01-01; vat_share_eastern_states 0.55 → 0.60 from 1992-01-01; vat_share_eastern_states 0.60 → 0.65 from 1993-01-01; vat_share_eastern_states 0.65 → 0.70 from 1994-01-01. 8 expectations
@@ -457,7 +457,7 @@
   vat_restaurant_rate 0.19 → 0.07; commuter_allowance_near 0.30 → 0.38. 5 expectations
 - **2026-01-01** [Germany frees 2,000 euros of pay a month from income tax for employees past retirement age](../events/DE/2025-12-tax-free-pay-in-retirement.md) (DE)
   tax_free_pay_after_pension_age none → 2000. 3 expectations
-- **2026-02-28** [The United States and Israel attack Iran, and shipping through the Strait of Hormuz almost stops](../events/world/2026-02-war-in-iran.md) (world)
+- **2026-02-28** [The United States and Israel attack Iran, and shipping through the Strait of Hormuz almost stops](../events/US/2026-02-war-in-iran.md) (world)
   changes no legal rate. 31 expectations
 - **2026-04-23** [Germany tightens the rules of basic support for jobseekers again](../events/DE/2026-03-basic-support-tighter.md) (DE)
   basic_payment_first_cut 0.10 → 0.30 from 2026-07-01. 4 expectations

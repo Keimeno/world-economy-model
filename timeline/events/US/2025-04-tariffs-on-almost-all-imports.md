@@ -13,6 +13,7 @@ part_of:
 reacts_to: []
 clouded_by: []
 research: [us-tariffs-2025]
+followed_until: 2025-04-09
 status: checked
 checked: 2026-12-25
 ---
@@ -40,25 +41,25 @@ under earlier orders [order].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Budget Lab at Yale University | 2025-04-02 | law | consumer prices, United States, this order alone | short run |  |  | 1.3 | % | yale |
-| Budget Lab at Yale University | 2025-04-02 | law | growth of real GDP, United States, this order alone | whole year 2025 |  |  | -0.5 | percentage points | yale |
-| Budget Lab at Yale University | 2025-04-02 | law | consumer prices, United States, all tariffs of 2025 so far | short run |  |  | 2.3 | % | yale |
-| Budget Lab at Yale University | 2025-04-02 | law | growth of real GDP, United States, all tariffs of 2025 so far | whole year 2025 |  |  | -0.9 | percentage points | yale |
-| Budget Lab at Yale University | 2025-04-02 | law | average tariff on US imports, all tariffs of 2025 so far | after the order |  | 22.5 |  | % | yale |
-| US central bank, median of the committee members | 2025-06-18 | event | growth of real GDP, United States | 4th quarter 2024 to 4th quarter 2025 | 1.7 | 1.4 | -0.3 | % | fed-jun |
-| US central bank, median of the committee members | 2025-06-18 | event | growth of real GDP, United States | 2026 | 1.8 | 1.6 | -0.2 | % | fed-jun |
-| US central bank, median of the committee members | 2025-06-18 | event | rise of prices paid by consumers (PCE), United States | 4th quarter 2024 to 4th quarter 2025 | 2.7 | 3.0 | 0.3 | % | fed-jun |
-| US central bank, median of the committee members | 2025-06-18 | event | rise of prices paid by consumers (PCE), United States | 2026 | 2.2 | 2.4 | 0.2 | % | fed-jun |
-| US central bank, median of the committee members | 2025-06-18 | event | unemployment rate, United States | 4th quarter 2025 | 4.4 | 4.5 | 0.1 | % | fed-jun |
-| US central bank, median of the committee members | 2025-06-18 | event | unemployment rate, United States | 4th quarter 2026 | 4.3 | 4.5 | 0.2 | % | fed-jun |
-| European Commission | 2025-05-19 | event | growth of real GDP, euro area | whole year 2025 | 1.3 | 0.9 | -0.4 | % | ec-autumn, ec-spring |
-| European Commission | 2025-05-19 | event | growth of real GDP, euro area | 2026 | 1.6 | 1.4 | -0.2 | % | ec-autumn, ec-spring |
-| European Commission | 2025-05-19 | event | growth of real GDP, European Union | whole year 2025 | 1.5 | 1.1 | -0.4 | % | ec-autumn, ec-spring |
-| European Commission | 2025-05-19 | event | growth of real GDP, European Union | 2026 | 1.8 | 1.5 | -0.3 | % | ec-autumn, ec-spring |
-| European Commission | 2025-05-19 | event | rise of consumer prices, euro area | whole year 2025 | 2.1 | 2.1 | 0.0 | % | ec-autumn, ec-spring |
-| European Commission | 2025-05-19 | event | rise of consumer prices, euro area | 2026 | 1.9 | 1.7 | -0.2 | % | ec-autumn, ec-spring |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Budget Lab at Yale University | 2025-04-02 | law | consumer prices, this order alone | US | short run |  |  | 1.3 | % | yale |
+| Budget Lab at Yale University | 2025-04-02 | law | growth of real GDP, this order alone | US | 2025 |  |  | -0.5 | percentage points | yale |
+| Budget Lab at Yale University | 2025-04-02 | law | consumer prices, all tariffs of 2025 so far | US | short run |  |  | 2.3 | % | yale |
+| Budget Lab at Yale University | 2025-04-02 | law | growth of real GDP, all tariffs of 2025 so far | US | 2025 |  |  | -0.9 | percentage points | yale |
+| Budget Lab at Yale University | 2025-04-02 | law | average tariff on US imports, all tariffs of 2025 so far | US | after the order |  | 22.5 |  | % | yale |
+| US central bank, median of the committee members | 2025-06-18 | event | growth of real GDP | US | 4th quarter 2024 to 4th quarter 2025 | 1.7 | 1.4 | -0.3 | % | fed-jun |
+| US central bank, median of the committee members | 2025-06-18 | event | growth of real GDP | US | 2026 | 1.8 | 1.6 | -0.2 | % | fed-jun |
+| US central bank, median of the committee members | 2025-06-18 | event | rise of prices paid by consumers (PCE) | US | 4th quarter 2024 to 4th quarter 2025 | 2.7 | 3.0 | 0.3 | % | fed-jun |
+| US central bank, median of the committee members | 2025-06-18 | event | rise of prices paid by consumers (PCE) | US | 2026 | 2.2 | 2.4 | 0.2 | % | fed-jun |
+| US central bank, median of the committee members | 2025-06-18 | event | unemployment rate | US | 4th quarter 2025 | 4.4 | 4.5 | 0.1 | % | fed-jun |
+| US central bank, median of the committee members | 2025-06-18 | event | unemployment rate | US | 4th quarter 2026 | 4.3 | 4.5 | 0.2 | % | fed-jun |
+| European Commission | 2025-05-19 | event | growth of real GDP | EURO | 2025 | 1.3 | 0.9 | -0.4 | % | ec-autumn, ec-spring |
+| European Commission | 2025-05-19 | event | growth of real GDP | EURO | 2026 | 1.6 | 1.4 | -0.2 | % | ec-autumn, ec-spring |
+| European Commission | 2025-05-19 | event | growth of real GDP | EU | 2025 | 1.5 | 1.1 | -0.4 | % | ec-autumn, ec-spring |
+| European Commission | 2025-05-19 | event | growth of real GDP | EU | 2026 | 1.8 | 1.5 | -0.3 | % | ec-autumn, ec-spring |
+| European Commission | 2025-05-19 | event | rise of consumer prices | EURO | 2025 | 2.1 | 2.1 | 0.0 | % | ec-autumn, ec-spring |
+| European Commission | 2025-05-19 | event | rise of consumer prices | EURO | 2026 | 1.9 | 1.7 | -0.2 | % | ec-autumn, ec-spring |
 
 ## Sources
 

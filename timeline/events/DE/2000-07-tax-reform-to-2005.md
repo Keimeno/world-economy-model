@@ -44,18 +44,18 @@ draft to 43%. The Bundestag accepted its result by 312 to 279.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| finance committee | 2000-05-16 | draft | tax revenue, all levels | 2001 |  |  | -44.720 | billion DM | committee |
-| finance committee | 2000-05-16 | draft | tax revenue, all levels | 2002 |  |  | -19.940 | billion DM | committee |
-| finance committee | 2000-05-16 | draft | tax revenue, all levels | 2003 |  |  | -31.600 | billion DM | committee |
-| finance committee | 2000-05-16 | draft | tax revenue, all levels | 2004 |  |  | -30.665 | billion DM | committee |
-| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | 2001 |  |  | -45.390 | billion DM | diw |
-| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | 2002 |  |  | -19.210 | billion DM | diw |
-| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | 2003 |  |  | -29.340 | billion DM | diw |
-| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | 2004 |  |  | -25.050 | billion DM | diw |
-| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | 2005 |  |  | -62.760 | billion DM | diw |
-| six economic institutes, joint forecast | 2000-10-20 | law | tax paid by households and firms | 2001 |  |  | -1.1 | % of GDP | institutes |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| finance committee | 2000-05-16 | draft | tax revenue, all levels | DE | 2001 |  |  | -44.720 | billion DM | committee |
+| finance committee | 2000-05-16 | draft | tax revenue, all levels | DE | 2002 |  |  | -19.940 | billion DM | committee |
+| finance committee | 2000-05-16 | draft | tax revenue, all levels | DE | 2003 |  |  | -31.600 | billion DM | committee |
+| finance committee | 2000-05-16 | draft | tax revenue, all levels | DE | 2004 |  |  | -30.665 | billion DM | committee |
+| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | DE | 2001 |  |  | -45.390 | billion DM | diw |
+| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | DE | 2002 |  |  | -19.210 | billion DM | diw |
+| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | DE | 2003 |  |  | -29.340 | billion DM | diw |
+| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | DE | 2004 |  |  | -25.050 | billion DM | diw |
+| finance ministry, table printed by DIW | 2000-09-07 | law | tax revenue, all levels, with the second law | DE | 2005 |  |  | -62.760 | billion DM | diw |
+| six economic institutes, joint forecast | 2000-10-20 | law | tax paid by households and firms | DE | 2001 |  |  | -1.1 | % of GDP | institutes |
 
 ## Sources
 

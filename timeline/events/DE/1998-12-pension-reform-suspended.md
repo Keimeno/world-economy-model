@@ -33,11 +33,11 @@ which lets the contribution rate fall from 20.3% to 19.5% on 1 April 1999. The m
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 1998-11-17 | draft | pension contribution rate | 1999 | 20.3 | 19.5 | -0.8 | % of pay | draft |
-| governing parties, in the draft | 1998-11-17 | draft | pension contribution rate | 2001 |  | 19.5 |  | % of pay | draft |
-| governing parties, in the report | 1998-12-04 | law | federal spending on pensions, after savings | 1999 |  |  | 9.25 | billion DM | report |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 1998-11-17 | draft | pension contribution rate | DE | 1999 | 20.3 | 19.5 | -0.8 | % of pay | draft |
+| governing parties, in the draft | 1998-11-17 | draft | pension contribution rate | DE | 2001 |  | 19.5 |  | % of pay | draft |
+| governing parties, in the report | 1998-12-04 | law | federal spending on pensions, after savings | DE | 1999 |  |  | 9.25 | billion DM | report |
 
 ## Sources
 

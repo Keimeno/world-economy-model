@@ -33,11 +33,11 @@ objected, and the Bundestag overruled it on 16 June 2004 (303 to 283 votes). The
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2003-12-09 | draft | pension contribution rate | 2030 |  | 22 |  | % of pay | draft |
-| Börsch-Supan, Reil-Held and Wilke | 2004-01-27 | draft | pension contribution rate | 2030 | 24 | 23 |  | % of pay | hearing |
-| Börsch-Supan, Reil-Held and Wilke | 2004-01-27 | draft | pension before tax against average pay | 2030 |  | 40 |  | % | hearing |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2003-12-09 | draft | pension contribution rate | DE | 2030 |  | 22 |  | % of pay | draft |
+| Börsch-Supan, Reil-Held and Wilke | 2004-01-27 | draft | pension contribution rate | DE | 2030 | 24 | 23 |  | % of pay | hearing |
+| Börsch-Supan, Reil-Held and Wilke | 2004-01-27 | draft | pension before tax against average pay | DE | 2030 |  | 40 |  | % | hearing |
 
 ## Sources
 

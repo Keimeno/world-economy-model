@@ -32,11 +32,11 @@ abstention. The constitutional court declared it void, because federal law alrea
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| IW institute, for the CDU group in the city parliament, frozen rents that later rise as before | 2019-11 | draft | price of a rented flat | not given |  |  | -7.5 to -5 | % | iw |
-| IW institute, for the CDU group in the city parliament, flats whose rent must be cut | 2019-11 | draft | price of a rented flat | not given |  |  | -38.7 | % | iw |
-| IW institute, for the CDU group in the city parliament, from a survey of 42 housing firms | 2019-11 | draft | yearly sales of building trades | not given |  |  | -25 | % | iw |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| IW institute, for the CDU group in the city parliament, frozen rents that later rise as before | 2019-11 | draft | price of a rented flat | DE-BE | not given |  |  | -7.5 to -5 | % | iw |
+| IW institute, for the CDU group in the city parliament, flats whose rent must be cut | 2019-11 | draft | price of a rented flat | DE-BE | not given |  |  | -38.7 | % | iw |
+| IW institute, for the CDU group in the city parliament, from a survey of 42 housing firms | 2019-11 | draft | yearly sales of building trades | DE-BE | not given |  |  | -25 | % | iw |
 
 ## Sources
 

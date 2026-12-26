@@ -38,11 +38,11 @@ were less than three weeks apart.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2002-08-26 | draft | tax revenue, federal budget | 2003 |  |  | 3.036 | billion euros | draft |
-| governing parties, in the draft | 2002-08-26 | draft | tax revenue, states | 2003 |  |  | 2.696 | billion euros | draft |
-| governing parties, in the draft | 2002-08-26 | draft | tax revenue, municipalities | 2003 |  |  | 0.826 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2002-08-26 | draft | tax revenue, federal budget | DE | 2003 |  |  | 3.036 | billion euros | draft |
+| governing parties, in the draft | 2002-08-26 | draft | tax revenue, states | DE | 2003 |  |  | 2.696 | billion euros | draft |
+| governing parties, in the draft | 2002-08-26 | draft | tax revenue, municipalities | DE | 2003 |  |  | 0.826 | billion euros | draft |
 
 ## Sources
 

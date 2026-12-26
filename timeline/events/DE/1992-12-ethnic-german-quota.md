@@ -33,10 +33,10 @@ people, with 10% room up or down. A budget law of 1999 replaced that average by 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 1992-09-07 | draft | net cost for the federal budget, all parts of the law, 1993 to 1996 together | 1993 to 1996 |  |  | -43 | million DM | draft |
-| government, in the draft | 1992-09-07 | draft | ethnic Germans coming from the former Soviet Union | each year |  | 160 |  | thousand people | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 1992-09-07 | draft | net cost for the federal budget, all parts of the law, 1993 to 1996 together | DE | 1993 to 1996 |  |  | -43 | million DM | draft |
+| government, in the draft | 1992-09-07 | draft | ethnic Germans coming from the former Soviet Union | DE | each year |  | 160 |  | thousand people | draft |
 
 ## Sources
 

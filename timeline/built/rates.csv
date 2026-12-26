@@ -249,6 +249,8 @@ declining_write_off_rate,DE,2025-07-01,,2027-12-31,none,0.30,,share,,2025-06-26,
 declining_write_off_rate,DE,2028-01-01,,,0.30,none,,share,,2025-06-26,,DE-2025-06-investment-tax-law,checked,https://dserver.bundestag.de/btd/21/003/2100323.pdf
 defence_outside_debt_rule_from,DE,2025-03,,,none,0.01,,share,,2025-03-18,,DE-2025-03-debt-rule-change,checked,https://dserver.bundestag.de/btd/20/151/2015117.pdf
 deposit_insurance_limit,US,2008-10-03,,2009-12-31,100000,250000,250000 USD,euros,not at all,2008-10-03,,US-2008-10-bank-rescue-law,checked,https://www.congress.gov/110/plaws/publ343/PLAW-110publ343.pdf
+deposit_insurance_limit,US,2009-05-20,,2013-12-31,,250000,250000 USD,euros,,2009-05-20,,,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ22/html/PLAW-111publ22.htm
+deposit_insurance_limit,US,2010-07-22,,,,250000,250000 USD,euros,,2010-07-21,,,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ203/html/PLAW-111publ203.htm
 diesel_tax,DE,1999-04-01,,,317,347.68,680 DM,euros per 1000 litres,by decision,1999-03-03,,DE-1999-03-ecological-tax-reform,checked,https://dserver.bundestag.de/btd/14/004/1400408.pdf
 diesel_tax,DE,2000-01-01,,,347.68,378.36,740 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 diesel_tax,DE,2001-01-01,,,378.36,409.03,800 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf

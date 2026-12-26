@@ -31,11 +31,11 @@ Greens and the Left against.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2025-11-07 | draft | tax revenue | 2026 |  |  | -0.82 | billion euros | draft |
-| government, in the draft | 2025-11-07 | draft | tax revenue | 2030 |  |  | -0.89 | billion euros | draft |
-| government, in the draft | 2025-11-07 | draft | people who use it | 2026 |  | 168000 |  | people | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2025-11-07 | draft | tax revenue | DE | 2026 |  |  | -0.82 | billion euros | draft |
+| government, in the draft | 2025-11-07 | draft | tax revenue | DE | 2030 |  |  | -0.89 | billion euros | draft |
+| government, in the draft | 2025-11-07 | draft | people who use it | DE | 2026 |  | 168000 |  | people | draft |
 
 ## Sources
 

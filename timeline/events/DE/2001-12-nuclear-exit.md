@@ -31,9 +31,9 @@ companies. The Bundestag passed it with the votes of the governing parties again
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, answer quoted by a speaker of the CDU/CSU | 2001-12-14 | law | extra CO2 emissions a year, upper end | until 2020 |  |  | 74 | million tonnes | vote |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, answer quoted by a speaker of the CDU/CSU | 2001-12-14 | law | extra CO2 emissions a year, upper end | DE | until 2020 |  |  | 74 | million tonnes | vote |
 
 ## Sources
 

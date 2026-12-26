@@ -33,13 +33,13 @@ voted for it, the Left against, Greens and AfD abstained.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| finance committee, in its report | 2026-03-25 | law | tax revenue, cash | 2028 |  |  | -0.15 | billion euros | report |
-| finance committee, in its report | 2026-03-25 | law | tax revenue, cash | 2030 |  |  | -0.58 | billion euros | report |
-| finance committee, in its report | 2026-03-25 | law | tax revenue for the savings of that year | 2027 |  |  | -0.24 | billion euros | report |
-| finance committee, in its report | 2026-03-25 | law | tax revenue for the savings of that year | 2030 |  |  | -0.88 | billion euros | report |
-| government, in the draft | 2026-02-11 | draft | tax revenue for the savings of that year | 2030 |  |  | -0.465 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| finance committee, in its report | 2026-03-25 | law | tax revenue, cash | DE | 2028 |  |  | -0.15 | billion euros | report |
+| finance committee, in its report | 2026-03-25 | law | tax revenue, cash | DE | 2030 |  |  | -0.58 | billion euros | report |
+| finance committee, in its report | 2026-03-25 | law | tax revenue for the savings of that year | DE | 2027 |  |  | -0.24 | billion euros | report |
+| finance committee, in its report | 2026-03-25 | law | tax revenue for the savings of that year | DE | 2030 |  |  | -0.88 | billion euros | report |
+| government, in the draft | 2026-02-11 | draft | tax revenue for the savings of that year | DE | 2030 |  |  | -0.465 | billion euros | draft |
 
 ## Sources
 

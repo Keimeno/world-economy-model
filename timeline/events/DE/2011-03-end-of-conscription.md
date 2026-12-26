@@ -31,11 +31,11 @@ SPD and Left against.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2011-02-21 | draft | additional new students | 2011 to 2015 |  |  | 34.6 to 59.0 | thousand people | draft |
-| government, in the draft | 2011-02-21 | draft | extra spending on places at university and student aid | 2011 to 2018 |  |  | 1.035 to 1.765 | billion euros | draft |
-| government, in the draft | 2011-02-21 | draft | volunteers in the new service | each year |  | 15 |  | thousand people | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2011-02-21 | draft | additional new students | DE | 2011 to 2015 |  |  | 34.6 to 59.0 | thousand people | draft |
+| government, in the draft | 2011-02-21 | draft | extra spending on places at university and student aid | DE | 2011 to 2018 |  |  | 1.035 to 1.765 | billion euros | draft |
+| government, in the draft | 2011-02-21 | draft | volunteers in the new service | DE | each year |  | 15 |  | thousand people | draft |
 
 ## Sources
 

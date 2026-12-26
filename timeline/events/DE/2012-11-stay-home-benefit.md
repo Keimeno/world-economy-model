@@ -31,12 +31,12 @@ life, for at most 22 months; the draft had said 24. Parents may work, only very 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2012-06-12 | draft | federal spending on the payment | 2013 |  | 300 |  | million euros | draft |
-| governing parties, in the draft | 2012-06-12 | draft | federal spending on the payment | 2014 |  | 1110 |  | million euros | draft |
-| governing parties, in the draft | 2012-06-12 | draft | federal spending on the payment | 2015 |  | 1230 |  | million euros | draft |
-| governing parties, in the draft | 2012-06-12 | draft | spending on basic support, which counts the payment as income | 2014 |  |  | -160 | million euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2012-06-12 | draft | federal spending on the payment | DE | 2013 |  | 300 |  | million euros | draft |
+| governing parties, in the draft | 2012-06-12 | draft | federal spending on the payment | DE | 2014 |  | 1110 |  | million euros | draft |
+| governing parties, in the draft | 2012-06-12 | draft | federal spending on the payment | DE | 2015 |  | 1230 |  | million euros | draft |
+| governing parties, in the draft | 2012-06-12 | draft | spending on basic support, which counts the payment as income | DE | 2014 |  |  | -160 | million euros | draft |
 
 ## Sources
 

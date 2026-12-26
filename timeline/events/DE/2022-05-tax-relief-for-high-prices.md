@@ -33,11 +33,11 @@ euros per child came in while parliament worked on it and made the law almost fo
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2022-04-05 | draft | tax revenue, all levels, without the payments | 2022 |  |  | -4.460 | billion euros | draft |
-| finance committee | 2022-05-11 | law | tax revenue, all levels | 2022 |  |  | -16.340 | billion euros | committee |
-| finance committee | 2022-05-11 | law | tax revenue, all levels | 2023 |  |  | -4.670 | billion euros | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2022-04-05 | draft | tax revenue, all levels, without the payments | DE | 2022 |  |  | -4.460 | billion euros | draft |
+| finance committee | 2022-05-11 | law | tax revenue, all levels | DE | 2022 |  |  | -16.340 | billion euros | committee |
+| finance committee | 2022-05-11 | law | tax revenue, all levels | DE | 2023 |  |  | -4.670 | billion euros | committee |
 
 ## Sources
 

@@ -1,9 +1,9 @@
 ---
-id: world-1990-08-iraq-invades-kuwait
+id: IQ-1990-08-iraq-invades-kuwait
 title: Iraq invades Kuwait and the price of oil jumps
 kind: war
 areas: [energy, trade]
-decided_by: world
+decided_by: IQ
 places: [world]
 announced:
 decided:
@@ -25,17 +25,17 @@ both countries, 4.3 million barrels a day, would be missing for the rest of 1990
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the US central bank | 1990-08-15 | event | growth of real GNP, United States | 1991 | 1.9 | 1.4 | -0.5 | % | fed-aug |
-| staff of the US central bank | 1990-08-15 | event | growth of real GNP, United States | 4th quarter 1990, annual rate | 1.6 | 0.5 | -1.1 | % | fed-aug |
-| staff of the US central bank | 1990-08-15 | event | rise of consumer prices, United States | 1991 | 4.3 | 4.7 | 0.4 | % | fed-aug |
-| staff of the US central bank | 1990-08-15 | event | rise of consumer prices, United States | 3rd quarter 1990, annual rate | 3.7 | 6.1 | 2.4 | % | fed-aug |
-| staff of the US central bank | 1990-08-15 | event | rise of consumer prices, United States | 4th quarter 1990, annual rate | 4.1 | 5.3 | 1.2 | % | fed-aug |
-| staff of the US central bank | 1990-08-15 | event | unemployment rate, United States | 1991 | 5.9 | 6.1 | 0.2 | % | fed-aug |
-| staff of the US central bank, if oil stays at 26.50 dollars | 1990-08-15 | event | rise of consumer prices, United States, against the main forecast | 1991 |  |  | 0.5 | percentage points | fed-aug |
-| staff of the US central bank, rule of thumb | 1990-08-15 | similar plan | consumer prices, for a lasting rise of oil by 5 dollars a barrel | first year |  |  | 1 | percentage points | fed-aug |
-| staff of the US central bank, rule of thumb | 1990-08-15 | similar plan | growth of real GNP, for a lasting rise of oil by 5 dollars a barrel | first year |  |  | -0.5 | percentage points | fed-aug |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the US central bank | 1990-08-15 | event | growth of real GNP | US | 1991 | 1.9 | 1.4 | -0.5 | % | fed-aug |
+| staff of the US central bank | 1990-08-15 | event | growth of real GNP | US | 4th quarter 1990, annual rate | 1.6 | 0.5 | -1.1 | % | fed-aug |
+| staff of the US central bank | 1990-08-15 | event | rise of consumer prices | US | 1991 | 4.3 | 4.7 | 0.4 | % | fed-aug |
+| staff of the US central bank | 1990-08-15 | event | rise of consumer prices | US | 3rd quarter 1990, annual rate | 3.7 | 6.1 | 2.4 | % | fed-aug |
+| staff of the US central bank | 1990-08-15 | event | rise of consumer prices | US | 4th quarter 1990, annual rate | 4.1 | 5.3 | 1.2 | % | fed-aug |
+| staff of the US central bank | 1990-08-15 | event | unemployment rate | US | 1991 | 5.9 | 6.1 | 0.2 | % | fed-aug |
+| staff of the US central bank, if oil stays at 26.50 dollars | 1990-08-15 | event | rise of consumer prices, against the main forecast | US | 1991 |  |  | 0.5 | percentage points | fed-aug |
+| staff of the US central bank, rule of thumb | 1990-08-15 | similar plan | consumer prices, for a lasting rise of oil by 5 dollars a barrel | world | first year |  |  | 1 | percentage points | fed-aug |
+| staff of the US central bank, rule of thumb | 1990-08-15 | similar plan | growth of real GNP, for a lasting rise of oil by 5 dollars a barrel | world | first year |  |  | -0.5 | percentage points | fed-aug |
 
 ## Sources
 

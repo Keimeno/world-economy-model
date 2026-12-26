@@ -32,12 +32,12 @@ insurance and tobacco. The draft named new tasks from the changes in the Middle 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 1991-03-11 | draft | revenue from the surcharge, federal budget | 1991 |  |  | 11.3 | billion DM | draft |
-| governing parties, in the draft | 1991-03-11 | draft | revenue from the surcharge, federal budget | 1992 |  |  | 10.7 | billion DM | draft |
-| finance committee | 1991-05-11 | law | tax revenue, whole law | 1991 |  |  | 17.4 | billion DM | committee |
-| finance committee | 1991-05-11 | law | tax revenue, whole law, twelve months | full year |  |  | 26.8 | billion DM | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 1991-03-11 | draft | revenue from the surcharge, federal budget | DE | 1991 |  |  | 11.3 | billion DM | draft |
+| governing parties, in the draft | 1991-03-11 | draft | revenue from the surcharge, federal budget | DE | 1992 |  |  | 10.7 | billion DM | draft |
+| finance committee | 1991-05-11 | law | tax revenue, whole law | DE | 1991 |  |  | 17.4 | billion DM | committee |
+| finance committee | 1991-05-11 | law | tax revenue, whole law, twelve months | DE | full year |  |  | 26.8 | billion DM | committee |
 
 ## Sources
 

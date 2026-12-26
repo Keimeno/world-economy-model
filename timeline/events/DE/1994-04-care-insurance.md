@@ -32,13 +32,13 @@ its holidays, workers pay the contribution alone. The draft wanted to start one 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 1993-06-24 | draft | income of the care insurance at 1% | 1994 |  | 17.2 |  | billion DM | draft |
-| governing parties, in the draft | 1993-06-24 | draft | income of the care insurance at 1.7%, at pay of 1994 | 1996 |  | 29 |  | billion DM | draft |
-| governing parties, in the draft | 1993-06-24 | draft | spending of states, cities and districts on welfare for care | from 1996 |  |  | -8 to -7 | billion DM a year | draft |
-| governing parties, in the draft | 1993-06-24 | draft | spending of public health insurance | 1994 |  |  | -4 | billion DM | draft |
-| governing parties, in the draft | 1993-06-24 | draft | contributions paid by firms at 1.7%, at pay of 1993 | full year |  | 12.1 |  | billion DM | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 1993-06-24 | draft | income of the care insurance at 1% | DE | 1994 |  | 17.2 |  | billion DM | draft |
+| governing parties, in the draft | 1993-06-24 | draft | income of the care insurance at 1.7%, at pay of 1994 | DE | 1996 |  | 29 |  | billion DM | draft |
+| governing parties, in the draft | 1993-06-24 | draft | spending of states, cities and districts on welfare for care | DE | from 1996 |  |  | -8 to -7 | billion DM a year | draft |
+| governing parties, in the draft | 1993-06-24 | draft | spending of public health insurance | DE | 1994 |  |  | -4 | billion DM | draft |
+| governing parties, in the draft | 1993-06-24 | draft | contributions paid by firms at 1.7%, at pay of 1993 | DE | full year |  | 12.1 |  | billion DM | draft |
 
 ## Sources
 

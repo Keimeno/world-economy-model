@@ -31,11 +31,11 @@ groups first. The protection was set for one year; it is extended on its own by 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Council of the EU, in the decision | 2022-03-04 | event | displaced people the EU is likely to face | not given |  | 2.5 to 6.5 |  | million people | decision |
-| Council of the EU, in the decision | 2022-03-04 | event | of these, people asking for international protection | not given |  | 1.2 to 3.2 |  | million people | decision |
-| UN refugee agency, worst case, as quoted in the decision | 2022-03-04 | event | people fleeing Ukraine, at most | not given |  | 4 |  | million people | decision |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Council of the EU, in the decision | 2022-03-04 | event | displaced people the EU is likely to face | EU | not given |  | 2.5 to 6.5 |  | million people | decision |
+| Council of the EU, in the decision | 2022-03-04 | event | of these, people asking for international protection | EU | not given |  | 1.2 to 3.2 |  | million people | decision |
+| UN refugee agency, worst case, as quoted in the decision | 2022-03-04 | event | people fleeing Ukraine, at most | EU | not given |  | 4 |  | million people | decision |
 
 ## Sources
 

@@ -31,12 +31,12 @@ whole country, whoever orders an estate agent now pays him. Berlin was the first
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2014-11-10 | law | rents saved by tenants, and lost by landlords | each year |  |  | 284.14 | million euros | draft |
-| government, in the draft | 2014-11-10 | law | agents' fees saved by tenants | each year |  |  | 573.52 | million euros | draft |
-| IW institute, study helped by a housing website | 2014-12-11 | draft | adverts for flats in Berlin with a rent above the limit | first half of 2014 |  | 60 |  | % | iw |
-| IW institute, study helped by a housing website | 2014-12-11 | draft | adverts for flats in Cologne with a rent above the limit | first half of 2014 |  | 43 |  | % | iw |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2014-11-10 | law | rents saved by tenants, and lost by landlords | DE | each year |  |  | 284.14 | million euros | draft |
+| government, in the draft | 2014-11-10 | law | agents' fees saved by tenants | DE | each year |  |  | 573.52 | million euros | draft |
+| IW institute, study helped by a housing website | 2014-12-11 | draft | adverts for flats in Berlin with a rent above the limit | DE | first half of 2014 |  | 60 |  | % | iw |
+| IW institute, study helped by a housing website | 2014-12-11 | draft | adverts for flats in Cologne with a rent above the limit | DE | first half of 2014 |  | 43 |  | % | iw |
 
 ## Sources
 

@@ -31,11 +31,11 @@ since 1 January 2018. At first the contract or building permit had to date from 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| federal government, answer to parliament | 2018-03-20 | draft | families with a claim | each year |  | 200 |  | thousand families | answer |
-| federal government, answer to parliament | 2018-03-20 | draft | spending for the homes of one year | each year |  | 400 |  | million euros | answer |
-| federal government, answer to parliament | 2018-03-20 | draft | spending once ten years of homes are paid for, at most | tenth year |  | 4 |  | billion euros a year | answer |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| federal government, answer to parliament | 2018-03-20 | draft | families with a claim | DE | each year |  | 200 |  | thousand families | answer |
+| federal government, answer to parliament | 2018-03-20 | draft | spending for the homes of one year | DE | each year |  | 400 |  | million euros | answer |
+| federal government, answer to parliament | 2018-03-20 | draft | spending once ten years of homes are paid for, at most | DE | tenth year |  | 4 |  | billion euros a year | answer |
 
 ## Sources
 

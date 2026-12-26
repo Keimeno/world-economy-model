@@ -30,12 +30,12 @@ names steady and predictable financing as its goal. CDU/CSU, SPD and the Left vo
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2013-12-16 | draft | income of the pension insurance | 2014 |  |  | 7.5 | billion euros | draft |
-| governing parties, in the draft | 2013-12-16 | draft | contributions paid by employees | 2014 |  |  | 2.9 | billion euros | draft |
-| governing parties, in the draft | 2013-12-16 | draft | contributions paid by employers | 2014 |  |  | 2.9 | billion euros | draft |
-| governing parties, in the draft | 2013-12-16 | draft | general federal subsidy to the pension insurance | 2014 |  |  | 1.18 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2013-12-16 | draft | income of the pension insurance | DE | 2014 |  |  | 7.5 | billion euros | draft |
+| governing parties, in the draft | 2013-12-16 | draft | contributions paid by employees | DE | 2014 |  |  | 2.9 | billion euros | draft |
+| governing parties, in the draft | 2013-12-16 | draft | contributions paid by employers | DE | 2014 |  |  | 2.9 | billion euros | draft |
+| governing parties, in the draft | 2013-12-16 | draft | general federal subsidy to the pension insurance | DE | 2014 |  |  | 1.18 | billion euros | draft |
 
 ## Sources
 

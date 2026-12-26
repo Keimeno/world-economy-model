@@ -36,10 +36,10 @@ CDU/CSU, SPD and Greens against AfD, FDP and Left, without a count [vote].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, answer to parliament | 2020-08-17 | draft | revenue from the CO2 price, sum | 2021 to 2024 |  | 40 |  | billion euros | revenue |
-| government, answer to parliament | 2021-01-21 | law | CO2 emissions, upper end | 2025 |  |  | -3.1 | million tonnes | effect |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, answer to parliament | 2020-08-17 | draft | revenue from the CO2 price, sum | DE | 2021 to 2024 |  | 40 |  | billion euros | revenue |
+| government, answer to parliament | 2021-01-21 | law | CO2 emissions, upper end | DE | 2025 |  |  | -3.1 | million tonnes | effect |
 
 ## Sources
 

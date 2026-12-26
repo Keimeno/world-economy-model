@@ -31,9 +31,9 @@ both were to be spread over several quarters. The aim was cheaper and more easil
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the US central bank | 2008-12-10 | event | interest rate on standard mortgages, United States | 2009 |  | 5.25 | -0.75 | % | fed-dec |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the US central bank | 2008-12-10 | event | interest rate on standard mortgages | US | 2009 |  | 5.25 | -0.75 | % | fed-dec |
 
 ## Sources
 

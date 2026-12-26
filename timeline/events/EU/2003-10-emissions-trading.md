@@ -36,11 +36,11 @@ to 2012. Whoever hands in too few pays 40 euros per missing tonne in the first p
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| European Commission, from two studies made for it | 2001-10-23 | draft | price of an allowance on the market | not given |  | 20 to 33 |  | euros per tonne of CO2 | draft |
-| European Commission, from the energy model PRIMES | 2001-10-23 | draft | yearly cost of climate targets for the sectors that trade, against separate national schemes | not given |  |  | -1326 | million euros | draft |
-| European Commission, from the energy model PRIMES | 2001-10-23 | draft | same, relative | not given |  |  | -35 | % | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| European Commission, from two studies made for it | 2001-10-23 | draft | price of an allowance on the market | EU | not given |  | 20 to 33 |  | euros per tonne of CO2 | draft |
+| European Commission, from the energy model PRIMES | 2001-10-23 | draft | yearly cost of climate targets for the sectors that trade, against separate national schemes | EU | not given |  |  | -1326 | million euros | draft |
+| European Commission, from the energy model PRIMES | 2001-10-23 | draft | same, relative | EU | not given |  |  | -35 | % | draft |
 
 ## Sources
 

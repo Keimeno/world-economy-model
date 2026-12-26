@@ -46,11 +46,11 @@ about it themselves. The law also reordered the sharing of taxes between all sta
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DIW institute, study for the finance ministry | 2001-05-16 | event | public investment the eastern states and municipalities still need to catch up | at that time |  | 157 |  | billion DM | diw |
-| DIW institute, study for the heads of the eastern states | 2000 | event | public investment the eastern states and municipalities still need to catch up | at that time |  | 203 |  | billion DM | diw |
-| governing parties, in the draft | 2001-10-09 | draft | special grants in total | 2005 to 2019 |  | 105.3 |  | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DIW institute, study for the finance ministry | 2001-05-16 | event | public investment the eastern states and municipalities still need to catch up | DE-EAST | at that time |  | 157 |  | billion DM | diw |
+| DIW institute, study for the heads of the eastern states | 2000 | event | public investment the eastern states and municipalities still need to catch up | DE-EAST | at that time |  | 203 |  | billion DM | diw |
+| governing parties, in the draft | 2001-10-09 | draft | special grants in total | DE | 2005 to 2019 |  | 105.3 |  | billion euros | draft |
 
 ## Sources
 

@@ -31,14 +31,14 @@ rose from 450 to 520 euros a month and now moves with the minimum wage, so that 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| federal government, in the draft | 2022-04-13 | draft | workers paid below 12 euros at the start | 2022 |  | 6.2 |  | million people | draft |
-| federal government, in the draft | 2022-04-13 | draft | wage costs of the firms concerned | 2022 |  |  | 1.63 | billion euros | draft |
-| federal government, in the draft | 2022-04-13 | draft | wage costs of the firms concerned | 2023 |  |  | 5.63 | billion euros | draft |
-| federal government, in the draft | 2022-04-13 | draft | income of the social insurance funds | from 2023 |  |  | 1.4 | billion euros a year | draft |
-| Krebs and Drechsel-Grau, study for the IMK | 2021-09 | similar plan | output of the whole economy, minimum wage 12 instead of 9.60 euros | long run |  |  | 1.5 | % | imk |
-| Krebs and Drechsel-Grau, study for the IMK | 2021-09 | similar plan | public income, minimum wage 12 instead of 9.60 euros | long run |  |  | 20 | billion euros a year | imk |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| federal government, in the draft | 2022-04-13 | draft | workers paid below 12 euros at the start | DE | 2022 |  | 6.2 |  | million people | draft |
+| federal government, in the draft | 2022-04-13 | draft | wage costs of the firms concerned | DE | 2022 |  |  | 1.63 | billion euros | draft |
+| federal government, in the draft | 2022-04-13 | draft | wage costs of the firms concerned | DE | 2023 |  |  | 5.63 | billion euros | draft |
+| federal government, in the draft | 2022-04-13 | draft | income of the social insurance funds | DE | from 2023 |  |  | 1.4 | billion euros a year | draft |
+| Krebs and Drechsel-Grau, study for the IMK | 2021-09 | similar plan | output of the whole economy, minimum wage 12 instead of 9.60 euros | DE | long run |  |  | 1.5 | % | imk |
+| Krebs and Drechsel-Grau, study for the IMK | 2021-09 | similar plan | public income, minimum wage 12 instead of 9.60 euros | DE | long run |  |  | 20 | billion euros a year | imk |
 
 ## Sources
 

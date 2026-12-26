@@ -33,10 +33,10 @@ central bank staff expected 250 billion of the money to go into bank shares [fed
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the US central bank | 2008-10-22 | law | federal borrowing for the programme | 4th quarter 2008 and 1st quarter 2009 |  | 700 |  | billion dollars | fed-oct |
-| staff of the US central bank | 2008-10-22 | law | net cost of the 450 billion dollars for assets other than bank shares | over the life of the assets |  | 0 |  | billion dollars | fed-oct |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the US central bank | 2008-10-22 | law | federal borrowing for the programme | US | 4th quarter 2008 and 1st quarter 2009 |  | 700 |  | billion dollars | fed-oct |
+| staff of the US central bank | 2008-10-22 | law | net cost of the 450 billion dollars for assets other than bank shares | US | over the life of the assets |  | 0 |  | billion dollars | fed-oct |
 
 ## Sources
 

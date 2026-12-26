@@ -33,10 +33,10 @@ emergency was voted 469 to 3 with 55 abstentions; the changed budget passed with
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft; repeated by the budget committee | 2020-03-23 | law | federal tax revenue | 2020 |  |  | -33.5 | billion euros | budget, budgetlaw |
-| government, in the draft; repeated by the budget committee | 2020-03-23 | law | extra federal spending | 2020 |  |  | 122.487 | billion euros | budget, budgetlaw |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft; repeated by the budget committee | 2020-03-23 | law | federal tax revenue | DE | 2020 |  |  | -33.5 | billion euros | budget, budgetlaw |
+| government, in the draft; repeated by the budget committee | 2020-03-23 | law | extra federal spending | DE | 2020 |  |  | 122.487 | billion euros | budget, budgetlaw |
 
 ## Sources
 

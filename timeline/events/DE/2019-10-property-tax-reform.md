@@ -31,9 +31,9 @@ setting its own rate on top. By a change of the constitution, passed 495 to 139 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2019-06-25 | law | property tax of all municipalities, meant to stay the same in total | 2022 | 14.8 | 14.8 | 0 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2019-06-25 | law | property tax of all municipalities, meant to stay the same in total | DE | 2022 | 14.8 | 14.8 | 0 | billion euros | draft |
 
 ## Sources
 

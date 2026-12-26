@@ -33,11 +33,11 @@ while unemployment insurance became one point cheaper. The Bundestag voted 397 t
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 1956-06-05 | draft | pension spending, workers' insurance | 1957 |  | 7.5702 |  | billion DM | draft |
-| government, in the draft | 1956-06-05 | draft | pension spending, white-collar insurance | 1957 |  | 3.1494 |  | billion DM | draft |
-| government, in the draft | 1956-06-05 | draft | extra demand when pensions follow a pay rise of 5% | any year |  |  | 0.35 | billion DM | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 1956-06-05 | draft | pension spending, workers' insurance | DE | 1957 |  | 7.5702 |  | billion DM | draft |
+| government, in the draft | 1956-06-05 | draft | pension spending, white-collar insurance | DE | 1957 |  | 3.1494 |  | billion DM | draft |
+| government, in the draft | 1956-06-05 | draft | extra demand when pensions follow a pay rise of 5% | DE | any year |  |  | 0.35 | billion DM | draft |
 
 ## Sources
 

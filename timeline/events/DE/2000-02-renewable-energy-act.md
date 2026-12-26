@@ -33,10 +33,10 @@ of renewables in all energy use by 2010. The Bundestag voted 328 to 217 with 5 a
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Hans-Josef Fell, speaking for a governing party | 2000-02-25 | law | cost of the law for electricity users |  |  |  | 0.2 | pfennigs per kilowatt hour | vote |
-| governing parties, in the report of the committee | 2000-02-23 | law | average payment for wind power over 20 years, from very good sites to sites inland |  |  | 13.5 to 17.3 |  | pfennigs per kilowatt hour | committee |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Hans-Josef Fell, speaking for a governing party | 2000-02-25 | law | cost of the law for electricity users | DE |  |  |  | 0.2 | pfennigs per kilowatt hour | vote |
+| governing parties, in the report of the committee | 2000-02-23 | law | average payment for wind power over 20 years, from very good sites to sites inland | DE |  |  | 13.5 to 17.3 |  | pfennigs per kilowatt hour | committee |
 
 ## Sources
 

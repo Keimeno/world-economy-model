@@ -25,41 +25,41 @@ calculated a stop of all Russian gas as a separate case [ec-spring].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| European Commission | 2022-05 | event | growth of real GDP, euro area | whole year 2022 | 4.0 | 2.7 | -1.3 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, euro area | 2023 | 2.7 | 2.3 | -0.4 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, European Union | whole year 2022 | 4.0 | 2.7 | -1.3 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, European Union | 2023 | 2.8 | 2.3 | -0.5 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Germany | whole year 2022 | 3.6 | 1.6 | -2.0 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Germany | 2023 | 2.6 | 2.4 | -0.2 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, France | whole year 2022 | 3.6 | 3.1 | -0.5 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, France | 2023 | 2.1 | 1.8 | -0.3 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Italy | whole year 2022 | 4.1 | 2.4 | -1.7 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Italy | 2023 | 2.3 | 1.9 | -0.4 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Spain | whole year 2022 | 5.6 | 4.0 | -1.6 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Spain | 2023 | 4.4 | 3.4 | -1.0 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Poland | whole year 2022 | 5.5 | 3.7 | -1.8 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Poland | 2023 | 4.2 | 3.0 | -1.2 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | rise of consumer prices, euro area | whole year 2022 | 3.5 | 6.1 | 2.6 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | rise of consumer prices, euro area | 2023 | 1.7 | 2.7 | 1.0 | % | ec-winter, ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Russia | whole year 2022 | 2.6 | -10.4 | -13.0 | % | ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, Russia | 2023 | 2.2 | 1.5 | -0.7 | % | ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, United States | whole year 2022 | 4.5 | 2.9 | -1.6 | % | ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, United States | 2023 | 2.4 | 2.3 | -0.1 | % | ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, China | whole year 2022 | 5.3 | 4.6 | -0.7 | % | ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, China | 2023 | 5.3 | 5.0 | -0.3 | % | ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, whole world | whole year 2022 | 4.5 | 3.2 | -1.3 | % | ec-spring |
-| European Commission | 2022-05 | event | growth of real GDP, whole world | 2023 | 3.5 | 3.5 | 0.0 | % | ec-spring |
-| European Commission, adverse case: oil and gas 25% dearer, less world trade and confidence | 2022-05 | event | growth of real GDP, euro area, against the main forecast | whole year 2022 |  |  | -1.25 | percentage points | ec-spring |
-| European Commission, adverse case: oil and gas 25% dearer, less world trade and confidence | 2022-05 | event | growth of real GDP, euro area, against the main forecast | 2023 |  |  | -0.5 | percentage points | ec-spring |
-| European Commission, severe case: stop of Russian gas on top of the adverse case | 2022-05 | event | growth of real GDP, euro area, against the main forecast | whole year 2022 |  |  | -2.5 | percentage points | ec-spring |
-| European Commission, severe case: stop of Russian gas on top of the adverse case | 2022-05 | event | growth of real GDP, euro area, against the main forecast | 2023 |  |  | -1 | percentage points | ec-spring |
-| European Commission, severe case: stop of Russian gas on top of the adverse case | 2022-05 | event | rise of consumer prices, euro area, against the main forecast | whole year 2022 |  |  | 3 | percentage points | ec-spring |
-| European Central Bank staff | 2022-03 | event | growth of real GDP, euro area | whole year 2022 |  | 3.7 | -0.5 | % | ecb |
-| European Central Bank staff | 2022-03 | event | growth of real GDP, euro area | 2023 |  | 2.8 | -0.1 | % | ecb |
-| European Central Bank staff, severe case | 2022-03 | event | growth of real GDP, euro area, against the main forecast | whole year 2022 |  |  | -1.4 | percentage points | ecb |
-| European Central Bank staff, severe case | 2022-03 | event | rise of consumer prices, euro area, against the main forecast | whole year 2022 |  |  | 2.0 | percentage points | ecb |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| European Commission | 2022-05 | event | growth of real GDP | EURO | 2022 | 4.0 | 2.7 | -1.3 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | EURO | 2023 | 2.7 | 2.3 | -0.4 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | EU | 2022 | 4.0 | 2.7 | -1.3 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | EU | 2023 | 2.8 | 2.3 | -0.5 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | DE | 2022 | 3.6 | 1.6 | -2.0 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | DE | 2023 | 2.6 | 2.4 | -0.2 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | FR | 2022 | 3.6 | 3.1 | -0.5 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | FR | 2023 | 2.1 | 1.8 | -0.3 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | IT | 2022 | 4.1 | 2.4 | -1.7 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | IT | 2023 | 2.3 | 1.9 | -0.4 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | ES | 2022 | 5.6 | 4.0 | -1.6 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | ES | 2023 | 4.4 | 3.4 | -1.0 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | PL | 2022 | 5.5 | 3.7 | -1.8 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | PL | 2023 | 4.2 | 3.0 | -1.2 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | rise of consumer prices | EURO | 2022 | 3.5 | 6.1 | 2.6 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | rise of consumer prices | EURO | 2023 | 1.7 | 2.7 | 1.0 | % | ec-winter, ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | RU | 2022 | 2.6 | -10.4 | -13.0 | % | ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | RU | 2023 | 2.2 | 1.5 | -0.7 | % | ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | US | 2022 | 4.5 | 2.9 | -1.6 | % | ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | US | 2023 | 2.4 | 2.3 | -0.1 | % | ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | CN | 2022 | 5.3 | 4.6 | -0.7 | % | ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | CN | 2023 | 5.3 | 5.0 | -0.3 | % | ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | world | 2022 | 4.5 | 3.2 | -1.3 | % | ec-spring |
+| European Commission | 2022-05 | event | growth of real GDP | world | 2023 | 3.5 | 3.5 | 0.0 | % | ec-spring |
+| European Commission, adverse case: oil and gas 25% dearer, less world trade and confidence | 2022-05 | event | growth of real GDP, against the main forecast | EURO | 2022 |  |  | -1.25 | percentage points | ec-spring |
+| European Commission, adverse case: oil and gas 25% dearer, less world trade and confidence | 2022-05 | event | growth of real GDP, against the main forecast | EURO | 2023 |  |  | -0.5 | percentage points | ec-spring |
+| European Commission, severe case: stop of Russian gas on top of the adverse case | 2022-05 | event | growth of real GDP, against the main forecast | EURO | 2022 |  |  | -2.5 | percentage points | ec-spring |
+| European Commission, severe case: stop of Russian gas on top of the adverse case | 2022-05 | event | growth of real GDP, against the main forecast | EURO | 2023 |  |  | -1 | percentage points | ec-spring |
+| European Commission, severe case: stop of Russian gas on top of the adverse case | 2022-05 | event | rise of consumer prices, against the main forecast | EURO | 2022 |  |  | 3 | percentage points | ec-spring |
+| European Central Bank staff | 2022-03 | event | growth of real GDP | EURO | 2022 |  | 3.7 | -0.5 | % | ecb |
+| European Central Bank staff | 2022-03 | event | growth of real GDP | EURO | 2023 |  | 2.8 | -0.1 | % | ecb |
+| European Central Bank staff, severe case | 2022-03 | event | growth of real GDP, against the main forecast | EURO | 2022 |  |  | -1.4 | percentage points | ecb |
+| European Central Bank staff, severe case | 2022-03 | event | rise of consumer prices, against the main forecast | EURO | 2022 |  |  | 2.0 | percentage points | ecb |
 
 ## Sources
 

@@ -25,15 +25,15 @@ damaged factories, broken supply chains and too little electricity [outlook].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bank of Japan, median of the board | 2011-04-28 | event | growth of real GDP, Japan | fiscal year 2011 | 1.6 | 0.6 | -1.0 | % | outlook |
-| Bank of Japan, median of the board | 2011-04-28 | event | growth of real GDP, Japan | fiscal year 2012 | 2.0 | 2.9 | 0.9 | % | outlook |
-| Bank of Japan, median of the board | 2011-04-28 | event | rise of consumer prices without fresh food, Japan | fiscal year 2011 | 0.3 | 0.7 | 0.4 | % | outlook |
-| Bank of Japan, median of the board | 2011-04-28 | event | rise of consumer prices without fresh food, Japan | fiscal year 2012 | 0.6 | 0.7 | 0.1 | % | outlook |
-| Bank of Japan, median of the board | 2011-04-28 | event | rise of prices between firms, Japan | fiscal year 2011 | 1.0 | 2.2 | 1.2 | % | outlook |
-| Bank of Japan, range of most board members | 2011-04-28 | event | growth of real GDP, Japan | fiscal year 2011 | 1.4 to 1.7 | 0.5 to 0.9 |  | % | outlook |
-| Bank of Japan, range of most board members | 2011-04-28 | event | growth of real GDP, Japan | fiscal year 2012 | 1.9 to 2.2 | 2.7 to 3.0 |  | % | outlook |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bank of Japan, median of the board | 2011-04-28 | event | growth of real GDP | JP | fiscal year 2011 | 1.6 | 0.6 | -1.0 | % | outlook |
+| Bank of Japan, median of the board | 2011-04-28 | event | growth of real GDP | JP | fiscal year 2012 | 2.0 | 2.9 | 0.9 | % | outlook |
+| Bank of Japan, median of the board | 2011-04-28 | event | rise of consumer prices without fresh food | JP | fiscal year 2011 | 0.3 | 0.7 | 0.4 | % | outlook |
+| Bank of Japan, median of the board | 2011-04-28 | event | rise of consumer prices without fresh food | JP | fiscal year 2012 | 0.6 | 0.7 | 0.1 | % | outlook |
+| Bank of Japan, median of the board | 2011-04-28 | event | rise of prices between firms | JP | fiscal year 2011 | 1.0 | 2.2 | 1.2 | % | outlook |
+| Bank of Japan, range of most board members | 2011-04-28 | event | growth of real GDP | JP | fiscal year 2011 | 1.4 to 1.7 | 0.5 to 0.9 |  | % | outlook |
+| Bank of Japan, range of most board members | 2011-04-28 | event | growth of real GDP | JP | fiscal year 2012 | 1.9 to 2.2 | 2.7 to 3.0 |  | % | outlook |
 
 ## Sources
 

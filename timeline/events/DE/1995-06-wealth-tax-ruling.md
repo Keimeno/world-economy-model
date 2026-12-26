@@ -31,12 +31,12 @@ unequal. It obliged parliament to pass a new rule by the end of 1996 and let the
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft of the annual tax law | 1996-06-11 | event | wealth tax revenue, states | 1997 |  |  | -8.75 | billion DM | draft1996 |
-| governing parties, in the draft of the annual tax law | 1996-06-11 | event | wealth tax revenue, states | 1998 |  |  | -9.4 | billion DM | draft1996 |
-| governing parties, in the draft of the annual tax law | 1996-06-11 | event | wealth tax revenue, states | 1999 |  |  | -10.1 | billion DM | draft1996 |
-| governing parties, in the draft of the annual tax law | 1996-06-11 | event | wealth tax revenue, states | 2000 |  |  | -10.5 | billion DM | draft1996 |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft of the annual tax law | 1996-06-11 | event | wealth tax revenue, states | DE | 1997 |  |  | -8.75 | billion DM | draft1996 |
+| governing parties, in the draft of the annual tax law | 1996-06-11 | event | wealth tax revenue, states | DE | 1998 |  |  | -9.4 | billion DM | draft1996 |
+| governing parties, in the draft of the annual tax law | 1996-06-11 | event | wealth tax revenue, states | DE | 1999 |  |  | -10.1 | billion DM | draft1996 |
+| governing parties, in the draft of the annual tax law | 1996-06-11 | event | wealth tax revenue, states | DE | 2000 |  |  | -10.5 | billion DM | draft1996 |
 
 ## Sources
 

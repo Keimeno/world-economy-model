@@ -30,10 +30,10 @@ reason. Until parliament passed a new rule, the deduction of 0.30 euros had to b
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft of the law that made it lasting | 2009-03-03 | event | tax revenue, all levels | 2010 |  |  | -3.06 | billion euros | draft2009 |
-| governing parties, in the draft of the law that made it lasting | 2009-03-03 | event | tax revenue, all levels | 2011 |  |  | -2.53 | billion euros | draft2009 |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft of the law that made it lasting | 2009-03-03 | event | tax revenue, all levels | DE | 2010 |  |  | -3.06 | billion euros | draft2009 |
+| governing parties, in the draft of the law that made it lasting | 2009-03-03 | event | tax revenue, all levels | DE | 2011 |  |  | -2.53 | billion euros | draft2009 |
 
 ## Sources
 

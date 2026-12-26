@@ -31,12 +31,12 @@ draft had wanted the 65% for new systems everywhere from 2024. The Bundestag vot
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2023-05-17 | draft | extra investment cost for citizens a year | until 2028 |  |  | 9.157 | billion euros | draft |
-| government, in the draft | 2023-05-17 | draft | extra investment cost for citizens a year | from 2029 |  |  | 5.039 | billion euros | draft |
-| government, in the draft | 2023-05-17 | draft | saving for citizens over 18 years for the systems of one year | until 2028 |  |  | 11.014 | billion euros | draft |
-| government, in the draft | 2023-05-17 | draft | saving for citizens over 18 years for the systems of one year | from 2029 |  |  | 11.125 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2023-05-17 | draft | extra investment cost for citizens a year | DE | until 2028 |  |  | 9.157 | billion euros | draft |
+| government, in the draft | 2023-05-17 | draft | extra investment cost for citizens a year | DE | from 2029 |  |  | 5.039 | billion euros | draft |
+| government, in the draft | 2023-05-17 | draft | saving for citizens over 18 years for the systems of one year | DE | until 2028 |  |  | 11.014 | billion euros | draft |
+| government, in the draft | 2023-05-17 | draft | saving for citizens over 18 years for the systems of one year | DE | from 2029 |  |  | 11.125 | billion euros | draft |
 
 ## Sources
 

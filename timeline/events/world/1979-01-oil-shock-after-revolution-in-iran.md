@@ -25,15 +25,15 @@ barrel, after 16.50 in May 1979 and 13 late in 1978, and another 2 dollars more 
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the US central bank | 1979-07-03 | event | growth of real GNP, United States | 1980 | 1.4 | -0.5 | -1.9 | % | fed-jan, fed-jul |
-| staff of the US central bank | 1979-07-03 | event | growth of real GNP, United States | whole year 1979 | 3.6 | 1.6 | -2.0 | % | fed-jan, fed-jul |
-| staff of the US central bank | 1979-07-03 | event | rise of the price index for business output, United States | 1980 | 7.6 | 9.7 | 2.1 | % | fed-jan, fed-jul |
-| staff of the US central bank | 1979-07-03 | event | unemployment rate, United States | 1980 | 6.8 | 7.6 | 0.8 | % | fed-jan, fed-jul |
-| staff of the US central bank | 1979-07-03 | event | unemployment rate, United States | 4th quarter 1980 | 7.1 | 7.9 | 0.8 | % | fed-jan, fed-jul |
-| staff of the US central bank | 1979-07-03 | event | average price of US oil imports | 4th quarter 1980 |  | 23.6 |  | dollars a barrel | fed-jul |
-| staff of the US central bank | 1979-07-03 | event | cost of all US oil imports | 1980 |  | 65 | 7 | billion dollars | fed-jul |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the US central bank | 1979-07-03 | event | growth of real GNP | US | 1980 | 1.4 | -0.5 | -1.9 | % | fed-jan, fed-jul |
+| staff of the US central bank | 1979-07-03 | event | growth of real GNP | US | 1979 | 3.6 | 1.6 | -2.0 | % | fed-jan, fed-jul |
+| staff of the US central bank | 1979-07-03 | event | rise of the price index for business output | US | 1980 | 7.6 | 9.7 | 2.1 | % | fed-jan, fed-jul |
+| staff of the US central bank | 1979-07-03 | event | unemployment rate | US | 1980 | 6.8 | 7.6 | 0.8 | % | fed-jan, fed-jul |
+| staff of the US central bank | 1979-07-03 | event | unemployment rate | US | 4th quarter 1980 | 7.1 | 7.9 | 0.8 | % | fed-jan, fed-jul |
+| staff of the US central bank | 1979-07-03 | event | average price of US oil imports | world | 4th quarter 1980 |  | 23.6 |  | dollars a barrel | fed-jul |
+| staff of the US central bank | 1979-07-03 | event | cost of all US oil imports | world | 1980 |  | 65 | 7 | billion dollars | fed-jul |
 
 ## Sources
 

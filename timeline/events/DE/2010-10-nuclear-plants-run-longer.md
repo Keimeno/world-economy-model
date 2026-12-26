@@ -30,9 +30,9 @@ new plants stayed. The Bundestag voted 308 to 289 with 2 abstentions, as announc
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2010-09-28 | draft | nuclear waste with little heat, over the whole time |  |  |  | 10000 | cubic metres | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2010-09-28 | draft | nuclear waste with little heat, over the whole time | DE |  |  |  | 10000 | cubic metres | draft |
 
 ## Sources
 

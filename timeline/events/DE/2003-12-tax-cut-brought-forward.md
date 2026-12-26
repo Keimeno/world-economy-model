@@ -39,12 +39,12 @@ accepted the result with 592 votes to 2.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2003-09-08 | draft | budgets of federation, states and municipalities, tax step alone | 2004 |  |  | -15.560 | billion euros | draft |
-| government, in the draft | 2003-09-08 | draft | budgets of federation, states and municipalities, tax step alone | 2005 |  |  | 0.760 | billion euros | draft |
-| government, in the draft | 2003-09-08 | draft | budgets of federation, states and municipalities, whole law | 2004 |  |  | -10.057 | billion euros | draft |
-| reporter of the mediation committee | 2003-12-19 | law | tax paid by households, with the step that was due in 2004 anyway, about | 2004 |  |  | -9 | billion euros | states |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2003-09-08 | draft | budgets of federation, states and municipalities, tax step alone | DE | 2004 |  |  | -15.560 | billion euros | draft |
+| government, in the draft | 2003-09-08 | draft | budgets of federation, states and municipalities, tax step alone | DE | 2005 |  |  | 0.760 | billion euros | draft |
+| government, in the draft | 2003-09-08 | draft | budgets of federation, states and municipalities, whole law | DE | 2004 |  |  | -10.057 | billion euros | draft |
+| reporter of the mediation committee | 2003-12-19 | law | tax paid by households, with the step that was due in 2004 anyway, about | DE | 2004 |  |  | -9 | billion euros | states |
 
 ## Sources
 

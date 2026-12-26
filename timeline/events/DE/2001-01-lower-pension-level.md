@@ -37,14 +37,14 @@ voted 319 to 257, with 4 abstentions.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the report | 2001-01-24 | law | pension contribution rate | 2010 | 19.5 | 18.5 | -1.0 | % of pay | report |
-| governing parties, in the report | 2001-01-24 | law | pension contribution rate | 2020 | 20.6 | 19.6 | -1.0 | % of pay | report |
-| governing parties, in the report | 2001-01-24 | law | pension contribution rate | 2030 | 23.6 | 22.0 | -1.6 | % of pay | report |
-| governing parties, in the report | 2001-01-24 | law | pension level after tax | 2010 | 69.5 | 69.0 | -0.5 | % of average pay after tax | report |
-| governing parties, in the report | 2001-01-24 | law | pension level after tax | 2030 | 69.4 | 67.9 | -1.5 | % of average pay after tax | report |
-| governing parties, in the draft | 2000-11-14 | draft | pension contribution rate | 2030 | 23.6 | 21.8 | -1.8 | % of pay | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the report | 2001-01-24 | law | pension contribution rate | DE | 2010 | 19.5 | 18.5 | -1.0 | % of pay | report |
+| governing parties, in the report | 2001-01-24 | law | pension contribution rate | DE | 2020 | 20.6 | 19.6 | -1.0 | % of pay | report |
+| governing parties, in the report | 2001-01-24 | law | pension contribution rate | DE | 2030 | 23.6 | 22.0 | -1.6 | % of pay | report |
+| governing parties, in the report | 2001-01-24 | law | pension level after tax | DE | 2010 | 69.5 | 69.0 | -0.5 | % of average pay after tax | report |
+| governing parties, in the report | 2001-01-24 | law | pension level after tax | DE | 2030 | 69.4 | 67.9 | -1.5 | % of average pay after tax | report |
+| governing parties, in the draft | 2000-11-14 | draft | pension contribution rate | DE | 2030 | 23.6 | 21.8 | -1.8 | % of pay | draft |
 
 ## Sources
 

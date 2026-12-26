@@ -30,11 +30,11 @@ strained energy supply after the stop of Russian gas. The Bundestag voted 375 to
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| four grid operators for the economics ministry, quoted in the draft | 2022-11-02 | similar plan | extra electricity from the three plants | winter 2022/2023 |  |  | 5 | terawatt hours | draft |
-| four grid operators for the economics ministry, quoted in the draft | 2022-11-02 | similar plan | electricity from gas plants in Germany | winter 2022/2023 |  |  | -0.9 | terawatt hours | draft |
-| four grid operators for the economics ministry, quoted in the draft | 2022-11-02 | similar plan | electricity from gas plants elsewhere in Europe | winter 2022/2023 |  |  | -1.5 | terawatt hours | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| four grid operators for the economics ministry, quoted in the draft | 2022-11-02 | similar plan | extra electricity from the three plants | DE | winter 2022/2023 |  |  | 5 | terawatt hours | draft |
+| four grid operators for the economics ministry, quoted in the draft | 2022-11-02 | similar plan | electricity from gas plants in Germany | DE | winter 2022/2023 |  |  | -0.9 | terawatt hours | draft |
+| four grid operators for the economics ministry, quoted in the draft | 2022-11-02 | similar plan | electricity from gas plants elsewhere in Europe | DE | winter 2022/2023 |  |  | -1.5 | terawatt hours | draft |
 
 ## Sources
 

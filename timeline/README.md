@@ -34,9 +34,12 @@ node tools/timeline.mjs history DE                                              
 | Pension values, ceilings and tax thresholds against two other collections | equal wherever they overlap |
 
 **Known gaps.** Series that stop being kept up: payments for new solar and wind power after 2000, cash for asylum seekers after 2016, federal subsidy to health insurance after 2012, child tax allowance 2016 to 2019,
-limit of the solidarity surcharge between 1995 and 2020. Events without an entry: euro rescue 2010 to 2012, interest rate decisions of the ECB, EU emissions trading, Maastricht treaty, Treuhand, federalism reform of
+limit of the solidarity surcharge between 1995 and 2020. Events without an entry: Treuhand, federalism reform of
 2006, health financing 2010 and 2014, care reforms of 2014 and 2015, stimulus of June 2020 beyond the VAT cut, court rulings on basic payments (2010, 2019), climate law and ruling of 2021, laws of the states apart
-from their rates, and the outside shocks themselves (war in Ukraine, pandemic, Fukushima). Before 1990 only pensions and rates are covered.
+from their rates, later steps of the euro rescue and of the EU budget rules. Before 1990 only pensions and rates are covered.
+Events of other countries: US tariffs after 9 April 2025 (country rates suspended, new rates, end on 20 February 2026) and the later step of the third China list, loans to Ireland, Portugal, Spain and Cyprus, sanctions
+against Russia, EU emissions trading before 2018 beyond its start, a possible later start of the EU market for heating and road fuel. Where later decisions are missing, the entry says `followed_until` and the lookup gives no
+value after that day. The forecasts of the shocks compare two editions of the same forecast, so other news of those months is in the difference, too.
 
 ## The world: what is there
 
@@ -49,7 +52,7 @@ from their rates, and the outside shocks themselves (war in Ukraine, pandemic, F
 | Minimum wage | 35 countries | script |
 | Armed conflicts | 628 in 120 countries, 1946 to 2025 | script |
 | Elections and governments | 37 countries, 1945 to 2023 | script |
-| **Events with their own entry** | **Germany only**, plus two of the EU and one of Russia | agents, with a second reader |
+| **Events with their own entry** | Germany 133; the EU and the ECB 21; worldwide shocks and decisions of others 19, among them two oil crises, 2008, the pandemic, Ukraine, US tariffs and Iran 2026. **No other country has its own events yet** | agents, with a second reader |
 
 `node tools/timeline.mjs country JP` shows everything there is about a country.
 
@@ -60,4 +63,4 @@ Official data have gaps of their own: Romania 2011 and Portugal 2022 do not matc
 
 1. **Trial:** ten German events. Done.
 2. **All of Germany,** in parallel, with second readers. Done on 25 December 2026, with the gaps above.
-3. **The world.** Places, figures, rates and lists: done on 25 December 2026. Events: still to come, country by country. How: [PARALLEL.md](PARALLEL.md).
+3. **The world.** Places, figures, rates and lists: done on 25 December 2026. Events of the EU and worldwide shocks: done on 26 December 2026 (37 entries, 39 mistakes found by second readers, 13 of them serious). Events of single countries: still to come. How: [PARALLEL.md](PARALLEL.md).

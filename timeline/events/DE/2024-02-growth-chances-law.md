@@ -32,13 +32,13 @@ and shortened the faster write-off.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2023-10-02 | draft | tax revenue, all levels | 2024 |  |  | -2.650 | billion euros | draft |
-| government, in the draft | 2023-10-02 | draft | tax revenue, all levels | 2025 |  |  | -7.895 | billion euros | draft |
-| government, in the draft | 2023-10-02 | draft | tax revenue, all levels | full year |  |  | -7.035 | billion euros | draft |
-| government, in the draft | 2023-10-02 | draft | tax revenue, all levels, faster write-off of machines alone, at 25% | 2024 |  |  | -1.035 | billion euros | draft |
-| government, in the draft | 2023-10-02 | draft | tax revenue, all levels, faster write-off of machines alone, at 25% | 2025 |  |  | -4.245 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2023-10-02 | draft | tax revenue, all levels | DE | 2024 |  |  | -2.650 | billion euros | draft |
+| government, in the draft | 2023-10-02 | draft | tax revenue, all levels | DE | 2025 |  |  | -7.895 | billion euros | draft |
+| government, in the draft | 2023-10-02 | draft | tax revenue, all levels | DE | full year |  |  | -7.035 | billion euros | draft |
+| government, in the draft | 2023-10-02 | draft | tax revenue, all levels, faster write-off of machines alone, at 25% | DE | 2024 |  |  | -1.035 | billion euros | draft |
+| government, in the draft | 2023-10-02 | draft | tax revenue, all levels, faster write-off of machines alone, at 25% | DE | 2025 |  |  | -4.245 | billion euros | draft |
 
 ## Sources
 

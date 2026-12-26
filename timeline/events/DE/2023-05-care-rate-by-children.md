@@ -32,11 +32,11 @@ second to the fifth. The constitutional court had asked for a difference by numb
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 2023-04-25 | draft | income of the care insurance from the higher rate | 2023 |  |  | 3.15 | billion euros | draft |
-| governing parties, in the draft | 2023-04-25 | draft | income of the care insurance from the higher rate | from 2024 |  |  | 6.6 | billion euros a year | draft |
-| governing parties, in the draft | 2023-04-25 | draft | spending of the care insurance on better benefits | medium term |  |  | 2 | billion euros a year | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 2023-04-25 | draft | income of the care insurance from the higher rate | DE | 2023 |  |  | 3.15 | billion euros | draft |
+| governing parties, in the draft | 2023-04-25 | draft | income of the care insurance from the higher rate | DE | from 2024 |  |  | 6.6 | billion euros a year | draft |
+| governing parties, in the draft | 2023-04-25 | draft | spending of the care insurance on better benefits | DE | medium term |  |  | 2 | billion euros a year | draft |
 
 ## Sources
 

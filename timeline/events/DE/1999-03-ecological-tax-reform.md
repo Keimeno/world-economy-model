@@ -33,11 +33,11 @@ tax of 4 DM per megawatt hour above 50 megawatt hours a year; the draft had want
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| governing parties, in the draft | 1998-11-17 | draft | revenue from the higher energy taxes | 1999 |  |  | 11.3 | billion DM | draft |
-| finance committee | 1999-02-24 | law | revenue from the higher energy taxes | 1999 |  |  | 8.4 | billion DM | law |
-| governing parties, in the draft | 1998-11-17 | draft | pension contribution rate | 1999 | 20.3 | 19.5 | -0.8 | % of pay | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| governing parties, in the draft | 1998-11-17 | draft | revenue from the higher energy taxes | DE | 1999 |  |  | 11.3 | billion DM | draft |
+| finance committee | 1999-02-24 | law | revenue from the higher energy taxes | DE | 1999 |  |  | 8.4 | billion DM | law |
+| governing parties, in the draft | 1998-11-17 | draft | pension contribution rate | DE | 1999 | 20.3 | 19.5 | -0.8 | % of pay | draft |
 
 ## Sources
 

@@ -33,12 +33,12 @@ it, AfD and FDP against, the Left and the Greens abstained.
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| government, in the draft | 2020-04-08 | draft | spending on the supplement | 2021 |  |  | 1.30 | billion euros | draft |
-| government, in the draft | 2020-04-08 | draft | spending on the supplement | 2025 |  |  | 1.61 | billion euros | draft |
-| government, in the draft | 2020-04-08 | draft | people who get the supplement | 2021 |  |  | 1.3 | million people | draft |
-| government, in the draft | 2020-04-08 | draft | federal subsidy to the pension insurance | 2021 |  |  | 1.4 | billion euros | draft |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| government, in the draft | 2020-04-08 | draft | spending on the supplement | DE | 2021 |  |  | 1.30 | billion euros | draft |
+| government, in the draft | 2020-04-08 | draft | spending on the supplement | DE | 2025 |  |  | 1.61 | billion euros | draft |
+| government, in the draft | 2020-04-08 | draft | people who get the supplement | DE | 2021 |  |  | 1.3 | million people | draft |
+| government, in the draft | 2020-04-08 | draft | federal subsidy to the pension insurance | DE | 2021 |  |  | 1.4 | billion euros | draft |
 
 ## Sources
 

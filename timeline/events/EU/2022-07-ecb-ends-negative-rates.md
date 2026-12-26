@@ -32,14 +32,14 @@ in the state's own situation. It sets no amount in advance [protection].
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the ECB and the national central banks | 2022-06-09 | similar plan | rise of consumer prices in the euro area | 2022 |  | 6.8 |  | % | conference |
-| staff of the ECB and the national central banks | 2022-06-09 | similar plan | rise of consumer prices in the euro area | 2023 |  | 3.5 |  | % | conference |
-| staff of the ECB and the national central banks | 2022-06-09 | similar plan | rise of consumer prices in the euro area | 2024 |  | 2.1 |  | % | conference |
-| staff of the ECB and the national central banks | 2022-06-09 | similar plan | growth of real GDP in the euro area | 2022 |  | 2.8 |  | % | conference |
-| staff of the ECB and the national central banks | 2022-06-09 | similar plan | growth of real GDP in the euro area | 2023 |  | 2.1 |  | % | conference |
-| staff of the ECB and the national central banks | 2022-06-09 | similar plan | growth of real GDP in the euro area | 2024 |  | 2.1 |  | % | conference |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the ECB and the national central banks | 2022-06-09 | similar plan | rise of consumer prices in the euro area | EURO | 2022 |  | 6.8 |  | % | conference |
+| staff of the ECB and the national central banks | 2022-06-09 | similar plan | rise of consumer prices in the euro area | EURO | 2023 |  | 3.5 |  | % | conference |
+| staff of the ECB and the national central banks | 2022-06-09 | similar plan | rise of consumer prices in the euro area | EURO | 2024 |  | 2.1 |  | % | conference |
+| staff of the ECB and the national central banks | 2022-06-09 | similar plan | growth of real GDP in the euro area | EURO | 2022 |  | 2.8 |  | % | conference |
+| staff of the ECB and the national central banks | 2022-06-09 | similar plan | growth of real GDP in the euro area | EURO | 2023 |  | 2.1 |  | % | conference |
+| staff of the ECB and the national central banks | 2022-06-09 | similar plan | growth of real GDP in the euro area | EURO | 2024 |  | 2.1 |  | % | conference |
 
 ## Sources
 

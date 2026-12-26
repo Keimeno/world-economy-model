@@ -25,17 +25,17 @@ Germany in 1974 than needed, 30 million tonnes, and for its price forecast an im
 
 ## Expected at the time
 
-| who | made | version | outcome | for | without | with | change | unit | source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| staff of the US central bank | 1973-12-12 | event | growth of real GNP, United States | 4th quarter 1973 to 4th quarter 1974 | 2.5 | 0.5 | -2.0 | % | fed-dec |
-| staff of the US central bank | 1973-12-12 | event | unemployment rate, United States | end of 1974 | 5.2 | 6 | 0.8 | % | fed-nov, fed-dec |
-| staff of the US central bank | 1973-12-12 | event | missing oil, United States | 1974 |  | 3.5 |  | million barrels a day | fed-dec |
-| staff of the US central bank | 1973-12-12 | event | wholesale price of petrol, United States | late 1973 to late 1974 |  |  | 30 | % | fed-dec |
-| German Council of Economic Experts | 1973-12-19 | event | growth of real GNP, West Germany | 1974 | 2.5 | 1 | -1.5 | % | council |
-| German Council of Economic Experts | 1973-12-19 | event | growth of output per hour, West Germany | 1974 | 4.5 | 4 | -0.5 | % | council |
-| German Council of Economic Experts | 1973-12-19 | event | prices of goods made in West Germany | 1974 |  |  | 1 to 1.5 | % | council |
-| German Council of Economic Experts | 1973-12-19 | event | unemployed people, West Germany | 1974, average |  | 400000 |  | people | council |
-| German Council of Economic Experts | 1973-12-19 | event | rise of consumer prices, West Germany | 1974 |  | 8 |  | % | council |
+| who | made | version | outcome | place | for | without | with | change | unit | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| staff of the US central bank | 1973-12-12 | event | growth of real GNP | US | 4th quarter 1973 to 4th quarter 1974 | 2.5 | 0.5 | -2.0 | % | fed-dec |
+| staff of the US central bank | 1973-12-12 | event | unemployment rate | US | end of 1974 | 5.2 | 6 | 0.8 | % | fed-nov, fed-dec |
+| staff of the US central bank | 1973-12-12 | event | missing oil | US | 1974 |  | 3.5 |  | million barrels a day | fed-dec |
+| staff of the US central bank | 1973-12-12 | event | wholesale price of petrol | US | late 1973 to late 1974 |  |  | 30 | % | fed-dec |
+| German Council of Economic Experts | 1973-12-19 | event | growth of real GNP, West Germany | DE | 1974 | 2.5 | 1 | -1.5 | % | council |
+| German Council of Economic Experts | 1973-12-19 | event | growth of output per hour, West Germany | DE | 1974 | 4.5 | 4 | -0.5 | % | council |
+| German Council of Economic Experts | 1973-12-19 | event | prices of goods made in West Germany | DE | 1974 |  |  | 1 to 1.5 | % | council |
+| German Council of Economic Experts | 1973-12-19 | event | unemployed people, West Germany | DE | 1974, average |  | 400000 |  | people | council |
+| German Council of Economic Experts | 1973-12-19 | event | rise of consumer prices, West Germany | DE | 1974 |  | 8 |  | % | council |
 
 ## Sources
 
