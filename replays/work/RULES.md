@@ -80,3 +80,35 @@ The first try stopped with an error and printed nothing. It showed a gap in part
 1. Where fewer than nine misses after 10 years are known at the start, those after 5 years stand in, times the square root of 2: surprises are taken to add up like a random walk, as in the ranges in use.
 2. The three kinds of range are compared on the cases in which all three exist. Their scores after 5 and after 10 years are each divided by that of the first kind and averaged; the lowest wins.
 3. A range always contains the middle value of its rule, also if past misses all fell on one side.
+
+## Result of part A, 26 December 2026
+
+**Not passed.** On the open years the average of "by age" and "by birth year" won by 0.2%, which is nothing ([open part](results/open.md)). On the locked years it was 13% worse than the rule in use after 5 years and 12% worse
+after 10 ([locked part](results/locked.md), run once). Following people by year of birth does not help. As the rules say, today's rule stays.
+
+- **The rule in use is confirmed on years nobody had seen.** It missed by 5.1% after 5 years and 6.7% after 10, "shares stay" by 6.6 and 8.6%. None of the 24 other versions came closer.
+- **Its kind of range held:** in 80% of the cases after 5 years and 78% after 10 for the chosen version.
+- All versions expected too few people at work, the rule in use by 3 to 4%. The rise in work was general and not only German.
+- The years 2015 to 2025 of these 34 countries are used up. Nothing may be chosen by them any more.
+
+## Part A, second and last try. Written on 26 December 2026, after the first had failed and before anything below was run
+
+**Idea.** A country's own trend of ten years is a noisy guide. Others show what is usual, and what is possible: where many already work at an age, others may follow.
+
+**Candidates.** The rule in use ("by age"), changed in two ways, both for women of 25 to 54 and for everybody from 55 on; men of 25 to 54 and people under 25 stay as they are, as before.
+
+- **Lean on others:** the yearly trend is the country's own, or half own and half the average trend of the other countries in the same ten years, or only that average.
+- **Catch up:** every year 0, 1, 2 or 4% of the distance (in log odds) to the level that a fifth of the other countries reach or exceed at the start. Whoever is above that level stays.
+
+That is 12 versions with the one in use. Trends fade by 5% a year as before. "Others" are all other countries in the same table with the same years known, at least five.
+
+| Part | Figures | Used for |
+| --- | --- | --- |
+| Open | the 34 countries of Europe, outcomes up to 2014, as in the first try | choosing, by the same number |
+| Locked | OECD countries outside Europe (table `DSD_LFS@DF_LFS`: people and people at work by sex and five-year age), all starts with ten known years, all outcomes up to 2025 | scored once |
+
+**Passed** if the chosen version misses less than the rule in use and less than "shares stay", after 5 and after 10 years, and its 80% ranges (yearly swings, as in use) hold in 70 to 90% of the cases at both. If the open part
+chooses the rule in use itself, nothing is run and the matter is closed.
+
+**What I knew when I wrote this:** the first locked result, so that every version expected too few people at work in Europe after 2014. That speaks for rules that go up. The choice is therefore made by the number of the open
+part alone, and the locked part consists of countries that nobody here has looked at. It counts people at work and not employees only; the rule is the same. There will be no third try.
