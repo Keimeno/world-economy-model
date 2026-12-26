@@ -4,11 +4,12 @@ world.csv    every country, with currency; members of the EU have the EU as pare
 europe.csv   regions (NUTS 2) and districts (NUTS 3) of the EU, EFTA and candidates          Eurostat, NUTS 2024
 US.csv       states and counties                                                             US Census Bureau
 oecd.csv     large and small regions of the other countries in the OECD's regional tables    OECD (CC BY 4.0)
+CN.csv       cities and prefectures of China with their official code                             GeoNames (CC BY 4.0)
 regions.csv  first level below the country for all others; no figures attached yet           GeoNames (CC BY 4.0)
 
 Germany has its own script (de.py) with border changes. Here places have no history yet: only today's borders.
 """
-import csv, pathlib, subprocess, sys
+import csv, pathlib, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -20,6 +21,7 @@ RAW.mkdir(parents=True, exist_ok=True)
 FILES = {
     "geonames-countries.txt": "https://download.geonames.org/export/dump/countryInfo.txt",
     "geonames-regions.txt": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
+    "geonames-districts.txt": "https://download.geonames.org/export/dump/admin2Codes.txt",
     "nuts-2021-2024.xlsx": "https://ec.europa.eu/eurostat/documents/345175/629341/NUTS2021-NUTS2024.xlsx",
     "us-counties.txt": "https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt",
     "us-states.txt": "https://www2.census.gov/geo/docs/reference/codes2020/national_state2020.txt",
@@ -89,8 +91,18 @@ for (level, code), (iso, name) in sorted(seen.items()):  # large regions first; 
     parent = next((f"{iso}-{code[:n]}" for n in range(len(code) - 1, 1, -1) if code[:n] in big), iso)
     oecd.setdefault(code, dict(code=f"{iso}-{code}", name=name, level="region" if level == "TL2" else "district", parent=iso if level == "TL2" else parent, oecd=code))
 
+# China's cities and prefectures with their official code: 4403 is Shenzhen, so CN-440300 below Guangdong
+geo = [x.rstrip("\n").split("\t") for x in open(RAW / "geonames-regions.txt", encoding="utf8") if x.startswith("CN.")]
+province = {r["name"].split()[0].lower(): r["code"] for r in oecd.values() if r["code"].startswith("CN-")}
+parent = {c: province[{"nei": "inner", "xizang": "tibet"}.get(n.split()[0].lower(), n.split()[0].lower())] for c, n, *_ in geo}
+china = []
+for c, n, *_ in (x.rstrip("\n").split("\t") for x in open(RAW / "geonames-districts.txt", encoding="utf8") if x.startswith("CN.")):
+    land, region, key = c.split(".")
+    if re.fullmatch(r"\d{4}", key):
+        china.append(dict(code=f"CN-{key}00", name=re.sub(r" (Shi|Diqu)$", "", n), level="district", parent=parent[f"{land}.{region}"]))
+
 done = {r["code"][:2] for r in europe + us + list(oecd.values())} | {"DE"}
 lands = {c["code"] for c in countries}
 others = [dict(code=f"{c.split('.')[0]}-{c.split('.')[1]}", name=n, level="region", parent=c.split(".")[0]) for c, n, *_ in (x.rstrip("\n").split("\t") for x in open(RAW / "geonames-regions.txt", encoding="utf8")) if c.split(".")[0] in lands - done]
-print(write("world.csv", countries), write("europe.csv", europe), write("US.csv", us), write("oecd.csv", oecd.values()), write("regions.csv", others), sep=", ")
-print("countries with regions:", len({r["code"][:2] for r in europe + us + list(oecd.values()) + others}) + 1, "| with districts:", len({r["code"][:2] for r in europe + us + list(oecd.values()) if r["level"] == "district"}) + 1)
+print(write("world.csv", countries), write("europe.csv", europe), write("US.csv", us), write("oecd.csv", oecd.values()), write("CN.csv", china), write("regions.csv", others), sep=", ")
+print("countries with regions:", len({r["code"][:2] for r in europe + us + list(oecd.values()) + others}) + 1, "| with districts:", len({r["code"][:2] for r in europe + us + china + list(oecd.values()) if r["level"] == "district"}) + 1)

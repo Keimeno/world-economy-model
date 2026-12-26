@@ -37,7 +37,7 @@ All lines must be there; an empty one means "nothing to say" or "not found".
 | `kind` | law, court, budget, central-bank, treaty, election, war, crisis, disaster, technology, company |
 | `areas` | as in `levers.csv`: income tax, pensions, work, housing ... |
 | `decided_by`, `places` | codes from `places/`: who decided, and where it applies |
-| `announced` | first official text, because people react from here on. For a draft of the German government that is the Bundesrat print, weeks before the Bundestag paper |
+| `announced` | first official text, because people react from here on. For a draft of the German government that is the Bundesrat print, weeks before the Bundestag paper. If a decision became public only days after its date, leave this empty and give the day in the text |
 | `decided` | the final vote. The file name starts with this month, or with `effective` if nobody voted |
 | `effective` | first day it changed something for people or firms, which can be later than the day the law came into force |
 | `ended` | only if it is over: repealed, struck down, run out |

@@ -63,6 +63,30 @@ One agent writes an area, another one, who wrote none of it, checks it. Nobody d
 | Laws of more than about 300 pages | take longer than the 60 seconds of `tools/source.mjs`; the lead session fetches them once before the agents start |
 | Refuse automated readers | cbo.gov, jct.gov, senate.gov, congress.gov except `/<congress>/statute/` and `/plaws/`, leginfo.legislature.ca.gov, taxpolicycenter.org, nber.org, fns.usda.gov, imf.org |
 
+### China, tested on 26 December 2026
+
+Official texts are Chinese: read them in Chinese, write the entry in English, and put the Chinese number of the document (国发〔1997〕26号) into the line of the source. `compare` also finds Chinese
+numerals (百分之二十, 三千五百元, 4万亿).
+
+| What | Where |
+| --- | --- |
+| Decisions of the State Council since 2000 | `https://www.gov.cn/zhengce/content/<yyyy-mm/dd>/content_<n>.htm`, `https://www.gov.cn/gongbao/content/<year>/content_<n>.htm` (official gazette), `https://www.gov.cn/zwgk/<yyyy-mm/dd>/content_<n>.htm`, party decisions `https://www.gov.cn/zhengce/<yyyy-mm/dd>/content_<n>.htm`. The number cannot be guessed: find the address by web search with the Chinese title |
+| Everything from 1954 to 1999 | the printed gazette `https://www.gov.cn/gongbao/shuju/<year>/gwyb<year><issue, 2 digits>.pdf`. These are scans without text: `picture` for pages 1 to 3 (cover with the date, contents with page numbers), then the page you need. Good to read |
+| Tax laws and notices, also old versions | `https://fgk.chinatax.gov.cn/zcfgk/c102416/c<n>/content.html`, notices with annexes `https://jiangsu.chinatax.gov.cn/art/<yyyy>/<m>/<d>/art_23636_<n>.html` |
+| Tariffs | tariff commission `https://gss.mof.gov.cn/gzdt/zhengcefabu/<yyyymm>/t<yyyymmdd>_<n>.htm` |
+| Central bank | `http://www.pbc.gov.cn/...`, English `http://www.pbc.gov.cn/en/3688110/3688172/index.html`. Reserve requirement since 2007 with both dates: table of East Money, address in `rates/CN-money.csv`; savings rate 1978 to 2014: `https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm` |
+| Energy and prices, climate, health insurance | `https://www.ndrc.gov.cn/xxgk/zcfb/...`, `https://www.nea.gov.cn/`, `https://www.mee.gov.cn/`, `https://www.nhsa.gov.cn/` |
+| Statistics | yearly report `https://www.stats.gov.cn/english/PressRelease/...` |
+| Laws and votes of the People's Congress | `http://www.npc.gov.cn/...` for pages found by search. Votes and estimates of ministers stand in reports of the day: `https://www.chinanews.com/...`, `https://finance.sina.com.cn/g/<yyyymmdd>/...`, `https://www.nbd.com.cn/articles/<yyyy-mm-dd>/<n>.html`, `https://www.yicai.com/news/<n>.html` |
+| Copies of official texts with readable text | `https://zh.wikisource.org/wiki/<exact title>` (almost every decision and law, old versions with `_(1993年)`; search with `https://zh.wikisource.org/w/api.php?action=query&list=search&srsearch=...`), Shanghai and national notices on `https://www.news.cn/`, tariff and export notices of the trade department of Hong Kong `https://www.tid.gov.hk/en/tradecircular/files/<year>/ci<n>a.pdf`, `https://chinaenergyportal.org/en/` (English translations on energy). A help to find the number: check it in the gazette or on a second site before the entry counts as checked, or say that it rests on a copy |
+| Provinces and cities | Beijing `https://www.beijing.gov.cn/`, `https://rsj.beijing.gov.cn/`; Shanghai `https://www.sh.gov.cn/`, `https://rsj.sh.gov.cn/`; Guangdong `http://www.gd.gov.cn/`, `https://hrss.gd.gov.cn/`; Guangzhou, Hangzhou, Wuhan, Chongqing, Hubei, Sichuan work; Shenzhen only without encryption, `http://hrss.sz.gov.cn/`, gazette since 1991 `http://www.sz.gov.cn/zfgb/<year>/gb<issue>/content/post_<n>.html`; Beijing's labour notices since 2010 `https://rsj.beijing.gov.cn/xxgk/2024zcwj/index_<1 to 80>.html`; statistics offices of provinces, `https://tjj.fujian.gov.cn/` |
+| Forecasts of the time | IMF reports on China up to 2016 `https://www.imf.org/external/pubs/ft/scr/<year>/cr<yy><number>.pdf` (04/351, 05/411, 10/238, 11/192, 15/234, 16/270) and working papers `.../ft/wp/<year>/wp<yy><n>.pdf`; World Bank `https://documents1.worldbank.org/curated/en/<n>/pdf/...` and `https://openknowledge.worldbank.org/server/api/core/bitstreams/<id>/content`; World Bank reports are found with `https://search.worldbank.org/api/v3/wds?format=json&qterm=<words>&fl=pdfurl,docdt,display_title&rows=5`; IMF World Economic Outlook `https://meetings.imf.org/-/media/Files/Publications/WEO/2025/April/English/ch1.ashx`; summaries of new IMF papers `https://ideas.repec.org/p/imf/imfwpa/<year>-<number>.html`; research service of the US Congress `https://www.everycrsreport.com/reports/RS21625.html` (currency), `RL33536.html` (trade); Academy of Social Sciences through press reports of the day |
+| Answer with an empty page | mohrss.gov.cn, mof.gov.cn (but not `gss.mof.gov.cn`), flk.npc.gov.cn |
+| Refuse automated readers | nhc.gov.cn (its English site `https://en.nhc.gov.cn/` works), mps.gov.cn, zj.gov.cn, hnftp.gov.cn, most of people.com.cn, imf.org for reports after 2016 and elibrary.imf.org, oecd.org, ilo.org |
+
+Places: provinces have the codes of the OECD (`CN-CN09` is Shanghai, `CN-CN19` Guangdong, list in `places/oecd.csv`), cities their official code (`CN-440300` is Shenzhen, `places/CN.csv`).
+Amounts in yuan as `3500 CNY`.
+
 Places: `EU` for all members, `EURO` for the euro area, `world` for everybody. The folder is who decided: `events/EU/`, `events/US/`, `events/world/` for a shock nobody decided.
 
 ## Writer
@@ -80,7 +104,10 @@ Places: `EU` for all members, `EURO` for the euro area, `world` for everybody. T
 3. After the check: for every law that changes planned steps, are the steps of the earlier law in the data? Ask the lookup for the value known the day before the law
    (HOW-TO-ADD.md, "Without the decision") and compare it with the column `from`.
 4. Do yearly averages of a world list hide exact steps? Then the script leaves the country out, as for the minimum wage of the United States.
-5. Look up twelve random rows, read all texts once, build, test a clean copy, push.
+5. A trial in one place that later becomes the rule for the whole country: the row of the place hides the later national steps in the lookup, so give the place those steps, too. Print today's value of every
+   lever of the country once; wrong ones catch the eye.
+6. A value that holds for one year only, such as a yearly rise, needs `ends`.
+7. Look up twelve random rows, read all texts once, build, test a clean copy, push.
 
 ## Checker
 

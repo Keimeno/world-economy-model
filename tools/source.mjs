@@ -38,6 +38,8 @@ export async function pages(url) {
     out = Array.from({ length: Math.ceil(text.length / 6000) }, (_, i) => ({ page: i + 1, text: text.slice(i * 6000, (i + 1) * 6000 + 200) }));
   }
   const all = out.map((p) => p.text).join(" ");
+  // Sites that answer an address they do not know with a friendly page or their front page instead of an error
+  if ((all.length < 9000 && /^\s*404\b|页面不存在|您访问的页面不存在/.test(all)) || (/npc\.gov\.cn\/./.test(url) && /^\s*中国人大网/.test(all))) { writeFileSync(no, "the page does not exist there"); throw new Error("cannot be read (the page does not exist there); use another official source"); }
   if (all.length < 4000 && /vorübergehend nicht erreichbar|temporarily unavailable|Wartungsarbeiten/i.test(all)) throw new Error("the site is down for maintenance; try again later or use another source");
   out = out.map((p) => ({ page: p.page, text: p.text.replace(/\u00ad/g, "").replace(/([a-zäöüß])-\s*\n\s*(?=[a-zäöüß])/g, "$1") }));
   writeFileSync(txt, JSON.stringify({ url, read: new Date().toISOString().slice(0, 10), pages: out }));
@@ -56,6 +58,24 @@ export async function compareRates(file) {
   }
   return out;
 }
+const HAN = "零一二三四五六七八九";
+/** A whole number in Chinese numerals: 3500 is 三千五百, 105 is 一百零五. */
+function chinese(n) {
+  if (n < 10) return HAN[n];
+  for (const [size, sign] of [[1e8, "亿"], [1e4, "万"], [1000, "千"], [100, "百"], [10, "十"]]) if (n >= size) { const rest = n % size; return chinese(Math.floor(n / size)) + sign + (rest ? (rest < size / 10 ? "零" : "") + chinese(rest) : ""); }
+}
+/** Ways a Chinese text may write a number: 0.2 as 20% or 百分之二十, 3500 as 三千五百, 1.5 million as 150万, 850 billion as 8500亿 or 0.85万亿. */
+function spellingsChinese(value, unit) {
+  const n = Math.abs(Number(String(value).replace(/ [A-Z]{3}$/, ""))), out = new Set(), near = (x) => +x.toFixed(6), amount = /billion/.test(unit) ? n * 1e9 : /million/.test(unit) ? n * 1e6 : n;
+  const words = (x) => { const [a, b] = String(near(x)).split("."); if (+a > 1e13) return []; const w = chinese(+a) + (b ? `点${[...b].map((d) => HAN[d]).join("")}` : ""); return [w, w.replace(/^一十/, "十"), w.replace(/二(?=[千万亿])/g, "两")]; };
+  const add = (x, end = "") => { out.add(`${near(x)}${end}`); for (const w of words(x)) out.add(w + end); };
+  if (/share/.test(unit)) { for (const w of words(n * 100)) out.add(`百分之${w}`); for (const w of words(n * 1000)) out.add(`千分之${w}`); add(n * 10, "成"); return [...out]; }
+  add(amount);
+  if (amount >= 1e4) add(amount / 1e4, "万");
+  if (amount >= 1e8) add(amount / 1e8, "亿");
+  if (amount >= 1e12) add(amount / 1e12, "万亿");
+  return [...out];
+}
 /** All ways a German or English text may write a number: 13725, 13 725, 13.725, 13,725, and 0.19 as 19. */
 function spellings(value, unit) {
   value = String(value).replace(/ [A-Z]{3}$/, ""); // "250000 USD" stands as $250,000 in the source
@@ -67,14 +87,20 @@ function spellings(value, unit) {
   if (/billion/.test(unit)) add(+(n * 1000).toFixed(6));
   if (/billion/.test(unit)) add(Math.round(n * 1e9));
   if (/thousand/.test(unit)) add(Math.round(n * 1000));
-  if (/megawatt hour/.test(unit)) add(+(n / 10).toFixed(6)); // pfennigs or cents per kilowatt hour
+  if (/megawatt hour/.test(unit)) { add(+(n / 10).toFixed(6)); add(+(n / 1000).toFixed(6)); } // cents or whole units of the currency per kilowatt hour
   if (/million/.test(unit)) { add(+(n / 1000).toFixed(6)); add(+(n * 1e6).toFixed(0)); }
   if (n >= 1e6) add(n / 1e6);
   if (n >= 1e9) add(n / 1e9);
   return [...out];
 }
 
-const occurs = (v, unit, t) => spellings(v, unit).some((f) => new RegExp(`(^|[^\\d.,]|[^\\d][.,])${escape(f)}(?!\\d|[.,]\\d)`).test(t));
+export const occurs = (v, unit, t) => {
+  const stands = (f, digit) => new RegExp(`(^|[^${digit}.,]|[^${digit}][.,])${escape(f)}(?![${digit}]|[.,][${digit}])`).test(t);
+  if (spellings(v, unit).some((f) => stands(f, "\\d"))) return true;
+  if (!/[\u4e00-\u9fff]{4}/.test(t)) return false;
+  t = t.normalize("NFKC").replace(/(\d),(?=\d{3})/g, "$1").replace(/〇/g, "零").replace(/(\d)\s+(?=[万亿千百])/g, "$1");
+  return spellings(v, unit).some((f) => stands(f, "\\d")) || spellingsChinese(v, unit).some((f) => stands(f, `\\d${HAN}十百千万亿点两`));
+};
 
 export async function compare(event) {
   const texts = new Map(), out = { found: 0, open: [], unread: [] };
@@ -113,21 +139,19 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
       if (!existsSync(`${base(a)}.pdf`)) throw new Error("not a PDF");
       execFileSync("osascript", ["-l", "JavaScript", join(ROOT, "tools/pdfpage.js"), `${base(a)}.pdf`, b, png], { stdio: "ignore" });
       console.log(png);
-    } else if (cmd === "compare" && a?.endsWith(".csv")) {
-      for (const f of process.argv.slice(3)) {
-        const r = await compareRates(f);
-        console.log(`${f}: ${r.found} values found on the page they name, ${r.open.length} not found, ${r.unread.length} pages not readable`);
-        r.unread.forEach((x) => console.log(`  page ${x}`)); r.open.forEach((x) => console.log(`  not found: ${x}`));
-      }
     } else if (cmd === "compare") {
-      const { events } = load(), want = process.argv.slice(3).map((f) => relative(join(ROOT, "timeline"), resolve(f)));
-      const list = events.filter((e) => !want.length || want.includes(e.path));
+      const given = process.argv.slice(3), print = (head, { open, unread }) => { console.log(head); unread.forEach((x) => console.log(`  source ${x}`)); open.forEach((x) => console.log(`  not found: ${x}`)); };
+      for (const f of given.filter((f) => f.endsWith(".csv"))) {
+        const r = await compareRates(f);
+        print(`${f}: ${r.found} values found on the page they name, ${r.open.length} not found, ${r.unread.length} pages not readable`, r);
+      }
+      const want = given.filter((f) => !f.endsWith(".csv")).map((f) => relative(join(ROOT, "timeline"), resolve(f)));
+      if (given.length && !want.length) process.exit(0);
+      const list = load().events.filter((e) => !want.length || want.includes(e.path));
       if (list.length < want.length) console.log(`${want.length - list.length} file(s) not found or without a readable header`);
       for (const e of list) {
         const r = await compare(e);
-        console.log(`${e.id}: ${r.found} numbers found in their source, ${r.open.length} not found, ${r.unread.length} sources not readable`);
-        r.unread.forEach((x) => console.log(`  source ${x}`));
-        r.open.forEach((x) => console.log(`  not found: ${x}`));
+        print(`${e.id}: ${r.found} numbers found in their source, ${r.open.length} not found, ${r.unread.length} sources not readable`, r);
       }
     } else console.log(readFileSync(fileURLToPath(import.meta.url), "utf8").split("\n").filter((l) => l.startsWith("//")).join("\n"));
   } catch (e) { console.error(e.message); process.exit(1); }

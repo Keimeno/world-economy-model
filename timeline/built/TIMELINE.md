@@ -1,7 +1,7 @@
 <!-- Built by tools/timeline.mjs. Do not edit: change the event files and build again. -->
 # Timeline
 
-213 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
+270 events by the day they took effect. How to add one: [HOW-TO-ADD.md](../HOW-TO-ADD.md).
 
 ## 1936
 
@@ -49,15 +49,29 @@
 
 ## 1979
 
+- **1979** [China's party leadership turns to reform and wants farmers to get more for their grain](../events/CN/1978-12-higher-grain-prices.md) (CN)
+  farm_price_state_rise 0 → 0.20; farm_price_above_quota_extra 0.30 → 0.50. 0 expectations
 - **1979-01** [Oil becomes scarce and dearer after the revolution in Iran](../events/world/1979-01-oil-shock-after-revolution-in-iran.md) (world)
   changes no legal rate. 7 expectations
 - **1979-10** [The US central bank limits bank reserves and lets interest rates go where they go](../events/US/1979-10-central-bank-turns-to-money-control.md) (US, world)
   discount_rate 0.11 → 0.12; marginal_reserve_requirement none → 0.08. 8 expectations
 
+## 1980
+
+- **1980-08-26** [China opens special economic zones in Shenzhen, Zhuhai and Shantou for foreign firms](../events/CN/1980-08-special-economic-zones.md) (CN-440300, CN-440400, CN-440500)
+  corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; zone_duty_free_inputs 0 → 1; zone_duty_free_inputs 0 → 1; zone_duty_free_inputs 0 → 1. 2 expectations
+- **1980-09-25** [The Central Committee asks couples in China to have only one child](../events/CN/1980-09-one-child-letter.md) (CN)
+  children_allowed 2 → 1; population_goal none → 1200. 7 expectations
+
 ## 1981
 
 - **1981-06-10** [The United States cuts income tax rates in three steps and ties the tax brackets to prices](../events/US/1981-08-tax-cut-law.md) (US)
   income_tax_top_rate_national 0.70 → 0.50 from 1982-01-01; income_tax_lowest_rate_national 0.14 → 0.12 from 1982-01-01; income_tax_lowest_rate_national 0.12 → 0.11 from 1983-01-01; income_tax_brackets_follow_prices 0 → 1 from 1985-01-01; capital_gains_tax_top_rate 0.28 → 0.20; estate_free_amount 175625 USD → 225000 USD from 1982-01-01; estate_free_amount 225000 USD → 275000 USD from 1983-01-01; estate_free_amount 275000 USD → 325000 USD from 1984-01-01; estate_free_amount 325000 USD → 400000 USD from 1985-01-01; estate_free_amount 400000 USD → 500000 USD from 1986-01-01; estate_free_amount 500000 USD → 600000 USD from 1987-01-01. 11 expectations
+
+## 1982
+
+- **1982-01-01** [China's party leadership approves farming by families on the land of the village](../events/CN/1982-01-family-farming.md) (CN)
+  farm_land_run_by_families 0 → 1. 0 expectations
 
 ## 1983
 
@@ -73,6 +87,8 @@
 
 - **1987-01-01** [The United States lowers the rates of the income and profit tax and ends many exceptions](../events/US/1986-09-tax-reform.md) (US)
   income_tax_top_rate_national 0.50 → 0.385; income_tax_top_rate_national 0.385 → 0.28 from 1988-01-01; income_tax_lowest_rate_national 0.11 → 0.15 from 1988-01-01; corporate_tax_rate 0.46 → 0.34 from 1987-07-01; capital_gains_tax_top_rate 0.20 → 0.28. 8 expectations
+- **1987-12-01** [Shenzhen auctions the right to use a piece of state land](../events/CN/1987-12-shenzhen-sells-right-to-use-land.md) (CN-440300)
+  land_use_right_sale_allowed 0 → 1. 0 expectations
 
 ## 1990
 
@@ -80,6 +96,8 @@
   money_exchange_rate_wages none → 1; money_exchange_rate_claims none → 0.5; special_fund_size none → 95 DM. 12 expectations
 - **1990-08-02** [Iraq invades Kuwait and the price of oil jumps](../events/IQ/1990-08-iraq-invades-kuwait.md) (world, ended 1991-02-28)
   changes no legal rate. 9 expectations
+- **1990-09-10** [Shanghai opens Pudong to foreign investors with lower taxes](../events/CN/1990-04-pudong.md) (CN-CN09)
+  corporate_tax_rate_promoted_region none → 0.15; zone_duty_free_inputs 0 → 1. 1 expectations
 - **1990-10-03** [The GDR joins the Federal Republic, federal law applies in the east from 3 October 1990](../events/DE/1990-09-unification-treaty.md) (DE-EAST)
   federal_law_in_east 0 → 1; vat_share_eastern_states none → 0.55 from 1991-01-01; vat_share_eastern_states 0.55 → 0.60 from 1992-01-01; vat_share_eastern_states 0.60 → 0.65 from 1993-01-01; vat_share_eastern_states 0.65 → 0.70 from 1994-01-01. 8 expectations
 - **1990-12-02** [CDU/CSU and FDP win the first federal election after unification](../events/DE/1990-12-federal-election.md) (DE)
@@ -96,6 +114,8 @@
   pension_rise_after_tax_pay 0 → 1; child_years_from_1992 1 → 3; long_insured_pension_age 63 → 65 from 2001-01-01; women_pension_age 60 → 65 from 2001-01-01; unemployed_pension_age 60 → 65 from 2001-01-01; early_pension_deduction_month none → 0.003 from 2001-01-01. 5 expectations
 - **1992-01-01** [Germany takes the pensions of the eastern states into the western pension system](../events/DE/1991-06-pensions-east.md) (DE)
   pension_value_east none → 12.05. 8 expectations
+- **1992-04-03** [The People's Congress decides to build the Three Gorges dam](../events/CN/1992-04-three-gorges-dam.md) (CN-CN17, CN-CN22)
+  public_project_planned_cost none → 57 CNY; public_project_people_to_move none → 1131800. 4 expectations
 
 ## 1993
 
@@ -110,6 +130,10 @@
 
 ## 1994
 
+- **1994-01-01** [China replaces its two exchange rates by one rate of 8.70 yuan per dollar](../events/CN/1993-12-one-exchange-rate.md) (CN)
+  currency_per_dollar 5.80 → 8.70. 0 expectations
+- **1994-01-01** [China divides its taxes between the centre and the provinces and starts a uniform value added tax](../events/CN/1993-12-tax-sharing-and-new-taxes.md) (CN)
+  vat_share_central_government none → 0.75; vat_standard_rate none → 0.17; vat_reduced_rate none → 0.13; corporate_tax_rate none → 0.33. 2 expectations
 - **1994-01-01** [The treaty of Maastricht plans a common currency by 1999 and limits deficits to 3 percent and debts to 60 percent of GDP](../events/EU/1992-02-maastricht-treaty.md) (EU)
   eu_deficit_limit none → 0.03; eu_debt_limit none → 0.60. 3 expectations
 - **1994-01-01** [The United States approves the free trade agreement with Canada and Mexico](../events/US/1993-11-north-american-free-trade.md) (US, CA, MX, ended 2020-07-01)
@@ -139,16 +163,26 @@
   wealth_tax_rate 0.01 → none. 4 expectations
 - **1997-01-01** [Germany raises the ages for early pensions sooner and faster than planned](../events/DE/1996-09-early-pension-ages.md) (DE)
   women_pension_age 60 → 65 from 2000-01-01; long_insured_pension_age 63 → 65 from 2000-01-01; unemployed_pension_age 63 → 65 from 2000-01-01. 6 expectations
+- **1997-07-16** [China gives all workers in city firms one pension system with a personal account](../events/CN/1997-07-one-pension-system-for-firms.md) (CN)
+  pension_contribution_rate_employer none → 0.20; pension_contribution_rate_employee 0 to 0.03 → 0.04; pension_contribution_rate_employee 0.04 → 0.05 from 1998-01-01; pension_contribution_rate_employee 0.05 → 0.06 from 2000-01-01; pension_contribution_rate_employee 0.06 → 0.07 from 2002-01-01; pension_contribution_rate_employee 0.07 → 0.08 from 2004-01-01; pension_account_contribution_rate none → 0.11; pension_minimum_years 10 → 15; pension_flat_share_average_pay none → 0.20; pension_account_months_at_60 none → 120. 4 expectations
 
 ## 1998
 
+- **1998-06-09** [China's state firms may lay off workers and pay them basic money for up to three years](../events/CN/1998-06-basic-pay-for-laid-off-workers.md) (CN)
+  laid_off_basic_pay_years none → 3. 1 expectations
 - **1998-07-01** [Germany decides that longer lives will slow down the yearly pension rise](../events/DE/1997-12-pension-demographic-factor.md) (DE)
   pension_demographic_factor 0 → 1 from 1999-07-01; pension_net_level_floor none → 0.64 from 1999-07-01; child_year_value 0.75 → 0.85; child_year_value 0.85 → 0.90 from 1999-07-01; child_year_value 0.90 → 1 from 2000-07-01; women_earliest_pension_age 60 → 62 from 2012-01-01. 7 expectations
+- **1998-07-03** [China ends the homes that employers allot to their workers and lets all banks give home loans in all cities](../events/CN/1998-07-end-of-homes-from-employers.md) (CN)
+  homes_allotted_by_employers 1 → 0 from 1998-07. 0 expectations
+- **1998-08** [China puts 270 billion yuan into its four large state banks and moves 1.4 trillion yuan of bad loans to four state companies](../events/CN/1998-02-rescue-of-state-banks.md) (CN)
+  bank_capital_from_state 0 → 270 CNY; bad_loans_taken_over 0 → 1400 CNY from 1999-09. 3 expectations
 - **1998-09-27** [SPD and Greens win the federal election and replace CDU/CSU and FDP](../events/DE/1998-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
 ## 1999
 
+- **1999-01-01** [China sets up public health insurance for all workers in cities](../events/CN/1998-12-health-insurance-for-workers.md) (CN)
+  health_contribution_rate_employer none → 0.06; health_contribution_rate_employee none → 0.02; health_account_share_of_employer_part none → 0.30. 0 expectations
 - **1999-01-01** [Germany restores full sick pay and dismissal protection in small firms](../events/DE/1998-12-sick-pay-restored.md) (DE)
   sick_pay_share 0.8 → 1; dismissal_protection_from_staff 10 → 5. 0 expectations
 - **1999-01-01** [Germany cuts income tax in steps to 2002 and pays for part of it by ending tax breaks for firms](../events/DE/1999-03-income-tax-relief-to-2002.md) (DE)
@@ -175,6 +209,8 @@
 
 ## 2001
 
+- **2001-01-01** [China gives its western provinces lower company tax and more state money](../events/CN/2000-10-western-development.md) (CN-CN05, CN-CN20, CN-CN22, CN-CN23, CN-CN24, CN-CN25, CN-CN26, CN-CN27, CN-CN28, CN-CN29, CN-CN30, CN-CN31)
+  corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15; corporate_tax_rate_promoted_region none → 0.15. 0 expectations
 - **2001-01-01** [Germany cuts corporate tax to 25% and the top income tax rate from 51% to 43% in three steps to 2005](../events/DE/2000-07-tax-reform-to-2005.md) (DE)
   corporate_tax_rate 0.40 → 0.25; corporate_tax_rate_paid_out 0.30 → none; declining_write_off_rate 0.30 → 0.20; basic_allowance 13499 DM → 14093 DM; lowest_income_tax_rate 0.229 → 0.199; top_rate 0.51 → 0.485; basic_allowance 14093 DM → 7235 from 2002-01-01; basic_allowance 7235 → 7426 from 2003-01-01; lowest_income_tax_rate 0.199 → 0.17 from 2003-01-01; top_rate 0.485 → 0.47 from 2003-01-01; basic_allowance 7426 → 7664 from 2005-01-01; lowest_income_tax_rate 0.17 → 0.15 from 2005-01-01; top_rate 0.47 → 0.43 from 2005-01-01. 10 expectations
 - **2001-01-01** [The United States cuts income and estate taxes in steps until 2010, after which the law ends by itself](../events/US/2001-05-tax-cut-law.md) (US)
@@ -233,6 +269,8 @@
   tuition_fee_ban 1 → 0. 0 expectations
 - **2005-07-01** [German pensions rise more slowly when there are more pensioners per contributor](../events/DE/2004-06-pension-sustainability-factor.md) (DE)
   pension_sustainability_weight none → 0.25; pension_private_saving_share 0.005 → 0.04. 3 expectations
+- **2005-07-21** [China raises its currency by 2 percent and ends the fixed rate to the dollar](../events/CN/2005-07-end-of-dollar-peg.md) (CN)
+  currency_per_dollar 8.28 → 8.11. 1 expectations
 - **2005-07-27** [The stability pact is changed, more deficits count as exceptional and deadlines can be extended](../events/EU/2005-06-stability-pact-reform.md) (EU)
   eu_deficit_excused_gdp_fall 0.02 → 0; eu_yearly_deficit_cut none → 0.005. 0 expectations
 - **2005-09-18** [An early federal election leads to a government of CDU/CSU and SPD](../events/DE/2005-09-federal-election.md) (DE)
@@ -240,6 +278,10 @@
 
 ## 2006
 
+- **2006-01-01** [China ends the tax that farmers paid on their harvest](../events/CN/2005-12-end-of-farm-tax.md) (CN)
+  farm_tax 1 → 0. 5 expectations
+- **2006-01-01** [China links the pension of city workers more closely to what they paid in](../events/CN/2005-12-pension-formula-and-accounts.md) (CN)
+  pension_account_contribution_rate 0.11 → 0.08; pension_flat_share_average_pay 0.20 → none; pension_accrual_rate none → 0.01; pension_account_months_at_60 120 → 139. 6 expectations
 - **2006-01-01** [Germany ends the subsidy for owner-occupied homes for all new cases](../events/DE/2005-12-end-of-home-owner-subsidy.md) (DE)
   home_owner_subsidy 1250 → none; home_owner_subsidy_used 1250 → none; home_owner_subsidy_child 800 → none. 4 expectations
 - **2006-01-01** [The United States adds prescribed medicines to the public health insurance of the old](../events/US/2003-11-medicare-drug-benefit.md) (US)
@@ -261,13 +303,21 @@
   health_insurance_duty 0 → 1; health_insurance_tax_subsidy 1.5 → 2.5; health_same_rate_for_all_funds 0 → 1 from 2009-01-01; health_insurance_tax_subsidy 2.5 → 4.0 from 2009-01-01; health_insurance_tax_subsidy 4.0 → 14.0 from 2010-01-01. 2 expectations
 - **2007-07-24** [The United States raises the national minimum wage in three steps from 5.15 to 7.25 dollars](../events/US/2007-05-minimum-wage-to-7-25.md) (US)
   minimum_wage 5.15 USD → 5.85 USD; minimum_wage 5.15 USD → 6.55 USD from 2008-07-24; minimum_wage 5.15 USD → 7.25 USD from 2009-07-24. 9 expectations
+- **2007-10-01** [China protects private property by law and renews the land rights of homes by themselves](../events/CN/2007-03-property-law.md) (CN)
+  home_land_right_renews_itself 0 → 1. 0 expectations
 
 ## 2008
 
+- **2008-01-01** [China taxes the profits of domestic and foreign firms at the same rate of 25 percent](../events/CN/2007-03-company-income-tax-law.md) (CN)
+  corporate_tax_rate 0.33 → 0.25; corporate_tax_rate_small 0.18 to 0.27 → 0.20; corporate_tax_rate_high_tech none → 0.15; corporate_tax_rate_low_tax_firms 0.15 → 0.18; corporate_tax_rate_low_tax_firms 0.15 → 0.20 from 2009-01-01; corporate_tax_rate_low_tax_firms 0.15 → 0.22 from 2010-01-01; corporate_tax_rate_low_tax_firms 0.15 → 0.24 from 2011-01-01; corporate_tax_rate_low_tax_firms 0.15 → 0.25 from 2012-01-01. 3 expectations
+- **2008-01-01** [China demands written work contracts and limits short ones](../events/CN/2007-06-labour-contract-law.md) (CN)
+  fixed_term_contracts_most none → 2; severance_months_per_year 0 to 1 → 1; pay_multiple_without_written_contract 1 → 2. 1 expectations
 - **2008-01-01** [Germany cuts corporate tax from 25% to 15% from 2008 and taxes interest, dividends and share gains at a flat 25% from 2009](../events/DE/2007-05-business-tax-reform.md) (DE)
   corporate_tax_rate 0.25 → 0.15; trade_tax_base_rate 0.05 → 0.035; declining_write_off_rate 0.30 → none; capital_income_tax_rate none → 0.25 from 2009-01-01; saver_allowance 750 → 801 from 2009-01-01. 5 expectations
 - **2008-01-01** [Germany pays unemployment benefit for older people longer again](../events/DE/2008-01-longer-benefit-for-older.md) (DE)
   unemployment_benefit_months_longest 18 → 24. 4 expectations
+- **2008-07-01** [China plans one trillion yuan to rebuild after the earthquake in Sichuan](../events/CN/2008-09-rebuilding-after-sichuan-earthquake.md) (CN-CN23, CN-CN28, CN-CN27)
+  disaster_rebuilding_plan_size 0 → 1000 CNY from 2008-09-19; disaster_rebuilding_state_share 0 → 0.3 from 2008-09-19; disaster_rebuilding_fund_year 0 → 70 CNY from 2008-06-29. 1 expectations
 - **2008-09-15** [The US bank Lehman Brothers fails and trust between banks breaks down](../events/world/2008-09-lehman-and-financial-crisis.md) (world)
   changes no legal rate. 19 expectations
 - **2008-10-03** [The United States allows its treasury to buy up to 700 billion dollars of bad assets from banks](../events/US/2008-10-bank-rescue-law.md) (US, world)
@@ -276,6 +326,8 @@
   bank_guarantees none → 400; special_fund_size none → 70. 0 expectations
 - **2008-11-05** [Germany cuts taxes for investment, craftsmen and new cars in the financial crisis](../events/DE/2008-12-first-stimulus-package.md) (DE)
   declining_write_off_rate none → 0.25 from 2009-01-01; craftsman_tax_credit_most 600 → 1200 from 2009-01-01; car_tax_free_months none → 12. 5 expectations
+- **2008-11-09** [China announces a building and investment programme of 4 trillion yuan](../events/CN/2008-11-stimulus-of-4-trillion-yuan.md) (CN)
+  stimulus_package_size 0 → 4000 CNY. 4 expectations
 - **2008-12** [The US central bank announces its first large purchases of mortgage bonds](../events/US/2008-11-first-bond-purchases.md) (US, world)
   central_bank_bond_purchases 0 → 600 USD. 1 expectations
 
@@ -289,6 +341,12 @@
   short_time_refund_share none → 0.5; short_time_staff_share 0.33 → none. 2 expectations
 - **2009-02-17** [The United States decides a stimulus package of 787 billion dollars](../events/US/2009-02-stimulus-law.md) (US)
   stimulus_package_size 0 → 787 USD; worker_tax_credit_single 0 → 400 USD from 2009-01-01. 7 expectations
+- **2009-04-07** [China plans 850 billion yuan for health care in three years and insurance for nearly everybody](../events/CN/2009-03-health-reform.md) (CN)
+  health_care_plan_public_money 0 → 850 CNY; health_insurance_state_subsidy_person 80 CNY → 120 CNY from 2010-01-01; public_health_spending_person_least none → 15 CNY; public_health_spending_person_least 15 CNY → 20 CNY from 2011-01-01. 1 expectations
+- **2009-08-01** [China sets a fixed payment for electricity from new wind farms](../events/CN/2009-07-fixed-payment-for-wind-power.md) (CN)
+  wind_payment_new none → 610 CNY. 1 expectations
+- **2009-09-01** [China starts a basic pension for farmers paid by the state](../events/CN/2009-09-pension-for-farmers.md) (CN)
+  basic_pension_least_month 0 → 55 CNY. 2 expectations
 - **2009-09-27** [CDU/CSU and FDP win the federal election](../events/DE/2009-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
@@ -296,6 +354,8 @@
 
 - **2010-01-01** [Germany raises child benefit by 20 euros a month and cuts value added tax on hotel nights from 19% to 7%](../events/DE/2009-12-growth-law-hotels.md) (DE)
   child_benefit_first_child 164 → 184; child_benefit_third_child 170 → 190; child_tax_allowance 6024 → 7008; vat_hotel_rate 0.19 → 0.07. 5 expectations
+- **2010-05-01** [Beijing lets each family buy only one more home](../events/CN/2010-04-beijing-one-more-home-per-family.md) (CN-CN01, ended 2011-02-16)
+  home_purchases_per_household none → 1. 0 expectations
 - **2010-05-10** [The European Central Bank starts to buy bonds of euro states on the market](../events/EU/2010-05-ecb-buys-state-bonds.md) (EURO, ended 2012-09-06)
   central_bank_buys_state_bonds 0 → 1. 0 expectations
 - **2010-05-13** [The EU sets up rescue loans of up to 500 billion euros for member states that lose access to credit](../events/EU/2010-05-euro-rescue-fund.md) (EU, EURO)
@@ -313,12 +373,20 @@
 
 - **2011-01-01** [Germany writes a limit on new public debt into its constitution](../events/DE/2009-05-debt-rule.md) (DE)
   structural_deficit_limit_federal none → 0.0035; structural_deficit_limit_states none → 0. 1 expectations
+- **2011-01-28** [Shanghai and Chongqing try out a yearly tax on homes](../events/CN/2011-01-home-tax-trial.md) (CN-CN09, CN-CN22)
+  home_tax_rate_year none → 0.004 to 0.006; home_tax_rate_year none → 0.005 to 0.012. 3 expectations
+- **2011-02-17** [Beijing sells homes only to local families with fewer than two and to people who paid in for five years](../events/CN/2011-02-limits-on-buying-homes.md) (CN-CN01)
+  homes_per_household none → 2; homes_per_household_from_elsewhere none → 1; home_purchase_insurance_years none → 5; home_purchases_per_household 1 → none. 5 expectations
 - **2011-03-11** [An earthquake and a tsunami hit Japan and lead to the nuclear accident of Fukushima](../events/world/2011-03-earthquake-and-fukushima.md) (JP, world)
   changes no legal rate. 7 expectations
+- **2011-07-01** [China sets a fixed payment for electricity from new solar parks](../events/CN/2011-07-fixed-payment-for-solar-power.md) (CN)
+  solar_payment_new_park none → 1000 CNY. 4 expectations
 - **2011-07-01** [Germany suspends compulsory military and civilian service](../events/DE/2011-03-end-of-conscription.md) (DE)
   conscription_months 6 → 0. 3 expectations
 - **2011-08-06** [Germany closes eight nuclear plants at once and sets 2022 as the end for the rest](../events/DE/2011-06-nuclear-exit-by-2022.md) (DE)
   nuclear_exit_year none → 2022; nuclear_operating_years 44 → 32. 18 expectations
+- **2011-09-01** [China raises the tax-free amount of the income tax on wages from 2000 to 3500 yuan a month](../events/CN/2011-06-income-tax-free-amount.md) (CN)
+  income_tax_free_amount_month 2000 CNY → 3500 CNY; income_tax_lowest_rate_national 0.05 → 0.03. 6 expectations
 - **2011-10-01** [The United States sets yearly spending limits for ten years and automatic cuts](../events/US/2011-08-budget-control-law.md) (US)
   federal_spending_limit none → 1043 USD; federal_spending_limit 1043 USD → 1047 USD from 2012-10-01; federal_spending_limit 1047 USD → 1066 USD from 2013-10-01; federal_spending_limit 1066 USD → 1086 USD from 2014-10-01; federal_spending_limit 1086 USD → 1107 USD from 2015-10-01; federal_spending_limit 1107 USD → 1131 USD from 2016-10-01; federal_spending_limit 1131 USD → 1156 USD from 2017-10-01; federal_spending_limit 1156 USD → 1182 USD from 2018-10-01; federal_spending_limit 1182 USD → 1208 USD from 2019-10-01; federal_spending_limit 1208 USD → 1234 USD from 2020-10-01. 4 expectations
 
@@ -345,6 +413,10 @@
   childcare_right_from_age 3 → 1. 5 expectations
 - **2013-08-01** [Germany pays parents who do not use public day care](../events/DE/2012-11-stay-home-benefit.md) (DE, ended 2015-07-21)
   stay_home_benefit none → 100; stay_home_benefit 100 → 150 from 2014-08-01. 4 expectations
+- **2013-09-10** [China sets targets for cleaner air in its largest city regions by 2017](../events/CN/2013-09-plan-against-air-pollution.md) (CN, ended 2017-12-31)
+  fine_dust_cut_target none → 0.25; fine_dust_cut_target none → 0.25; fine_dust_cut_target none → 0.25; fine_dust_cut_target none → 0.20. 4 expectations
+- **2013-09-13** [China pays buyers of electric cars up to 60,000 yuan and plans to pay less every year](../events/CN/2013-09-subsidy-for-electric-cars.md) (CN, ended 2022-12-31)
+  electric_car_subsidy_most 0 → 60000 CNY; electric_car_subsidy_most 60000 CNY → 54000 CNY from 2014-01-01; electric_car_subsidy_most 54000 CNY → 48000 CNY from 2015-01-01; electric_car_subsidy_most 48000 CNY → 0 CNY from 2016-01-01. 2 expectations
 - **2013-09-22** [The FDP leaves parliament, CDU/CSU and SPD form the government](../events/DE/2013-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
@@ -356,8 +428,12 @@
   central_bank_deposit_rate 0 → -0.001. 6 expectations
 - **2014-07-01** [Germany allows a full pension at 63 after 45 years and credits more child years](../events/DE/2014-05-pension-at-63.md) (DE)
   early_full_pension_age 65 → 63; early_full_pension_age 63 → 65 from 2016; child_years_before_1992 1 → 2; disability_pension_counted_to_age 60 → 62. 10 expectations
+- **2014-07-30** [China eases the way to full residence rights in towns and small cities](../events/CN/2014-07-city-residence-rights.md) (CN)
+  city_rights_goal_people none → 100; city_rights_free_small_city 0 → 1; city_rights_insurance_years_middle_city none → 3; city_rights_insurance_years_large_city none → 5. 7 expectations
 - **2014-08-01** [Germany cuts payments for new renewable plants and sets how much should be built each year](../events/DE/2014-06-renewables-reform.md) (DE)
   self_use_surcharge_share none → 0.30; self_use_surcharge_share 0.30 → 0.35 from 2016-01-01; self_use_surcharge_share 0.35 → 0.40 from 2017-01-01. 1 expectations
+- **2014-10-01** [Officials and staff of public institutions in China join the pension system of workers](../events/CN/2015-01-pensions-of-officials.md) (CN)
+  pension_contribution_rate_employer_public 0 → 0.20; pension_contribution_rate_employee_public 0 → 0.08; occupational_pension_rate_employer_public 0 → 0.08; occupational_pension_rate_employee_public 0 → 0.04. 2 expectations
 - **2014-11-27** [OPEC leaves its oil production target unchanged while the oil price is falling](../events/world/2014-11-opec-keeps-output-up.md) (world)
   changes no legal rate. 19 expectations
 
@@ -373,6 +449,8 @@
   rent_brake_above_local none → 0.10. 4 expectations
 - **2015-07-21** [Germany's constitutional court strikes down the payment for parents who do not use day care](../events/DE/2015-07-stay-home-benefit-ruling.md) (DE)
   stay_home_benefit 150 → none. 0 expectations
+- **2015-08-11** [China lets the market set the daily starting rate of the yuan and lowers it by 1.9 percent](../events/CN/2015-08-new-daily-rate-of-the-yuan.md) (CN)
+  currency_rate_follows_market 0 → 1. 1 expectations
 - **2015-09-05** [Germany lets refugees from Hungary enter, with up to 800,000 asylum seekers expected in the year](../events/DE/2015-09-refugees-let-in.md) (DE)
   changes no legal rate. 2 expectations
 - **2015-10-24** [First asylum package: three more safe countries, longer stay in reception centres, federal money for each asylum seeker](../events/DE/2015-10-asylum-package-1.md) (DE)
@@ -382,8 +460,12 @@
 
 ## 2016
 
+- **2016-01-01** [China lets all couples have two children](../events/CN/2015-12-two-children-for-all.md) (CN)
+  children_allowed 1 → 2. 9 expectations
 - **2016-03-17** [Second asylum package: no family reunion for two years for people with subsidiary protection, less cash](../events/DE/2016-02-asylum-package-2.md) (DE)
   family_reunion_subsidiary 1 → 0; asylum_seeker_cash 145 → 135. 1 expectations
+- **2016-05-01** [China replaces the tax on turnover of services, building and homes by the value added tax](../events/CN/2016-03-value-added-tax-for-all-services.md) (CN)
+  turnover_tax_on_services 1 → 0; vat_rate_construction none → 0.11. 2 expectations
 - **2016-06-23** [The United Kingdom votes to leave the European Union](../events/GB/2016-06-vote-to-leave-the-eu.md) (GB, EU)
   changes no legal rate. 18 expectations
 - **2016-07-01** [Germany keeps most of the inheritance tax break for firms but tests need above 26 million euros](../events/DE/2016-09-inheritance-tax-on-firms.md) (DE)
@@ -412,8 +494,12 @@
   us_extra_tariff_steel 0 → 0.25; us_extra_tariff_aluminium 0 → 0.10; us_extra_tariff_china_list_1 0 → 0.25 from 2018-07-06; us_extra_tariff_china_list_3 0 → 0.10 from 2018-09-24; us_extra_tariff_china_list_3 0.10 → 0.25 from 2019-01-01. 4 expectations
 - **2018-07-01** [Germany brings the pension value of the East up to the western one by 2024](../events/DE/2017-06-one-pension-value-east-west.md) (DE)
   pension_value_east_share 0.957 → 0.958; pension_value_east_share 0.958 → 0.965 from 2019-07-01; pension_value_east_share 0.965 → 0.972 from 2020-07-01; pension_value_east_share 0.972 → 0.979 from 2021-07-01; pension_value_east_share 0.979 → 0.986 from 2022-07-01; pension_value_east_share 0.986 → 0.993 from 2023-07-01; pension_value_east_share 0.993 → 1 from 2024-07-01. 3 expectations
+- **2018-07-06** [China answers the US tariffs with tariffs of its own on goods from the United States](../events/CN/2018-06-tariffs-on-us-goods.md) (CN, US)
+  extra_tariff_on_us_goods_list_1 0 → 0.25. 3 expectations
 - **2018-09-18** [Families get 1,200 euros a year for each child when they buy or build their first home](../events/DE/2018-09-building-child-subsidy.md) (DE, ended 2021-03-31)
   building_child_subsidy none → 1200 from 2018-01-01. 3 expectations
+- **2018-10-01** [China raises the tax-free amount of the income tax from 3500 to 5000 yuan a month and lets families deduct costs](../events/CN/2018-08-income-tax-reform.md) (CN)
+  income_tax_free_amount_month 3500 CNY → 5000 CNY. 6 expectations
 
 ## 2019
 
@@ -421,11 +507,17 @@
   pension_level_floor none → 0.48; pension_contribution_rate_cap none → 0.20; child_years_before_1992 2 → 2.5; disability_pension_counted_to_age 62.5 → 65.67; disability_pension_counted_to_age 65.67 → 65.75 from 2020-01-01; disability_pension_counted_to_age 65.75 → 65.83 from 2021-01-01; disability_pension_counted_to_age 65.83 → 65.92 from 2022-01-01; disability_pension_counted_to_age 65.92 → 66 from 2023-01-01; disability_pension_counted_to_age 66 → 66.08 from 2024-01-01; disability_pension_counted_to_age 66.08 → 66.17 from 2025-01-01; disability_pension_counted_to_age 66.17 → 66.25 from 2026-01-01; disability_pension_counted_to_age 66.25 → 66.33 from 2027-01-01; disability_pension_counted_to_age 66.33 → 66.5 from 2028-01-01; disability_pension_counted_to_age 66.5 → 66.67 from 2029-01-01; disability_pension_counted_to_age 66.67 → 66.83 from 2030-01-01; disability_pension_counted_to_age 66.83 → 67 from 2031-01-01. 7 expectations
 - **2019-02-28** [Oregon limits the yearly rise of rents to 7 percent plus inflation in the whole state](../events/US/2019-02-oregon-rent-rise-limit.md) (US-OR)
   rent_rise_limit_year none → 0.07; eviction_without_reason_allowed 1 → 0 from 2019-03-30; eviction_payment_months 0 → 1 from 2019-03-30. 0 expectations
+- **2019-04-01** [China cuts the value added tax from 16 to 13 percent](../events/CN/2019-03-value-added-tax-cut.md) (CN)
+  vat_standard_rate 0.16 → 0.13; vat_reduced_rate 0.10 → 0.09; vat_rate_construction 0.10 → 0.09; vat_rate_transport 0.10 → 0.09. 5 expectations
+- **2019-05-01** [China lowers what employers pay into the pension insurance to 16 percent](../events/CN/2019-04-lower-pension-contributions.md) (CN)
+  pension_contribution_rate_employer 0.20 → 0.16; pension_contribution_rate_employer_public 0.20 → 0.16. 8 expectations
 - **2019-05-10** [The United States raises the extra tariff on a third list of goods from China from 10% to 25%](../events/US/2019-05-tariff-on-chinese-goods-to-25-percent.md) (US, CN)
   us_extra_tariff_china_list_3 0.10 → 0.25. 5 expectations
 
 ## 2020
 
+- **2020-01-23** [Wuhan stops all traffic out of the city to hold back a new virus](../events/CN/2020-01-closing-of-wuhan.md) (CN-420100, ended 2020-04-08)
+  stay_home_order 0 → 1. 3 expectations
 - **2020-02-23** [Berlin freezes and caps rents of older flats, until the constitutional court voids the law](../events/DE/2020-01-berlin-rent-cap.md) (DE-BE, ended 2021-03-25)
   rent_freeze 0 → 1; rent_cap_highest none → 9.80. 3 expectations
 - **2020-03-01** [Skilled workers with vocational training may come without a shortage list and without a check for local candidates](../events/DE/2019-06-skilled-immigration.md) (DE)
@@ -440,13 +532,19 @@
   central_bank_bond_purchases none → 750. 4 expectations
 - **2020-03-27** [The United States pays every adult 1,200 dollars and adds 600 dollars a week to unemployment benefits](../events/US/2020-03-pandemic-aid-law.md) (US, ended 2020-12-31)
   stimulus_package_size 0 → 1780 USD; one_off_payment_per_person none → 1200 USD from 2020-04; unemployment_extra_week none → 600 USD from 2020-03-28. 7 expectations
+- **2020-06-01** [China plans to turn the island of Hainan into a free trade port](../events/CN/2020-06-hainan-free-trade-port.md) (CN-CN21)
+  corporate_tax_rate_promoted_region none → 0.15 from 2020-01-01; income_tax_burden_limit_sought_workers none → 0.15 from 2020-01-01. 2 expectations
 - **2020-07-01** [Germany cuts value added tax from 19% to 16% for the second half of 2020](../events/DE/2020-06-vat-cut-half-year.md) (DE, ended 2020-12-31)
   vat_standard_rate 0.19 → 0.16; vat_reduced_rate 0.07 → 0.05; vat_standard_rate 0.16 → 0.19 from 2021-01-01; vat_reduced_rate 0.05 → 0.07 from 2021-01-01. 6 expectations
 - **2020-08-14** [Germany decides to end coal power by 2038 at the latest](../events/DE/2020-07-coal-exit.md) (DE)
   coal_exit_year none → 2038; coal_power_limit none → 30 from 2022-12-31; coal_power_limit 30 → 17 from 2030-04-01; coal_power_limit 17 → 0 from 2038-12-31. 3 expectations
+- **2020-09-22** [China wants to be carbon neutral before 2060](../events/CN/2020-09-carbon-neutral-by-2060.md) (CN, world)
+  climate_neutral_year none → 2060. 3 expectations
 
 ## 2021
 
+- **2021-01-01** [China starts national trading of CO2 permits for power plants](../events/CN/2020-12-trading-of-co2-permits.md) (CN)
+  emissions_trading_power 0 → 1. 2 expectations
 - **2021-01-01** [Germany decides a national CO2 price for heating and transport from 2021](../events/DE/2019-11-national-co2-price.md) (DE)
   co2_price_heat_transport none → 10; co2_price_heat_transport 10 → 20 from 2022-01-01; co2_price_heat_transport 20 → 25 from 2023-01-01; co2_price_heat_transport 25 → 30 from 2024-01-01; co2_price_heat_transport 30 → 35 from 2025-01-01; co2_price_heat_transport 35 → 35 to 60 from 2026-01-01. 3 expectations
 - **2021-01-01** [Germany ends the solidarity surcharge for about nine in ten income tax payers from 2021](../events/DE/2019-11-solidarity-surcharge-mostly-ended.md) (DE)
@@ -463,6 +561,10 @@
   stimulus_package_size 0 → 1856 USD; one_off_payment_per_person none → 1400 USD; child_tax_credit_most 2000 USD → 3600 USD from 2021-01-01; unemployment_extra_week none → 300 USD from 2021-03-15. 8 expectations
 - **2021-04-15** [Germany's constitutional court declares Berlin's rent cap void](../events/DE/2021-03-berlin-rent-cap-ruling.md) (DE-BE)
   rent_freeze 1 → 0; rent_cap_highest 9.80 → none. 0 expectations
+- **2021-07-24** [China bans profits from private lessons in school subjects](../events/CN/2021-07-ban-on-tutoring-for-profit.md) (CN)
+  private_tutoring_for_profit_allowed 1 → 0. 1 expectations
+- **2021-08-20** [China lets all couples have three children and ends the fines for more](../events/CN/2021-08-three-children.md) (CN)
+  children_allowed 2 → 3; fine_for_extra_children 1 → 0. 2 expectations
 - **2021-09-26** [SPD, Greens and FDP replace CDU/CSU and SPD after the federal election](../events/DE/2021-09-federal-election.md) (DE)
   changes no legal rate. 0 expectations
 
@@ -476,6 +578,8 @@
   temporary_protection_ukraine 0 → 1. 3 expectations
 - **2022-03-17** [The US central bank begins to raise its interest rate from near zero](../events/US/2022-03-first-rate-rise-after-pandemic.md) (US, world)
   policy_rate_range_top 0.0025 → 0.005; discount_rate 0.0025 → 0.005. 24 expectations
+- **2022-03-28** [Shanghai closes in two halves to test everybody](../events/CN/2022-03-closing-of-shanghai.md) (CN-CN09, ended 2022-06-01)
+  stay_home_order 0 → 1. 4 expectations
 - **2022-06-01** [Germany lowers the tax on petrol and diesel for three months](../events/DE/2022-05-fuel-tax-cut.md) (DE, ended 2022-08-31)
   petrol_tax 654.50 → 359; diesel_tax 470.40 → 330; petrol_tax 359 → 654.50 from 2022-09-01; diesel_tax 330 → 470.40 from 2022-09-01. 1 expectations
 - **2022-06** [Russia throttles and then stops its gas deliveries to Germany](../events/RU/2022-06-gas-stop.md) (DE)
@@ -494,6 +598,8 @@
   special_fund_size none → 200. 0 expectations
 - **2022-12-05** [The EU bans Russian crude oil that comes by ship from December 2022 on and Russian oil products from February 2023 on](../events/EU/2022-06-ban-on-russian-oil.md) (EU)
   eu_russian_crude_by_sea_allowed 1 → 0; eu_russian_oil_products_allowed 1 → 0 from 2023-02-05. 3 expectations
+- **2022-12-07** [China ends mass tests, closed districts and compulsory quarantine centres](../events/CN/2022-12-end-of-strict-covid-rules.md) (CN)
+  infected_must_leave_home 1 → 0; health_pass_needed 1 → 0. 4 expectations
 
 ## 2023
 
@@ -526,9 +632,17 @@
   declining_write_off_rate none → 0.20; declining_write_off_rate 0.20 → none from 2025-01-01. 5 expectations
 - **2024-06-27** [Citizenship after five instead of eight years, and nobody has to give up the old one](../events/DE/2024-01-citizenship-law.md) (DE)
   years_until_citizenship 8 → 5; years_until_citizenship_fast 6 → 3; dual_citizenship 0 → 1. 0 expectations
+- **2024-09-24** [China cuts interest rates, bank reserves and the down payment for second homes on one day](../events/CN/2024-09-package-for-banks-and-homes.md) (CN)
+  bank_reserve_requirement 0.10 → 0.095 from 2024-09-27; bank_reserve_requirement_small 0.07 → 0.065 from 2024-09-27; bank_policy_rate_short 0.017 → 0.015 from 2024-09-27; home_down_payment_second 0.25 → 0.15. 4 expectations
+- **2024-11-08** [China lets its provinces replace 10 trillion yuan of hidden debt by official bonds](../events/CN/2024-11-swap-of-local-debt.md) (CN)
+  regional_debt_swap 0 → 10000 CNY. 4 expectations
 
 ## 2025
 
+- **2025-01-01** [China raises the retirement age step by step from 2025](../events/CN/2024-09-later-retirement.md) (CN)
+  retirement_age 60 → 63; retirement_age_women_staff 55 → 58; retirement_age_women_workers 50 → 55; pension_minimum_years 15 → 15.5 from 2030-01-01; pension_minimum_years 15.5 → 16 from 2031-01-01; pension_minimum_years 16 → 16.5 from 2032-01-01; pension_minimum_years 16.5 → 17 from 2033-01-01; pension_minimum_years 17 → 17.5 from 2034-01-01; pension_minimum_years 17.5 → 18 from 2035-01-01; pension_minimum_years 18 → 18.5 from 2036-01-01; pension_minimum_years 18.5 → 19 from 2037-01-01; pension_minimum_years 19 → 19.5 from 2038-01-01; pension_minimum_years 19.5 → 20 from 2039-01-01; pension_early_years_most 0 → 3; pension_late_years_most 0 → 3. 6 expectations
+- **2025-01-01** [China pays 3,600 yuan a year for every child under three](../events/CN/2025-07-cash-for-young-children.md) (CN)
+  young_child_cash_year 0 → 3600 CNY. 3 expectations
 - **2025-01-01** [Property tax is based on new values from 2025, with a base rate about a tenth of the old one](../events/DE/2019-10-property-tax-reform.md) (DE)
   property_tax_base_rate_homes 0.0035 → 0.00034. 1 expectations
 - **2025-01-01** [Germany raises the income tax allowance and shifts the tax curve for 2025 and 2026](../events/DE/2024-12-income-tax-relief.md) (DE)
@@ -539,12 +653,18 @@
   changes no legal rate. 0 expectations
 - **2025-03** [Germany loosens its debt rule for defence and the states and allows a 500 billion euro fund](../events/DE/2025-03-debt-rule-change.md) (DE)
   defence_outside_debt_rule_from none → 0.01; structural_deficit_limit_states 0 → 0.0035; special_fund_size none → 500. 4 expectations
+- **2025-04-04** [China requires licences for exports of seven rare earths](../events/CN/2025-04-export-licences-for-rare-earths.md) (CN, world)
+  export_licence_needed 0 → 1. 1 expectations
 - **2025-04-05** [The United States puts an extra tariff on almost all imports](../events/US/2025-04-tariffs-on-almost-all-imports.md) (US, world, ended 2026-02-20)
   us_general_extra_tariff 0 → 0.10; us_general_extra_tariff 0 → 0.20 from 2025-04-09; us_general_extra_tariff 0 → 0.34 from 2025-04-09; us_general_extra_tariff 0 → 0.24 from 2025-04-09; us_general_extra_tariff 0 → 0.25 from 2025-04-09; us_general_extra_tariff 0 → 0.26 from 2025-04-09; us_general_extra_tariff 0 → 0.31 from 2025-04-09; us_general_extra_tariff 0 → 0.32 from 2025-04-09; us_general_extra_tariff 0 → 0.46 from 2025-04-09. 17 expectations
+- **2025-04-10** [China puts an extra tariff of 34% on all goods from the United States](../events/CN/2025-04-tariffs-on-all-us-goods.md) (CN, US)
+  extra_tariff_on_us_goods 0 → 0.34. 2 expectations
 - **2025-04-10** [The United States suspends the higher country tariffs for 90 days and raises the rate for China to 125%](../events/US/2025-04-higher-country-tariffs-suspended.md) (US, world)
   us_general_extra_tariff 0.84 → 1.25; us_general_extra_tariff 0.20 → 0.10; us_general_extra_tariff 0.24 → 0.10; us_general_extra_tariff 0.25 → 0.10; us_general_extra_tariff 0.26 → 0.10; us_general_extra_tariff 0.31 → 0.10; us_general_extra_tariff 0.32 → 0.10; us_general_extra_tariff 0.46 → 0.10. 5 expectations
 - **2025-05-14** [The United States lowers the general extra tariff on goods from China from 125% to 10% for 90 days](../events/US/2025-05-lower-tariff-on-chinese-goods.md) (US, CN)
   us_general_extra_tariff 1.25 → 0.10; us_general_extra_tariff 1.25 → 0.34 from 2025-08-12. 5 expectations
+- **2025-06-01** [China lets the market set the price of all electricity from new wind and solar plants](../events/CN/2025-01-market-prices-for-wind-and-solar-power.md) (CN)
+  new_renewables_sold_on_market 0 → 1. 4 expectations
 - **2025-07-01** [Germany lets firms write off machines at up to 30% a year until 2027 and then cuts corporate tax from 15% to 10% by 2032](../events/DE/2025-06-investment-tax-law.md) (DE)
   declining_write_off_rate none → 0.30; declining_write_off_rate 0.30 → none from 2028-01-01; corporate_tax_rate 0.15 → 0.14 from 2028-01-01; corporate_tax_rate 0.14 → 0.13 from 2029-01-01; corporate_tax_rate 0.13 → 0.12 from 2030-01-01; corporate_tax_rate 0.12 → 0.11 from 2031-01-01; corporate_tax_rate 0.11 → 0.10 from 2032-01-01. 6 expectations
 - **2025-08-07** [The United States sets new extra tariffs of 10% to 41% for 69 trading partners](../events/US/2025-07-new-country-tariffs.md) (US, world)

@@ -299,3 +299,102 @@ eviction_payment_months,housing,months,0,60,,monthly rents a landlord must pay a
 health_premium_help_income_limit,health and care,share,0,20,,"highest income with which the state pays part of the premium for private health insurance, against the official poverty line"
 health_insurance_children_income_limit,health and care,share,0,20,,"highest family income for public health insurance of children, against the official poverty line"
 employer_levy_without_health_cover,health and care,euros a year,0,100000,,"yearly payment for each employee owed by firms that do not help pay for their health insurance, own currency where there is no euro"
+pension_contribution_rate_employer,pensions,share,0,1,,"public pension insurance, part paid by the employer"
+pension_contribution_rate_employee,pensions,share,0,1,,"public pension insurance, part taken from the worker's pay"
+pension_account_contribution_rate,pensions,share,0,1,,"share of pay booked every month into the worker's own pension account, whoever pays it"
+pension_minimum_years,pensions,years,0,60,,fewest years of contributions for a monthly public pension
+retirement_age_women_staff,pensions,years,40,80,,regular retirement age of women in office and management jobs where the law treats them differently
+retirement_age_women_workers,pensions,years,40,80,,regular retirement age of women in workers' jobs where the law treats them differently
+basic_pension_least_month,pensions,euros a month,0,5000,,"lowest basic pension the state pays to old people without a work pension, own currency where there is no euro"
+pension_rise_year,pensions,share,-1,2,,average rise of running public pensions that the government sets for one year
+health_contribution_rate_employer,health and care,share,0,1,,"public health insurance for workers, part paid by the employer"
+health_contribution_rate_employee,health and care,share,0,1,,"public health insurance for workers, part taken from the worker's pay"
+health_insurance_state_subsidy_person,health and care,euros a year,0,20000,,"least the state adds every year for each person in the voluntary public health insurance for people without a work insurance, own currency where there is no euro"
+health_insurance_own_payment_person,health and care,euros a year,0,20000,,"yearly payment of each member of the voluntary public health insurance for people without a work insurance, own currency where there is no euro"
+children_allowed,family policy,children,0,20,,most children a couple may have under the general rule; none if there is no limit
+young_child_cash_year,family policy,euros a year,0,50000,,"cash from the state for each child of a young age named in the entry, own currency where there is no euro"
+income_tax_free_amount_month,income tax,euros a month,0,100000,,"flat amount everybody may take off monthly pay before the income tax, own currency where there is no euro"
+vat_share_central_government,public budget,share,0,1,,part of the value added tax that goes to the central government
+farm_tax,consumption tax,yes or no,0,1,,farmers pay a tax on their harvest or land
+currency_per_dollar,banks and money,units of the currency per US dollar,0,100000,,exchange rate that the state or the central bank sets as peg or central rate
+currency_band_day,banks and money,share,0,1,,"how far the exchange rate may move from the central rate on one day, up or down"
+bank_reserve_requirement,banks and money,share,0,1,,part of their deposits that large banks have to leave with the central bank
+bank_reserve_requirement_small,banks and money,share,0,1,,part of their deposits that small and medium banks have to leave with the central bank where the rate differs
+deposit_rate_one_year,banks and money,share,0,1,,interest on savings for one year set by the central bank
+bank_capital_from_state,banks and money,billion euros,0,20000,,"money the state puts into banks as own capital, own currency where there is no euro"
+bad_loans_taken_over,banks and money,billion euros,0,20000,,"loans that state-owned companies take off the books of banks, own currency where there is no euro"
+regional_debt_swap,public budget,billion euros,0,100000,,"debt of regions and their companies that may be replaced by official bonds, own currency where there is no euro"
+home_down_payment_first,housing,share,0,1,,lowest own money for the loan on a first home
+home_down_payment_second,housing,share,0,1,,lowest own money for the loan on a second home
+homes_per_household,housing,homes,0,100,,most homes a household with local registration may own or buy; none if there is no limit
+home_tax_rate_year,housing,share,0,1,,yearly tax on owning a home as share of the taxed value
+farm_land_lease_years,farming,years,0,200,,years for which a farm household gets the right to use its land
+farm_price_state_rise,farming,share,-1,10,,rise of the price at which the state buys grain
+extra_tariff_on_us_goods,trade,share,0,10,,"extra tariff on goods from the United States that answers its tariffs, all or nearly all goods"
+extra_tariff_on_us_goods_list_1,trade,share,0,10,,"extra tariff on goods from the United States that answers its tariffs, first list of goods, without later extra tariffs on the same goods"
+extra_tariff_on_us_goods_list_3,trade,share,0,10,,"extra tariff on goods from the United States that answers its tariffs, third list of goods, highest rate, without later extra tariffs on the same goods"
+export_licence_needed,trade,yes or no,0,1,,"exports of the raw materials named in the entry need a licence from the state"
+electric_car_purchase_tax_rate,energy and climate,share,0,1,,tax on buying a new electric car
+electric_car_subsidy_most,energy and climate,euros per car,0,100000,,"highest payment of the national budget for a new electric car, own currency where there is no euro"
+solar_payment_new_park,energy and climate,euros per megawatt hour,0,5000,,"guaranteed payment for electricity from a new solar park, own currency where there is no euro"
+emissions_trading_power,energy and climate,yes or no,0,1,,power plants must hand in a permit for every tonne of CO2 they emit under a national or regional scheme
+stay_home_order,health and care,yes or no,0,1,,people may leave their homes or their city only for reasons the state allows
+corporate_tax_rate_low_tax_firms,business tax,share,0,1,,"tax on company profits for firms that paid a special low rate under older law, for example in zones for foreign investors"
+corporate_tax_rate_small,business tax,share,0,1,,"tax on company profits for small firms with low profits, legal rate before rules that count only a part of the profit"
+corporate_tax_rate_high_tech,business tax,share,0,1,,tax on company profits for firms the state recognises as high technology
+vat_rate_services,consumption tax,share,0,1,,"value added tax on services such as software, design or finance where they have a rate of their own"
+vat_rate_construction,consumption tax,share,0,1,,"value added tax on building work and on homes sold by firms where they have a rate of their own"
+vat_rate_transport,consumption tax,share,0,1,,"value added tax on carrying people and goods where it has a rate of its own"
+turnover_tax_on_services,consumption tax,yes or no,0,1,,"services, building and homes sold by firms pay a tax on turnover, and buyers cannot take it off their own value added tax"
+bank_policy_rate_short,banks and money,share,-0.1,10,,interest at which the central bank lends to banks for a few days against securities
+currency_rate_follows_market,banks and money,yes or no,0,1,,"the rate that the central bank publishes each day has to follow the closing price of the market the day before"
+homes_allotted_by_employers,housing,yes or no,0,1,,employers give homes to their workers as part of their pay
+housing_fund_rate_employer,housing,share,0,1,,lowest share of pay that an employer pays into the housing savings account of a worker
+housing_fund_rate_employee,housing,share,0,1,,lowest share of pay that a worker pays into the own housing savings account
+corporate_tax_rate_promoted_region,business tax,share,0,1,,"tax on company profits for firms in industries the state promotes, or with foreign owners, in a zone or region with a lower rate than the rest of the country; none if it has no lower rate of its own"
+zone_duty_free_inputs,trade,yes or no,0,1,,firms in a special zone import machines and materials for their own production without import duty
+zone_duty_free_goods_share,trade,share,0,1,,part of all kinds of goods in the tariff that may enter a special zone from abroad without duty
+duty_free_shopping_limit_year,trade,euros a year,0,1000000,,"most goods a traveller may buy without duty and taxes in a year when leaving a zone inside the country, own currency where there is no euro"
+income_tax_burden_limit_sought_workers,income tax,share,0,1,,highest part of income that sought-after skilled workers pay as income tax in a region with a special rule
+land_use_right_sale_allowed,housing,yes or no,0,1,,the right to use land that belongs to the state may be sold for a fixed time and passed on
+land_use_right_years_homes,housing,years,0,1000,,longest time for which the state sells the right to use land for homes
+land_use_right_years_industry,housing,years,0,1000,,longest time for which the state sells the right to use land for factories
+land_use_right_years_shops,housing,years,0,1000,,"longest time for which the state sells the right to use land for shops, hotels and entertainment"
+home_purchases_per_household,housing,homes,0,100,,"homes a household may still buy from the day the limit starts, whatever it owns already; none if there is no limit"
+homes_per_household_from_elsewhere,housing,homes,0,100,,most homes a household without local registration may own or buy; none if there is no limit
+home_purchase_insurance_years,housing,years,0,50,,years a household without local registration has to pay social insurance or income tax in the city before it may buy a home; none if there is no rule
+public_project_planned_cost,public budget,billion euros,0,100000,,"planned cost of one very large public building project when it is decided, own currency where there is no euro"
+public_project_people_to_move,public budget,people,0,100000000,,"people who have to leave their homes for one very large public building project, as planned when it is decided"
+disaster_rebuilding_plan_size,public budget,billion euros,0,100000,,"money planned for rebuilding after one disaster by all payers together, own currency where there is no euro"
+disaster_rebuilding_state_share,public budget,share,0,1,,part of the money for rebuilding after one disaster that the national budget pays
+disaster_rebuilding_fund_year,public budget,billion euros a year,0,100000,,"money the national budget puts into a fund for rebuilding after a disaster in one year, own currency where there is no euro"
+infected_must_leave_home,health and care,yes or no,0,1,,people with a contagious disease have to go to a state facility even without heavy symptoms
+health_pass_needed,health and care,yes or no,0,1,,people have to show a negative test or a health code to travel or to enter public places
+new_renewables_sold_on_market,energy and climate,yes or no,0,1,,electricity from new wind and solar parks is sold at market prices instead of a price set by the state
+fine_dust_cut_target,energy and climate,share,0,1,,cut of the yearly average of fine dust (PM2.5) in the air that a region has to reach by a set year
+climate_neutral_year,energy and climate,year,2020,2200,,year before which the country wants to take as much CO2 or greenhouse gas out of the air as it emits
+farm_land_run_by_families,farming,yes or no,0,1,,farm families may work land of the village on their own account and keep what is left after taxes and deliveries
+farm_price_above_quota_extra,farming,share,0,10,,extra on top of the state's price for grain that a village sells beyond its fixed delivery
+laid_off_basic_pay_years,work,years,0,20,,longest time for which a state firm pays basic money to workers it has laid off
+home_land_right_renews_itself,housing,yes or no,0,1,,the right to use the land under a home is renewed by itself when it runs out
+private_tutoring_for_profit_allowed,education,yes or no,0,1,,firms may make a profit with lessons in school subjects for children of compulsory school age
+population_goal,family policy,million people,0,10000,,"largest population the government sets as its goal, for the year named in the event"
+fine_for_extra_children,family policy,yes or no,0,1,,couples pay the state a fine or fee for each child above the number the law allows
+pension_flat_share_average_pay,pensions,share,0,1,,"first part of a new public pension as a flat share of the average pay of the region, the same for everybody who has the minimum years"
+pension_account_months_at_60,pensions,months,1,600,,"number of months by which the money in the pension account is divided to get the monthly pension, for a person who retires at 60"
+pension_contribution_rate_employer_public,pensions,share,0,1,,"public pension insurance of staff of the state and of public institutions, part paid by the employer, where the law treats them on their own"
+pension_contribution_rate_employee_public,pensions,share,0,1,,"public pension insurance of staff of the state and of public institutions, part taken from their pay, where the law treats them on their own"
+occupational_pension_rate_employer_public,pensions,share,0,1,,"compulsory second pension for staff of the state and of public institutions, part paid by the employer"
+occupational_pension_rate_employee_public,pensions,share,0,1,,"compulsory second pension for staff of the state and of public institutions, part taken from their pay"
+pension_early_years_most,pensions,years,0,20,,most years before the regular retirement age that a person with the minimum contribution years may choose to retire
+pension_late_years_most,pensions,years,0,20,,most years after the regular retirement age that worker and employer may agree to put retirement off
+health_care_plan_public_money,health and care,billion euros,0,10000,,"public money of all levels of government that a health plan provides for the years named in the event, own currency where there is no euro"
+public_health_spending_person_least,health and care,euros a year,0,10000,,"least public money for each inhabitant for basic public health services such as vaccination and check-ups, own currency where there is no euro"
+health_account_share_of_employer_part,health and care,share,0,1,,part of the employer's health insurance contribution that goes into the worker's own health account
+fixed_term_contracts_most,work,contracts,0,20,,number of fixed-term contracts in a row with one firm after which the next contract has to be without an end date
+severance_months_per_year,work,months of pay,0,12,,months of pay a firm owes for each year of service when it ends a contract without fault of the worker or lets it run out
+pay_multiple_without_written_contract,work,times normal pay,0,10,,pay a firm owes for each month in which it employs somebody without the written contract the law asks for
+city_rights_goal_people,migration,million people,0,1000,,people living in cities without full residence rights who are to get them by the year named in the event
+city_rights_free_small_city,migration,yes or no,0,1,,everybody with a lawful home in a small city or town can register there as a full resident
+city_rights_insurance_years_middle_city,migration,years,0,30,,most years of social insurance a middle-sized city may ask for before it registers a newcomer as a full resident
+city_rights_insurance_years_large_city,migration,years,0,30,,most years of social insurance a large city may ask for before it registers a newcomer as a full resident

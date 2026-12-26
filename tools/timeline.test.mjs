@@ -6,6 +6,7 @@ import { join, dirname } from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 import { load, build, question, sameTime, valueAt } from "./timeline.mjs";
+import { occurs } from "./source.mjs";
 import { answerHouseholds } from "../cases/de/households.ts";
 import { read } from "../cases/de/what-if.ts";
 
@@ -151,6 +152,12 @@ test("an event from before the days whose law we have is refused with the reason
 test("an event that no calculator can follow says so, and drafts are refused", () => {
   assert.throws(() => question(real, "DE-2014-07-minimum-wage"), /no calculator can move minimum_wage/);
   assert.throws(() => question(planted(TAX, "status: checked", "status: draft"), "DE-2024-12-income-tax-relief"), /is a draft/);
+});
+test("numbers are found in Chinese texts, and a part of a longer number does not count", () => {
+  const yes = [["0.2", "share", "企业缴费一般不得超过企业工资总额的百分之二十"], ["0.25", "share", "企业所得税的税率为25％。"], ["0.015", "share", "税率为百分之一点五的税"], ["3500 CNY", "euros a month", "减除费用三千五百元后的余额"], ["2000 CNY", "euros a month", "减除费用两千元后的余额"], ["105 CNY", "euros a month", "每月一百零五元"], ["4000", "billion CNY", "总投资约4万亿元人民币"], ["850", "billion CNY", "各级政府需要投入8500亿元"], ["15", "years", "累计缴纳满十五年"]];
+  const no = [["0.05", "share", "缴费比例为百分之二十五左右"], ["0.2", "share", "缴费比例为百分之二十五左右"], ["500 CNY", "euros a month", "减除费用三千五百元后的余额"], ["5", "years", "累计缴纳满十五年"], ["400", "billion CNY", "总投资约4万亿元人民币"]];
+  for (const c of yes) assert.ok(occurs(...c), c.join(" | "));
+  for (const c of no) assert.ok(!occurs(...c), c.join(" | "));
 });
 test("what is in built/ belongs to the event files", () => {
   const dir = mkdtempSync(join(tmpdir(), "timeline-"));

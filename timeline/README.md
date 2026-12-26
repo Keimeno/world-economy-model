@@ -58,18 +58,35 @@ only for California and San Francisco. Tariffs: rates only for the EU, China, Ja
 from before could be read: Oregon 2019 has none, Kansas 2012 only the cost for the budget. Four papers of the budget office were read in the web archive of a university library, because its own site refuses automated readers.
 Amounts that rise with prices, such as the free amount for estates, are only right for the years that have a row.
 
+## China: what is there
+
+57 events from 1978 to 2025 and 455 dated rates in `rates/CN-*.csv`, written and checked on 26 December 2026; 333 cities and prefectures as places.
+
+| Check | Result |
+| --- | --- |
+| Second reader, who wrote none of the entries | 736 rows compared, 129 mistakes found and corrected, 32 of them serious, above all missing steps of a rate and wrong first days |
+| Interest on savings for one year | right at the end of all 35 years from 1990 to 2024 against the World Bank, and on all 38 days in the yearbook of Fujian. That yearbook is also the source of most of these rows |
+| Twelve rows drawn at random and two scanned pages, looked up by a third reader | all right |
+
+**Known gaps.** Nothing before 1978: no land reform, no Great Leap, no rules of 1958 on where people may live. Decisions without an entry: price reform of 1988, socialist market economy of 1993, law on joint ventures of 1979, foreign
+investment law of 2019, budget law of 2014, limits on the debt of developers of 2020, deposit insurance of 2015, the free trade zone of Shanghai of 2013, village health insurance of 2003, Social Insurance Law of 2010. Rates with holes: down payments
+for homes before 2023, minimum wage of Shanghai before 2003 (Beijing since 1994 and Shenzhen since 1992 are complete, but seven early steps of Shenzhen have the year only), minimum wages of all other provinces, exchange rate between 1994 and 2005, tariffs of August 2019 on US goods, low company tax in special
+areas after 2012, taxes before 1994. Nine of the 57 entries have no forecast and ten only one: official texts name goals and costs, seldom what would happen without the decision.
+Contribution rates are national rules; provinces may differ. Many older decisions were read in copies at Wikisource and compared with the printed gazette only where the entry says so. Newer reports of the IMF, the OECD and the health
+commission could not be read by machine.
+
 ## The world: what is there
 
 | Layer | Coverage | Made by |
 | --- | --- | --- |
-| Places | 250 countries, 228 with regions, 51 with districts or counties: 9,141 places | script |
+| Places | 250 countries, 228 with regions, 52 with districts, counties or cities: 9,475 places | script |
 | Figures | 217 countries by year since 1960 (30 measures), districts in 36 European countries, 3,144 US counties, regions of 20 more countries | script ([data](../data/README.md)) |
 | Central bank rates | 49 countries since 1946, to the day | script |
 | Company tax, highest income tax | 145 countries since 2000 | script |
 | Minimum wage | 35 countries | script |
 | Armed conflicts | 628 in 120 countries, 1946 to 2025 | script |
 | Elections and governments | 37 countries, 1945 to 2023 | script |
-| **Events with their own entry** | Germany 133; United States 47, seven of them by states and cities; the EU and the ECB 21; worldwide shocks and decisions of others 12, among them two oil crises, 2008, the pandemic and Ukraine. **No other country has its own events yet** | agents, with a second reader |
+| **Events with their own entry** | Germany 133; United States 47, seven of them by states and cities; China 57, seven of them by or with provinces and cities; the EU and the ECB 21; worldwide shocks and decisions of others 12, among them two oil crises, 2008, the pandemic and Ukraine. **No other country has its own events yet** | agents, with a second reader |
 
 `node tools/timeline.mjs country JP` shows everything there is about a country.
 
@@ -80,4 +97,4 @@ Official data have gaps of their own: Romania 2011 and Portugal 2022 do not matc
 
 1. **Trial:** ten German events. Done.
 2. **All of Germany,** in parallel, with second readers. Done on 25 December 2026, with the gaps above.
-3. **The world.** Places, figures, rates and lists: done on 25 December 2026. Events of the EU and worldwide shocks: done on 26 December 2026 (37 entries, 39 mistakes found by second readers, 13 of them serious). Events of single countries, largest economies first: United States done on 26 December 2026; next China, Japan, India, United Kingdom, France, Italy, Brazil, Canada. How: [PARALLEL.md](PARALLEL.md).
+3. **The world.** Places, figures, rates and lists: done on 25 December 2026. Events of the EU and worldwide shocks: done on 26 December 2026 (37 entries, 39 mistakes found by second readers, 13 of them serious). Events of single countries, largest economies first: United States and China done on 26 December 2026; next Japan, India, United Kingdom, France, Italy, Brazil, Canada. How: [PARALLEL.md](PARALLEL.md).

@@ -7,8 +7,120 @@ asylum_reception_months,DE,2015-10-24,,,3,6,,months,,2015-10-15,,DE-2015-10-asyl
 asylum_seeker_basic_need,DE,1993-11-01,,,none,184.07,360 DM,euros a month,by decision,1993-05-26,,DE-1993-05-asylum-compromise,checked,https://dserver.bundestag.de/btd/12/050/1205008.pdf
 asylum_seeker_cash,DE,1993-11-01,,,none,40.9,80 DM,euros a month,by decision,1993-05-26,,DE-1993-05-asylum-compromise,checked,https://dserver.bundestag.de/btd/12/050/1205008.pdf
 asylum_seeker_cash,DE,2016-03-17,,,145,135,,euros a month,with prices,2016-02-25,,DE-2016-02-asylum-package-2,checked,https://www.gesetze-im-internet.de/asylblg_3abs4bek/BJNR179300015.html
+bad_loans_taken_over,CN,1999-09,2000,,0,1400,1400 CNY,billion euros,not at all,1998-02,,CN-1998-02-rescue-of-state-banks,checked,https://www.chinanews.com.cn/cj/cj-gncj/news/2009/09-11/1862084.shtml
+bank_capital_from_state,CN,1998-08,,,0,270,270 CNY,billion euros,not at all,1998-02,,CN-1998-02-rescue-of-state-banks,checked,https://www.stats.gov.cn/sj/tjgb/ndtjgb/qgndtjgb/202302/t20230206_1901942.html
 bank_guarantees,DE,2008-10-18,,2009-12-31,none,400,,billion euros,not at all,2008-10-17,,DE-2008-10-bank-rescue,checked,https://dserver.bundestag.de/btd/16/106/1610600.pdf
+bank_policy_rate_short,CN,2024-09-27,,,0.017,0.015,,share,,2024-09-24,,CN-2024-09-package-for-banks-and-homes,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6977247.htm
 bank_rescue_purchases,US,2008-10-03,,,0,700,700 USD,billion euros,not at all,2008-10-03,,US-2008-10-bank-rescue-law,checked,https://www.congress.gov/110/plaws/publ343/PLAW-110publ343.pdf
+bank_reserve_requirement,CN,1985,,,,0.1,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,1987,,,,0.12,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,1988-09,,,,0.13,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,1998-03-21,,,,0.08,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,1999-11-21,,,,0.06,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,2003-09-21,,,,0.07,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,2004-04-25,,,,0.075,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,2006-07-05,,,,0.08,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,2006-08-15,,,,0.085,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,2006-11-15,,,,0.09,,share,,,,,checked,https://www.nbd.com.cn/articles/2008-06-08/156901.html
+bank_reserve_requirement,CN,2007-01-15,,,,0.095,,share,,2007-01-05,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2007-02-25,,,,0.1,,share,,2007-02-16,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2007-04-16,,,,0.105,,share,,2007-04-05,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2007-05-15,,,,0.11,,share,,2007-04-29,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2007-06-05,,,,0.115,,share,,2007-05-18,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2007-08-15,,,,0.12,,share,,2007-07-30,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2007-09-25,,,,0.125,,share,,2007-09-06,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2007-10-25,,,,0.13,,share,,2007-10-13,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2007-11-26,,,,0.135,,share,,2007-11-10,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2007-12-25,,,,0.145,,share,,2007-12-08,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2008-01-25,,,,0.15,,share,,2008-01-16,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2008-03-25,,,,0.155,,share,,2008-03-18,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2008-04-25,,,,0.16,,share,,2008-04-16,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2008-05-20,,,,0.165,,share,,2008-05-12,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2008-06-15,,,,0.17,,share,,2008-06-07,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2008-06-25,,,,0.175,,share,,2008-06-07,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2008-10-15,,,,0.17,,share,,2008-10-08,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2008-12-05,,,,0.16,,share,,2008-11-26,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2008-12-25,,,,0.155,,share,,2008-12-22,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2010-01-18,,,,0.16,,share,,2010-01-12,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2010-02-25,,,,0.165,,share,,2010-02-12,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2010-05-10,,,,0.17,,share,,2010-05-02,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2010-11-16,,,,0.175,,share,,2010-11-10,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2010-11-29,,,,0.18,,share,,2010-11-19,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2010-12-20,,,,0.185,,share,,2010-12-10,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2011-01-20,,,,0.19,,share,,2011-01-14,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2011-02-24,,,,0.195,,share,,2011-02-18,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2011-03-25,,,,0.2,,share,,2011-03-18,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2011-04-21,,,,0.205,,share,,2011-04-17,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2011-05-18,,,,0.21,,share,,2011-05-12,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2011-06-20,,,,0.215,,share,,2011-06-14,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2011-12-05,,,,0.21,,share,,2011-11-30,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2012-02-24,,,,0.205,,share,,2012-02-18,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2012-05-18,,,,0.2,,share,,2012-05-12,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2015-02-05,,,,0.195,,share,,2015-02-04,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2015-04-20,,,,0.185,,share,,2015-04-19,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2015-09-06,,,,0.18,,share,,2015-08-25,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2015-10-24,,,,0.175,,share,,2015-10-23,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2016-03-01,,,,0.17,,share,,2016-02-29,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2018-04-25,,,,0.16,,share,,2018-04-17,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2018-07-05,,,,0.155,,share,,2018-06-24,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2018-10-15,,,,0.145,,share,,2018-10-07,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2019-01-15,,,,0.14,,share,,2019-01-04,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2019-01-25,,,,0.135,,share,,2019-01-04,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2019-09-16,,,,0.13,,share,,2019-09-06,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2020-01-06,,,,0.125,,share,,2020-01-01,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2021-07-15,,,,0.12,,share,,2021-07-09,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2021-12-15,,,,0.115,,share,,2021-12-06,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2022-04-25,,,,0.1125,,share,,2022-04-15,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2022-12-05,,,,0.11,,share,,2022-11-25,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2023-03-27,,,,0.1075,,share,,2023-03-17,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2023-09-15,,,,0.105,,share,,2023-09-14,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2024-02-05,,,,0.1,,share,,2024-01-24,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2024-09-27,,,0.10,0.095,,share,,2024-09-24,,CN-2024-09-package-for-banks-and-homes,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2024-09-27,,,,0.095,,share,,2024-09-27,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement,CN,2025-05-15,,,,0.09,,share,,2025-05-07,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2008-09-25,,,,0.165,,share,,2008-09-15,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2008-10-15,,,,0.16,,share,,2008-10-08,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2008-12-05,,,,0.14,,share,,2008-11-26,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2008-12-25,,,,0.135,,share,,2008-12-22,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2010-01-18,,,,0.14,,share,,2010-01-12,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2010-02-25,,,,0.145,,share,,2010-02-12,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2010-05-10,,,,0.15,,share,,2010-05-02,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2010-11-16,,,,0.155,,share,,2010-11-10,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2010-11-29,,,,0.16,,share,,2010-11-19,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2010-12-20,,,,0.165,,share,,2010-12-10,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2011-01-20,,,,0.17,,share,,2011-01-14,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2011-02-24,,,,0.175,,share,,2011-02-18,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2011-03-25,,,,0.18,,share,,2011-03-18,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2011-04-21,,,,0.185,,share,,2011-04-17,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2011-05-18,,,,0.19,,share,,2011-05-12,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2011-06-20,,,,0.195,,share,,2011-06-14,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2011-12-05,,,,0.19,,share,,2011-11-30,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2012-02-24,,,,0.185,,share,,2012-02-18,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2012-05-18,,,,0.18,,share,,2012-05-12,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2015-02-05,,,,0.175,,share,,2015-02-04,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2015-04-20,,,,0.165,,share,,2015-04-19,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2015-09-06,,,,0.16,,share,,2015-08-25,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2015-10-24,,,,0.155,,share,,2015-10-23,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2016-03-01,,,,0.15,,share,,2016-02-29,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2018-04-25,,,,0.14,,share,,2018-04-17,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2018-07-05,,,,0.135,,share,,2018-06-24,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2018-10-15,,,,0.125,,share,,2018-10-07,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2019-01-15,,,,0.12,,share,,2019-01-04,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2019-01-25,,,,0.115,,share,,2019-01-04,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2019-09-16,,,,0.11,,share,,2019-09-06,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2020-01-06,,,,0.105,,share,,2020-01-01,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2020-04-15,,,,0.1,,share,,2020-04-03,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2020-05-15,,,,0.095,,share,,2020-04-03,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2021-07-15,,,,0.09,,share,,2021-07-09,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2021-12-15,,,,0.085,,share,,2021-12-06,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2022-04-25,,,,0.0825,,share,,2022-04-15,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2022-12-05,,,,0.08,,share,,2022-11-25,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2023-03-27,,,,0.0775,,share,,2023-03-17,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2023-09-15,,,,0.075,,share,,2023-09-14,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2024-02-05,,,,0.07,,share,,2024-01-24,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2024-09-27,,,0.07,0.065,,share,,2024-09-24,,CN-2024-09-package-for-banks-and-homes,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2024-09-27,,,,0.065,,share,,2024-09-27,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
+bank_reserve_requirement_small,CN,2025-05-15,,,,0.06,,share,,2025-05-07,,,checked,"https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_DEPOSIT_RESERVE&columns=ALL&pageNumber=1&pageSize=100&sortColumns=PUBLISH_DATE,TRADE_DATE&sortTypes=-1,-1"
 basic_allowance,DE,1958-01-01,,,,858.97,1680 DM,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 basic_allowance,DE,1975-01-01,,,,1548.7,3029 DM,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 basic_allowance,DE,1978-01-01,,,,1702.09,3329 DM,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
@@ -80,6 +192,15 @@ basic_income_support_single,DE,2024-01-01,,,,563,,euros a month,,,,,checked,http
 basic_payment_first_cut,DE,2023-01-01,,,0,0.10,,share,,2022-11-25,,DE-2022-11-citizens-benefit,checked,https://dserver.bundestag.de/btd/20/046/2004600.pdf
 basic_payment_first_cut,DE,2026-07-01,,,0.10,0.30,,share,,2026-03-05,,DE-2026-03-basic-support-tighter,checked,https://www.recht.bund.de/bgbl/1/2026/107/regelungstext.pdf?__blob=publicationFile&v=1
 basic_pension_income_limit_single,DE,2021-01-01,,,none,1250,,euros a month,with pensions,2020-07-02,,DE-2020-07-basic-pension,checked,https://dserver.bundestag.de/btd/19/184/1918473.pdf
+basic_pension_least_month,CN,2009-09-01,2020,,0,55,55 CNY,euros a month,not given,2009-09-01,,CN-2009-09-pension-for-farmers,checked,https://www.gov.cn/zwgk/2009-09/04/content_1409216.htm
+basic_pension_least_month,CN,2014-07-01,,,,70,70 CNY,euros a month,,2015-01,,,checked,https://finance.people.com.cn/BIG5/n/2015/0724/c1004-27356503.html
+basic_pension_least_month,CN,2018-01-01,,,,88,88 CNY,euros a month,,2018-05-10,,,checked,https://www.chinanews.com.cn/cj/2018/05-18/8516588.shtml
+basic_pension_least_month,CN,2020-07-01,,,,93,93 CNY,euros a month,,2020-09,,,checked,https://cs.com.cn/lc/202012/t20201212_6120076.html
+basic_pension_least_month,CN,2022-07-01,,,,98,98 CNY,euros a month,,2022-06-16,,,checked,http://www.sz.gov.cn/zfgb/zcjd/content/post_10261019.html
+basic_pension_least_month,CN,2023-07-01,,,,103,103 CNY,euros a month,,2023-07-01,,,checked,https://news.ifeng.com/c/8gEt49S3mHh
+basic_pension_least_month,CN,2024-07-01,,,,123,123 CNY,euros a month,,2024-03-05,,,checked,http://rsj.haikou.gov.cn/jdhy/hygq/202505/t1428951.shtml
+basic_pension_least_month,CN,2025-07-01,,,,143,143 CNY,euros a month,,2025-03-05,,,checked,https://czt.ln.gov.cn/czt/zxzx/czxw/2025091116572256824/index.shtml
+basic_pension_least_month,CN,2026-07-01,,,,163,163 CNY,euros a month,,2026-03-05,,,checked,https://wjw.jiuquan.gov.cn/wjw/c106920/202603/7cef9b3ab5a04c1ea155ee9eb16d4cb1.shtml
 basic_pension_years,DE,2021-01-01,,,none,33,,years,,2020-07-02,,DE-2020-07-basic-pension,checked,https://dserver.bundestag.de/btd/19/184/1918473.pdf
 building_child_subsidy,DE,2018-01-01,,2021-03-31,none,1200,,euros a year,not at all,,,DE-2018-09-building-child-subsidy,checked,https://www.kfw.de/Über-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_488320.html
 capital_gains_tax_top_rate,US,1981-06-10,,,0.28,0.20,,share,,1981-08-04,,US-1981-08-tax-cut-law,checked,https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg172.pdf
@@ -207,9 +328,19 @@ child_years_before_1992,DE,2019-01-01,,,2,2.5,,years per child,,2018-11-08,,DE-2
 child_years_before_1992,DE,2027-01-01,,,2.5,3,,years per child,,2025-12-05,,DE-2025-12-pension-level-until-2031,checked,https://dserver.bundestag.de/btd/21/019/2101929.pdf
 child_years_from_1992,DE,1992-01-01,,,1,3,,years per child,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://media.offenegesetze.de/bgbl1/1989/bgbl1_1989_60.pdf
 childcare_right_from_age,DE,2013-08-01,,,3,1,,years,,2008-09-26,,DE-2008-09-day-care-right,checked,https://dserver.bundestag.de/btd/16/103/1610357.pdf
+children_allowed,CN,1980-09-25,,,2,1,,children,,1980-09-25,,CN-1980-09-one-child-letter,checked,https://zh.wikisource.org/wiki/中共中央关于控制我国人口增长问题致全体共产党员共青团员的公开信
+children_allowed,CN,2016-01-01,,,1,2,,children,,2015-12-27,,CN-2015-12-two-children-for-all,checked,https://www.gov.cn/zhengce/2015-12/28/content_5029897.htm
+children_allowed,CN,2021-08-20,,,2,3,,children,,2021-08-20,,CN-2021-08-three-children,checked,https://www.gov.cn/xinwen/2021-08/20/content_5632426.htm
 citizenship_by_birth,DE,2000-01-01,,,0,1,,yes or no,,1999-05-07,,DE-1999-05-citizenship-law,checked,https://dserver.bundestag.de/btd/14/008/1400867.pdf
+city_rights_free_small_city,CN,2014-07-30,,,0,1,,yes or no,,2014-07-24,,CN-2014-07-city-residence-rights,checked,https://www.gov.cn/zhengce/content/2014-07/30/content_8944.htm
+city_rights_goal_people,CN,2014-07-30,2020,,none,100,,million people,,2014-07-24,,CN-2014-07-city-residence-rights,checked,https://www.gov.cn/zhengce/content/2014-07/30/content_8944.htm
+city_rights_insurance_years_large_city,CN,2014-07-30,,,none,5,,years,,2014-07-24,,CN-2014-07-city-residence-rights,checked,https://www.gov.cn/zhengce/content/2014-07/30/content_8944.htm
+city_rights_insurance_years_large_city,CN,2019-03-31,,,,0 to 5,,years,,2019-03-31,,,checked,https://www.ndrc.gov.cn/xwdt/ztzl/xxczhjs/ghzc/202012/t20201224_1260132.html
+city_rights_insurance_years_middle_city,CN,2014-07-30,,,none,3,,years,,2014-07-24,,CN-2014-07-city-residence-rights,checked,https://www.gov.cn/zhengce/content/2014-07/30/content_8944.htm
+city_rights_insurance_years_middle_city,CN,2019-03-31,,,,0,,years,,2019-03-31,,,checked,https://www.ndrc.gov.cn/xwdt/ztzl/xxczhjs/ghzc/202012/t20201224_1260132.html
 clean_power_tax_credit,US,2022-01-01,,,0,15,15 USD,euros per megawatt hour,with prices,2022-08-12,,US-2022-08-inflation-reduction-act,checked,https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm
 clean_power_tax_credit,US,2028-01-01,,,,0,,euros per megawatt hour,,2025-07-03,,,checked,https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm
+climate_neutral_year,CN,2020-09-22,,,none,2060,,year,,2020-09-22,,CN-2020-09-carbon-neutral-by-2060,checked,https://www.gov.cn/xinwen/2020-09/22/content_5546169.htm
 co2_price_heat_transport,DE,2021-01-01,,,none,10,,euros per tonne of CO2,by decision,2019-11-15,"DE-2020-10-higher-co2-price, 2020-10-08",DE-2019-11-national-co2-price,checked,https://dserver.bundestag.de/btd/19/147/1914746.pdf
 co2_price_heat_transport,DE,2021-01-01,,,none,25,,euros per tonne of CO2,by decision,2020-10-08,,DE-2020-10-higher-co2-price,checked,https://dserver.bundestag.de/btd/19/231/1923184.pdf
 co2_price_heat_transport,DE,2022-01-01,,,10,20,,euros per tonne of CO2,by decision,2019-11-15,"DE-2020-10-higher-co2-price, 2020-10-08",DE-2019-11-national-co2-price,checked,https://dserver.bundestag.de/btd/19/147/1914746.pdf
@@ -242,6 +373,8 @@ conscription_months,DE,2002-01-01,,,,9,,months,,,,,checked,https://dserver.bunde
 conscription_months,DE,2010-12-01,,,,6,,months,,,,,checked,https://dserver.bundestag.de/btd/17/019/1701953.pdf
 conscription_months,DE,2011-07-01,,,6,0,,months,,2011-03-24,,DE-2011-03-end-of-conscription,checked,https://dserver.bundestag.de/btd/17/048/1704821.pdf
 corporate_minimum_tax_rate,US,2023-01-01,,,0,0.15,,share,,2022-08-12,,US-2022-08-inflation-reduction-act,checked,https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm
+corporate_tax_rate,CN,1994-01-01,,,none,0.33,,share,,1993-12-15,,CN-1993-12-tax-sharing-and-new-taxes,checked,https://www.gov.cn/gongbao/shuju/1993/gwyb199329.pdf
+corporate_tax_rate,CN,2008-01-01,,,0.33,0.25,,share,,2007-03-16,,CN-2007-03-company-income-tax-law,checked,https://zh.wikisource.org/wiki/中华人民共和国企业所得税法
 corporate_tax_rate,DE,1977-01-01,,,,0.56,,share,,,,,checked,https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/10/ls20211027_2bvl001211.html
 corporate_tax_rate,DE,1990-01-01,,,,0.50,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 corporate_tax_rate,DE,1994-01-01,,,,0.45,,share,,,,,checked,https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/10/ls20211027_2bvl001211.html
@@ -268,12 +401,95 @@ corporate_tax_rate,DE,2032-01-01,,,,0.10,,share,,,,,checked,https://www.gesetze-
 corporate_tax_rate,US,1987-07-01,,,0.46,0.34,,share,,1986-09-27,,US-1986-09-tax-reform,checked,https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg2085.pdf
 corporate_tax_rate,US,1993-01-01,,,0.34,0.35,,share,,1993-08-06,,US-1993-08-budget-law,checked,https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg312.pdf
 corporate_tax_rate,US,2018-01-01,,,0.35,0.21,,share,,2017-12-20,,US-2017-12-tax-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-115publ97/html/PLAW-115publ97.htm
+corporate_tax_rate_high_tech,CN,2008-01-01,,,none,0.15,,share,,2007-03-16,,CN-2007-03-company-income-tax-law,checked,https://zh.wikisource.org/wiki/中华人民共和国企业所得税法
+corporate_tax_rate_low_tax_firms,CN,2008-01-01,,,0.15,0.18,,share,,2007-03-16,,CN-2007-03-company-income-tax-law,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_low_tax_firms,CN,2009-01-01,,,0.15,0.20,,share,,2007-03-16,,CN-2007-03-company-income-tax-law,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_low_tax_firms,CN,2010-01-01,,,0.15,0.22,,share,,2007-03-16,,CN-2007-03-company-income-tax-law,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_low_tax_firms,CN,2011-01-01,,,0.15,0.24,,share,,2007-03-16,,CN-2007-03-company-income-tax-law,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_low_tax_firms,CN,2012-01-01,,,0.15,0.25,,share,,2007-03-16,,CN-2007-03-company-income-tax-law,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
 corporate_tax_rate_paid_out,DE,1977-01-01,,,,0.36,,share,,,,,checked,https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/10/ls20211027_2bvl001211.html
 corporate_tax_rate_paid_out,DE,1994-01-01,,,,0.30,,share,,,,,checked,https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/10/ls20211027_2bvl001211.html
 corporate_tax_rate_paid_out,DE,2001-01-01,,,0.30,none,,share,,2000-07-06,,DE-2000-07-tax-reform-to-2005,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
+corporate_tax_rate_promoted_region,CN-440300,1980-08-26,,,none,0.15,,share,,1980-08-26,,CN-1980-08-special-economic-zones,checked,https://zh.wikisource.org/wiki/广东省经济特区条例
+corporate_tax_rate_promoted_region,CN-440300,1991-07-01,,,,0.15,,share,,1991-04-09,,,checked,https://zh.wikisource.org/wiki/中华人民共和国外商投资企业和外国企业所得税法
+corporate_tax_rate_promoted_region,CN-440300,2008-01-01,,,,0.18,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440300,2009-01-01,,,,0.2,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440300,2010-01-01,,,,0.22,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440300,2011-01-01,,,,0.24,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440300,2012-01-01,,,,none,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440400,1980-08-26,,,none,0.15,,share,,1980-08-26,,CN-1980-08-special-economic-zones,checked,https://zh.wikisource.org/wiki/广东省经济特区条例
+corporate_tax_rate_promoted_region,CN-440400,1991-07-01,,,,0.15,,share,,1991-04-09,,,checked,https://zh.wikisource.org/wiki/中华人民共和国外商投资企业和外国企业所得税法
+corporate_tax_rate_promoted_region,CN-440400,2008-01-01,,,,0.18,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440400,2009-01-01,,,,0.2,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440400,2010-01-01,,,,0.22,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440400,2011-01-01,,,,0.24,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440400,2012-01-01,,,,none,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440500,1980-08-26,,,none,0.15,,share,,1980-08-26,,CN-1980-08-special-economic-zones,checked,https://zh.wikisource.org/wiki/广东省经济特区条例
+corporate_tax_rate_promoted_region,CN-440500,1991-07-01,,,,0.15,,share,,1991-04-09,,,checked,https://zh.wikisource.org/wiki/中华人民共和国外商投资企业和外国企业所得税法
+corporate_tax_rate_promoted_region,CN-440500,2008-01-01,,,,0.18,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440500,2009-01-01,,,,0.2,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440500,2010-01-01,,,,0.22,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440500,2011-01-01,,,,0.24,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-440500,2012-01-01,,,,none,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-CN05,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN05,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN05,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN09,1990-09-10,,,none,0.15,,share,,1990-04-30,,CN-1990-04-pudong,checked,https://paper.people.com.cn/zgjjzk/html/2018-12/10/content_1899541.htm
+corporate_tax_rate_promoted_region,CN-CN09,1991-07-01,,,,0.15,,share,,1991-06-30,,,checked,https://www.cecc.gov/resources/legal-provisions/rules-for-the-implementation-of-the-income-tax-law-of-the-peoples
+corporate_tax_rate_promoted_region,CN-CN09,2008-01-01,,,,0.18,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-CN09,2009-01-01,,,,0.2,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-CN09,2010-01-01,,,,0.22,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-CN09,2011-01-01,,,,0.24,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-CN09,2012-01-01,,,,none,,share,,2007-12-26,,,checked,https://www.gov.cn/zwgk/2007-12/29/content_847112.htm
+corporate_tax_rate_promoted_region,CN-CN20,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN20,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN20,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN21,2020-01-01,,2024-12-31,none,0.15,,share,,2020-06-01,,CN-2020-06-hainan-free-trade-port,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202204/content.html
+corporate_tax_rate_promoted_region,CN-CN21,2025-01-01,,2027-12-31,,0.15,,share,,,,,checked,https://www.tid.gov.hk/en/tradecircular/files/2025/ci5732025a.pdf
+corporate_tax_rate_promoted_region,CN-CN22,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN22,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN22,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN23,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN23,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN23,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN24,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN24,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN24,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN25,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN25,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN25,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN26,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN26,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN26,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN27,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN27,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN27,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN28,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN28,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN28,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN29,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN29,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN29,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN30,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN30,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN30,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_promoted_region,CN-CN31,2001-01-01,,2010-12-31,none,0.15,,share,,2000-10-26,,CN-2000-10-western-development,checked,https://www.gov.cn/gongbao/content/2001/content_60854.htm
+corporate_tax_rate_promoted_region,CN-CN31,2011-01-01,,2020-12-31,,0.15,,share,,2011-07-27,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/7/27/art_23636_3224.html
+corporate_tax_rate_promoted_region,CN-CN31,2021-01-01,,2030-12-31,,0.15,,share,,2020-04-23,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202218/content.html
+corporate_tax_rate_small,CN,2008-01-01,,,0.18 to 0.27,0.20,,share,,2007-03-16,,CN-2007-03-company-income-tax-law,checked,https://zh.wikisource.org/wiki/中华人民共和国企业所得税法
 craftsman_tax_credit_most,DE,2009-01-01,,,600,1200,,euros a year,by decision,2008-12-04,,DE-2008-12-first-stimulus-package,checked,https://dserver.bundestag.de/btd/16/109/1610930.pdf
 crude_oil_export_allowed,US,2015-12-18,,,0,1,,yes or no,,2015-12-18,,US-2015-12-oil-exports-allowed,checked,https://www.govinfo.gov/content/pkg/PLAW-114publ113/html/PLAW-114publ113.htm
+currency_band_day,CN,1994,,,,0.003,,share,,,,,checked,https://language.chinadaily.com.cn/a/201403/19/WS5b2ca300a3103349141dde96.html
+currency_band_day,CN,2007-05-21,,,,0.005,,share,,,,,checked,https://www.nbd.com.cn/articles/2014-03-16/817246.html
+currency_band_day,CN,2012-04-16,,,,0.01,,share,,2012-04-14,,,checked,https://finance.ifeng.com/bank/special/yanghanghv/20120414/5934767.shtml
+currency_band_day,CN,2014-03-17,,,,0.02,,share,,2014-03-15,,,checked,https://www.nbd.com.cn/articles/2014-03-16/817246.html
 currency_gold_price,US,1971-08-15,,,35,none,,euros per ounce of gold,not at all,1971-08-15,,US-1971-08-end-of-gold-and-price-freeze,checked,https://www.presidency.ucsb.edu/documents/address-the-nation-outlining-new-economic-policy-the-challenge-peace
+currency_per_dollar,CN,1994-01-01,,,5.80,8.70,,units of the currency per US dollar,not given,1993-12-25,,CN-1993-12-one-exchange-rate,checked,https://press-files.anu.edu.au/downloads/press/n4267/html/ch17.xhtml?referer=&page=26
+currency_per_dollar,CN,2005-07-21,,,8.28,8.11,,units of the currency per US dollar,not given,2005-07-21,,CN-2005-07-end-of-dollar-peg,checked,https://www.imf.org/external/pubs/ft/scr/2005/cr05411.pdf
+currency_per_dollar,CN,2005-07-22,,,,none,,units of the currency per US dollar,,2005-07-21,,,checked,https://finance.sina.com.cn/g/20050723/12061828020.shtml
+currency_rate_follows_market,CN,2005-07-22,,,,1,,yes or no,,2005-07-21,,,checked,https://finance.sina.com.cn/g/20060104/0834478065.shtml
+currency_rate_follows_market,CN,2006-01-04,,,,0,,yes or no,,,,,checked,https://finance.sina.com.cn/g/20060104/0834478065.shtml
+currency_rate_follows_market,CN,2015-08-11,,,0,1,,yes or no,,2015-08-11,,CN-2015-08-new-daily-rate-of-the-yuan,checked,https://finance.ifeng.com/a/20150811/13902242_0.shtml
 declining_write_off_rate,DE,2001-01-01,,,0.30,0.20,,share,,2000-07-06,,DE-2000-07-tax-reform-to-2005,checked,https://dserver.bundestag.de/btd/14/033/1403366.pdf
 declining_write_off_rate,DE,2001-01-01,,,,0.20,,share,,,,,checked,https://dserver.bundestag.de/btd/14/033/1403366.pdf
 declining_write_off_rate,DE,2006-01-01,,2007-12-31,,0.30,,share,,,,,checked,https://dserver.bundestag.de/btd/16/006/1600643.pdf
@@ -289,6 +505,45 @@ defence_outside_debt_rule_from,DE,2025-03,,,none,0.01,,share,,2025-03-18,,DE-202
 deposit_insurance_limit,US,2008-10-03,,2009-12-31,100000,250000,250000 USD,euros,not at all,2008-10-03,,US-2008-10-bank-rescue-law,checked,https://www.congress.gov/110/plaws/publ343/PLAW-110publ343.pdf
 deposit_insurance_limit,US,2009-05-20,,2013-12-31,,250000,250000 USD,euros,,2009-05-20,,,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ22/html/PLAW-111publ22.htm
 deposit_insurance_limit,US,2010-07-22,,,,250000,250000 USD,euros,,2010-07-21,,,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ203/html/PLAW-111publ203.htm
+deposit_rate_one_year,CN,1990-01-01,,,,0.1134,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1990-04-15,,,,0.1008,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1990-08-21,,,,0.0864,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1991-04-21,,,,0.0756,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1993-05-15,,,,0.0918,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1993-07-11,,,,0.1098,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1996-05-01,,,,0.0918,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1996-08-23,,,,0.0747,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1997-10-23,,,,0.0567,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1998-03-25,,,,0.0522,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1998-07-01,,,,0.0477,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1998-12-07,,,,0.0378,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,1999-06-10,,,,0.0225,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2002-02-21,,,,0.0198,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2004-10-29,,,,0.0225,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2006-08-19,,,,0.0252,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2007-03-18,,,,0.0279,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2007-05-19,,,,0.0306,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2007-07-21,,,,0.0333,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2007-08-22,,,,0.036,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2007-09-15,,,,0.0387,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2007-12-21,,,,0.0414,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2008-10-09,,,,0.0387,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2008-10-30,,,,0.036,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2008-11-27,,,,0.0252,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2008-12-23,,,,0.0225,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2010-10-20,,,,0.025,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2010-12-26,,,,0.0275,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2011-02-09,,,,0.03,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2011-04-06,,,,0.0325,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2011-07-07,,,,0.035,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2012-06-08,,,,0.0325,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2012-07-06,,,,0.03,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2014-11-22,,,,0.0275,,share,,,,,checked,https://tjj.fujian.gov.cn/tongjinianjian/dz2015/cn/html/1006.htm
+deposit_rate_one_year,CN,2015-03-01,,,,0.025,,share,,,,,checked,https://stock.stockstar.com/SS2015102500000178.shtml
+deposit_rate_one_year,CN,2015-05-11,,,,0.0225,,share,,,,,checked,https://stock.stockstar.com/SS2015102500000178.shtml
+deposit_rate_one_year,CN,2015-06-28,,,,0.02,,share,,,,,checked,https://stock.stockstar.com/SS2015102500000178.shtml
+deposit_rate_one_year,CN,2015-08-26,,,,0.0175,,share,,,,,checked,https://stock.stockstar.com/SS2015102500000178.shtml
+deposit_rate_one_year,CN,2015-10-24,,,,0.015,,share,,,,,checked,https://stock.stockstar.com/SS2015102500000178.shtml
 diesel_tax,DE,1999-04-01,,,317,347.68,680 DM,euros per 1000 litres,by decision,1999-03-03,,DE-1999-03-ecological-tax-reform,checked,https://dserver.bundestag.de/btd/14/004/1400408.pdf
 diesel_tax,DE,2000-01-01,,,347.68,378.36,740 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 diesel_tax,DE,2001-01-01,,,378.36,409.03,800 DM,euros per 1000 litres,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf
@@ -321,6 +576,9 @@ disability_pension_counted_to_age,DE,2028-01-01,,,66.33,66.5,,years,,2018-11-08,
 disability_pension_counted_to_age,DE,2029-01-01,,,66.5,66.67,,years,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
 disability_pension_counted_to_age,DE,2030-01-01,,,66.67,66.83,,years,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
 disability_pension_counted_to_age,DE,2031-01-01,,,66.83,67,,years,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+disaster_rebuilding_fund_year,CN,2008-06-29,,2010-12-31,0,70,70 CNY,billion euros a year,by decision,2008-09-19,,CN-2008-09-rebuilding-after-sichuan-earthquake,checked,https://fgk.chinatax.gov.cn/zcfgk/c102440/c5197468/content.html
+disaster_rebuilding_plan_size,CN,2008-09-19,,,0,1000,1000 CNY,billion euros,not at all,2008-09-19,,CN-2008-09-rebuilding-after-sichuan-earthquake,checked,https://www.ndrc.gov.cn/xxgk/zcfb/qt/200809/t20080924_967737.html
+disaster_rebuilding_state_share,CN,2008-09-19,,,0,0.3,,share,,2008-09-19,,CN-2008-09-rebuilding-after-sichuan-earthquake,checked,https://www.ndrc.gov.cn/xxgk/zcfb/qt/200809/t20080924_967737.html
 discount_rate,US,1979-10,,,0.11,0.12,,share,,1979-10-06,,US-1979-10-central-bank-turns-to-money-control,checked,https://www.federalreserve.gov/monetarypolicy/files/fomcropa19791006.pdf
 discount_rate,US,2022-03-17,,,0.0025,0.005,,share,,2022-03-16,,US-2022-03-first-rate-rise-after-pandemic,checked,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a1.htm
 dismissal_protection_from_staff,DE,1996-10-01,,,5,10,,employees,,1996-09-13,,DE-1996-09-sick-pay-cut,checked,https://dserver.bundestag.de/btd/13/051/1305107.pdf
@@ -333,6 +591,8 @@ dividend_tax_top_rate,US,2013-01-01,,,,0.20,,share,,2013-01-01,,,checked,https:/
 doctor_visit_fee,DE,2004-01-01,,,none,10,,euros a quarter,by decision,2003-09-26,,DE-2003-09-health-reform,checked,https://dserver.bundestag.de/btd/15/015/1501525.pdf
 doctor_visit_fee,DE,2013-01-01,,,10,none,,euros a quarter,by decision,2012-11-09,,DE-2012-11-doctor-fee-ends,checked,https://dserver.bundestag.de/btd/17/113/1711396.pdf
 dual_citizenship,DE,2024-06-27,,,0,1,,yes or no,,2024-01-19,,DE-2024-01-citizenship-law,checked,https://dserver.bundestag.de/btd/20/090/2009044.pdf
+duty_free_shopping_limit_year,CN-CN21,2018-12-01,,,,30000,30000 CNY,euros a year,,2018-11-28,,,checked,https://www.rmzxw.com.cn/c/2018-11-29/2229454.shtml
+duty_free_shopping_limit_year,CN-CN21,2020-07-01,,,,100000,100000 CNY,euros a year,,2020-06-29,,,checked,https://www.gov.cn/zhengce/zhengceku/2020-06/29/content_5522649.htm
 earliest_pension_age,US,1961,,,,62,,years,,,,,checked,https://www.ssa.gov/history/reports/crsleghist2.html
 early_full_pension_age,DE,2012-01-01,,,none,65,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://media.offenegesetze.de/bgbl1/2007/bgbl1_2007_16.pdf
 early_full_pension_age,DE,2014-07-01,,,65,63,,years,,2014-05-23,,DE-2014-05-pension-at-63,checked,https://dserver.bundestag.de/btd/18/009/1800909.pdf
@@ -357,6 +617,32 @@ east_special_grants,DE-EAST,2017-01-01,,,4.294852,3.579043,,billion euros a year
 east_special_grants,DE-EAST,2018-01-01,,,3.579043,2.812105,,billion euros a year,not at all,2001-11-30,,DE-2001-11-solidarity-pact-2,checked,https://dserver.bundestag.de/btd/14/076/1407646.pdf
 east_special_grants,DE-EAST,2019-01-01,,2019-12-31,2.812105,2.096297,,billion euros a year,not at all,2001-11-30,,DE-2001-11-solidarity-pact-2,checked,https://dserver.bundestag.de/btd/14/076/1407646.pdf
 electric_car_credit_sales_limit,US,2023-01-01,,,200000,none,,cars,,2022-08-12,,US-2022-08-inflation-reduction-act,checked,https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm
+electric_car_purchase_tax_rate,CN,2001-01-01,,,,0.10,,share,,2000-10-22,,,checked,https://www.gov.cn/gongbao/content/2001/content_60852.htm
+electric_car_purchase_tax_rate,CN,2014-09-01,,2017-12-31,,0,,share,,2014-07-09,,,checked,https://language.chinadaily.com.cn/a/201407/11/WS5b2ca37ba3103349141ddeae.html
+electric_car_purchase_tax_rate,CN,2018-01-01,,2020-12-31,,0,,share,,2017-12-26,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202490/content.html
+electric_car_purchase_tax_rate,CN,2021-01-01,,2022-12-31,,0,,share,,2020-04,,,checked,https://paper.people.com.cn/zgnybwap/html/2022-08/08/content_25933637.htm
+electric_car_purchase_tax_rate,CN,2023-01-01,,2023-12-31,,0,,share,,2022-09-18,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5195018/content.html
+electric_car_purchase_tax_rate,CN,2024-01-01,,2025-12-31,,0,,share,,2023-06-19,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html
+electric_car_purchase_tax_rate,CN,2026-01-01,,2027-12-31,,0.05,,share,,2023-06-19,,,checked,https://finance.sina.com.cn/tech/roll/2025-09-11/doc-infqcceh3287111.shtml
+electric_car_subsidy_most,CN,2013-09-13,,,0,60000,60000 CNY,euros per car,by decision,2013-09-13,,CN-2013-09-subsidy-for-electric-cars,checked,https://www.nbd.com.cn/articles/2013-09-18/774447.html
+electric_car_subsidy_most,CN,2014-01-01,,,60000,54000,54000 CNY,euros per car,by decision,2013-09-13,"CN-reform.csv, 2014-02-08",CN-2013-09-subsidy-for-electric-cars,checked,https://www.ndrc.gov.cn/fggz/cyfz/zcyfz/201309/t20130925_1149733.html
+electric_car_subsidy_most,CN,2014-01-01,,,,57000,57000 CNY,euros per car,,2014-02-08,,,checked,https://www.chinanews.com/ny/2014/02-12/5826150.shtml
+electric_car_subsidy_most,CN,2015-01-01,,,54000,48000,48000 CNY,euros per car,by decision,2013-09-13,"CN-reform.csv, 2014-02-08",CN-2013-09-subsidy-for-electric-cars,checked,https://www.ndrc.gov.cn/fggz/cyfz/zcyfz/201309/t20130925_1149733.html
+electric_car_subsidy_most,CN,2015-01-01,,,,54000,54000 CNY,euros per car,,2014-02-08,,,checked,https://www.chinanews.com/ny/2014/02-12/5826150.shtml
+electric_car_subsidy_most,CN,2016-01-01,,,48000,0,0 CNY,euros per car,by decision,2013-09-13,"CN-reform.csv, 2015-04",CN-2013-09-subsidy-for-electric-cars,checked,https://www.ndrc.gov.cn/fggz/cyfz/zcyfz/201309/t20130925_1149733.html
+electric_car_subsidy_most,CN,2016-01-01,,,,55000,55000 CNY,euros per car,,2015-04,,,checked,https://www.autohome.com.cn/news/201504/871108.html
+electric_car_subsidy_most,CN,2017-01-01,,,,44000,44000 CNY,euros per car,,2015-04,,,checked,https://www.autohome.com.cn/news/201504/871108.html
+electric_car_subsidy_most,CN,2018-02-12,,2018-06-11,,30800,30800 CNY,euros per car,,2018-02-12,,,checked,https://www.nbd.com.cn/articles/2018-02-13/1192569.html
+electric_car_subsidy_most,CN,2018-06-12,,,,50000,50000 CNY,euros per car,,2018-02-12,,,checked,https://www.autohome.com.cn/news/201903/932116.html
+electric_car_subsidy_most,CN,2019-01-01,,,,33000,33000 CNY,euros per car,,2015-04,"CN-reform.csv, 2018-02-12",,checked,https://www.autohome.com.cn/news/201504/871108.html
+electric_car_subsidy_most,CN,2019-01-01,,,,50000,50000 CNY,euros per car,,2018-02-12,,,checked,https://www.autohome.com.cn/news/201903/932116.html
+electric_car_subsidy_most,CN,2019-03-26,,2019-06-25,,30000,30000 CNY,euros per car,,2019-03-26,,,checked,https://www.gov.cn/zhengce/zhengceku/2019-10/14/content_5439544.htm
+electric_car_subsidy_most,CN,2019-06-26,,,,25000,25000 CNY,euros per car,,2019-03-26,,,checked,https://www.autohome.com.cn/news/201903/932116.html
+electric_car_subsidy_most,CN,2020-04-23,,,,22500,22500 CNY,euros per car,,2020-04-23,,,checked,https://www.beijing.gov.cn/zhengce/zhengcefagui/202004/W020200424330001256938.pdf
+electric_car_subsidy_most,CN,2021-01-01,,,,0,0 CNY,euros per car,,2015-04,"CN-reform.csv, 2020-04-23",,checked,https://www.gov.cn/zhengce/2020-04/23/content_5505506.htm
+electric_car_subsidy_most,CN,2021-01-01,,,,18000,18000 CNY,euros per car,,2020-04-23,,,checked,https://www.gov.cn/zhengce/2020-12/31/content_5575908.htm
+electric_car_subsidy_most,CN,2022-01-01,,2022-12-31,,12600,12600 CNY,euros per car,,2020-04-23,,,checked,https://www.gov.cn/zhengce/zhengceku/2021-12/31/content_5665857.htm
+electric_car_subsidy_most,CN,2023-01-01,,,,0,0 CNY,euros per car,,2020-04-23,,,checked,https://www.gov.cn/zhengce/zhengceku/2021-12/31/content_5665857.htm
 electric_car_tax_credit_most,US,2009-01-01,,,,7500,7500 USD,euros per car,,2008-10-03,,,checked,https://www.govinfo.gov/content/pkg/PLAW-110publ343/html/PLAW-110publ343.htm
 electric_car_tax_credit_most,US,2010-01-01,,,,7500,7500 USD,euros per car,,2009-02-13,,,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ5/html/PLAW-111publ5.htm
 electric_car_tax_credit_most,US,2025-10-01,,,,0,,euros per car,,2025-07-03,,,checked,https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm
@@ -367,6 +653,7 @@ electricity_tax,DE,2000-01-01,,,10.23,12.78,25 DM,euros per megawatt hour,by dec
 electricity_tax,DE,2001-01-01,,,12.78,15.34,30 DM,euros per megawatt hour,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 electricity_tax,DE,2002-01-01,,,15.34,17.90,,euros per megawatt hour,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf
 electricity_tax,DE,2003-01-01,,,17.90,20.50,,euros per megawatt hour,by decision,1999-11-11,,DE-1999-11-energy-tax-steps-to-2003,checked,https://dserver.bundestag.de/btd/14/020/1402027.pdf
+emissions_trading_power,CN,2021-01-01,2021-07-16,,0,1,,yes or no,,2020-12-31,,CN-2020-12-trading-of-co2-permits,checked,https://www.gov.cn/guowuyuan/2021-07/16/content_5625574.htm
 employer_fine_undocumented_worker,US,1987-06-01,1988-06-01,,0,2000,2000 USD,euros per worker,not at all,1986-10-17,,US-1986-10-immigration-reform,checked,https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3445.pdf
 employer_levy_without_health_cover,US-MA,2006-10-01,,,0,295,295 USD,euros a year,not given,2006-04-12,,US-2006-04-massachusetts-health-insurance-duty,checked,https://www.mass.gov/doc/20060612-alldoc/download
 estate_free_amount,US,1982-01-01,,,175625,225000,225000 USD,euros,by decision,1981-08-04,,US-1981-08-tax-cut-law,checked,https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg172.pdf
@@ -450,7 +737,34 @@ eu_structural_deficit_limit,EURO,2013-01-01,2014-01-01,,none,0.005,,share,,2012-
 eu_yearly_deficit_cut,EURO,2005-07-27,,,none,0.005,,share,,2005-06-27,,EU-2005-06-stability-pact-reform,checked,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32005R1055
 eviction_payment_months,US-OR,2019-03-30,,,0,1,,months,,2019-02-26,,US-2019-02-oregon-rent-rise-limit,checked,https://inns.innsofcourt.org/media/193355/2020.02.20_ors_90.427_323_strikethrough_and_additions.pdf
 eviction_without_reason_allowed,US-OR,2019-03-30,,,1,0,,yes or no,,2019-02-26,,US-2019-02-oregon-rent-rise-limit,checked,https://inns.innsofcourt.org/media/193355/2020.02.20_ors_90.427_323_strikethrough_and_additions.pdf
+export_licence_needed,CN,2025-04-04,,,0,1,,yes or no,,2025-04-04,,CN-2025-04-export-licences-for-rare-earths,checked,https://www.tid.gov.hk/en/tradecircular/files/2025/ci2025318a.pdf
+extra_tariff_on_us_goods,CN,2025-04-10,2025-05-14,,0,0.34,,share,,2025-04-04,"CN-reform.csv, 2025-04-09",CN-2025-04-tariffs-on-all-us-goods,checked,https://gss.mof.gov.cn/gzdt/zhengcefabu/202504/t20250404_3961451.htm
+extra_tariff_on_us_goods,CN,2025-04-10,,,,0.84,,share,,2025-04-09,,,checked,https://gss.mof.gov.cn/gzdt/zhengcefabu/202504/t20250409_3961684.htm
+extra_tariff_on_us_goods,CN,2025-04-12,,,,1.25,,share,,2025-04-11,,,checked,https://www.tid.gov.hk/en/tradecircular/files/2025/ci2025349a.pdf
+extra_tariff_on_us_goods,CN,2025-05-14,,2025-08-11,,0.10,,share,,2025-05-13,,,checked,https://www.tid.gov.hk/en/tradecircular/files/2025/ci2025419a.pdf
+extra_tariff_on_us_goods,CN,2025-08-12,,,,0.34,,share,,2025-05-13,"CN-reform.csv, 2025-08-12",,checked,https://www.tid.gov.hk/en/tradecircular/files/2025/ci2025419a.pdf
+extra_tariff_on_us_goods,CN,2025-08-12,,2025-11-09,,0.10,,share,,2025-08-12,,,checked,https://www.tid.gov.hk/en/tradecircular/files/2025/ci6982025a.pdf
+extra_tariff_on_us_goods,CN,2025-11-10,,,,0.34,,share,,2025-08-12,"CN-reform.csv, 2025-11-05",,checked,https://www.tid.gov.hk/en/tradecircular/files/2025/ci6982025a.pdf
+extra_tariff_on_us_goods,CN,2025-11-10,,2026-11-09,,0.10,,share,,2025-11-05,,,checked,https://gss.mof.gov.cn/gzdt/zhengcefabu/202511/t20251105_3975756.htm
+extra_tariff_on_us_goods,CN,2026-11-10,,,,0.34,,share,,2025-11-05,"CN-reform.csv, 2026-11-09",,checked,https://gss.mof.gov.cn/gzdt/zhengcefabu/202511/t20251105_3975756.htm
+extra_tariff_on_us_goods,CN,2026-11-10,,2027-01-09,,0.10,,share,,2026-11-09,,,checked,https://m.gmw.cn/2026-11/09/content_1304584098.htm
+extra_tariff_on_us_goods,CN,2027-01-10,,,,0.34,,share,,2026-11-09,,,checked,https://m.gmw.cn/2026-11/09/content_1304584098.htm
+extra_tariff_on_us_goods_list_1,CN,2018-07-06,,,0,0.25,,share,,2018-06-16,,CN-2018-06-tariffs-on-us-goods,checked,https://gss.mof.gov.cn/gzdt/zhengcefabu/201806/t20180616_2930325.htm
+extra_tariff_on_us_goods_list_3,CN,2018-09-24,,,,0.10,,share,,2018-09-18,,,checked,https://www.chinanews.com/gn/2018/09-18/8630739.shtml
+extra_tariff_on_us_goods_list_3,CN,2019-06-01,,,,0.25,,share,,2019-05-13,,,checked,https://news.sina.cn/gn/2019-05-13/detail-ihvhiews1629765.d.html
 family_reunion_subsidiary,DE,2016-03-17,,2018-03-16,1,0,,yes or no,,2016-02-25,,DE-2016-02-asylum-package-2,checked,https://dserver.bundestag.de/btd/18/075/1807538.pdf
+farm_land_lease_years,CN,1984-01-01,,,,15,,years,,1984-01-01,,,checked,https://www.fao.org/4/y5026e/y5026e06.htm
+farm_land_lease_years,CN,1993,,,,30,,years,,1993,,,checked,https://www.fao.org/4/y5026e/y5026e06.htm
+farm_land_lease_years,CN,1999-01-01,,,,30,,years,,1998-08-29,,,checked,https://zh.wikisource.org/zh/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9C%9F%E5%9C%B0%E7%AE%A1%E7%90%86%E6%B3%95_(2004%E5%B9%B4)
+farm_land_lease_years,CN,2003-03-01,,,,30,,years,,2002-08-29,,,checked,https://faolex.fao.org/docs/pdf/chn82614C.pdf
+farm_land_run_by_families,CN,1982-01-01,,,0,1,,yes or no,,1982-01-01,,CN-1982-01-family-farming,checked,https://www.12371.cn/2021/10/29/ARTI1635473162628939.shtml
+farm_price_above_quota_extra,CN,1979,,,0.30,0.50,,share,,1978-12-22,,CN-1978-12-higher-grain-prices,checked,https://cpc.people.com.cn/GB/64162/64168/64563/65371/4441902.html
+farm_price_state_rise,CN,1979,,1979-12-31,0,0.20,,share,,1978-12-22,,CN-1978-12-higher-grain-prices,checked,https://cpc.people.com.cn/GB/64162/64168/64563/65371/4441902.html
+farm_tax,CN,1958-06-03,,,,1,,yes or no,,1958-06-03,,,checked,https://zh.wikisource.org/wiki/全国人民代表大会常务委员会关于废止《中华人民共和国农业税条例》的决定
+farm_tax,CN,2006-01-01,,,1,0,,yes or no,,2005-12-29,,CN-2005-12-end-of-farm-tax,checked,https://zh.wikisource.org/wiki/全国人民代表大会常务委员会关于废止《中华人民共和国农业税条例》的决定
+farm_tax,CN,2009,,,,0,,yes or no,,2004-03-05,,,checked,https://www.gov.cn/gongbao/content/2004/content_62715.htm
+farm_tax,CN-CN07,2004,,,,0,,yes or no,,2004,,,checked,https://www.12371.cn/2021/06/15/VIDE1623760560805985.shtml
+farm_tax,CN-CN08,2004,,,,0,,yes or no,,2004,,,checked,https://www.12371.cn/2021/06/15/VIDE1623760560805985.shtml
 federal_law_in_east,DE-EAST,1990-10-03,,,0,1,,yes or no,,1990-09-20,,DE-1990-09-unification-treaty,checked,https://dserver.bundestag.de/btd/11/077/1107760.pdf
 federal_net_borrowing,DE,2020,,2020-12-31,0,155.987,,billion euros,not at all,2020-03-25,,DE-2020-03-pandemic-budget-and-rescue-fund,checked,https://dserver.bundestag.de/btd/19/181/1918100.pdf
 federal_spending_limit,US,2011-10-01,,2021-09-30,none,1043,1043 USD,billion euros,by decision,2011-08-02,,US-2011-08-budget-control-law,checked,https://www.govinfo.gov/content/pkg/PLAW-112publ25/html/PLAW-112publ25.htm
@@ -463,21 +777,42 @@ federal_spending_limit,US,2017-10-01,,2021-09-30,1131,1156,1156 USD,billion euro
 federal_spending_limit,US,2018-10-01,,2021-09-30,1156,1182,1182 USD,billion euros,by decision,2011-08-02,,US-2011-08-budget-control-law,checked,https://www.govinfo.gov/content/pkg/PLAW-112publ25/html/PLAW-112publ25.htm
 federal_spending_limit,US,2019-10-01,,2021-09-30,1182,1208,1208 USD,billion euros,by decision,2011-08-02,,US-2011-08-budget-control-law,checked,https://www.govinfo.gov/content/pkg/PLAW-112publ25/html/PLAW-112publ25.htm
 federal_spending_limit,US,2020-10-01,,2021-09-30,1208,1234,1234 USD,billion euros,by decision,2011-08-02,,US-2011-08-budget-control-law,checked,https://www.govinfo.gov/content/pkg/PLAW-112publ25/html/PLAW-112publ25.htm
+fine_dust_cut_target,CN-CN01,2013-09-10,2017-12-31,2017-12-31,none,0.25,,share,,2013-09-10,,CN-2013-09-plan-against-air-pollution,checked,https://www.gov.cn/gongbao/content/2013/content_2496394.htm
+fine_dust_cut_target,CN-CN02,2013-09-10,2017-12-31,2017-12-31,none,0.25,,share,,2013-09-10,,CN-2013-09-plan-against-air-pollution,checked,https://www.gov.cn/gongbao/content/2013/content_2496394.htm
+fine_dust_cut_target,CN-CN03,2013-09-10,2017-12-31,2017-12-31,none,0.25,,share,,2013-09-10,,CN-2013-09-plan-against-air-pollution,checked,https://www.gov.cn/gongbao/content/2013/content_2496394.htm
+fine_dust_cut_target,CN-CN09,2013-09-10,2017-12-31,2017-12-31,none,0.20,,share,,2013-09-10,,CN-2013-09-plan-against-air-pollution,checked,https://www.gov.cn/gongbao/content/2013/content_2496394.htm
+fine_for_extra_children,CN,2021-08-20,,,1,0,,yes or no,,2021-08-20,,CN-2021-08-three-children,checked,https://www.gov.cn/xinwen/2021-08/20/content_5632426.htm
+fixed_term_contracts_most,CN,2008-01-01,,,none,2,,contracts,,2007-06-29,,CN-2007-06-labour-contract-law,checked,https://www.gov.cn/gongbao/content/2007/content_711013.htm
 food_aid_months_without_work,US,1996-08-22,1996-11-22,,none,3,,months,,1996-08-01,,US-1996-08-welfare-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-104publ193/html/PLAW-104publ193.htm
 free_movement_new_members,DE,2004-05-01,,,none,0,,yes or no,,2004-03-11,,DE-2004-03-eu-enlargement-work-limits,checked,https://dserver.bundestag.de/btd/15/023/1502378.pdf
 free_movement_new_members,DE,2011-05-01,,,0,1,,yes or no,,2004-03-11,,DE-2004-03-eu-enlargement-work-limits,checked,https://www.bundestag.de/resource/blob/710928/28f56b6bb65e1542bb424bc118aca74b/WD-6-065-20-pdf-data.pdf
 free_trade_agreement,MX,1994-01-01,2008-01-01,,0,1,,yes or no,,1993-11-20,,US-1993-11-north-american-free-trade,checked,https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg2057.pdf
 gas_from_russia,DE,2022-06,2022-09,,1,0,,share of normal deliveries,,,,RU-2022-06-gas-stop,checked,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2023/20230106_RueckblickGasversorgung.html
 gas_price_cap,DE,2023-01-01,,2023-12-31,none,120,,euros per megawatt hour,not at all,2022-12-15,,DE-2022-12-energy-price-caps,checked,https://dserver.bundestag.de/btd/20/046/2004683.pdf
+health_account_share_of_employer_part,CN,1999-01-01,1999-12-31,,none,0.30,,share,,1998-12-14,,CN-1998-12-health-insurance-for-workers,checked,https://zh.wikisource.org/wiki/国务院关于建立城镇职工基本医疗保险制度的决定
+health_account_share_of_employer_part,CN,2021-04-22,,,,0,,share,,2021-04-13,,,checked,https://www.gov.cn/zhengce/content/2021-04/22/content_5601280.htm
+health_care_plan_public_money,CN,2009-04-07,,2011-12-31,0,850,850 CNY,billion euros,not at all,2009-03-17,,CN-2009-03-health-reform,checked,https://www.gov.cn/zwgk/2009-04/07/content_1279256.htm
 health_contribution_rate,DE,2009-01-01,,,,0.155,,share,,2008-10-29,,,checked,https://www.bundestag.de/resource/blob/410432/776e034829f01455af21ad74a9507229/WD-9-072-14-pdf.pdf
 health_contribution_rate,DE,2009-07-01,,,0.155,0.149,,share,,2009-02-13,,DE-2009-02-second-stimulus-package,checked,https://www.bundestag.de/resource/blob/410432/776e034829f01455af21ad74a9507229/WD-9-072-14-pdf.pdf
 health_contribution_rate,DE,2009-07-01,,,,0.149,,share,,2009-02-13,,,checked,https://www.bundestag.de/resource/blob/410432/776e034829f01455af21ad74a9507229/WD-9-072-14-pdf.pdf
 health_contribution_rate,DE,2011-01-01,,,,0.155,,share,,,,,checked,https://www.bundestag.de/resource/blob/410432/776e034829f01455af21ad74a9507229/WD-9-072-14-pdf.pdf
 health_contribution_rate,DE,2015-01-01,,,,0.146,,share,,,,,checked,https://www.bundestag.de/resource/blob/410432/776e034829f01455af21ad74a9507229/WD-9-072-14-pdf.pdf
+health_contribution_rate_employee,CN,1999-01-01,1999-12-31,,none,0.02,,share,,1998-12-14,,CN-1998-12-health-insurance-for-workers,checked,https://zh.wikisource.org/wiki/国务院关于建立城镇职工基本医疗保险制度的决定
+health_contribution_rate_employer,CN,1999-01-01,1999-12-31,,none,0.06,,share,,1998-12-14,,CN-1998-12-health-insurance-for-workers,checked,https://zh.wikisource.org/wiki/国务院关于建立城镇职工基本医疗保险制度的决定
 health_insurance_children_income_limit,US-MA,2006-07-01,,,2.0,3.0,,share,,2006-04-12,,US-2006-04-massachusetts-health-insurance-duty,checked,https://www.everycrsreport.com/files/20060526_RS22447_a0215eefa0880cb6016b89e63d15be9f691bd053.pdf
 health_insurance_duty,DE,2007-04-01,2009-01-01,,0,1,,yes or no,,2007-02-02,,DE-2007-02-health-fund,checked,https://dserver.bundestag.de/btd/16/042/1604200.pdf
 health_insurance_duty,US,2014-01-01,,,0,1,,yes or no,,2010-03-25,,US-2010-03-health-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ148/html/PLAW-111publ148.htm
 health_insurance_duty,US-MA,2007-07-01,,,0,1,,yes or no,,2006-04-12,,US-2006-04-massachusetts-health-insurance-duty,checked,https://www.mass.gov/doc/20060612-alldoc/download
+health_insurance_own_payment_person,CN,2015-01-01,,,,120,120 CNY,euros a year,,2015-02,,,checked,https://www.nbd.com.cn/articles/2016-06-20/1014242.html
+health_insurance_own_payment_person,CN,2016-01-01,,,,150,150 CNY,euros a year,,2016-05,,,checked,https://www.nbd.com.cn/articles/2016-06-20/1014242.html
+health_insurance_own_payment_person,CN,2017-01-01,,,,180,180 CNY,euros a year,,2017-05-01,,,checked,https://www.rmzxw.com.cn/c/2017-05-01/1511397.shtml
+health_insurance_own_payment_person,CN,2018-01-01,,,,220,220 CNY,euros a year,,2018-07-26,,,checked,https://language.chinadaily.com.cn/a/201807/26/WS5b593ec3a31031a351e90507.html
+health_insurance_own_payment_person,CN,2019-01-01,,,,250,250 CNY,euros a year,,2019-05-13,,,checked,https://file.henan.gov.cn/4500000054/2019-09-24/1569291649740igVXCLHR.pdf
+health_insurance_own_payment_person,CN,2020-01-01,,,,280,280 CNY,euros a year,,2020-06-10,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c100013/c5194930/content.html
+health_insurance_own_payment_person,CN,2021-01-01,,,,320,320 CNY,euros a year,,2021-05-27,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c100013/c5194976/content.html
+health_insurance_own_payment_person,CN,2022-01-01,,,,350,350 CNY,euros a year,,2022-07-08,,,checked,https://www.gov.cn/zhengce/2022-07/13/content_5700784.htm
+health_insurance_own_payment_person,CN,2023-01-01,,,,380,380 CNY,euros a year,,2023-07-26,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c100013/c5210375/content.html
+health_insurance_own_payment_person,CN,2024-01-01,,,,400,400 CNY,euros a year,,2024-08-19,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c100013/c5234043/content.html
 health_insurance_penalty_flat,US,2014-01-01,,,none,95,95 USD,euros a year,by decision,2010-03-25,,US-2010-03-health-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ148/html/PLAW-111publ148.htm
 health_insurance_penalty_flat,US,2015-01-01,,,none,325,325 USD,euros a year,by decision,2010-03-25,,US-2010-03-health-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ152/html/PLAW-111publ152.htm
 health_insurance_penalty_flat,US,2016-01-01,,,none,695,695 USD,euros a year,with prices,2010-03-25,,US-2010-03-health-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ152/html/PLAW-111publ152.htm
@@ -495,6 +830,24 @@ health_insurance_state_share_poor_new_group,US,2017-01-01,,,none,0.95,,share,,20
 health_insurance_state_share_poor_new_group,US,2018-01-01,,,none,0.94,,share,,2010-03-25,,US-2010-03-health-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ152/html/PLAW-111publ152.htm
 health_insurance_state_share_poor_new_group,US,2019-01-01,,,none,0.93,,share,,2010-03-25,,US-2010-03-health-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ152/html/PLAW-111publ152.htm
 health_insurance_state_share_poor_new_group,US,2020-01-01,,,none,0.9,,share,,2010-03-25,,US-2010-03-health-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ152/html/PLAW-111publ152.htm
+health_insurance_state_subsidy_person,CN,2008-01-01,,,,80,80 CNY,euros a year,,2008-01-01,,,checked,https://finance.sina.cn/china/gncj/2017-03-07/detail-ifycaafm5453571.d.html
+health_insurance_state_subsidy_person,CN,2010-01-01,,,80,120,120 CNY,euros a year,not given,2009-03-17,,CN-2009-03-health-reform,checked,https://www.gov.cn/zwgk/2009-04/07/content_1279256.htm
+health_insurance_state_subsidy_person,CN,2011-01-01,,,,200,200 CNY,euros a year,,2011-02-13,,,checked,https://www.gov.cn/gongbao/content/2011/content_1808596.htm
+health_insurance_state_subsidy_person,CN,2012-01-01,,,,240,240 CNY,euros a year,,2012-01-01,,,checked,https://www.chinanews.com/cj/2013/09-11/5274682.shtml
+health_insurance_state_subsidy_person,CN,2013-01-01,,,,280,280 CNY,euros a year,,2013-09-11,,,checked,https://www.chinanews.com/cj/2013/09-11/5274682.shtml
+health_insurance_state_subsidy_person,CN,2014-01-01,,,,320,320 CNY,euros a year,,2014-05-28,,,checked,https://www.rmzxw.com.cn/sy/yw/2014/05/28/331673.shtml
+health_insurance_state_subsidy_person,CN,2015-01-01,,,,380,380 CNY,euros a year,,2015-02,,,checked,https://rst.guizhou.gov.cn/zwgk/jdhy/zcwj/201711/t20171118_63492604.html
+health_insurance_state_subsidy_person,CN,2016-01-01,,,,420,420 CNY,euros a year,,2016-05,,,checked,https://www.nbd.com.cn/articles/2016-06-20/1014242.html
+health_insurance_state_subsidy_person,CN,2017-01-01,,,,450,450 CNY,euros a year,,2017-05-01,,,checked,https://www.rmzxw.com.cn/c/2017-05-01/1511397.shtml
+health_insurance_state_subsidy_person,CN,2018-01-01,,,,490,490 CNY,euros a year,,2018-07-26,,,checked,https://language.chinadaily.com.cn/a/201807/26/WS5b593ec3a31031a351e90507.html
+health_insurance_state_subsidy_person,CN,2019-01-01,,,,520,520 CNY,euros a year,,2019-05-13,,,checked,https://file.henan.gov.cn/4500000054/2019-09-24/1569291649740igVXCLHR.pdf
+health_insurance_state_subsidy_person,CN,2020-01-01,,,,550,550 CNY,euros a year,,2020-06-10,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c100013/c5194930/content.html
+health_insurance_state_subsidy_person,CN,2021-01-01,,,,580,580 CNY,euros a year,,2021-05-27,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c100013/c5194976/content.html
+health_insurance_state_subsidy_person,CN,2022-01-01,,,,610,610 CNY,euros a year,,2022-07-08,,,checked,https://www.gov.cn/zhengce/2022-07/13/content_5700784.htm
+health_insurance_state_subsidy_person,CN,2023-01-01,,,,640,640 CNY,euros a year,,2023-07-26,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c100013/c5210375/content.html
+health_insurance_state_subsidy_person,CN,2024-01-01,,,,670,670 CNY,euros a year,,2024-08-19,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c100013/c5234043/content.html
+health_insurance_state_subsidy_person,CN,2025-01-01,,,,700,700 CNY,euros a year,,2025-03-05,,,checked,https://www.yicai.com/news/102860390.html
+health_insurance_state_subsidy_person,CN,2026-01-01,,,,724,724 CNY,euros a year,,2026-03-05,,,checked,https://www.stdaily.com/web/gdxw/2026-03/14/content_485662.html
 health_insurance_tax_subsidy,DE,2004-01-01,,,none,1.0,,billion euros a year,by decision,2003-09-26,,DE-2003-09-health-reform,checked,https://dserver.bundestag.de/btd/15/015/1501525.pdf
 health_insurance_tax_subsidy,DE,2005-01-01,,,1.0,2.5,,billion euros a year,by decision,2003-09-26,,DE-2003-09-health-reform,checked,https://dserver.bundestag.de/btd/15/015/1501525.pdf
 health_insurance_tax_subsidy,DE,2006-01-01,,,2.5,4.2,,billion euros a year,by decision,2003-09-26,,DE-2003-09-health-reform,checked,https://dserver.bundestag.de/btd/15/015/1501525.pdf
@@ -507,6 +860,7 @@ health_insurance_tax_subsidy,DE,2010-01-01,,,7.2,11.8,,billion euros a year,by d
 health_insurance_tax_subsidy,DE,2011-01-01,2012,,11.8,14.0,,billion euros a year,by decision,2009-02-13,,DE-2009-02-second-stimulus-package,checked,https://dserver.bundestag.de/btd/16/117/1611740.pdf
 health_insurance_tax_subsidy,DE,2027-01-01,,,14.5,13.15,,billion euros a year,by decision,2026-07-10,,DE-2026-07-health-contributions-law,checked,https://dserver.bundestag.de/brd/2026/0411-26.pdf
 health_insurance_tax_subsidy,DE,2028-01-01,,,13.15,12.95,,billion euros a year,by decision,2026-07-10,,DE-2026-07-health-contributions-law,checked,https://dserver.bundestag.de/brd/2026/0411-26.pdf
+health_pass_needed,CN,2022-12-07,,,1,0,,yes or no,,2022-12-07,,CN-2022-12-end-of-strict-covid-rules,checked,https://www.gov.cn/xinwen/2022-12/07/content_5730443.htm
 health_premium_help_income_limit,US,2014-01-01,,,none,4,,share,,2010-03-25,,US-2010-03-health-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ148/html/PLAW-111publ148.htm
 health_premium_help_income_limit,US,2021-01-01,,2022-12-31,,none,,share,,2021-03-11,,,checked,https://www.govinfo.gov/content/pkg/PLAW-117publ2/html/PLAW-117publ2.htm
 health_premium_help_income_limit,US,2023-01-01,,2025-12-31,,none,,share,,2022-08-16,,,checked,https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm
@@ -540,6 +894,12 @@ highest_rate_from,DE,2019-01-01,,,,265326,,euros a year,,,,,checked,https://www.
 highest_rate_from,DE,2020-01-01,,,,270500,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 highest_rate_from,DE,2021-01-01,,,,274612,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 highest_rate_from,DE,2022-01-01,,,,277825,,euros a year,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
+home_down_payment_first,CN,2023-08-31,,,,0.20,,share,,2023-08-31,,,checked,https://www.news.cn/2023-08/31/c_1129838653.htm
+home_down_payment_first,CN,2024-05-17,,,,0.15,,share,,2024-05-17,,,checked,https://www.cs.com.cn/xwzx/hg/202405/t20240517_6410544.html
+home_down_payment_second,CN,2023-08-31,,,,0.30,,share,,2023-08-31,,,checked,https://www.news.cn/2023-08/31/c_1129838653.htm
+home_down_payment_second,CN,2024-05-17,,,,0.25,,share,,2024-05-17,,,checked,https://www.cs.com.cn/xwzx/hg/202405/t20240517_6410544.html
+home_down_payment_second,CN,2024-09-24,,,0.25,0.15,,share,,2024-09-24,,CN-2024-09-package-for-banks-and-homes,checked,https://www.thepaper.cn/newsDetail_forward_28913300
+home_land_right_renews_itself,CN,2007-10-01,,,0,1,,yes or no,,2007-03-16,,CN-2007-03-property-law,checked,https://zh.wikisource.org/zh-hans/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%89%A9%E6%9D%83%E6%B3%95
 home_owner_subsidy,DE,1996-01-01,,,none,2556.46,5000 DM,euros a year,not at all,1995-10-27,,DE-1995-10-home-owner-subsidy,checked,https://dserver.bundestag.de/btd/13/027/1302784.pdf
 home_owner_subsidy,DE,2004-01-01,,,2556,1250,,euros a year,not at all,2003-12-19,,DE-2003-12-tax-cut-brought-forward,checked,https://dserver.bundestag.de/btd/15/022/1502261.pdf
 home_owner_subsidy,DE,2004-01-01,,,,1250,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/eigzulg/BJNR178310995.html
@@ -552,16 +912,37 @@ home_owner_subsidy_used,DE,1996-01-01,,,none,1278.23,2500 DM,euros a year,not at
 home_owner_subsidy_used,DE,2004-01-01,,,1278,1250,,euros a year,not at all,2003-12-19,,DE-2003-12-tax-cut-brought-forward,checked,https://dserver.bundestag.de/btd/15/022/1502261.pdf
 home_owner_subsidy_used,DE,2004-01-01,,,,1250,,euros a year,,,,,checked,https://www.gesetze-im-internet.de/eigzulg/BJNR178310995.html
 home_owner_subsidy_used,DE,2006-01-01,,,1250,none,,euros a year,not at all,2005-12-15,,DE-2005-12-end-of-home-owner-subsidy,checked,https://dserver.bundestag.de/btd/16/001/1600108.pdf
+home_purchase_insurance_years,CN-CN01,2011-02-17,,,none,5,,years,,2011-02-15,,CN-2011-02-limits-on-buying-homes,checked,https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_57060.html
+home_purchase_insurance_years,CN-CN01,2024-10-01,,,,3,,years,,2024-09-30,,,checked,https://www.peopleapp.com/column/30046804354-500005803413
+home_purchase_insurance_years,CN-CN01,2025-12-24,,,,2,,years,,2025-12-24,,,checked,https://www.news.cn/local/20251224/8974014e23be44b6bc74783f90ff5f17/c.html
+home_purchase_insurance_years,CN-CN01,2026-08-08,,,,1,,years,,2026-08-07,,,checked,https://m.gmw.cn/2026-08/08/content_1304544939.htm
+home_purchases_per_household,CN-CN01,2010-05-01,,,none,1,,homes,,2010-04-30,,CN-2010-04-beijing-one-more-home-per-family,checked,https://www.beijing.gov.cn/zhengce/zfwj/zfwj/szfwj/201905/t20190523_72619.html
+home_purchases_per_household,CN-CN01,2011-02-17,,,1,none,,homes,,2011-02-15,,CN-2011-02-limits-on-buying-homes,checked,https://news.sina.com.cn/c/2011-02-17/072321967950.shtml
+home_tax_rate_year,CN-CN09,2011-01-28,,,none,0.004 to 0.006,,share,,2011-01-27,,CN-2011-01-home-tax-trial,checked,https://www.shanghai.gov.cn/cmsres/2a/2ac1489f3b66468bbee4de592cd62bae/266ea93b9274d92f945e7af5149ca536.pdf
+home_tax_rate_year,CN-CN22,2011-01-28,,,none,0.005 to 0.012,,share,,2011-01-27,,CN-2011-01-home-tax-trial,checked,https://www.fadada.com/article/Basics-017658
+home_tax_rate_year,CN-CN22,2024-01-01,,,,0.005,,share,,2024-01-21,,,checked,https://www.cls.cn/detail/1578878
+homes_allotted_by_employers,CN,1998-07,,,1,0,,yes or no,,1998-07-03,,CN-1998-07-end-of-homes-from-employers,checked,https://www.gov.cn/gongbao/shuju/1998/gwyb199817.pdf
+homes_per_household,CN-CN01,2011-02-17,,,none,2,,homes,,2011-02-15,,CN-2011-02-limits-on-buying-homes,checked,https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_57060.html
+homes_per_household_from_elsewhere,CN-CN01,2011-02-17,,,none,1,,homes,,2011-02-15,,CN-2011-02-limits-on-buying-homes,checked,https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_57060.html
+housing_fund_rate_employee,CN,1994-07-18,,,,0.05,,share,,1994-07-18,,,checked,https://zh.wikisource.org/wiki/国务院关于深化城镇住房制度改革的决定
+housing_fund_rate_employer,CN,1994-07-18,,,,0.05,,share,,1994-07-18,,,checked,https://zh.wikisource.org/wiki/国务院关于深化城镇住房制度改革的决定
 immigration_limit_other_continents,US,1968-07-01,,,158561,170000,,people a year,,1965-09-30,,US-1965-09-immigration-law,checked,https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg911.pdf
 immigration_limit_same_continent,US,1968-07-01,,,none,120000,,people a year,,1965-09-30,,US-1965-09-immigration-law,checked,https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg911.pdf
 immigration_quota_by_origin,US,1968-07-01,,,1,0,,yes or no,,1965-09-30,,US-1965-09-immigration-law,checked,https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg911.pdf
 import_tariff_bound_farm,CN,2001-12-11,2010,,none,0.15,,share,,2001-11-10,,world-2001-11-china-joins-wto,checked,https://www.wto.org/english/news_e/pres01_e/pr243_e.htm
 import_tariff_bound_industry,CN,2001-12-11,2010,,none,0.089,,share,,2001-11-10,,world-2001-11-china-joins-wto,checked,https://www.wto.org/english/news_e/pres01_e/pr243_e.htm
 income_tax_brackets_follow_prices,US,1985-01-01,,,0,1,,yes or no,,1981-08-04,,US-1981-08-tax-cut-law,checked,https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg172.pdf
+income_tax_burden_limit_sought_workers,CN-CN21,2020-01-01,,2024-12-31,none,0.15,,share,,2020-06-01,,CN-2020-06-hainan-free-trade-port,checked,https://www.gov.cn/zhengce/zhengceku/2020-06/30/content_5522950.htm
+income_tax_burden_limit_sought_workers,CN-CN21,2025-01-01,,2027-12-31,,0.15,,share,,2025-01,,,checked,https://assets.kpmg.com/content/dam/kpmg/cn/pdf/zh/2025/08/china-tax-alert-8.pdf
 income_tax_free_amount_couple_region,US-KS,2013-01-01,,,6000,9000,9000 USD,euros a year,not at all,2012-05-09,"US-states.csv, 2013-06-01",US-2012-05-kansas-income-tax-cut,checked,https://www.kslegislature.gov/li_2012/b2011_12/measures/documents/summary_hb_2117_2012.pdf
 income_tax_free_amount_couple_region,US-KS,2013-01-01,,,,7500,7500 USD,euros a year,,2013-06-01,,,checked,https://www.kslegislature.gov/li_2014/b2013_14/measures/documents/summary_hb_2059_2013.pdf
 income_tax_free_amount_couple_region,US-KS,2021-01-01,,,,8000,8000 USD,euros a year,,2021-05-03,,,checked,https://www.kslegislature.gov/li_2022/b2021_22/measures/documents/summary_sb_50_2021.pdf
 income_tax_free_amount_couple_region,US-KS,2024-01-01,,,,8240,8240 USD,euros a year,,2024-06-18,,,checked,https://www.ksrevenue.gov/pdf/ip24.pdf
+income_tax_free_amount_month,CN,1994-01-01,,,,800,800 CNY,euros a month,,1993-10-31,,,checked,https://zh.wikisource.org/wiki/全国人民代表大会常务委员会关于修改《中华人民共和国个人所得税法》的决定_(1993年)
+income_tax_free_amount_month,CN,2006-01-01,,,,1600,1600 CNY,euros a month,,2005-10-27,,,checked,https://zh.wikisource.org/wiki/全国人民代表大会常务委员会关于修改《中华人民共和国个人所得税法》的决定_(2005年)
+income_tax_free_amount_month,CN,2008-03-01,,,,2000,2000 CNY,euros a month,,2007-12-29,,,checked,https://zh.wikisource.org/wiki/全国人民代表大会常务委员会关于修改《中华人民共和国个人所得税法》的决定_(2007年12月)
+income_tax_free_amount_month,CN,2011-09-01,,,2000,3500,3500 CNY,euros a month,by decision,2011-06-30,,CN-2011-06-income-tax-free-amount,checked,https://zh.wikisource.org/zh/全国人民代表大会常务委员会关于修改《中华人民共和国个人所得税法》的决定_(2011年)
+income_tax_free_amount_month,CN,2018-10-01,,,3500,5000,5000 CNY,euros a month,by decision,2018-08-31,,CN-2018-08-income-tax-reform,checked,https://zh.wikisource.org/wiki/全国人民代表大会常务委员会关于修改《中华人民共和国个人所得税法》的决定_(2018年)
 income_tax_free_amount_single,US,2018-01-01,,2025-12-31,10650,12000,12000 USD,euros a year,with prices,2017-12-20,,US-2017-12-tax-reform,checked,https://www.govinfo.gov/content/pkg/PLAW-115publ97/html/PLAW-115publ97.htm
 income_tax_free_amount_single,US,2019-01-01,,,,12200,12200 USD,euros a year,,,,,checked,https://www.irs.gov/pub/irs-drop/rp-18-57.pdf
 income_tax_free_amount_single,US,2020-01-01,,,,12400,12400 USD,euros a year,,,,,checked,https://www.irs.gov/pub/irs-drop/rp-19-44.pdf
@@ -570,6 +951,7 @@ income_tax_free_amount_single,US,2022-01-01,,,,12950,12950 USD,euros a year,,,,,
 income_tax_free_amount_single,US,2023-01-01,,,,13850,13850 USD,euros a year,,,,,checked,https://www.irs.gov/pub/irs-drop/rp-22-38.pdf
 income_tax_free_amount_single,US,2024-01-01,,,,14600,14600 USD,euros a year,,,,,checked,https://www.irs.gov/pub/irs-drop/rp-23-34.pdf
 income_tax_free_amount_single,US,2025-01-01,,,15000,15750,15750 USD,euros a year,with prices,2025-07-03,,US-2025-07-tax-and-spending-law,checked,https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm
+income_tax_lowest_rate_national,CN,2011-09-01,,,0.05,0.03,,share,,2011-06-30,,CN-2011-06-income-tax-free-amount,checked,https://www.chinanews.com.cn/cj/2011/07-01/3149367.shtml
 income_tax_lowest_rate_national,US,1982-01-01,,,0.14,0.12,,share,,1981-08-04,,US-1981-08-tax-cut-law,checked,https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg172.pdf
 income_tax_lowest_rate_national,US,1983-01-01,,,0.12,0.11,,share,,1981-08-04,,US-1981-08-tax-cut-law,checked,https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg172.pdf
 income_tax_lowest_rate_national,US,1988-01-01,,,0.11,0.15,,share,,1986-09-27,,US-1986-09-tax-reform,checked,https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg2085.pdf
@@ -610,6 +992,7 @@ income_tax_top_rate_region,US-KS,2018-01-01,,,,0.039,,share,,2013-06-01,"US-stat
 income_tax_top_rate_region,US-KS,2018-01-01,,,,0.046,,share,,2015-06-12,"US-states.csv, 2017-06-06",,checked,https://www.kslegislature.gov/li_2016/b2015_16/measures/documents/summary_hb_2109_2015.pdf
 income_tax_top_rate_region,US-KS,2018-01-01,,,,0.057,,share,,2017-06-06,,,checked,https://www.kslegislature.gov/li_2018/b2017_18/measures/documents/summary_sb_30_2017.pdf
 income_tax_top_rate_region,US-KS,2024-01-01,,,,0.0558,,share,,2024-06-18,,,checked,https://www.ksrevenue.gov/taxnotices/notice24-08.pdf
+infected_must_leave_home,CN,2022-12-07,,,1,0,,yes or no,,2022-12-07,,CN-2022-12-end-of-strict-covid-rules,checked,https://www.gov.cn/xinwen/2022-12/07/content_5730443.htm
 inheritance_allowance_child,DE,1996-01-01,,,46016.27,204516.75,400000 DM,euros,by decision,1996-12-12,,DE-1996-12-annual-tax-law-1997,checked,https://dserver.bundestag.de/btd/13/059/1305951.pdf
 inheritance_allowance_child,DE,2009-01-01,,,205000,400000,,euros,by decision,2008-11-27,,DE-2008-11-inheritance-tax-reform,checked,https://dserver.bundestag.de/brd/2008/0888-08.pdf
 inheritance_business_exempt_limit,DE,2016-07-01,,,none,26000000,,euros,by decision,2016-09-29,,DE-2016-09-inheritance-tax-on-firms,checked,https://dserver.bundestag.de/btd/18/089/1808911.pdf
@@ -626,6 +1009,12 @@ jobseeker_basic_payment_west,DE,2005-01-01,,,none,345,,euros a month,with pensio
 jobseeker_basic_payment_west,DE,2005-01-01,,,,345,,euros a month,,2003-12-19,,,checked,https://www.bundestag.de/resource/blob/487576/2c34be6f99c7781d70a56b8b826fb6f6/WD-6-135-16-pdf-data.pdf
 jobseeker_basic_payment_west,DE,2006-07-01,,,,none,,euros a month,,,,,checked,https://www.bundestag.de/resource/blob/487576/2c34be6f99c7781d70a56b8b826fb6f6/WD-6-135-16-pdf-data.pdf
 labour_market_test_skilled,DE,2020-03-01,,,1,0,,yes or no,,2019-06-07,,DE-2019-06-skilled-immigration,checked,https://dserver.bundestag.de/btd/19/082/1908285.pdf
+laid_off_basic_pay_years,CN,1998-06-09,,,none,3,,years,,1998-06-09,,CN-1998-06-basic-pay-for-laid-off-workers,checked,https://zh.wikisource.org/wiki/%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%8A%9E%E5%85%AC%E5%8E%85%E5%85%B3%E4%BA%8E%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%81%9A%E5%A5%BD%E5%9B%BD%E6%9C%89%E4%BC%81%E4%B8%9A%E4%B8%8B%E5%B2%97%E8%81%8C%E5%B7%A5%E5%9F%BA%E6%9C%AC%E7%94%9F%E6%B4%BB%E4%BF%9D%E9%9A%9C%E5%92%8C%E4%BC%81%E4%B8%9A%E7%A6%BB%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%85%BB%E8%80%81%E9%87%91%E5%8F%91%E6%94%BE%E5%B7%A5%E4%BD%9C%E6%9C%89%E5%85%B3%E9%97%AE%E9%A2%98%E7%9A%84%E9%80%9A%E7%9F%A5
+land_use_right_sale_allowed,CN,1988-04-12,,,,1,,yes or no,,1988-04-12,,,checked,https://zh.wikisource.org/wiki/中华人民共和国宪法修正案_(1988年)
+land_use_right_sale_allowed,CN-440300,1987-12-01,,,0,1,,yes or no,,1987-12-01,,CN-1987-12-shenzhen-sells-right-to-use-land,checked,http://www.sz.gov.cn/szstory/202301/content/post_10371168.html
+land_use_right_years_homes,CN,1990-05-19,,,,70,,years,,1990-05-19,,,checked,https://zh.wikisource.org/wiki/中华人民共和国城镇国有土地使用权出让和转让暂行条例
+land_use_right_years_industry,CN,1990-05-19,,,,50,,years,,1990-05-19,,,checked,https://zh.wikisource.org/wiki/中华人民共和国城镇国有土地使用权出让和转让暂行条例
+land_use_right_years_shops,CN,1990-05-19,,,,40,,years,,1990-05-19,,,checked,https://zh.wikisource.org/wiki/中华人民共和国城镇国有土地使用权出让和转让暂行条例
 long_insured_pension_age,DE,1973-01-01,,,65,63,,years,,1972-09-21,,DE-1972-09-flexible-retirement-at-63,checked,https://media.offenegesetze.de/bgbl1/1972/bgbl1_1972_112.pdf
 long_insured_pension_age,DE,2000-01-01,2003-12,,63,65,,years,,1996-09-13,,DE-1996-09-early-pension-ages,checked,https://media.offenegesetze.de/bgbl1/1996/bgbl1_1996_48.pdf
 long_insured_pension_age,DE,2001-01-01,2008,,63,65,,years,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://dserver.bundestag.de/btd/11/041/1104124.pdf
@@ -766,6 +1155,81 @@ minimum_wage,US-CA,2024-01-01,,,,16.00,16.00 USD,euros an hour,,,,,checked,https
 minimum_wage,US-CA,2025-01-01,,,,16.50,16.50 USD,euros an hour,,,,,checked,https://www.dir.ca.gov/dlse/faq_minimumwage.htm
 minimum_wage,US-CA,2026-01-01,,,,16.90,16.90 USD,euros an hour,,,,,checked,https://www.dir.ca.gov/dlse/faq_minimumwage.htm
 minimum_wage,US-CA,2027-01-01,,,,17.40,17.40 USD,euros an hour,,,,,checked,https://www.dir.ca.gov/dlse/faq_minimumwage.htm
+minimum_wage_month,CN-440300,1992,,,,245,245 CNY,euros a month,,,,,checked,https://m.bendibao.com/bsy589349.html
+minimum_wage_month,CN-440300,1993,,,,286,286 CNY,euros a month,,,,,checked,https://m.bendibao.com/bsy589349.html
+minimum_wage_month,CN-440300,1994,,,,338,338 CNY,euros a month,,,,,checked,https://m.bendibao.com/bsy589349.html
+minimum_wage_month,CN-440300,1995,,,,380,380 CNY,euros a month,,,,,checked,https://m.bendibao.com/bsy589349.html
+minimum_wage_month,CN-440300,1996,,,,398,398 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/zfgb/1996/gb1996/content/post_10134162.html
+minimum_wage_month,CN-440300,1997,,,,420,420 CNY,euros a month,,,,,checked,https://m.bendibao.com/bsy589349.html
+minimum_wage_month,CN-440300,1998,,,,430,430 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/zfgb/1998/gb142/content/post_10123086.html
+minimum_wage_month,CN-440300,1999-10-12,,,,547,547 CNY,euros a month,,,,,checked,https://m.bendibao.com/bsy589349.html
+minimum_wage_month,CN-440300,2001-05-01,,,,574,574 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/zfgb/2001/gb223/content/post_5017880.html
+minimum_wage_month,CN-440300,2002-05-01,,,,595,595 CNY,euros a month,,,,,checked,https://m.bendibao.com/bsy589349.html
+minimum_wage_month,CN-440300,2003-05-01,,,,600,600 CNY,euros a month,,,,,checked,https://www.jil.go.jp/foreign/jihou/2004_7/china_01.html
+minimum_wage_month,CN-440300,2004-05-01,,,,610,610 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/zfgb/2004/gb389/content/post_4986410.html
+minimum_wage_month,CN-440300,2005-07-01,,,,690,690 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/zfgb/2005/gb443/content/post_4984609.html
+minimum_wage_month,CN-440300,2006-07-01,,,,810,810 CNY,euros a month,,,,,checked,https://m.bendibao.com/bsy589349.html
+minimum_wage_month,CN-440300,2007-10-01,,,,850,850 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/zfgb/2007/gb575/content/post_4943282.html
+minimum_wage_month,CN-440300,2008-07-01,,,,1000,1000 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/zfgb/2008/gb609/content/mpost_4978889.html
+minimum_wage_month,CN-440300,2010-07-01,,,,1100,1100 CNY,euros a month,,2010-06-09,,,checked,http://finance.sina.com.cn/roll/20100609/20408091656.shtml
+minimum_wage_month,CN-440300,2011-04-01,,,,1320,1320 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/zfgb/2011/gb740/content/post_4988599.html
+minimum_wage_month,CN-440300,2012-02-01,,,,1500,1500 CNY,euros a month,,,,,checked,http://news.sina.com.cn/c/2012-01-30/160823856530.shtml
+minimum_wage_month,CN-440300,2013-03-01,,,,1600,1600 CNY,euros a month,,,,,checked,http://news.sina.com.cn/c/2013-03-01/101926395855.shtml
+minimum_wage_month,CN-440300,2014-02-01,,,,1808,1808 CNY,euros a month,,2013-12-31,,,checked,http://www.sz.gov.cn/szzt2010/wgkzl/jcgk/jcygk/zdzcjc/content/post_2137564.html
+minimum_wage_month,CN-440300,2015-03-01,,,,2030,2030 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/szzt2010/wgkzl/jcgk/jcygk/zdzcjc/content/mpost_2112101.html
+minimum_wage_month,CN-440300,2017-06-01,,,,2130,2130 CNY,euros a month,,,,,checked,http://hrss.sz.gov.cn/xxgk/zcfgjjd/zcfg/ldgx/content/post_1999149.html
+minimum_wage_month,CN-440300,2018-08-01,,,,2200,2200 CNY,euros a month,,,,,checked,http://www.sz.gov.cn/zfgb/zcjd/content/post_9439541.html
+minimum_wage_month,CN-440300,2022-01-01,,,,2360,2360 CNY,euros a month,,2021-11-26,,,checked,http://hrss.sz.gov.cn/gkmlpt/content/9/9399/mpost_9399577.html
+minimum_wage_month,CN-440300,2025-03-01,,,,2520,2520 CNY,euros a month,,,,,checked,http://hrss.sz.gov.cn/gkmlpt/content/12/12014/post_12014783.html
+minimum_wage_month,CN-440300,2026-09-01,,,,2700,2700 CNY,euros a month,,,,,checked,http://hrss.sz.gov.cn/gkmlpt/content/12/12954/post_12954870.html
+minimum_wage_month,CN-CN01,1994-12-01,,,,210,210 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,1995-07-01,,,,240,240 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,1996-07-01,,,,270,270 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,1997-06-01,,,,290,290 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,1998-07-01,,,,310,310 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,1999-05-01,,,,320,320 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,1999-09-01,,,,400,400 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,2000-07-01,,,,412,412 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,2001-07-01,,,,435,435 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,2002-07-01,,,,465,465 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,2003-07-01,,,,495,495 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,2004-07-01,,,,545,545 CNY,euros a month,,2004-06-30,,,checked,https://www.beijing.gov.cn/zhengce/zfgb/lsgb/201905/W020191129564641706900.pdf
+minimum_wage_month,CN-CN01,2005-07-01,,,,580,580 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,2006-07-01,,,,640,640 CNY,euros a month,,2006-06,,,checked,https://www.beijing.gov.cn/zhengce/zfgb/lsgb/201905/W020220215637287100097.pdf
+minimum_wage_month,CN-CN01,2007-07-01,,,,730,730 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,2008-07-01,,,,800,800 CNY,euros a month,,,,,checked,https://www.sohu.com/a/302234603_278612
+minimum_wage_month,CN-CN01,2010-07-01,,,,960,960 CNY,euros a month,,2010-06-04,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717098.html
+minimum_wage_month,CN-CN01,2011-01-01,,,,1160,1160 CNY,euros a month,,2010-12-24,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717088.html
+minimum_wage_month,CN-CN01,2012-01-01,,,,1260,1260 CNY,euros a month,,2011-12-29,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717061.html
+minimum_wage_month,CN-CN01,2013-01-01,,,,1400,1400 CNY,euros a month,,2012-12-28,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717015.html
+minimum_wage_month,CN-CN01,2014-04-01,,,,1560,1560 CNY,euros a month,,2014-01-30,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3716963.html
+minimum_wage_month,CN-CN01,2015-04-01,,,,1720,1720 CNY,euros a month,,2015-02-12,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3716919.html
+minimum_wage_month,CN-CN01,2016-09-01,,,,1890,1890 CNY,euros a month,,2016-07-08,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3716685.html
+minimum_wage_month,CN-CN01,2017-09-01,,,,2000,2000 CNY,euros a month,,2017-07-10,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3716749.html
+minimum_wage_month,CN-CN01,2018-09-01,,,,2120,2120 CNY,euros a month,,2018-06-28,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3716800.html
+minimum_wage_month,CN-CN01,2019-07-01,,,,2200,2200 CNY,euros a month,,2019-05-08,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3716832.html
+minimum_wage_month,CN-CN01,2021-08-01,,,,2320,2320 CNY,euros a month,,2021-06-11,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717166.html
+minimum_wage_month,CN-CN01,2023-09-01,,,,2420,2420 CNY,euros a month,,2023-07-11,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717299.html
+minimum_wage_month,CN-CN01,2025-09-01,,,,2540,2540 CNY,euros a month,,2025-07-24,,,checked,https://rsj.beijing.gov.cn/xxgk/2024zcwj/202507/t20250725_4158456.html
+minimum_wage_month,CN-CN09,2003-07-01,,,,570,570 CNY,euros a month,,,,,checked,https://www.jil.go.jp/foreign/jihou/2004_7/china_01.html
+minimum_wage_month,CN-CN09,2004,,,,635,635 CNY,euros a month,,,,,checked,https://rsj.sh.gov.cn/tzcjd_17352_17352/20200617/t0035_1377049.html
+minimum_wage_month,CN-CN09,2005-07-01,,,,690,690 CNY,euros a month,,,,,checked,https://news.sina.com.cn/o/2005-07-01/11166322242s.shtml
+minimum_wage_month,CN-CN09,2006-09-01,,,,750,750 CNY,euros a month,,,,,checked,https://www.jil.go.jp/foreign/jihou/2007_9/china_01.html
+minimum_wage_month,CN-CN09,2007,,,,840,840 CNY,euros a month,,,,,checked,https://rsj.sh.gov.cn/tzcjd_17352_17352/20200617/t0035_1377049.html
+minimum_wage_month,CN-CN09,2008-04-01,,,,960,960 CNY,euros a month,,,,,checked,https://www.jil.go.jp/foreign/jihou/2008_9/china_01.html
+minimum_wage_month,CN-CN09,2010-04-01,,,,1120,1120 CNY,euros a month,,,,,checked,https://www.cn.emb-japan.go.jp/eco_j/eco-2.pdf
+minimum_wage_month,CN-CN09,2011-04-01,,,,1280,1280 CNY,euros a month,,2011-03-22,,,checked,https://rsj.sh.gov.cn/tqtwj_17340/20200617/t0035_1388986.html
+minimum_wage_month,CN-CN09,2012-04-01,,,,1450,1450 CNY,euros a month,,,,,checked,https://www.cn.emb-japan.go.jp/eco_j/eco-2.pdf
+minimum_wage_month,CN-CN09,2013-04-01,,,,1620,1620 CNY,euros a month,,,,,checked,http://sh.sina.com.cn/news/z/2013bz/
+minimum_wage_month,CN-CN09,2014-04-01,,,,1820,1820 CNY,euros a month,,,,,checked,https://www.shqp.gov.cn/rbj/shsldbzfg/20180929/300185.html
+minimum_wage_month,CN-CN09,2015-04-01,,,,2020,2020 CNY,euros a month,,2015-03-30,,,checked,https://rsj.sh.gov.cn/tgzfl_17732/20260324/t0035_1439508.html
+minimum_wage_month,CN-CN09,2016-04-01,,,,2190,2190 CNY,euros a month,,2016-03-30,,,checked,https://rsj.sh.gov.cn/tgzfl_17732/20200617/t0035_1390580.html
+minimum_wage_month,CN-CN09,2017-04-01,,,,2300,2300 CNY,euros a month,,2017-03-31,,,checked,https://rsj.sh.gov.cn/tgzfl_17732/20200617/t0035_1389252.html
+minimum_wage_month,CN-CN09,2018-04-01,,,,2420,2420 CNY,euros a month,,2018-03-21,,,checked,https://rsj.sh.gov.cn/tgsgg_17341/20200617/t0035_1373548.html
+minimum_wage_month,CN-CN09,2019-04-01,,,,2480,2480 CNY,euros a month,,2019-03-22,,,checked,https://rsj.sh.gov.cn/tgzfl_17732/20200617/t0035_1390582.html
+minimum_wage_month,CN-CN09,2021-07-01,,,,2590,2590 CNY,euros a month,,2021-06-22,,,checked,https://rsj.sh.gov.cn/tgzzlgl_17309/20210628/t0035_1400413.html
+minimum_wage_month,CN-CN09,2023-07-01,,,,2690,2690 CNY,euros a month,,2023-06-30,,,checked,https://rsj.sh.gov.cn/tsj_17090/20230630/t0035_1416640.html
+minimum_wage_month,CN-CN09,2025-07-01,,,,2740,2740 CNY,euros a month,,2025-07-11,,,checked,https://rsj.sh.gov.cn/tgzfl_17732/20250714/t0035_1434097.html
 minimum_wage_small_firms,US-CA,2017-01-01,,,,10.00,10.00 USD,euros an hour,,2016-03-31,,,checked,https://www.dir.ca.gov/iwc/MinimumWageHistory.htm
 minimum_wage_small_firms,US-CA,2018-01-01,,,10.00,10.50,10.50 USD,euros an hour,by decision,2016-03-31,,US-2016-03-california-minimum-wage-15,checked,https://www.leginfo.ca.gov/pub/15-16/bill/sen/sb_0001-0050/sb_3_bill_20160404_chaptered.htm
 minimum_wage_small_firms,US-CA,2019-01-01,,,10.00,11.00,11.00 USD,euros an hour,by decision,2016-03-31,,US-2016-03-california-minimum-wage-15,checked,https://www.leginfo.ca.gov/pub/15-16/bill/sen/sb_0001-0050/sb_3_bill_20160404_chaptered.htm
@@ -780,12 +1244,15 @@ minimum_wage_small_firms,US-CA,2026-01-01,,,,16.90,16.90 USD,euros an hour,,,,,c
 minimum_wage_small_firms,US-CA,2027-01-01,,,,17.40,17.40 USD,euros an hour,,,,,checked,https://www.dir.ca.gov/dlse/faq_minimumwage.htm
 money_exchange_rate_claims,DE-EAST,1990-07-01,,,none,0.5,,marks of the West per mark of the East,,1990-06-21,,DE-1990-06-currency-union,checked,https://dserver.bundestag.de/btd/11/073/1107350.pdf
 money_exchange_rate_wages,DE-EAST,1990-07-01,,,none,1,,marks of the West per mark of the East,,1990-06-21,,DE-1990-06-currency-union,checked,https://dserver.bundestag.de/btd/11/073/1107350.pdf
+new_renewables_sold_on_market,CN,2025-06-01,,,0,1,,yes or no,,2025-01-27,,CN-2025-01-market-prices-for-wind-and-solar-power,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/202502/t20250209_1396066.html
 normal_trade_status_permanent,CN,2002-01-01,,,0,1,,yes or no,,2000-09-19,,US-2000-09-permanent-trade-status-for-china,checked,https://www.govinfo.gov/content/pkg/PLAW-106publ286/html/PLAW-106publ286.htm
 nuclear_exit_year,DE,2011-08-06,,,none,2022,,year,,2011-06-30,,DE-2011-06-nuclear-exit-by-2022,checked,https://dserver.bundestag.de/btd/17/060/1706070.pdf
 nuclear_exit_year,DE,2023-01-01,,,2022,2023,,year,,2022-11-11,,DE-2022-11-nuclear-plants-until-april-2023,checked,https://dserver.bundestag.de/btd/20/042/2004217.pdf
 nuclear_operating_years,DE,2002-04-27,,,none,32,,years,,2001-12-14,,DE-2001-12-nuclear-exit,checked,https://dserver.bundestag.de/btd/14/068/1406890.pdf
 nuclear_operating_years,DE,2010-12-14,,,32,44,,years,,2010-10-28,,DE-2010-10-nuclear-plants-run-longer,checked,https://dserver.bundestag.de/btd/17/030/1703051.pdf
 nuclear_operating_years,DE,2011-08-06,,,44,32,,years,,2011-06-30,,DE-2011-06-nuclear-exit-by-2022,checked,https://dserver.bundestag.de/btd/17/060/1706070.pdf
+occupational_pension_rate_employee_public,CN,2014-10-01,,,0,0.04,,share,,2015-01-03,,CN-2015-01-pensions-of-officials,checked,https://www.ndrc.gov.cn/xxgk/zcfb/qt/201501/t20150114_967856.html
+occupational_pension_rate_employer_public,CN,2014-10-01,,,0,0.08,,share,,2015-01-03,,CN-2015-01-pensions-of-officials,checked,https://www.ndrc.gov.cn/xxgk/zcfb/qt/201501/t20150114_967856.html
 old_age_health_contribution_rate,US,1966-01-01,,,none,0.007,,share,,1965-07-28,,US-1965-07-health-insurance-for-old-and-poor,checked,https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg286.pdf
 old_age_health_contribution_rate,US,1966-01-01,,,,0.007,,share,,1965-07-30,,,checked,https://www.ssa.gov/oact/progdata/taxRates.html
 old_age_health_contribution_rate,US,1967-01-01,,,0.007,0.01,,share,,1965-07-28,,US-1965-07-health-insurance-for-old-and-poor,checked,https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg286.pdf
@@ -851,6 +1318,12 @@ one_off_payment_per_person,US,2021-03-11,,2021-12-31,none,1400,1400 USD,euros,no
 parental_benefit_months,DE,2007-01-01,,,none,14,,months,,2006-09-29,,DE-2006-09-parental-benefit,checked,https://dserver.bundestag.de/brd/2006/0698-06.pdf
 parental_benefit_most,DE,2007-01-01,,,none,1800,,euros a month,by decision,2006-09-29,,DE-2006-09-parental-benefit,checked,https://dserver.bundestag.de/brd/2006/0698-06.pdf
 parental_benefit_share,DE,2007-01-01,,,none,0.67,,share,,2006-09-29,,DE-2006-09-parental-benefit,checked,https://dserver.bundestag.de/brd/2006/0698-06.pdf
+pay_multiple_without_written_contract,CN,2008-01-01,,,1,2,,times normal pay,,2007-06-29,,CN-2007-06-labour-contract-law,checked,https://www.gov.cn/gongbao/content/2007/content_711013.htm
+pension_account_contribution_rate,CN,1997-07-16,,,none,0.11,,share,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_account_contribution_rate,CN,2006-01-01,,,0.11,0.08,,share,,2005-12-03,,CN-2005-12-pension-formula-and-accounts,checked,https://www.gov.cn/gongbao/content/2006/content_169950.htm
+pension_account_months_at_60,CN,1997-07-16,,,none,120,,months,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_account_months_at_60,CN,2006-01-01,,,120,139,,months,,2005-12-03,,CN-2005-12-pension-formula-and-accounts,checked,https://news.sina.com.cn/o/2005-12-21/08197761671s.shtml
+pension_accrual_rate,CN,2006-01-01,,,none,0.01,,share,,2005-12-03,,CN-2005-12-pension-formula-and-accounts,checked,https://www.gov.cn/gongbao/content/2006/content_169950.htm
 pension_accrual_rate,DE,1957-01-01,,,none,0.015,,share,,1957-01-21,,DE-1957-01-pensions-follow-pay,checked,https://media.offenegesetze.de/bgbl1/1957/bgbl1_1957_4.pdf
 pension_contribution_ceiling,US,1937-01-01,,,none,3000,3000 USD,euros a year,not at all,1935-08-09,,US-1935-08-social-security-act,checked,https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg620.pdf
 pension_contribution_ceiling,US,1937-01-01,,,,3000,3000 USD,euros a year,,1935-08-14,,,checked,https://www.ssa.gov/oact/cola/cbb.html
@@ -1115,18 +1588,36 @@ pension_contribution_rate,US,2011-01-01,,,,0.124,,share,,1983-04-20,,,checked,ht
 pension_contribution_rate,US,2011-01-01,,2011-12-31,,0.104,,share,,2010-12-17,,,checked,https://www.govinfo.gov/content/pkg/PLAW-111publ312/html/PLAW-111publ312.htm
 pension_contribution_rate,US,2012-01-01,,2012-12-31,,0.104,,share,,2012-02-22,,,checked,https://www.ssa.gov/oact/progdata/taxRates.html
 pension_contribution_rate_cap,DE,2019-01-01,,2025-12-31,none,0.20,,share,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
+pension_contribution_rate_employee,CN,1991-06-26,,,,0 to 0.03,,share,,1991-06-26,,,checked,https://rsj.chengde.gov.cn/art/2005/9/29/art_2829_142258.html
+pension_contribution_rate_employee,CN,1997-07-16,,,0 to 0.03,0.04,,share,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_contribution_rate_employee,CN,1998-01-01,,,0.04,0.05,,share,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_contribution_rate_employee,CN,2000-01-01,,,0.05,0.06,,share,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_contribution_rate_employee,CN,2002-01-01,,,0.06,0.07,,share,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_contribution_rate_employee,CN,2004-01-01,,,0.07,0.08,,share,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_contribution_rate_employee_public,CN,2014-10-01,,,0,0.08,,share,,2015-01-03,,CN-2015-01-pensions-of-officials,checked,https://www.ndrc.gov.cn/xxgk/zcfb/qt/201501/t20150114_967856.html
+pension_contribution_rate_employer,CN,1997-07-16,,,none,0.20,,share,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_contribution_rate_employer,CN,2016-05-01,,2018-04-30,,0.19 to 0.20,,share,,2016-04-14,,,checked,https://www.ndrc.gov.cn/xwdt/ztzl/gbmjcbzc/rsb/201801/t20180119_1209145.html
+pension_contribution_rate_employer,CN,2018-05-01,,2019-04-30,,0.19 to 0.20,,share,,2018-04-20,,,checked,https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5437358.htm
+pension_contribution_rate_employer,CN,2019-05-01,,,0.20,0.16,,share,,2019-04-01,,CN-2019-04-lower-pension-contributions,checked,https://www.gov.cn/zhengce/zhengceku/2019-04/04/content_5379629.htm
+pension_contribution_rate_employer,CN,2020-02-01,,2020-06-30,,0 to 0.08,,share,,2020-02-20,,,checked,https://www.gov.cn/zhengce/zhengceku/2020-02/21/content_5481861.htm
+pension_contribution_rate_employer,CN,2020-07-01,,2020-12-31,,0 to 0.16,,share,,2020-06-22,,,checked,https://finance.sina.com.cn/china/gncj/2020-06-25/doc-iircuyvk0324687.shtml
+pension_contribution_rate_employer_public,CN,2014-10-01,,,0,0.20,,share,,2015-01-03,,CN-2015-01-pensions-of-officials,checked,https://www.ndrc.gov.cn/xxgk/zcfb/qt/201501/t20150114_967856.html
+pension_contribution_rate_employer_public,CN,2019-05-01,,,0.20,0.16,,share,,2019-04-01,,CN-2019-04-lower-pension-contributions,checked,https://www.gov.cn/zhengce/zhengceku/2019-04/04/content_5379629.htm
 pension_contributions_tax_free_share,DE,2005-01-01,,,none,0.6,,share,,2004-05-28,,DE-2004-05-pension-taxation,checked,https://media.offenegesetze.de/bgbl1/2004/bgbl1_2004_33.pdf
 pension_contributions_tax_free_share,DE,2006-01-01,2025,,0.6,1,,share,,2004-05-28,,DE-2004-05-pension-taxation,checked,https://media.offenegesetze.de/bgbl1/2004/bgbl1_2004_33.pdf
 pension_cut_ban,DE,2010-07-01,,,0,1,,yes or no,,2009-06-19,,DE-2009-06-pensions-may-not-fall,checked,https://media.offenegesetze.de/bgbl1/2009/bgbl1_2009_42.pdf
 pension_demographic_factor,DE,1999-07-01,,,0,1,,yes or no,,1997-12-11,"DE-1998-12-pension-reform-suspended, 1998-12-10",DE-1997-12-pension-demographic-factor,checked,https://media.offenegesetze.de/bgbl1/1997/bgbl1_1997_85.pdf
 pension_demographic_factor,DE,1999-07-01,,2000-12-31,1,0,,yes or no,,1998-12-10,,DE-1998-12-pension-reform-suspended,checked,https://media.offenegesetze.de/bgbl1/1998/bgbl1_1998_85.pdf
 pension_demographic_factor,DE,2001-07-01,,,1,0,,yes or no,,2001-01-26,,DE-2001-01-lower-pension-level,checked,https://dserver.bundestag.de/btd/14/045/1404595.pdf
+pension_early_years_most,CN,2025-01-01,,,0,3,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
 pension_extra_earnings_limit,DE,2017-07-01,,,5400 to 6300,6300,,euros a year,not at all,2016-10-21,,DE-2016-10-flexible-pension,checked,https://dserver.bundestag.de/btd/18/100/1810065.pdf
 pension_extra_earnings_limit,DE,2020-01-01,,2020-12-31,,44590,,euros a year,,,,,checked,https://dserver.bundestag.de/btd/19/181/1918107.pdf
 pension_extra_earnings_limit,DE,2021-01-01,,2022-12-31,,46060,,euros a year,,,,,checked,https://www.bundestag.de/resource/blob/922328/cf520c9e905f3038a59f1fa900b1a09d/Unaufgefordert-VdK-data.pdf
 pension_extra_earnings_limit,DE,2023-01-01,,,6300,none,,euros a year,not given,2022-12-01,,DE-2022-12-no-earnings-limit-early-pension,checked,https://www.bundestag.de/resource/blob/922328/cf520c9e905f3038a59f1fa900b1a09d/Unaufgefordert-VdK-data.pdf
 pension_extra_earnings_taken,DE,2017-07-01,,,none,0.4,,share,,2016-10-21,,DE-2016-10-flexible-pension,checked,https://dserver.bundestag.de/btd/18/097/1809787.pdf
 pension_extra_earnings_taken,DE,2023-01-01,,,0.4,none,,share,,2022-12-01,,DE-2022-12-no-earnings-limit-early-pension,checked,https://dserver.bundestag.de/btd/18/097/1809787.pdf
+pension_flat_share_average_pay,CN,1997-07-16,,,none,0.20,,share,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_flat_share_average_pay,CN,2006-01-01,,,0.20,none,,share,,2005-12-03,,CN-2005-12-pension-formula-and-accounts,checked,https://news.sina.com.cn/o/2005-12-21/08197761671s.shtml
 pension_formula_high_pay_share,US,1979-01-01,,,none,0.15,,share,,1977-12-15,,US-1977-12-new-pension-formula,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201977%20Vol%203.pdf
 pension_formula_low_pay_limit,US,1979-01-01,,,none,180,180 USD,euros a month,with pay,1977-12-15,,US-1977-12-new-pension-formula,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201977%20Vol%203.pdf
 pension_formula_low_pay_share,US,1979-01-01,,,none,0.9,,share,,1977-12-15,,US-1977-12-new-pension-formula,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201977%20Vol%203.pdf
@@ -1134,8 +1625,21 @@ pension_formula_middle_pay_limit,US,1979-01-01,,,none,1085,1085 USD,euros a mont
 pension_formula_middle_pay_share,US,1979-01-01,,,none,0.32,,share,,1977-12-15,,US-1977-12-new-pension-formula,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201977%20Vol%203.pdf
 pension_late_bonus_year,US,1982-01-01,,,0.01,0.03,,share,,1977-12-15,,US-1977-12-new-pension-formula,checked,https://www.ssa.gov/history/reports/crsleghist2.html
 pension_late_bonus_year,US,1990-01-01,2009-01-01,,0.03,0.08,,share,,1983-03-25,,US-1983-03-pension-age-67-and-taxed-pensions,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201983%20Vol%203.pdf
+pension_late_years_most,CN,2025-01-01,,,0,3,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
 pension_level_floor,DE,2019-01-01,,2025-12-31,none,0.48,,share,,2018-11-08,,DE-2018-11-pension-level-floor,checked,https://dserver.bundestag.de/btd/19/046/1904668.pdf
 pension_level_floor,DE,2026-01-01,,2031-12-31,none,0.48,,share,,2025-12-05,,DE-2025-12-pension-level-until-2031,checked,https://dserver.bundestag.de/btd/21/019/2101929.pdf
+pension_minimum_years,CN,1978-06-02,,,,10,,years,,1978-05-24,,,checked,https://zh.wikisource.org/wiki/国务院关于工人退休、退职的暂行办法
+pension_minimum_years,CN,1997-07-16,,,10,15,,years,,1997-07-16,,CN-1997-07-one-pension-system-for-firms,checked,https://zh.wikisource.org/wiki/国务院关于建立统一的企业职工基本养老保险制度的决定
+pension_minimum_years,CN,2030-01-01,,,15,15.5,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+pension_minimum_years,CN,2031-01-01,,,15.5,16,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+pension_minimum_years,CN,2032-01-01,,,16,16.5,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+pension_minimum_years,CN,2033-01-01,,,16.5,17,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+pension_minimum_years,CN,2034-01-01,,,17,17.5,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+pension_minimum_years,CN,2035-01-01,,,17.5,18,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+pension_minimum_years,CN,2036-01-01,,,18,18.5,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+pension_minimum_years,CN,2037-01-01,,,18.5,19,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+pension_minimum_years,CN,2038-01-01,,,19,19.5,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+pension_minimum_years,CN,2039-01-01,,,19.5,20,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
 pension_net_level_floor,DE,1999-07-01,,,none,0.64,,share,,1997-12-11,"DE-1998-12-pension-reform-suspended, 1998-12-10",DE-1997-12-pension-demographic-factor,checked,https://media.offenegesetze.de/bgbl1/1997/bgbl1_1997_85.pdf
 pension_net_level_floor,DE,1999-07-01,,2000-12-31,0.64,none,,share,,1998-12-10,,DE-1998-12-pension-reform-suspended,checked,https://media.offenegesetze.de/bgbl1/1998/bgbl1_1998_85.pdf
 pension_net_level_floor,DE,2001-07-01,,,0.64,none,,share,,2001-01-26,,DE-2001-01-lower-pension-level,checked,https://media.offenegesetze.de/bgbl1/2001/bgbl1_2001_13.pdf
@@ -1148,6 +1652,27 @@ pension_rise_follows_prices,US,1975-01-01,,,0,1,,yes or no,,1972-06-30,,US-1972-
 pension_rise_month,US,1983-06-01,,,6,12,,month of the year,,1983-03-25,,US-1983-03-pension-age-67-and-taxed-pensions,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201983%20Vol%203.pdf
 pension_rise_one_off,US,1965-01-01,,,0,0.07,,share,,1965-07-28,,US-1965-07-health-insurance-for-old-and-poor,checked,https://www.ssa.gov/policy/docs/ssb/v28n9/v28n9p3.pdf
 pension_rise_one_off,US,1972-09-01,,,0,0.2,,share,,1972-06-30,,US-1972-06-pension-rise-and-automatic-increases,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Amendments%20to%20the%20Social%20Security%20Act%201969-1972%20Vol.%206.pdf
+pension_rise_year,CN,2005-01-01,,2005-12-31,,0.10,,share,,2005-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2006-01-01,,2006-12-31,,0.237,,share,,2006-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2007-01-01,,2007-12-31,,0.091,,share,,2007-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2008-01-01,,2008-12-31,,0.10,,share,,2008-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2009-01-01,,2009-12-31,,0.10,,share,,2009-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2010-01-01,,2010-12-31,,0.10,,share,,2010-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2011-01-01,,2011-12-31,,0.10,,share,,2011-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2012-01-01,,2012-12-31,,0.10,,share,,2012-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2013-01-01,,2013-12-31,,0.10,,share,,2013-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2014-01-01,,2014-12-31,,0.10,,share,,2014-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2015-01-01,,2015-12-31,,0.10,,share,,2015-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2016-01-01,,2016-12-31,,0.065,,share,,2016-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2017-01-01,,2017-12-31,,0.055,,share,,2017-01-01,,,checked,https://www.nbd.com.cn/articles/2017-04-18/1095569.html
+pension_rise_year,CN,2018-01-01,,2018-12-31,,0.05,,share,,2018-03-23,,,checked,https://cs.com.cn/xwzx/201803/t20180326_5757170.html
+pension_rise_year,CN,2019-01-01,,2019-12-31,,0.05,,share,,2019-03-20,,,checked,https://www.nbd.com.cn/articles/2019-03-21/1312446.html
+pension_rise_year,CN,2020-01-01,,2020-12-31,,0.05,,share,,2020-04-17,,,checked,https://govt.chinadaily.com.cn/s/202004/20/WS5e9d1627498edee8e6aad37c/china-raises-basic-pension-payments-by-5.html
+pension_rise_year,CN,2021-01-01,,2021-12-31,,0.045,,share,,2021-04-16,,,checked,https://wallstreetcn.com/articles/3628074
+pension_rise_year,CN,2022-01-01,,2022-12-31,,0.04,,share,,2022-05-26,,,checked,https://www.gov.cn/zhengce/zhengceku/2022-05/26/content_5692437.htm
+pension_rise_year,CN,2023-01-01,,2023-12-31,,0.038,,share,,2023-05-22,,,checked,https://news.qq.com/rain/a/20260521A07ZCQ00
+pension_rise_year,CN,2024-01-01,,2024-12-31,,0.03,,share,,2024-06-17,,,checked,https://www.gov.cn/zhengce/202406/content_6957828.htm
+pension_rise_year,CN,2025-01-01,,2025-12-31,,0.02,,share,,2025-07-10,,,checked,https://www.news.cn/fortune/20250710/412ce5d67dd04aa490b0aff2e3d2b28e/c.html
 pension_share_at_earliest_age,US,2000-01-01,2005-01-01,,0.8,0.75,,share,,1983-03-25,,US-1983-03-pension-age-67-and-taxed-pensions,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201983%20Vol%203.pdf
 pension_share_at_earliest_age,US,2017-01-01,2022-01-01,,0.75,0.7,,share,,1983-03-25,,US-1983-03-pension-age-67-and-taxed-pensions,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201983%20Vol%203.pdf
 pension_sustainability_weight,DE,2005-07-01,,,none,0.25,,share,,2004-06-16,,DE-2004-06-pension-sustainability-factor,checked,https://media.offenegesetze.de/bgbl1/2004/bgbl1_2004_38.pdf
@@ -1245,6 +1770,7 @@ petrol_tax,DE,2026-07-01,,,514.10,654.50,,euros per 1000 litres,by decision,2026
 petrol_tax,DE,2026-10-01,,2026-12-31,,514.10,,euros per 1000 litres,,2026-09-25,,,checked,https://www.bundestag.de/resource/blob/1225468/tankrabatt.pdf
 petrol_tax,DE,2027-01-01,,,,654.50,,euros per 1000 litres,,2026-09-25,,,checked,https://www.gesetze-im-internet.de/energiestg/__2.html
 policy_rate_range_top,US,2022-03-17,,,0.0025,0.005,,share,,2022-03-16,,US-2022-03-first-rate-rise-after-pandemic,checked,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm
+population_goal,CN,1980-09-25,,2000-12-31,none,1200,,million people,,1980-09-25,,CN-1980-09-one-child-letter,checked,https://zh.wikisource.org/wiki/中共中央关于控制我国人口增长问题致全体共产党员共青团员的公开信
 private_pension_subsidy,DE,2002-01-01,,,none,38,,euros a year,by decision,2001-05-11,,DE-2001-05-private-pension-subsidy,checked,https://media.offenegesetze.de/bgbl1/2001/bgbl1_2001_31.pdf
 private_pension_subsidy,DE,2004-01-01,,,38,76,,euros a year,by decision,2001-05-11,,DE-2001-05-private-pension-subsidy,checked,https://media.offenegesetze.de/bgbl1/2001/bgbl1_2001_31.pdf
 private_pension_subsidy,DE,2006-01-01,,,76,114,,euros a year,by decision,2001-05-11,,DE-2001-05-private-pension-subsidy,checked,https://media.offenegesetze.de/bgbl1/2001/bgbl1_2001_31.pdf
@@ -1256,6 +1782,7 @@ private_pension_subsidy_child,DE,2004-01-01,,,46,92,,euros a year,by decision,20
 private_pension_subsidy_child,DE,2006-01-01,,,92,138,,euros a year,by decision,2001-05-11,,DE-2001-05-private-pension-subsidy,checked,https://media.offenegesetze.de/bgbl1/2001/bgbl1_2001_31.pdf
 private_pension_subsidy_child,DE,2008-01-01,,,138,185,,euros a year,by decision,2001-05-11,,DE-2001-05-private-pension-subsidy,checked,https://media.offenegesetze.de/bgbl1/2001/bgbl1_2001_31.pdf
 private_pension_subsidy_child,DE,2027-01-01,,,185 to 300,300,,euros a year,not given,2026-03-27,,DE-2026-03-private-pension-reform,checked,https://www.gesetze-im-internet.de/estg/__85.html
+private_tutoring_for_profit_allowed,CN,2021-07-24,,,1,0,,yes or no,,2021-07-24,,CN-2021-07-ban-on-tutoring-for-profit,checked,https://www.gov.cn/zhengce/2021-07/24/content_5627132.htm
 property_tax_base_rate_homes,DE,2025-01-01,,,0.0035,0.00034,,share,,2019-10-18,"DE-unity-migration-politics-housing.csv, 2021-06-10",DE-2019-10-property-tax-reform,checked,https://dserver.bundestag.de/btd/19/141/1914138.pdf
 property_tax_base_rate_homes,DE,2025-01-01,,,,0.00031,,share,,2021-06-10,,,checked,https://dserver.bundestag.de/btd/19/289/1928902.pdf
 property_tax_limit,US-CA,1978-07-01,,,none,0.01,,share,,1978-06-06,,US-1978-06-california-property-tax-limit,checked,https://www.govinfo.gov/content/pkg/GOVPUB-Y10-PURL-gpo14460/pdf/GOVPUB-Y10-PURL-gpo14460.pdf
@@ -1296,7 +1823,30 @@ property_transfer_tax_rate,DE-TH,2011-04-07,,,,0.05,,share,,2011-03-29,,,checked
 property_transfer_tax_rate,DE-TH,2017-01-01,,,,0.065,,share,,,,,checked,https://www.pwc.de/de/steuern/die-grunderwerbsteuersaetze-in-deutschland-im-ueberblick.html
 property_transfer_tax_rate,DE-TH,2024-01-01,,,,0.05,,share,,2023-12-20,,,checked,https://www.bundestag.de/resource/blob/1136064/WD-4-061-25.pdf
 property_value_rise_limit,US-CA,1978-07-01,,,none,0.02,,share,,1978-06-06,,US-1978-06-california-property-tax-limit,checked,https://www.govinfo.gov/content/pkg/GOVPUB-Y10-PURL-gpo14460/pdf/GOVPUB-Y10-PURL-gpo14460.pdf
+public_health_spending_person_least,CN,2009-04-07,,,none,15,15 CNY,euros a year,not given,2009-03-17,,CN-2009-03-health-reform,checked,https://www.gov.cn/gongbao/content/2009/content_1284372.htm
+public_health_spending_person_least,CN,2011-01-01,,,15,20,20 CNY,euros a year,not given,2009-03-17,"CN-social.csv, 2011-02-13",CN-2009-03-health-reform,checked,https://www.gov.cn/gongbao/content/2009/content_1284372.htm
+public_health_spending_person_least,CN,2011-01-01,,,,25,25 CNY,euros a year,,2011-02-13,,,checked,https://www.gov.cn/gongbao/content/2011/content_1808596.htm
+public_health_spending_person_least,CN,2013-01-01,,,,30,30 CNY,euros a year,,,,,checked,http://czt.shandong.gov.cn/attach/-1/1811272341314819100.pdf
+public_health_spending_person_least,CN,2014-01-01,,,,35,35 CNY,euros a year,,,,,checked,http://czt.shandong.gov.cn/attach/-1/1811272341314819100.pdf
+public_health_spending_person_least,CN,2015-01-01,,,,40,40 CNY,euros a year,,,,,checked,http://czt.shandong.gov.cn/attach/-1/1811272341314819100.pdf
+public_health_spending_person_least,CN,2016-01-01,,,,45,45 CNY,euros a year,,,,,checked,http://www.natcm.gov.cn/yizhengsi/gongzuodongtai/2018-03-24/2673.html
+public_health_spending_person_least,CN,2017-01-01,,,,50,50 CNY,euros a year,,,,,checked,http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2018-03-24/3152.html
+public_health_spending_person_least,CN,2018-01-01,,,,55,55 CNY,euros a year,,,,,checked,http://wjw.jiangsu.gov.cn/art/2021/1/21/art_55456_9650348.html
+public_health_spending_person_least,CN,2019-01-01,,,,69,69 CNY,euros a year,,,,,checked,https://www.yicai.com/news/103342815.html
+public_health_spending_person_least,CN,2020-01-01,,,,74,74 CNY,euros a year,,2020-06-12,,,checked,https://www.gov.cn/zhengce/zhengceku/2020-06/16/content_5519776.htm
+public_health_spending_person_least,CN,2021-01-01,,,,79,79 CNY,euros a year,,,,,checked,https://www.yicai.com/news/103342815.html
+public_health_spending_person_least,CN,2022-01-01,,,,84,84 CNY,euros a year,,,,,checked,https://www.yicai.com/news/103342815.html
+public_health_spending_person_least,CN,2023-01-01,,,,89,89 CNY,euros a year,,,,,checked,https://www.yicai.com/news/103342815.html
+public_health_spending_person_least,CN,2024-01-01,,,,94,94 CNY,euros a year,,,,,checked,https://www.yicai.com/news/103342815.html
+public_health_spending_person_least,CN,2025-01-01,,,,99,99 CNY,euros a year,,,,,checked,https://www.yicai.com/news/103342815.html
+public_project_people_to_move,CN,1992-04-03,,,none,1131800,,people,,1992-04-03,,CN-1992-04-three-gorges-dam,checked,https://castjournals.cast.org.cn/joweb/kjdb/CN/PDF/1242125594817790167
+public_project_planned_cost,CN,1992-04-03,,,none,57,57 CNY,billion euros,with prices,1992-04-03,,CN-1992-04-three-gorges-dam,checked,https://castjournals.cast.org.cn/joweb/kjdb/CN/PDF/1242125594817790167
+regional_debt_swap,CN,2024-11-08,2028,,0,10000,10000 CNY,billion euros,not at all,2024-11-08,,CN-2024-11-swap-of-local-debt,checked,https://paper.people.com.cn/rmrb/html/2024-11/09/nw.D110000renmrb_20241109_2-04.htm
 renewables_payment_years,DE,2000-04-01,,,none,20,,years,,2000-02-25,,DE-2000-02-renewable-energy-act,checked,https://www.clearingstelle-eeg-kwkg.de/sites/default/files/5-EEG_2000_BGBl-I-305.pdf
+renewables_surcharge,CN,2009-11,,,,4,4 CNY,euros per megawatt hour,,2009-11,,,checked,https://www.qianzhan.com/indynews/detail/150/20111202-e4890499acc81d1c.html
+renewables_surcharge,CN,2011-12-01,,,,8,8 CNY,euros per megawatt hour,,2011-11-29,,,checked,https://www.tid.gov.hk/archive/english/aboutus/tradecircular/cic/asia/2011/files/ci2011788a.pdf
+renewables_surcharge,CN,2013-09-25,,,,15,15 CNY,euros per megawatt hour,,2013-08-27,,,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/201308/t20130830_963935.html
+renewables_surcharge,CN,2016-01-01,,,,19,19 CNY,euros per megawatt hour,,2016-01-05,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5194611/content.html
 renewables_surcharge,DE,2000-04-01,,,,2.0,,euros per megawatt hour,,,,,checked,https://www.iee.uni-rostock.de/storages/uni-rostock/Alle_IEF/IEE/Energieinfo_EE-und-das-EEG-Januar-2013.pdf
 renewables_surcharge,DE,2001-01-01,,,,2.5,,euros per megawatt hour,,,,,checked,https://www.iee.uni-rostock.de/storages/uni-rostock/Alle_IEF/IEE/Energieinfo_EE-und-das-EEG-Januar-2013.pdf
 renewables_surcharge,DE,2002-01-01,,,,3.5,,euros per megawatt hour,,,,,checked,https://www.iee.uni-rostock.de/storages/uni-rostock/Alle_IEF/IEE/Energieinfo_EE-und-das-EEG-Januar-2013.pdf
@@ -1336,11 +1886,17 @@ rescue_loans_euro_states,EURO,2010-06-07,,,none,440,,billion euros,not at all,20
 rescue_loans_euro_states,EURO,2012-10-08,,,440,500,,billion euros,not at all,2012-02-02,,EU-2012-02-esm-treaty,checked,https://www.esm.europa.eu/sites/default/files/20150203_-_esm_treaty_-_en.pdf
 rescue_loans_euro_states,GR,2010-05-18,,,none,80,,billion euros,not at all,2010-05-02,,EU-2010-05-greek-loans,checked,https://ec.europa.eu/economy_finance/publications/occasional_paper/2010/pdf/ocp61_en.pdf
 rescue_loans_imf,GR,2010-05-09,,,none,30,,billion euros,not at all,2010-05-02,,EU-2010-05-greek-loans,checked,https://ec.europa.eu/economy_finance/publications/occasional_paper/2010/pdf/ocp61_en.pdf
+retirement_age,CN,1978-06-02,,,,60,,years,,1978-05-24,,,checked,https://zh.wikisource.org/wiki/国务院关于工人退休、退职的暂行办法
+retirement_age,CN,2025-01-01,2039-09,,60,63,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
 retirement_age,DE,2012-01-01,2031,,65,67,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://media.offenegesetze.de/bgbl1/2007/bgbl1_2007_16.pdf
 retirement_age,US,1940-01-01,,,,65,,years,,1939-08-10,,,checked,https://www.ssa.gov/history/reports/crsleghist2.html
 retirement_age,US,1942-01-01,,,none,65,,years,,1935-08-09,,US-1935-08-social-security-act,checked,https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg620.pdf
 retirement_age,US,2003-01-01,2009-01-01,,65,66,,years,,1983-03-25,,US-1983-03-pension-age-67-and-taxed-pensions,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201983%20Vol%203.pdf
 retirement_age,US,2021-01-01,2027-01-01,,66,67,,years,,1983-03-25,,US-1983-03-pension-age-67-and-taxed-pensions,checked,https://www.ssa.gov/history/pdf/Downey%20PDFs/Social%20Security%20Amendments%20of%201983%20Vol%203.pdf
+retirement_age_women_staff,CN,1978-06-02,,,,55,,years,,1978-05-24,,,checked,https://zh.wikisource.org/wiki/国务院关于安置老弱病残干部的暂行办法
+retirement_age_women_staff,CN,2025-01-01,2039-09,,55,58,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
+retirement_age_women_workers,CN,1978-06-02,,,,50,,years,,1978-05-24,,,checked,https://zh.wikisource.org/wiki/国务院关于工人退休、退职的暂行办法
+retirement_age_women_workers,CN,2025-01-01,2039-11,,50,55,,years,,2024-09-13,,CN-2024-09-later-retirement,checked,https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm
 saver_allowance,DE,2004-01-01,,,1550,1370,,euros a year,by decision,2003-12-19,,DE-2003-12-tax-cut-brought-forward,checked,https://dserver.bundestag.de/btd/15/022/1502261.pdf
 saver_allowance,DE,2007-01-01,,,1370,750,,euros a year,by decision,2006-06-29,,DE-2006-06-highest-income-tax-rate,checked,https://dserver.bundestag.de/btd/16/015/1601545.pdf
 saver_allowance,DE,2009-01-01,,,750,801,,euros a year,by decision,2007-05-25,,DE-2007-05-business-tax-reform,checked,https://dserver.bundestag.de/btd/16/054/1605452.pdf
@@ -1356,6 +1912,7 @@ self_employed_jobs,DE,2005-01-01,,,none,10,,jobs,,2004-07-01,,DE-2004-07-immigra
 self_use_surcharge_share,DE,2014-08-01,,,none,0.30,,share,,2014-06-27,,DE-2014-06-renewables-reform,checked,https://dserver.bundestag.de/btd/18/018/1801891.pdf
 self_use_surcharge_share,DE,2016-01-01,,,0.30,0.35,,share,,2014-06-27,,DE-2014-06-renewables-reform,checked,https://dserver.bundestag.de/btd/18/018/1801891.pdf
 self_use_surcharge_share,DE,2017-01-01,,,0.35,0.40,,share,,2014-06-27,,DE-2014-06-renewables-reform,checked,https://dserver.bundestag.de/btd/18/018/1801891.pdf
+severance_months_per_year,CN,2008-01-01,,,0 to 1,1,,months of pay,,2007-06-29,,CN-2007-06-labour-contract-law,checked,https://www.gov.cn/gongbao/content/2007/content_711013.htm
 share_buyback_tax,US,2023-01-01,,,0,0.01,,share,,2022-08-12,,US-2022-08-inflation-reduction-act,checked,https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm
 short_time_refund_share,DE,2009-02-01,,2010-12-31,none,0.5,,share,,2009-02-13,,DE-2009-02-short-time-work,checked,https://dserver.bundestag.de/brd/2009/0120-09.pdf
 short_time_refund_share,DE,2020-03-01,,2020-12-31,none,1,,share,,2020-03-13,,DE-2020-03-short-time-work,checked,https://www.sozialpolitik-aktuell.de/files/sozialpolitik-aktuell/_Politikfelder/Arbeitsmarkt/Dokumente/2020_03_Bgbl_Verordnung_Kurzarbeit.pdf
@@ -1366,6 +1923,15 @@ sick_pay_share,DE,1999-01-01,,,0.8,1,,share,,1998-12-10,,DE-1998-12-sick-pay-res
 skilled_worker_salary_floor,DE,2023-11-18,,,58400,43800,,euros a year,with pay,2023-06-23,,DE-2023-06-skilled-immigration-2,checked,https://www.bundesanzeiger.de/pub/publication/KV7WibR9cbN6sAqlwEQ/content/KV7WibR9cbN6sAqlwEQ/BAnz%20AT%2023.12.2022%20B5.pdf?inline
 small_firm_profit_tax_free_region,US-KS,2013-01-01,,,0,1,,yes or no,,2012-05-09,,US-2012-05-kansas-income-tax-cut,checked,https://www.kslegislature.gov/li_2012/b2011_12/measures/documents/summary_hb_2117_2012.pdf
 small_firm_profit_tax_free_region,US-KS,2017-01-01,,,,0,,yes or no,,2017-06-06,,,checked,https://www.kslegislature.gov/li_2018/b2017_18/measures/documents/summary_sb_30_2017.pdf
+solar_payment_new_park,CN,2011-07-01,2012-01-01,,none,1000,1000 CNY,euros per megawatt hour,not given,2011-07-24,,CN-2011-07-fixed-payment-for-solar-power,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/201108/t20110801_964803.html
+solar_payment_new_park,CN,2013-09-01,,,,1000,1000 CNY,euros per megawatt hour,,2013-08-26,,,checked,https://policy.asiapacificenergy.org/node/126
+solar_payment_new_park,CN,2016-01-01,,,,980,980 CNY,euros per megawatt hour,,2015-12-22,,,checked,https://www.nbd.com.cn/articles/2015-12-24/973000.html
+solar_payment_new_park,CN,2017-01-01,,,,850,850 CNY,euros per megawatt hour,,2016-12-26,,,checked,https://www.nbd.com.cn/articles/2016-12-28/1065365.html
+solar_payment_new_park,CN,2018-01-01,,,,750,750 CNY,euros per megawatt hour,,2017-12-19,,,checked,https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/201712/t20171222_960932.html
+solar_payment_new_park,CN,2018-05-31,,,,700,700 CNY,euros per megawatt hour,,2018-05-31,,,checked,https://cs.com.cn/xwzx/201806/t20180607_5820392.html
+solar_payment_new_park,CN,2019-07-01,,,,550,550 CNY,euros per megawatt hour,,2019-04-28,,,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/201904/t20190430_962433.html
+solar_payment_new_park,CN,2020-06-01,,,,490,490 CNY,euros per megawatt hour,,2020-03-31,,,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/202004/t20200402_1225031.html
+solar_payment_new_park,CN,2021-01-01,,,,none,,euros per megawatt hour,,2021-06-07,,,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/202106/t20210611_1283088.html
 solar_payment_new_roof,DE,2000-04-01,,,none,506.18,990 DM,euros per megawatt hour,not at all,2000-02-25,,DE-2000-02-renewable-energy-act,checked,https://www.clearingstelle-eeg-kwkg.de/sites/default/files/5-EEG_2000_BGBl-I-305.pdf
 solidarity_free_tax,DE,1995-01-01,,,,681.04,1332 DM,euros a year,,1993-05-27,,,checked,https://dserver.bundestag.de/btd/12/048/1204801.pdf
 solidarity_free_tax,DE,2021-01-01,,,972,16956,,euros a year,by decision,2019-11-14,,DE-2019-11-solidarity-surcharge-mostly-ended,checked,https://dserver.bundestag.de/btd/19/141/1914103.pdf
@@ -1396,6 +1962,11 @@ special_fund_size,EU,2021-06-01,,2026-12-31,none,750,,billion euros,with prices,
 stay_home_benefit,DE,2013-08-01,,,none,100,,euros a month,by decision,2012-11-09,,DE-2012-11-stay-home-benefit,checked,https://dserver.bundestag.de/btd/17/114/1711404.pdf
 stay_home_benefit,DE,2014-08-01,,,100,150,,euros a month,by decision,2012-11-09,,DE-2012-11-stay-home-benefit,checked,https://dserver.bundestag.de/btd/17/114/1711404.pdf
 stay_home_benefit,DE,2015-07-21,,,150,none,,euros a month,not given,2015-07-21,,DE-2015-07-stay-home-benefit-ruling,checked,https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2015/bvg15-057.html
+stay_home_order,CN-420100,2020-01-23,,,0,1,,yes or no,,2020-01-23,,CN-2020-01-closing-of-wuhan,checked,https://zh.wikisource.org/wiki/%E6%AD%A6%E6%B1%89%E5%B8%82%E6%96%B0%E5%9E%8B%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92%E6%84%9F%E6%9F%93%E7%9A%84%E8%82%BA%E7%82%8E%E7%96%AB%E6%83%85%E9%98%B2%E6%8E%A7%E6%8C%87%E6%8C%A5%E9%83%A8%E9%80%9A%E5%91%8A%EF%BC%88%E7%AC%AC1%E5%8F%B7%EF%BC%89
+stay_home_order,CN-420100,2020-04-08,,,,0,,yes or no,,2020-03-24,,,checked,https://www.yicai.com/news/100562577.html
+stay_home_order,CN-CN09,2022-03-28,2022-04-01,,0,1,,yes or no,,2022-03-27,,CN-2022-03-closing-of-shanghai,checked,https://www.nbd.com.cn/articles/2022-03-28/2188270.html
+stay_home_order,CN-CN09,2022-06-01,,,,0,,yes or no,,2022-05-30,,,checked,https://m.thepaper.cn/newsDetail_forward_18337660
+stimulus_package_size,CN,2008-11-09,,2010-12-31,0,4000,4000 CNY,billion euros,not at all,2008-11-05,,CN-2008-11-stimulus-of-4-trillion-yuan,checked,https://finance.sina.com.cn/g/20081109/19215484791.shtml
 stimulus_package_size,US,2009-02-17,,,0,787,787 USD,billion euros,not at all,2009-02-13,,US-2009-02-stimulus-law,checked,https://www.federalreserve.gov/monetarypolicy/files/FOMC20090318gbpt120090312.pdf
 stimulus_package_size,US,2020-03-27,,,0,1780,1780 USD,billion euros,not at all,2020-03-27,,US-2020-03-pandemic-aid-law,checked,https://www.federalreserve.gov/monetarypolicy/files/FOMC20200429tealbooka20200417.pdf
 stimulus_package_size,US,2021-03-11,,,0,1856,1856 USD,billion euros,not at all,2021-03-10,,US-2021-03-rescue-plan,checked,https://www.everycrsreport.com/files/2022-11-02_R40480_0c0e43b0428c197fd0d77e967470b0330ce8edbc.html
@@ -1475,6 +2046,7 @@ tuition_fee,DE-NW,2011-10-01,,,,0,,euros a semester,,2010-09,,,checked,https://w
 tuition_fee,DE-SL,2007-10-01,,,,500,,euros a semester,,2006-07,,,checked,https://www.diw.de/documents/publikationen/73/diw_01.c.799378.de/dp1900.pdf
 tuition_fee,DE-SL,2010-04-01,,,,0,,euros a semester,,2009-12,,,checked,https://www.diw.de/documents/publikationen/73/diw_01.c.799378.de/dp1900.pdf
 tuition_fee_ban,DE,2005-01-26,,,1,0,,yes or no,,2005-01-26,,DE-2005-01-tuition-fees-allowed,checked,https://www.servat.unibe.ch/dfr/bv112226.html
+turnover_tax_on_services,CN,2016-05-01,,,1,0,,yes or no,,2016-03-23,,CN-2016-03-value-added-tax-for-all-services,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5203752/content.html
 undocumented_legal_status_offer,US,1987-05-05,,1988-05-04,0,1,,yes or no,,1986-10-17,,US-1986-10-immigration-reform,checked,https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3445.pdf
 unemployed_pension_age,DE,2000-01-01,2003-12,,63,65,,years,,1996-09-13,,DE-1996-09-early-pension-ages,checked,https://media.offenegesetze.de/bgbl1/1996/bgbl1_1996_48.pdf
 unemployed_pension_age,DE,2001-01-01,2017,,60,65,,years,,1989-11-09,,DE-1989-11-pension-reform-1992,checked,https://dserver.bundestag.de/btd/11/041/1104124.pdf
@@ -1604,6 +2176,21 @@ us_second_extra_tariff,MX,2026-02-20,,,,0,,share,,2026-02-20,,,checked,https://w
 used_electric_car_tax_credit_most,US,2023-01-01,,2032-12-31,0,4000,4000 USD,euros per car,not at all,2022-08-12,,US-2022-08-inflation-reduction-act,checked,https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm
 used_electric_car_tax_credit_most,US,2025-10-01,,,,0,,euros per car,,2025-07-03,,,checked,https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm
 vat_hotel_rate,DE,2010-01-01,,,0.19,0.07,,share,,2009-12-04,,DE-2009-12-growth-law-hotels,checked,https://dserver.bundestag.de/brd/2009/0865-09.pdf
+vat_rate_construction,CN,2016-05-01,,,none,0.11,,share,,2016-03-23,,CN-2016-03-value-added-tax-for-all-services,checked,https://www.smbc.co.jp/hojin/international/global_information/resources/pdf/smbccnrep_org009.pdf
+vat_rate_construction,CN,2018-05-01,,,,0.10,,share,,2018-04-04,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202464/content.html
+vat_rate_construction,CN,2019-04-01,,,0.10,0.09,,share,,2019-03-20,,CN-2019-03-value-added-tax-cut,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202330/content.html
+vat_rate_services,CN,2013-08-01,,,,0.06,,share,,2013-05-24,,,checked,https://jiangsu.chinatax.gov.cn/art/2013/5/24/art_23636_2929.html
+vat_rate_services,CN-CN09,2012-01-01,,,,0.06,,share,,2011-11-16,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/11/16/art_23636_3174.html
+vat_rate_transport,CN,2013-08-01,,,,0.11,,share,,2013-05-24,,,checked,https://jiangsu.chinatax.gov.cn/art/2013/5/24/art_23636_2929.html
+vat_rate_transport,CN,2018-05-01,,,,0.10,,share,,2018-04-04,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202464/content.html
+vat_rate_transport,CN,2019-04-01,,,0.10,0.09,,share,,2019-03-20,,CN-2019-03-value-added-tax-cut,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202330/content.html
+vat_rate_transport,CN-CN09,2012-01-01,,,,0.11,,share,,2011-11-16,,,checked,https://jiangsu.chinatax.gov.cn/art/2011/11/16/art_23636_3174.html
+vat_rate_transport,CN-CN09,2018-05-01,,,,0.10,,share,,2018-04-04,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202464/content.html
+vat_rate_transport,CN-CN09,2019-04-01,,,,0.09,,share,,2019-03-20,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202330/content.html
+vat_reduced_rate,CN,1994-01-01,,,none,0.13,,share,,1993-12-15,,CN-1993-12-tax-sharing-and-new-taxes,checked,https://www.gov.cn/gongbao/shuju/1993/gwyb199329.pdf
+vat_reduced_rate,CN,2017-07-01,,,,0.11,,share,,2017-04-28,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202548/content.html
+vat_reduced_rate,CN,2018-05-01,,,,0.10,,share,,2018-04-04,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202464/content.html
+vat_reduced_rate,CN,2019-04-01,,,0.10,0.09,,share,,2019-03-20,,CN-2019-03-value-added-tax-cut,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202330/content.html
 vat_reduced_rate,DE,1968-01-01,,,,0.05,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 vat_reduced_rate,DE,1968-07-01,,,,0.055,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 vat_reduced_rate,DE,1978-01-01,,,,0.06,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
@@ -1617,10 +2204,15 @@ vat_restaurant_rate,DE,2020-07-01,,2020-12-31,,0.05,,share,,2020-06-29,,,checked
 vat_restaurant_rate,DE,2021-01-01,,2023-12-31,,0.07,,share,,,,,checked,https://dserver.bundestag.de/btd/21/058/2105839.pdf
 vat_restaurant_rate,DE,2024-01-01,,,,0.19,,share,,,,,checked,https://dserver.bundestag.de/btd/21/058/2105839.pdf
 vat_restaurant_rate,DE,2026-01-01,,,0.19,0.07,,share,,2025-12-04,,DE-2025-12-restaurant-vat-seven-percent,checked,https://dserver.bundestag.de/brd/2025/0745-25.pdf
+vat_share_central_government,CN,1994-01-01,,,none,0.75,,share,,1993-12-15,,CN-1993-12-tax-sharing-and-new-taxes,checked,https://www.gov.cn/gongbao/shuju/1993/gwyb199330.pdf
+vat_share_central_government,CN,2016-05-01,,,,0.5,,share,,2016-04-29,,,checked,https://www.gov.cn/zhengce/content/2016-04/30/content_5069490.htm
 vat_share_eastern_states,DE-EAST,1991-01-01,,,none,0.55,,share,,1990-09-20,,DE-1990-09-unification-treaty,checked,https://dserver.bundestag.de/btd/11/077/1107760.pdf
 vat_share_eastern_states,DE-EAST,1992-01-01,,,0.55,0.60,,share,,1990-09-20,,DE-1990-09-unification-treaty,checked,https://dserver.bundestag.de/btd/11/077/1107760.pdf
 vat_share_eastern_states,DE-EAST,1993-01-01,,,0.60,0.65,,share,,1990-09-20,,DE-1990-09-unification-treaty,checked,https://dserver.bundestag.de/btd/11/077/1107760.pdf
 vat_share_eastern_states,DE-EAST,1994-01-01,,1994-12-31,0.65,0.70,,share,,1990-09-20,,DE-1990-09-unification-treaty,checked,https://dserver.bundestag.de/btd/11/077/1107760.pdf
+vat_standard_rate,CN,1994-01-01,,,none,0.17,,share,,1993-12-15,,CN-1993-12-tax-sharing-and-new-taxes,checked,https://www.gov.cn/gongbao/shuju/1993/gwyb199329.pdf
+vat_standard_rate,CN,2018-05-01,,,,0.16,,share,,2018-04-04,,,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202464/content.html
+vat_standard_rate,CN,2019-04-01,,,0.16,0.13,,share,,2019-03-20,,CN-2019-03-value-added-tax-cut,checked,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202330/content.html
 vat_standard_rate,DE,1968-01-01,,,,0.10,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 vat_standard_rate,DE,1968-07-01,,,,0.11,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
 vat_standard_rate,DE,1978-01-01,,,,0.12,,share,,,,,checked,https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile
@@ -1639,6 +2231,14 @@ wealth_tax_rate,DE,1995-01-01,,,0.005,0.01,,share,,1993-05-27,,DE-1993-05-solida
 wealth_tax_rate,DE,1997-01-01,,,0.01,none,,share,,1995-06-22,,DE-1995-06-wealth-tax-ruling,checked,https://www.gesetze-im-internet.de/vstg_1974/BJNR109490974.html
 western_balkans_quota,DE,2024-06-01,,,25000,50000,,people a year,,2023-06-23,,DE-2023-06-skilled-immigration-2,checked,https://dserver.bundestag.de/brd/2023/0284-23.pdf
 widow_pension_share,DE,2002-01-01,,,0.60,0.55,,share,,2001-01-26,,DE-2001-01-lower-pension-level,checked,https://media.offenegesetze.de/bgbl1/2001/bgbl1_2001_13.pdf
+wind_payment_new,CN,2009-08-01,,,none,610,610 CNY,euros per megawatt hour,not given,2009-07-20,,CN-2009-07-fixed-payment-for-wind-power,checked,https://chinaenergyportal.org/en/perfecting-wind-power-feed-in-tariffs-policy/
+wind_payment_new,CN,2015-01-01,,,,610,610 CNY,euros per megawatt hour,,2014-12-31,,,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/201501/t20150109_963730.html
+wind_payment_new,CN,2016-01-01,,,,600,600 CNY,euros per megawatt hour,,2015-12-22,,,checked,https://paper.people.com.cn/zgnyb/html/2015-12/28/content_1643966.htm
+wind_payment_new,CN,2018-01-01,,,,580,580 CNY,euros per megawatt hour,,2015-12-22,"CN-reform.csv, 2016-12-26",,checked,https://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740772.htm
+wind_payment_new,CN,2018-01-01,,,,570,570 CNY,euros per megawatt hour,,2016-12-26,,,checked,https://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740772.htm
+wind_payment_new,CN,2019-07-01,,,,520,520 CNY,euros per megawatt hour,,2019-05-21,,,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/201905/t20190524_962453.html
+wind_payment_new,CN,2020-01-01,,,,470,470 CNY,euros per megawatt hour,,2019-05-21,,,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/201905/t20190524_962453.html
+wind_payment_new,CN,2021-01-01,,,,none,,euros per megawatt hour,,2019-05-21,,,checked,https://www.ndrc.gov.cn/xxgk/zcfb/tz/201905/t20190524_962453.html
 wind_payment_new,DE,2000-04-01,,,none,91.01,178 DM,euros per megawatt hour,not at all,2000-02-25,,DE-2000-02-renewable-energy-act,checked,https://www.clearingstelle-eeg-kwkg.de/sites/default/files/5-EEG_2000_BGBl-I-305.pdf
 women_earliest_pension_age,DE,2012-01-01,,,60,62,,years,,1997-12-11,"DE-2007-03-retirement-at-67, 2007-03-09",DE-1997-12-pension-demographic-factor,checked,https://media.offenegesetze.de/bgbl1/1997/bgbl1_1997_85.pdf
 women_earliest_pension_age,DE,2012-01-01,,,62,63,,years,,2007-03-09,,DE-2007-03-retirement-at-67,checked,https://dserver.bundestag.de/btd/16/037/1603794.pdf
@@ -1662,3 +2262,9 @@ years_until_citizenship,DE,2000-01-01,,,15,8,,years,,1999-05-07,,DE-1999-05-citi
 years_until_citizenship,DE,2024-06-27,,,8,5,,years,,2024-01-19,,DE-2024-01-citizenship-law,checked,https://dserver.bundestag.de/btd/20/090/2009044.pdf
 years_until_citizenship_fast,DE,2024-06-27,,,6,3,,years,,2024-01-19,,DE-2024-01-citizenship-law,checked,https://dserver.bundestag.de/btd/20/090/2009044.pdf
 years_until_citizenship_fast,DE,2025-10-30,,,3,none,,years,,2025-10-08,,DE-2025-10-end-of-fast-citizenship,checked,https://dserver.bundestag.de/btd/21/005/2100537.pdf
+young_child_cash_year,CN,2025-01-01,,,0,3600,3600 CNY,euros a year,not given,2025-07-28,,CN-2025-07-cash-for-young-children,checked,https://www.gov.cn/gongbao/2025/issue_12206/202508/content_7035435.html
+zone_duty_free_goods_share,CN-CN21,2025-12-18,,,,0.74,,share,,2025-07-18,,,checked,https://global.chinadaily.com.cn/a/202606/18/WS6a332bcba310986e2b4609c2.html
+zone_duty_free_inputs,CN-440300,1980-08-26,,,0,1,,yes or no,,1980-08-26,,CN-1980-08-special-economic-zones,checked,https://zh.wikisource.org/wiki/广东省经济特区条例
+zone_duty_free_inputs,CN-440400,1980-08-26,,,0,1,,yes or no,,1980-08-26,,CN-1980-08-special-economic-zones,checked,https://zh.wikisource.org/wiki/广东省经济特区条例
+zone_duty_free_inputs,CN-440500,1980-08-26,,,0,1,,yes or no,,1980-08-26,,CN-1980-08-special-economic-zones,checked,https://zh.wikisource.org/wiki/广东省经济特区条例
+zone_duty_free_inputs,CN-CN09,1990-09-10,,,0,1,,yes or no,,1990-04-30,,CN-1990-04-pudong,checked,https://paper.people.com.cn/zgjjzk/html/2018-12/10/content_1899541.htm
