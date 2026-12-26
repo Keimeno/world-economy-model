@@ -7,7 +7,7 @@ import { onOneBase } from "../../blocks/work/one-base.ts";
 import type { Settings } from "../../blocks/work/rates.ts";
 import { AHEAD, counted as weighted, replay, STARTS, type Case, type LawKnown } from "../../blocks/work/replay.ts";
 import { lawKnownOn } from "../../rules/de/pension/law.ts";
-import { FACTS, readPeople, table } from "./facts.ts";
+import { FACTS, openLedger, readPeople, table } from "./facts.ts";
 
 /** An age group as the files write it. */
 export const label = (from: number): string => (from === 65 ? "65+" : `${from}-${from + 4}`);
@@ -47,10 +47,14 @@ export type Official = { readonly printed: number; readonly corrected: number; r
 export const official: ReadonlyMap<number, Official> = readOfficial();
 
 function readOfficial(): Map<number, Official> {
-  const files = readdirSync(new URL("de-pensions/figures/", FACTS)).filter((name) => name.startsWith("rwb-")).sort();
-  const last = new Map<string, number>(); // the latest document wins: from 2018 on the count is new
-  for (const r of files.flatMap((name) => table(`de-pensions/figures/${name}`))) if (r.variant === "actual") last.set([r.figure, r.place, r.about].join(),
-    Number(r.value));
+  const ledger = openLedger();
+  const docFiles = readdirSync(new URL("de-pensions/documents/", FACTS)).filter((name) => name.startsWith("rwb-")).sort();
+  const docs = docFiles.flatMap((name) => table(`de-pensions/documents/${name}`))
+    .sort((a, b) => (a.published ?? "").localeCompare(b.published ?? "") || (a.doc ?? "").localeCompare(b.doc ?? ""));
+  const last = new Map<string, number>(); // the latest regulation wins: from 2018 on the count is new
+  for (const { doc } of docs) {
+    for (const r of ledger.from(doc!)) if (r.variant === "actual") last.set([r.figure, r.place, r.about].join(), r.value);
+  }
   const out = new Map<number, Official>();
   for (let year = 2005; last.has(`equivalent_contributors,DE,${year}`); year += 1) {
     const places = last.has(`average_contribution,DE,${year}`) ? ["DE"] : ["DE-W", "DE-E"];

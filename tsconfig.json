@@ -16,5 +16,5 @@
     "types": ["node"],
     "skipLibCheck": true
   },
-  "include": ["packages/**/*.ts", "rules/**/*.ts", "blocks/**/*.ts", "cases/**/*.ts", "paths/**/*.ts", "replays/**/*.ts", "views/**/*.ts", "experiments/**/*.ts", "predictions/de-pensions/**/*.ts"]
+  "include": ["packages/**/*.ts", "rules/**/*.ts", "blocks/**/*.ts", "cases/**/*.ts", "paths/**/*.ts", "replays/**/*.ts", "views/**/*.ts", "experiments/**/*.ts", "predictions/de-pensions/**/*.ts", "data/facts/**/extract/*.test.ts"]
 }

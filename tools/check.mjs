@@ -13,10 +13,19 @@ import { promisify } from "node:util";
  */
 const PARTS = { types, structure, tests, "add-only": addOnly, facts };
 /** The tests of the tools belong here too: a new lever in cases/ once broke a test of the timeline, and nobody saw it. */
-const TESTS = ["{packages,rules,blocks,cases,paths,predictions,replays,views,experiments}/**/*.test.{ts,mjs}", "tools/*.test.mjs"];
-const ADD_ONLY = ["data/facts", "DECISIONS.md"];
-/** How the figures were read, the words around them, and the register of names: its limits and explanations are ours, not published figures. */
-const MAY_CHANGE = /^data\/.*(\/extract\/|\/names[^/]*\.csv$|\.(md|py|mjs|gitignore)$)/;
+const TESTS = [
+  "{packages,rules,blocks,cases,paths,predictions,replays,views,experiments}/**/*.test.{ts,mjs}",
+  "data/facts/**/extract/*.test.{ts,mjs}",
+  "tools/*.test.mjs",
+];
+const ADD_ONLY = ["data/facts", "DECISIONS.md", "predictions", "replays", "experiments"];
+/** Only published figures, decisions, prediction CSVs, and locked replay/experiment results are add-only. */
+const MAY_CHANGE = new RegExp([
+  String.raw`^data/.*(/extract/|/names[^/]*\.csv$|\.(md|py|mjs|gitignore)$)`,
+  String.raw`^predictions/(?!.*\.csv$)`,
+  String.raw`^replays/(?!de-pensions/results/|[^/]+/results/[^/]*locked)`,
+  String.raw`^experiments/(?!.*(/results/[^/]*locked|locked-outcomes\.csv$))`,
+].join("|"));
 const command = promisify(execFile);
 
 async function types(root, signal) {
@@ -75,7 +84,8 @@ async function addOnly(root, signal) {
   const problems = await Promise.all(files.map(async (file) => {
     if (!existsSync(join(root, file))) return [`${file} is published and has to stay`];
     const before = await git("show", `${published}:${file}`), now = readFileSync(join(root, file), "utf8");
-    return lostLines(before, now).map((line) => `${file} has lost or changed a published line: ${line}`);
+    const lost = isOutcomeTable(file, before) ? lostPredictionLines(before, now) : lostLines(before, now);
+    return lost.map((line) => `${file} has lost or changed a published line: ${line}`);
   }));
   return { problems: problems.flat(), note: `${files.length} files against ${published}` };
 }
@@ -84,6 +94,23 @@ async function addOnly(root, signal) {
 export function lostLines(before, now) {
   const left = Map.groupBy(now.split(/\r?\n/), (line) => line);
   return before.split(/\r?\n/).filter((line) => line.trim() && !left.get(line)?.pop());
+}
+
+/** A predictions table with a trailing `outcome` column lets an empty outcome be filled in once; every other cell stays as published. */
+const isOutcomeTable = (file, before) => file.startsWith("predictions/") && /,outcome\r?$/.test(before.split(/\r?\n/, 1)[0] ?? "");
+const WITH_OUTCOME = /^(.*,)(?:[^",]+|"(?:[^"]|"")*")$/;
+
+export function lostPredictionLines(before, now) {
+  const exact = Map.groupBy(now.split(/\r?\n/).filter((line) => line.trim()), (line) => line);
+  const unmatched = before.split(/\r?\n/).filter((line) => line.trim() && !exact.get(line)?.pop());
+  const filled = new Map();
+  for (const lines of exact.values()) {
+    for (const line of lines) {
+      const match = WITH_OUTCOME.exec(line);
+      if (match) filled.set(match[1], [...(filled.get(match[1]) ?? []), line]);
+    }
+  }
+  return unmatched.filter((line) => !(line.endsWith(",") && filled.get(line)?.pop()));
 }
 
 /** Every folder in data/facts with names or figures is a record of figures (BUILD.md). The others are named, so that nobody takes them for checked. */

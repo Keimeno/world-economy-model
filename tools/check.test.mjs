@@ -5,7 +5,7 @@ import { execFile, execFileSync } from "node:child_process";
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { lostLines } from "./check.mjs";
+import { lostLines, lostPredictionLines } from "./check.mjs";
 import { problemsIn } from "./check-structure.mjs";
 
 const TOOLS = import.meta.dirname, ROOT = join(TOOLS, "..");
@@ -130,8 +130,21 @@ test("published lines may move and get company, but none may change or go", () =
   assert.deepEqual(lostLines(before, ""), ["doc,value", "a,1", "a,1", "b,2"]);
 });
 
+test("published prediction rows may only fill in an empty outcome, never change or go", () => {
+  const before = "id,middle,outcome\na,44.3,\nb,45.0,45.2\nc,46.0,\n";
+  assert.deepEqual(lostPredictionLines(before, before), []);
+  assert.deepEqual(lostPredictionLines(before, "id,middle,outcome\na,44.3,44.5\nb,45.0,45.2\nc,46.0,\"46.1, revised\"\nd,47.0,\n"), []);
+  assert.deepEqual(lostPredictionLines(before, "id,middle,outcome\na,44.4,\nb,45.0,45.2\nc,46.0,\n"), ["a,44.3,"]);
+  assert.deepEqual(lostPredictionLines(before, "id,middle,outcome\na,44.3,\nb,45.0,45.9\nc,46.0,\n"), ["b,45.0,45.2"]);
+  assert.deepEqual(lostPredictionLines(before, "id,middle,outcome\na,44.3,\nb,45.0,\nc,46.0,\n"), ["b,45.0,45.2"]);
+  assert.deepEqual(lostPredictionLines(before, "id,middle,outcome\na,44.3,44.5,extra\nb,45.0,45.2\nc,46.0,\n"), ["a,44.3,"]);
+  assert.deepEqual(lostPredictionLines("id,outcome\na,\na,1\n", "id,outcome\na,1\n"), ["a,"]);
+});
+
 // From here on the whole check runs, on a small planted project with one mistake at a time.
 const RECORDS = "packages/records/index.ts", TEST = "blocks/work/run.test.ts", FIGURES = "data/facts/pensions/figures/law.csv", NAMES = "data/facts/pensions/names.csv";
+const LOCKED = "replays/de-pensions/results/locked.md", EXP_LOCKED = "experiments/budget/results/locked.md";
+const PRED = "predictions/de-pensions/predictions.csv", LOG = "predictions/log/answers.csv";
 const oneTest = (body, options = "{}") => `import { test } from "node:test";\ntest("half", ${options}, () => { ${body} });\n`;
 const HEALTHY = {
   "package.json": `{ "type": "module" }\n`,
@@ -141,6 +154,10 @@ const HEALTHY = {
   [NAMES]: "figure,unit\nrate,share\n",
   [FIGURES]: "figure,about,value\nrate,2026,0.186\nrate,2027,0.188\n",
   "data/facts/pensions/README.md": "Rates of the law.\n",
+  [LOCKED]: "# Locked\nscore 0.96\n",
+  [EXP_LOCKED]: "# Locked\nscore 1.02\n",
+  [PRED]: "id,middle,outcome\np1,44.3,\np2,45.0,45.2\n",
+  [LOG]: "question,by,middle\nq1,AI,2.1\n",
   "packages/money/index.ts": "export const add = (a: number, b: number): number => a + b;\n",
   [RECORDS]: "export const check = (folder: string): readonly string[] => (folder ? [] : [folder]);\n",
   [RULE]: "export const rise = (before: number, now: number): number => now / before - 1;\n",
@@ -203,6 +220,11 @@ const BROKEN = [
   ["a figure that was changed", { [FIGURES]: HEALTHY[FIGURES].replace("0.188", "0.189") }, "add-only", /law\.csv has lost or changed a published line: rate,2027,0\.188/],
   ["a file with figures that is gone", { [FIGURES]: null }, "add-only", /law\.csv is published and has to stay/],
   ["a decision that was edited", { "DECISIONS.md": HEALTHY["DECISIONS.md"].replace("euros", "dollars") }, "add-only", /DECISIONS\.md has lost .* We count in euros/],
+  ["a locked replay result that was edited", { [LOCKED]: HEALTHY[LOCKED].replace("0.96", "0.80") }, "add-only", /locked\.md has lost or changed a published line: score 0\.96/],
+  ["a locked experiment result that was edited", { [EXP_LOCKED]: HEALTHY[EXP_LOCKED].replace("1.02", "0.90") }, "add-only", /locked\.md has lost or changed a published line: score 1\.02/],
+  ["a published prediction that was edited", { [PRED]: HEALTHY[PRED].replace("44.3", "44.5") }, "add-only", /predictions\.csv has lost or changed a published line: p1,44\.3,/],
+  ["a settled prediction outcome that was edited", { [PRED]: HEALTHY[PRED].replace("45.2", "45.9") }, "add-only", /predictions\.csv has lost or changed a published line: p2,45\.0,45\.2/],
+  ["a log answer that was edited", { [LOG]: HEALTHY[LOG].replace("2.1", "2.5") }, "add-only", /answers\.csv has lost or changed a published line: q1,AI,2\.1/],
   ["figures that are refused", { [RECORDS]: `export const check = (folder: string) => [folder && "law.csv, line 2: no unit"];\n` }, "facts", /data\/facts\/pensions\/law\.csv, line 2: no unit/],
   ["figures without names", { "data/facts/jobs/figures/law.csv": "figure\n", [RECORDS]: `import { readFileSync } from "node:fs";\nexport const check = (folder: string) => [readFileSync(folder + "/names.csv", "utf8")];\n` },
     "facts", /cannot run: ENOENT.*jobs\/names\.csv/],
@@ -228,8 +250,14 @@ describe("the whole check", { concurrency: true }, () => {
     assert.equal(exit, 1);
     assert.match(out, /run\.test\.ts: .*timeout/);
   });
-  it("accepts new lines, new files and other words around the figures", async () => {
-    const more = { [FIGURES]: `${HEALTHY[FIGURES]}rate,2028,0.199\n`, "data/facts/pensions/figures/new.csv": "figure,about,value\n", "data/facts/pensions/README.md": "Changed.\n" };
+  it("accepts new lines, new files, filled prediction outcomes, and other words around the figures", async () => {
+    const more = {
+      [FIGURES]: `${HEALTHY[FIGURES]}rate,2028,0.199\n`,
+      [PRED]: `${HEALTHY[PRED].replace("p1,44.3,", "p1,44.3,44.4")}p3,46.0,\n`,
+      "predictions/de-pensions/README.md": "Notes updated.\n",
+      "data/facts/pensions/figures/new.csv": "figure,about,value\n",
+      "data/facts/pensions/README.md": "Changed.\n",
+    };
     assert.equal((await check(copy(more))).exit, 0);
   });
   it("lists a test marked todo as a known fault, and says so when it is none any more", async () => {
@@ -262,7 +290,7 @@ describe("the whole check", { concurrency: true }, () => {
     assert.deepEqual([exit, /ok +facts .*does not exist yet/.test(out)], [0, true], out);
   });
   it("fails: nothing published to compare with", async () => {
-    const without = copy(), empty = copy({ data: null, "DECISIONS.md": null });
+    const without = copy(), empty = copy({ data: null, "DECISIONS.md": null, replays: null, experiments: null, predictions: null });
     git(without, "update-ref", "-d", "refs/remotes/origin/main");
     publish(empty);
     assert.match((await check(without)).out, /FAILED {2}add-only.*\n.*cannot run: fatal: Not a valid object name origin\/main/);

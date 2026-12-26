@@ -14,11 +14,27 @@ export const openLedger = (): Ledger => open(new URL("de-pensions", FACTS).pathn
 /** Population of a place by sex and age, with deaths, births and moves. */
 export const readPeople = (place = "DE"): History => readHistory(JSON.parse(text(`people/${place}.json`)) as PlaceFile);
 
-/** Lines of a CSV file without quoted text, the head left out. */
-export const cells = (csv: string): string[][] => csv.trim().split("\n").slice(1).map((line) => line.split(","));
+/** Parses one CSV line. Commas inside quotes count as text, doubled quotes stand for one. */
+export function parseCsvLine(line: string): string[] {
+  const cell = /(?:"((?:[^"]|"")*)"|([^",]*))(,|$)/y, out: string[] = [];
+  for (;;) {
+    const hit = cell.exec(line);
+    if (!hit) throw new Error(`malformed CSV line: ${line}`);
+    out.push(hit[1]?.replaceAll('""', '"') ?? hit[2] ?? "");
+    if (hit[3] === "") return out;
+  }
+}
 
-/** The same by the names in the head. Only the columns before any quoted text are right. */
+/** Non-empty rows of a CSV file, the header left out. */
+export const cells = (csv: string): string[][] =>
+  csv.replace(/^\uFEFF/, "").split(/\r?\n/).filter((line) => line.trim() !== "").slice(1).map(parseCsvLine);
+
+/** Rows of a CSV file under `data/facts/`, keyed by the column names in its header. */
 export function table(path: string): Readonly<Record<string, string>>[] {
-  const csv = text(path), names = csv.slice(0, csv.indexOf("\n")).split(",");
-  return cells(csv).map((line) => Object.fromEntries(names.map((name, i) => [name, line[i] ?? ""])));
+  const lines = text(path).replace(/^\uFEFF/, "").split(/\r?\n/).filter((line) => line.trim() !== "");
+  const [head = "", ...rows] = lines, names = parseCsvLine(head);
+  return rows.map((line) => {
+    const values = parseCsvLine(line);
+    return Object.fromEntries(names.map((name, i) => [name, values[i] ?? ""]));
+  });
 }
