@@ -1,0 +1,31 @@
+country,part,half,output_per_person_2021_ppp_dollars,cases,industries
+AT,choose,richer,62969,10,C E F G H I J L M N
+BE,learn,richer,60669,8,C F G H I L M N
+BG,learn,poorer,30983,6,C G H J M N
+CY,learn,richer,47633,10,C E F G H I J L M N
+CZ,locked,richer,47796,11,C D E F G H I J L M N
+DE,locked,richer,63154,11,C D E F G H I J L M N
+DK,choose,richer,69328,11,C D E F G H I J L M N
+EE,locked,poorer,44247,11,C D E F G H I J L M N
+ES,choose,poorer,44252,9,C F G H I J L M N
+FI,locked,richer,56790,9,C F G H I J L M N
+FR,learn,richer,52465,11,C D E F G H I J L M N
+GR,learn,poorer,33725,11,C D E F G H I J L M N
+HR,learn,poorer,37196,9,C E F G H I J M N
+HU,learn,poorer,38887,11,C D E F G H I J L M N
+IE,learn,richer,116709,11,C D E F G H I J L M N
+IT,learn,richer,49722,9,C F G H I J L M N
+LT,learn,poorer,45910,9,C F G H I J L M N
+LU,choose,richer,136772,8,C F G H I J M N
+LV,choose,poorer,36900,11,C D E F G H I J L M N
+ME,locked,poorer,23690,6,C F I J L N
+MT,learn,richer,56897,8,C F G H I J L N
+NL,learn,richer,68574,11,C D E F G H I J L M N
+NO,locked,richer,92206,11,C D E F G H I J L M N
+PL,learn,poorer,41060,11,C D E F G H I J L M N
+PT,learn,poorer,38487,10,C D E F G H I L M N
+RO,learn,poorer,37338,11,C D E F G H I J L M N
+RS,choose,poorer,23406,11,C D E F G H I J L M N
+SE,locked,richer,62191,11,C D E F G H I J L M N
+SI,choose,poorer,45923,10,C D E F G H I J M N
+SK,choose,poorer,38330,11,C D E F G H I J L M N
