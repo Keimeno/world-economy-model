@@ -1,0 +1,507 @@
+{
+  "wave": "computers",
+  "choiceCommitted": "76500b8cdc97ca4c4826ff3bb9f1c8a56caa79f0",
+  "run": "2026-12-26T02:56:47.856Z",
+  "coefficientsAsCommitted": true,
+  "counted": [
+    {
+      "outcome": "jobs",
+      "counted": true,
+      "part": "locked",
+      "chosen": 3,
+      "result": {
+        "version": 3,
+        "miss": 0.01476175047377893,
+        "missNoChange": 0.020231200962149042,
+        "missSameTrend": 0.020954480873353252,
+        "noChange": {
+          "better": 0.27034729666335755,
+          "standardError": 0.08557796989598727,
+          "shocks": 4,
+          "closer": "yes"
+        },
+        "sameTrend": {
+          "better": 0.29553251340381825,
+          "standardError": 0.12021195976988347,
+          "shocks": 4,
+          "closer": "yes"
+        },
+        "byCountry": {
+          "noChange": {
+            "better": 0.27034729666335755,
+            "standardError": 0.08557796989598727,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "sameTrend": {
+            "better": 0.29553251340381825,
+            "standardError": 0.12021195976988347,
+            "shocks": 4,
+            "closer": "yes"
+          }
+        },
+        "expectationOnly": {
+          "better": 0.0025959903992428535,
+          "standardError": 0.007929901270540426,
+          "shocks": 4,
+          "closer": "within chance"
+        },
+        "held": 0.7666666666666667,
+        "cases": 120,
+        "countries": 4
+      },
+      "allVersions": [
+        {
+          "version": 1,
+          "miss": 0.014801723059690457,
+          "missNoChange": 0.020231200962149042,
+          "missSameTrend": 0.020954480873353252,
+          "noChange": {
+            "better": 0.26837150758458206,
+            "standardError": 0.08018015806975652,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "sameTrend": {
+            "better": 0.29362492207988533,
+            "standardError": 0.11987272613710974,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "byCountry": {
+            "noChange": {
+              "better": 0.26837150758458206,
+              "standardError": 0.08018015806975652,
+              "shocks": 4,
+              "closer": "yes"
+            },
+            "sameTrend": {
+              "better": 0.29362492207988533,
+              "standardError": 0.11987272613710974,
+              "shocks": 4,
+              "closer": "yes"
+            }
+          },
+          "expectationOnly": {
+            "better": -0.00010482868946115609,
+            "standardError": 0.00008947177120714755,
+            "shocks": 4,
+            "closer": "no"
+          },
+          "held": 0.75,
+          "cases": 120,
+          "countries": 4
+        },
+        {
+          "version": 2,
+          "miss": 0.014617994826951088,
+          "missNoChange": 0.020231200962149042,
+          "missSameTrend": 0.020954480873353252,
+          "noChange": {
+            "better": 0.2774529374553598,
+            "standardError": 0.08352691620744694,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "sameTrend": {
+            "better": 0.3023928907950161,
+            "standardError": 0.12298049717766753,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "byCountry": {
+            "noChange": {
+              "better": 0.2774529374553598,
+              "standardError": 0.08352691620744694,
+              "shocks": 4,
+              "closer": "yes"
+            },
+            "sameTrend": {
+              "better": 0.3023928907950161,
+              "standardError": 0.12298049717766753,
+              "shocks": 4,
+              "closer": "yes"
+            }
+          },
+          "expectationOnly": {
+            "better": 0.012309097174996064,
+            "standardError": 0.008063229552087473,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "held": 0.7416666666666667,
+          "cases": 120,
+          "countries": 4
+        },
+        {
+          "version": 3,
+          "miss": 0.01476175047377893,
+          "missNoChange": 0.020231200962149042,
+          "missSameTrend": 0.020954480873353252,
+          "noChange": {
+            "better": 0.27034729666335755,
+            "standardError": 0.08557796989598727,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "sameTrend": {
+            "better": 0.29553251340381825,
+            "standardError": 0.12021195976988347,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "byCountry": {
+            "noChange": {
+              "better": 0.27034729666335755,
+              "standardError": 0.08557796989598727,
+              "shocks": 4,
+              "closer": "yes"
+            },
+            "sameTrend": {
+              "better": 0.29553251340381825,
+              "standardError": 0.12021195976988347,
+              "shocks": 4,
+              "closer": "yes"
+            }
+          },
+          "expectationOnly": {
+            "better": 0.0025959903992428535,
+            "standardError": 0.007929901270540426,
+            "shocks": 4,
+            "closer": "within chance"
+          },
+          "held": 0.7666666666666667,
+          "cases": 120,
+          "countries": 4
+        },
+        {
+          "version": 4,
+          "miss": 0.01480017157710023,
+          "missNoChange": 0.020231200962149042,
+          "missSameTrend": 0.020954480873353252,
+          "noChange": {
+            "better": 0.26844819520155205,
+            "standardError": 0.08014259846669555,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "sameTrend": {
+            "better": 0.29369896269199136,
+            "standardError": 0.11990980021516431,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "byCountry": {
+            "noChange": {
+              "better": 0.26844819520155205,
+              "standardError": 0.08014259846669555,
+              "shocks": 4,
+              "closer": "yes"
+            },
+            "sameTrend": {
+              "better": 0.29369896269199136,
+              "standardError": 0.11990980021516431,
+              "shocks": 4,
+              "closer": "yes"
+            }
+          },
+          "expectationOnly": null,
+          "held": 0.7416666666666667,
+          "cases": 120,
+          "countries": 4
+        }
+      ],
+      "coefficients": [
+        {
+          "name": "constant",
+          "value": -0.004471015537470649,
+          "error": 0.0015213617401239534,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "own trend",
+          "value": 0.24360087520086426,
+          "error": 0.04850501805227743,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "same industry elsewhere",
+          "value": 0.7259097874078759,
+          "error": 0.05371158163232684,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "other industries of the country",
+          "value": 0.3095257524741954,
+          "error": 0.4221495466488443,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "rise in use (dollars per hour), richer half",
+          "value": -0.000008276398712099813,
+          "error": 0.0012115294001568088,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "rise in use (dollars per hour), poorer half",
+          "value": 0.0011649957575187984,
+          "error": 0.0052850860527662346,
+          "limit": 2.306004133313821
+        }
+      ],
+      "range": {
+        "low": -0.024426415149414012,
+        "high": 0.01887033584617965
+      },
+      "passed": true,
+      "reasons": [],
+      "useHelps": false
+    }
+  ],
+  "shown": [
+    {
+      "outcome": "pay per hour",
+      "counted": false,
+      "part": "locked",
+      "chosen": 3,
+      "result": {
+        "version": 3,
+        "miss": 0.007155780379245998,
+        "missNoChange": 0.007296333833333333,
+        "missSameTrend": 0.011183665311111111,
+        "noChange": {
+          "better": 0.01926357226765263,
+          "standardError": 0.03834696645875583,
+          "shocks": 4,
+          "closer": "within chance"
+        },
+        "sameTrend": {
+          "better": 0.36015785700090286,
+          "standardError": 0.14658423197726247,
+          "shocks": 4,
+          "closer": "yes"
+        },
+        "byCountry": {
+          "noChange": {
+            "better": 0.01926357226765263,
+            "standardError": 0.03834696645875583,
+            "shocks": 4,
+            "closer": "within chance"
+          },
+          "sameTrend": {
+            "better": 0.36015785700090286,
+            "standardError": 0.14658423197726247,
+            "shocks": 4,
+            "closer": "yes"
+          }
+        },
+        "expectationOnly": {
+          "better": 0.022501334292357233,
+          "standardError": 0.014339487970414719,
+          "shocks": 4,
+          "closer": "yes"
+        },
+        "held": 0.9,
+        "cases": 120,
+        "countries": 4
+      },
+      "allVersions": [
+        {
+          "version": 1,
+          "miss": 0.007278164097992499,
+          "missNoChange": 0.007296333833333333,
+          "missSameTrend": 0.011183665311111111,
+          "noChange": {
+            "better": 0.0024902554839014712,
+            "standardError": 0.02570841534319575,
+            "shocks": 4,
+            "closer": "within chance"
+          },
+          "sameTrend": {
+            "better": 0.3492147792762046,
+            "standardError": 0.13659701853297382,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "byCountry": {
+            "noChange": {
+              "better": 0.0024902554839014712,
+              "standardError": 0.02570841534319575,
+              "shocks": 4,
+              "closer": "within chance"
+            },
+            "sameTrend": {
+              "better": 0.3492147792762046,
+              "standardError": 0.13659701853297382,
+              "shocks": 4,
+              "closer": "yes"
+            }
+          },
+          "expectationOnly": {
+            "better": 0.005783392231696993,
+            "standardError": 0.013614228522338498,
+            "shocks": 4,
+            "closer": "within chance"
+          },
+          "held": 0.9,
+          "cases": 120,
+          "countries": 4
+        },
+        {
+          "version": 2,
+          "miss": 0.0073430549421165895,
+          "missNoChange": 0.007296333833333333,
+          "missSameTrend": 0.011183665311111111,
+          "noChange": {
+            "better": -0.006403367752968014,
+            "standardError": 0.04848061392142737,
+            "shocks": 4,
+            "closer": "no"
+          },
+          "sameTrend": {
+            "better": 0.3434124915361002,
+            "standardError": 0.162171575818982,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "byCountry": {
+            "noChange": {
+              "better": -0.006403367752968014,
+              "standardError": 0.04848061392142737,
+              "shocks": 4,
+              "closer": "no"
+            },
+            "sameTrend": {
+              "better": 0.3434124915361002,
+              "standardError": 0.162171575818982,
+              "shocks": 4,
+              "closer": "yes"
+            }
+          },
+          "expectationOnly": {
+            "better": -0.0030808699711943888,
+            "standardError": 0.027567950484340437,
+            "shocks": 4,
+            "closer": "no"
+          },
+          "held": 0.8833333333333333,
+          "cases": 120,
+          "countries": 4
+        },
+        {
+          "version": 3,
+          "miss": 0.007155780379245998,
+          "missNoChange": 0.007296333833333333,
+          "missSameTrend": 0.011183665311111111,
+          "noChange": {
+            "better": 0.01926357226765263,
+            "standardError": 0.03834696645875583,
+            "shocks": 4,
+            "closer": "within chance"
+          },
+          "sameTrend": {
+            "better": 0.36015785700090286,
+            "standardError": 0.14658423197726247,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "byCountry": {
+            "noChange": {
+              "better": 0.01926357226765263,
+              "standardError": 0.03834696645875583,
+              "shocks": 4,
+              "closer": "within chance"
+            },
+            "sameTrend": {
+              "better": 0.36015785700090286,
+              "standardError": 0.14658423197726247,
+              "shocks": 4,
+              "closer": "yes"
+            }
+          },
+          "expectationOnly": {
+            "better": 0.022501334292357233,
+            "standardError": 0.014339487970414719,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "held": 0.9,
+          "cases": 120,
+          "countries": 4
+        },
+        {
+          "version": 4,
+          "miss": 0.007320501429089622,
+          "missNoChange": 0.007296333833333333,
+          "missSameTrend": 0.011183665311111111,
+          "noChange": {
+            "better": -0.0033122930376183746,
+            "standardError": 0.026274790614430287,
+            "shocks": 4,
+            "closer": "no"
+          },
+          "sameTrend": {
+            "better": 0.34542913924501906,
+            "standardError": 0.143558060857151,
+            "shocks": 4,
+            "closer": "yes"
+          },
+          "byCountry": {
+            "noChange": {
+              "better": -0.0033122930376183746,
+              "standardError": 0.026274790614430287,
+              "shocks": 4,
+              "closer": "no"
+            },
+            "sameTrend": {
+              "better": 0.34542913924501906,
+              "standardError": 0.143558060857151,
+              "shocks": 4,
+              "closer": "yes"
+            }
+          },
+          "expectationOnly": null,
+          "held": 0.9,
+          "cases": 120,
+          "countries": 4
+        }
+      ],
+      "coefficients": [
+        {
+          "name": "constant",
+          "value": -0.00035117392630311666,
+          "error": 0.0006792062309380231,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "own trend",
+          "value": -0.11543746765794972,
+          "error": 0.244897628200979,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "same industry elsewhere",
+          "value": 0.1435383710972112,
+          "error": 0.4198174842184779,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "rise in use (dollars per hour), richer half",
+          "value": 0.00038842873441094993,
+          "error": 0.00032160764337686666,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "rise in use (dollars per hour), poorer half",
+          "value": -0.0008130994800101502,
+          "error": 0.0015005271541809375,
+          "limit": 2.306004133313821
+        }
+      ],
+      "range": {
+        "low": -0.015539525733545133,
+        "high": 0.016461881924384688
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+doc,figure,place,variant,about,value,unit,page,note
+report-2009-01,pay_growth,DE,forecast,2009,0.02,share,70,Übersicht 3; also page 11
+report-2009-01,employees_growth,DE,forecast,2009,-0.008,share,70,Übersicht 3
+report-2009-01,people_at_work_growth,DE,forecast,2009,-0.007,share,70,Übersicht 3; also page 11
+report-2009-01,wage_sum_growth,DE,forecast,2009,0.012,share,70,Übersicht 3
+report-2009-01,unemployed_change,DE,forecast,2009,250,thousand persons,75,"text, no. 122: around 250.000 more than the year before; no level is given for 2009"
+institutes-2009-04,pay_growth,DE,forecast,2009,-0.023,share,95,part 5 b
+institutes-2009-04,pay_growth,DE,forecast,2010,0.011,share,95,part 5 b
+institutes-2009-04,wage_sum_growth,DE,forecast,2009,-0.036,share,95,part 5 b
+institutes-2009-04,wage_sum_growth,DE,forecast,2010,-0.02,share,95,part 5 b
+institutes-2009-04,employees,DE,forecast,2008,35798,thousand persons,53,"table 3.9; result as known then"
+institutes-2009-04,employees,DE,forecast,2009,35329,thousand persons,53,table 3.9
+institutes-2009-04,employees,DE,forecast,2010,34264,thousand persons,53,table 3.9
+institutes-2009-04,people_at_work,DE,forecast,2008,40330,thousand persons,53,"table 3.9; result as known then"
+institutes-2009-04,people_at_work,DE,forecast,2009,39822,thousand persons,53,table 3.9
+institutes-2009-04,people_at_work,DE,forecast,2010,38702,thousand persons,53,table 3.9
+institutes-2009-04,unemployed,DE,forecast,2008,3268,thousand persons,53,"table 3.9; result as known then"
+institutes-2009-04,unemployed,DE,forecast,2009,3718,thousand persons,53,table 3.9
+institutes-2009-04,unemployed,DE,forecast,2010,4688,thousand persons,53,table 3.9
+spring-2009-04,pay_growth,DE,forecast,2009,0.01,share,23,table 1 (printed page 21)
+spring-2009-04,pay_growth,DE,forecast,2010,0.009,share,23,table 1 (printed page 21)
+spring-2009-04,employees_growth,DE,forecast,2009,-0.014,share,23,table 1 (printed page 21)
+spring-2009-04,employees_growth,DE,forecast,2010,-0.027,share,23,table 1 (printed page 21)
+spring-2009-04,people_at_work_growth,DE,forecast,2009,-0.013,share,23,table 1 (printed page 21)
+spring-2009-04,people_at_work_growth,DE,forecast,2010,-0.025,share,23,table 1 (printed page 21)
+spring-2009-04,wage_sum_growth,DE,forecast,2009,-0.004,share,23,table 1 (printed page 21)
+spring-2009-04,wage_sum_growth,DE,forecast,2010,-0.018,share,23,table 1 (printed page 21)
+spring-2009-04,unemployed_change,DE,forecast,2009,450,thousand persons,21,"text (printed page 19): around 450.000, to about 3.7 million"
+spring-2009-04,unemployed_change,DE,forecast,2010,900,thousand persons,21,text (printed page 19): around 900.000
+social-report-2009,pay_growth,DE,forecast,2009,0.01,share,166,"table 3, figures of the government of April 2009"
+social-report-2009,employees_growth,DE,forecast,2009,-0.014,share,166,"table 3, figures of the government of April 2009"
+social-report-2009,wage_sum_growth,DE,forecast,2009,-0.004,share,166,"table 3, figures of the government of April 2009"
+budget-plan-2009,unemployed_change,DE,forecast,2009,450,thousand persons,77,"text, section 7.1; to 3.7 million"
+budget-plan-2009,unemployed_change,DE,forecast,2010,900,thousand persons,77,"text, section 7.2; to 4.6 million"
+budget-plan-2009,people_at_work_change,DE,forecast,2009,-520,thousand persons,77,"text, section 7.1; to 39.8 million"
+budget-plan-2009,people_at_work_change,DE,forecast,2010,-990,thousand persons,77,"text, section 7.2; to 38.8 million"
+bas-contributions-2007,income_contributions,DE,actual,2007,173765.4,million euros,1,"monthly figures added up in January, before the accounts were closed"
+bas-contributions-2007,income_unemployed,DE,actual,2007,5769.7,million euros,1,"Beiträge der BA, monthly figures added up in January, before the accounts were closed"
+law-2009-03-02,health_rate_shared,DE,actual,2009-01-01,0.146,share,28,"article 14 no. 1: the rate that it replaces"
+law-2009-03-02,health_rate_shared,DE,actual,2009-07-01,0.14,share,28,"article 14 no. 1; in force on 1 July 2009 by article 19"

@@ -1,0 +1,13 @@
+figure,unit,min,max,about
+pay_growth,share,-0.1,0.1,"gross wages and salaries per employee, change against the year before (national accounts)"
+employees_growth,share,-0.1,0.1,"employees, change against the year before (national accounts)"
+employees,thousand persons,30000,45000,"employees living in Germany, average of the year"
+people_at_work_growth,share,-0.1,0.1,"employees and self-employed at work in Germany, change against the year before"
+people_at_work,thousand persons,35000,50000,"employees and self-employed at work in Germany, average of the year"
+people_at_work_change,thousand persons,-3000,3000,"employees and self-employed at work in Germany, change against the year before"
+wage_sum_growth,share,-0.1,0.1,"all gross wages and salaries, change against the year before"
+unemployed,thousand persons,1000,7000,"registered unemployed, average of the year"
+unemployed_change,thousand persons,-2000,2000,"registered unemployed, change of the yearly average against the year before"
+income_contributions,million euros,100000,400000,"contributions to the general pension insurance, all"
+income_unemployed,million euros,500,20000,"of these: paid for people on benefits of the Federal Employment Agency"
+health_rate_shared,share,0.1,0.2,"general rate of health insurance that employee and employer, or pensioner and pension insurance, share equally"
