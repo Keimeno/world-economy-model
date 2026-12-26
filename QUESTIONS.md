@@ -16,8 +16,9 @@ do it, and what will happen to Germany and its people?
 - **Until 2070,** in the middle case: rate 22.7%, level 44.5%, and two people of working age for each person of 67 or older instead of three. Good and bad cases: [long run](views/LONG-RUN.md).
 - **Is it enough?** After 45 years at average pay the pension is about as high as the poverty threshold for one person living alone, and 320 to 730 euros a month short of 70% of the last net pay:
   [typical lives](views/PENSION-LIVES.md).
+- **What would change it?** Single levers and a combined package compared draw-by-draw against today's law (permanent 48% floor, retirement age to 69, 20% rate cap, longer work, higher migration): [reforms](views/PENSION-REFORMS.md).
 - **How sure is it?** Our middle is not better than the government's. Both were too pessimistic for twenty years: rates came out lower, pensions higher.
-- **Still open:** what would change it, one lever at a time, and the same people under the rules of other countries.
+- **Still open:** funded pension, civil servants and self-employed included, and the same people under the rules of other countries.
 
 ### Broken into parts we can calculate
 

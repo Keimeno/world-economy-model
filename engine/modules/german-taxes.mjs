@@ -28,6 +28,11 @@ const LAW = {
 };
 export const outcomes = { take_home_change: { unit: "euros a year", about: "change in yearly take-home income" } };
 
+/** Checks cross-lever rules such as tax bracket ordering. */
+export function validate(changes) {
+  try { parameters({ ...LAW, ...changes }); return []; } catch (e) { return [e.message]; }
+}
+
 /** The law with the levers of a plan in it. Impossible brackets are refused with the reason. */
 function parameters(plan) {
   // Without a first zone the second one starts at the entry rate.

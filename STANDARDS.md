@@ -1,7 +1,8 @@
 # Standards
 
-A rule only counts if a machine checks it. Sections 1 and 2 are step 0 of the [plan](PLAN.md) and not built yet. The rules were tried in throwaway versions with 33 typical mistakes
+A rule only counts if a machine checks it. `npm run check` enforces the structure, types, facts, tests, and add-only records (`data/facts`, `DECISIONS.md`, locked replays in `replays/de-pensions/results`, and published prediction CSVs). The rules were tried in throwaway versions with 33 typical mistakes
 planted on purpose ([trial](prototypes/standards-trial/README.md)), and against real tax and population data ([checks](backtests/README.md)).
+Note on current adoption: `packages/money` is built, tested, and used in real-euro views (`views/pension-lives.ts`, `cases/de/reforms.ts`), while the internal statutory rules and loops still pass plain numbers; `packages/records` currently validates `data/facts/de-pensions` (the other three `data/facts/` folders are named as unchecked by `npm run check`).
 
 ## 1. Structure
 

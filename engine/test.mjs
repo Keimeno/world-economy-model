@@ -31,5 +31,19 @@ test("mistakes in a question are refused with a reason", async () => {
   assert.match(await broken((c) => (c.colour = "red")), /unknown field "colour"/);
   assert.match(await broken((c) => (c.engine = "0.0")), /written for engine 0\.0/);
   assert.match(await broken((c) => (c.ask = ["happiness"])), /nothing in this question calculates "happiness"/);
+  assert.match(await broken((c) => { c.changes[1].value = 97_000; }), /impossible tax brackets/);
+  assert.match(await broken((c) => { c.changes.push(structuredClone(c.changes[0])); }), /set more than once/);
 });
-test("the same question gives the same answer twice", async () => assert.deepEqual(await answer(question("ai-2030")), await answer(question("ai-2030"))));
+test("the same question gives the same answer twice, regardless of lever order", async () => {
+  const q = question("ai-2030"), rev = structuredClone(q);
+  rev.changes.reverse();
+  const [first, second, reversed] = await Promise.all([answer(q), answer(q), answer(rev)]);
+  assert.deepEqual(first, second);
+  assert.deepEqual(first, reversed);
+});
+test("ai-2030 reports wider 80% ranges when uncertain values move together", async () => {
+  const rows = await answer(question("ai-2030")), output = rows.find((r) => r.outcome === "output"), share = rows.find((r) => r.outcome === "labour_share");
+  assert.ok(output.low < output.middle && output.middle < output.high);
+  assert.ok(output.together.high - output.together.low > output.high - output.low);
+  assert.ok(output.together.high > 30 && share.together.low < 47);
+});

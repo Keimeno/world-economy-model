@@ -65,6 +65,16 @@
       "source": "unemployment in the three scenarios, table 3 of the same paper"
     }
   ],
+  "themes": {
+    "strong AI": {
+      "reach": 1,
+      "use": 1,
+      "gain": 1,
+      "automate": 1,
+      "newWork": -1,
+      "work": -1
+    }
+  },
   "ask": [
     "output",
     "pay",
