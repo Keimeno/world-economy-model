@@ -1,0 +1,107 @@
+{
+  "experiment": "shocks",
+  "chosen": "3",
+  "name": "3: as 2, plus own expected growth",
+  "rule": "smallest average distance in the choosing countries, each shock counting the same",
+  "made": "on open countries only",
+  "distances": {
+    "1": {
+      "learning": 2.5642462319662642,
+      "choosing": 2.667303367189114,
+      "ratio": 1.0229226328343461
+    },
+    "2": {
+      "learning": 2.5550036649865637,
+      "choosing": 2.638701438133612,
+      "ratio": 1.0119536665991975
+    },
+    "3": {
+      "learning": 2.248216096721909,
+      "choosing": 2.4732565235461563,
+      "ratio": 0.9485048104620717
+    },
+    "4": {
+      "learning": 2.57288243576421,
+      "choosing": 2.6669334164590706,
+      "ratio": 1.0227807550939099
+    },
+    "rival": {
+      "learning": 2.5797368306778967,
+      "choosing": 2.607531871494979,
+      "ratio": 1
+    }
+  },
+  "learned": [
+    {
+      "shocks": [
+        "2001"
+      ],
+      "effects": {
+        "constant": 3.256089578436348,
+        "exposure 1": -0.019811817484923794,
+        "expected growth": -0.6411158430285608
+      }
+    },
+    {
+      "shocks": [
+        "2008"
+      ],
+      "effects": {
+        "constant": -1.5795505764165867,
+        "exposure 1": -0.031423850854647155,
+        "expected growth": -0.1556293460617615
+      }
+    },
+    {
+      "shocks": [
+        "war"
+      ],
+      "effects": {
+        "constant": 1.1229795678784504,
+        "exposure 1": 0.0013238602726960006,
+        "exposure 2": 0.19064356408410948,
+        "expected growth": -0.3375203657579046
+      }
+    },
+    {
+      "shocks": [
+        "tariffs"
+      ],
+      "effects": {
+        "constant": 0.014656704914539659,
+        "exposure 1": -0.29515686314734685,
+        "expected growth": 0.014185438875932502
+      }
+    }
+  ],
+  "cuts": {
+    "2001": [
+      21.463019999999993
+    ],
+    "2008": [
+      19.163860000000014
+    ],
+    "war": [
+      33.09877000000002,
+      1.7476400000000014
+    ],
+    "tariffs": [
+      0.6331
+    ]
+  },
+  "averages": {
+    "2001": [
+      6.764828157894738
+    ],
+    "2008": [
+      5.9493642666666675
+    ],
+    "war": [
+      6.0564470833333335,
+      0.38284555555555566
+    ],
+    "tariffs": [
+      0.1554
+    ]
+  }
+}
