@@ -1,5 +1,5 @@
 // node --test tools/timeline.test.mjs      Plants typical mistakes and expects the check to name each one.
-import { test } from "node:test";
+import { after, test } from "node:test";
 import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, readdirSync, readFileSync, writeFileSync, cpSync, rmSync, globSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -12,17 +12,18 @@ import { read } from "../cases/de/what-if.ts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), ".."), REAL = join(ROOT, "timeline"), WAGE = "events/DE/2014-07-minimum-wage.md", TAX = "events/DE/2024-12-income-tax-relief.md", CAP = "events/DE/2020-01-berlin-rent-cap.md";
 const real = load();
-/** Copies the timeline, changes one file, and returns what the check says. */
+let copy; // one copy of the timeline for all tests of this file, which run one after the other
+after(() => copy && rmSync(copy, { recursive: true, force: true }));
+/** Changes one file in the copy, returns what the check says, and puts the file back. */
 function planted(file, from, to) {
-  const dir = mkdtempSync(join(tmpdir(), "timeline-"));
-  try {
-    for (const d of ["events", "places", "rates", "lists"]) cpSync(join(REAL, d), join(dir, d), { recursive: true });
-    for (const f of readdirSync(REAL).filter((f) => f.startsWith("levers"))) cpSync(join(REAL, f), join(dir, f)); // with proposals of agents that are not merged yet
-    const text = readFileSync(join(dir, file), "utf8");
-    assert.ok(from instanceof RegExp ? from.test(text) : text.includes(from), `the test looks for "${from}", which is no longer in ${file}`);
-    writeFileSync(join(dir, file), text.replace(from, to));
-    return load(dir, join(ROOT, "research"));
-  } finally { rmSync(dir, { recursive: true, force: true }); }
+  if (!copy) {
+    copy = mkdtempSync(join(tmpdir(), "timeline-"));
+    for (const d of ["events", "places", "rates", "lists"]) cpSync(join(REAL, d), join(copy, d), { recursive: true });
+    for (const f of readdirSync(REAL).filter((f) => f.startsWith("levers"))) cpSync(join(REAL, f), join(copy, f)); // with proposals of agents that are not merged yet
+  }
+  const text = readFileSync(join(copy, file), "utf8");
+  assert.ok(from instanceof RegExp ? from.test(text) : text.includes(from), `the test looks for "${from}", which is no longer in ${file}`);
+  try { writeFileSync(join(copy, file), text.replace(from, to)); return load(copy, join(ROOT, "research")); } finally { writeFileSync(join(copy, file), text); }
 }
 
 test("the real timeline has no errors", () => assert.deepEqual(real.errors, []));
