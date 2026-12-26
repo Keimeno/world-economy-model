@@ -53,7 +53,8 @@ export function lawKnownOn(date: string, options: Options = {}): KnownPensionLaw
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`a day is written 2026-12-25, not "${date}"`);
   const known = lawEntries.flatMap((entry) => datedIfKnown(entry, date, options.withBills ?? false));
 
-  const latest = (what: string, year: number): LawValue | undefined => latestOf(known.filter((d) => isAbout(d, what, year)))?.entry.value;
+  const byName = Map.groupBy(known, ({ entry }) => entry.what);
+  const latest = (what: string, year: number): LawValue | undefined => latestOf((byName.get(what) ?? []).filter((d) => isAbout(d, what, year)))?.entry.value;
   const amount = (what: string, year: number) => latest(what, year) as number | undefined;
   const always = <T extends LawValue>(what: string, year: number): T => {
     const value = latest(what, year);

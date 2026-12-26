@@ -97,17 +97,17 @@ function childRaisingMonths(born: number, year: number): number {
 export const pointsForChild = (born: number, year: number): number =>
   fourDecimals(childRaisingMonths(born, year) * data.raisingChildren.pointsPerMonth);
 
-const ageByBirthYear = (rule: { readonly years: number; readonly plusMonths: ByYear<number> }, birthYear: number): number => {
-  const years = Object.keys(rule.plusMonths).map(Number);
-  const row = Math.min(Math.max(birthYear, Math.min(...years)), Math.max(...years));
-  return rule.years * 12 + rule.plusMonths[row]!;
+const ageByBirthYear = (rule: { readonly years: number; readonly plusMonths: ByYear<number> }): ((birthYear: number) => number) => {
+  const years = Object.keys(rule.plusMonths).map(Number), first = Math.min(...years), last = Math.max(...years);
+  return (birthYear) => rule.years * 12 + rule.plusMonths[Math.min(Math.max(birthYear, first), last)]!;
 };
+const after45Years = ageByBirthYear(data.ages.after45Years), regular = ageByBirthYear(data.ages.regular);
 
 /** Today's ages for people born in `birthYear` (§§ 35, 36, 38, 235, 236b). */
 export const agesFor = (birthYear: number): Ages => ({
   earliest: data.ages.earliest.years * 12,
-  after45Years: ageByBirthYear(data.ages.after45Years, birthYear),
-  regular: ageByBirthYear(data.ages.regular, birthYear),
+  after45Years: after45Years(birthYear),
+  regular: regular(birthYear),
 });
 
 /** Share of the pension paid for life if it starts at `age` (§ 77 (2)): 0.856 four years early, 1.06 a year late. Undefined if it cannot start yet. */

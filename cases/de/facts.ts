@@ -8,8 +8,14 @@ export const FACTS = new URL("../../data/facts/", import.meta.url);
 /** `path` as in "de-work/counted.csv". */
 export const text = (path: string): string => readFileSync(new URL(path, FACTS), "utf8");
 
+/** Opens a folder of figures when it is first asked for, and keeps it: reading and checking thousands of rows takes longer than most calculations. */
+export function kept(folder: string): () => Ledger {
+  let ledger: Ledger | undefined;
+  return () => (ledger ??= open(new URL(folder, FACTS).pathname));
+}
+
 /** Regulations and pension reports, with the day each was published. */
-export const openLedger = (): Ledger => open(new URL("de-pensions", FACTS).pathname);
+export const openLedger = kept("de-pensions");
 
 /** Population of a place by sex and age, with deaths, births and moves. */
 export const readPeople = (place = "DE"): History => readHistory(JSON.parse(text(`people/${place}.json`)) as PlaceFile);

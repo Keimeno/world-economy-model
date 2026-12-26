@@ -17,6 +17,7 @@ import { householdTaxes, type Person } from "../../rules/de/tax/household.ts";
 import { pensionTaxableShare, taxLaw } from "../../rules/de/tax/law.ts";
 import { forecast, startAt, type Sources, type Start } from "./forecast.ts";
 import { officePath } from "./people.ts";
+import { quick } from "./outlook.ts";
 import { profileAt } from "./pensioners.ts";
 import { history as workSeen, payOf } from "./work.ts";
 
@@ -180,7 +181,7 @@ function makeModel(ctx: Omit<Context, "model">): (reform: Reform, draw: Draw) =>
   const lawFor = (reform: Reform): PensionLaw => {
     const key = JSON.stringify({ f: reform.floorPermanent, r: reform.retirementAge, c: reform.rateCap });
     let cached = lawCache.get(key);
-    if (!cached) lawCache.set(key, (cached = reformLaw(ctx.start.input.law, reform)));
+    if (!cached) lawCache.set(key, (cached = quick(reformLaw(ctx.start.input.law, reform))));
     return cached;
   };
 
@@ -297,7 +298,7 @@ function realEuros(ctx: Omit<Context, "model">, nominal: number, year: number): 
 
 function middleEuroDiffs(ctx: Context, reform: Reform): ReformResult["middleEuros"] {
   const runOnce = (r: Reform) => {
-    const law = reformLaw(ctx.start.input.law, r);
+    const law = quick(reformLaw(ctx.start.input.law, r));
     const people = project(ctx.basePeople, (year) => {
       const base = ctx.officePaths[year - START]!, extra = year >= START + 1 ? (r.extraMigration ?? 0) : 0;
       return { ...base, migration: bySex((sex) => base.migration[sex].map((n, age) => n + extra * ctx.movers[sex][age]!)) };

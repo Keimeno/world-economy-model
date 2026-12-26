@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { cells, openLedger, parseCsvLine, readPeople, table } from "./facts.ts";
+import { cells, kept, openLedger, parseCsvLine, readPeople, table } from "./facts.ts";
 
 test("parseCsvLine handles quoted commas, escaped quotes, and empty fields", () => {
   assert.deepEqual(parseCsvLine('a,"b, c","d ""e""",'), ["a", "b, c", 'd "e"', ""]);
@@ -23,4 +23,9 @@ test("openLedger and readPeople load the German pension and population facts", (
   const ledger = openLedger();
   assert.equal(ledger.known("pension_value", "2026-07-01", { place: "DE", world: "2026-12-25" })?.value, 42.52);
   assert.equal(readPeople().place, "DE");
+});
+
+test("a folder of figures is read once and kept, each folder on its own", () => {
+  assert.equal(openLedger(), openLedger());
+  assert.notEqual(kept("de-coverage")(), openLedger());
 });

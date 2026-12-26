@@ -2,6 +2,7 @@
 // All parts run at the same time. A part that cannot run counts as failed, because a check that says nothing looks like one that passed.
 import { execFile } from "node:child_process";
 import { existsSync, globSync, readFileSync, realpathSync } from "node:fs";
+import { availableParallelism } from "node:os";
 import { basename, join, relative } from "node:path";
 import { run } from "node:test";
 import { pathToFileURL } from "node:url";
@@ -47,7 +48,8 @@ async function structure(root) {
 async function tests(root, signal) {
   const files = globSync(TESTS, { cwd: root }).map((file) => join(root, file)), problems = [], known = [], printed = new Map();
   let passed = 0;
-  for await (const { type, data } of run({ files, cwd: root, concurrency: true, signal })) {
+  // "true" would leave one processor idle, and GitHub has only four.
+  for await (const { type, data } of run({ files, cwd: root, concurrency: availableParallelism(), signal })) {
     if (type === "test:stderr") printed.set(data.file, (printed.get(data.file) ?? "") + data.message);
     if (type !== "test:pass" && type !== "test:fail") continue;
     const place = `${relative(root, data.file)}${data.name === data.file ? "" : `:${data.line} "${data.name}"`}`;

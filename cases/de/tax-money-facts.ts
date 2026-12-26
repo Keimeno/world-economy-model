@@ -1,14 +1,14 @@
 // The figures behind tax-money.ts: the income tax statistics by class of taxable income, growth of pay and jobs, and the tax law of earlier years.
 import type { IncomeClass } from "../../blocks/tax-money/index.ts";
-import { open, type Figure, type Ledger } from "../../packages/records/index.ts";
+import type { Figure, Ledger } from "../../packages/records/index.ts";
 import { benefitLaw } from "../../rules/de/benefits/law.ts";
 import taxFigures from "../../rules/de/tax/law.json" with { type: "json" };
 import { taxLaw, type TaxLaw } from "../../rules/de/tax/law.ts";
 import { tariffFrom } from "../../rules/de/tax/tariff.ts";
-import { FACTS, openLedger } from "./facts.ts";
+import { kept, openLedger } from "./facts.ts";
 
 const PLACE = "DE", WORLD = "2026-12-26", MILLION = 10 ** 6, HALF = 0.5;
-export const openTaxFacts = (): Ledger => open(new URL("de-income-tax", FACTS).pathname);
+export const openTaxFacts = kept("de-income-tax");
 
 export type Table = "alone" | "couple";
 export const TABLES: readonly Table[] = ["alone", "couple"];

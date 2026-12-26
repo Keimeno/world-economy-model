@@ -86,9 +86,14 @@ function startingRates(history: History, years: readonly number[], fall: BySex<A
 
 /** Deaths per person and year in all these years together. */
 export function pastDeathRates({ people, deaths }: History, ...years: readonly number[]): BySex<Ages> {
+  const seen = years.map((year) => ({ before: people.get(year)!, after: people.get(year + 1)!, dead: deaths.get(year)! }));
   return bySex((sex) => Float64Array.from({ length: OLDEST + 1 }, (_, age) => {
-    const lived = sum(years.map((year) => (people.get(year)![sex][age]! + people.get(year + 1)![sex][age]!) / 2));
-    return sum(years.map((year) => deaths.get(year)![sex][age]!)) / Math.max(0.5, lived);
+    let lived = 0, died = 0;
+    for (const { before, after, dead } of seen) {
+      lived += (before[sex][age]! + after[sex][age]!) / 2;
+      died += dead[sex][age]!;
+    }
+    return died / Math.max(0.5, lived);
   }));
 }
 
