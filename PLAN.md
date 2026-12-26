@@ -3,9 +3,10 @@
 Working title. Second version of 25 December 2026, after two outside reviews and our own checks. What changed and why is in
 [DECISIONS.md](DECISIONS.md).
 
-**Where we are (26 December 2026).** Every step of the build order has been worked on once; not every pass mark is met (section 5). German pension law is right to the cent for all 22 years since 2005. Put back to 2015 to 2025 the
-forecast was about as good as the government's, not better. The calculator now answers "[what would it change?](views/WHAT-IF.md)" for pension reforms, knows [five more countries](views/COUNTRIES.md), and works out taxes and benefits of a
+**Where we are (26 December 2026).** Every step of the build order has been worked on once; not every pass mark is met (section 5). German pension law is right to the cent for all 22 years since 2005. **The
+pension forecast did not pass its own test:** put back to 2015 to 2025 it was about as good as the government's, not better, and its ranges were far too narrow. The calculator now answers "[what would it change?](views/WHAT-IF.md)" for pension reforms, knows [five more countries](views/COUNTRIES.md), and works out taxes and benefits of a
 [household](views/HOUSEHOLDS.md). The [first experiments](experiments/README.md) on the economy found nothing that helps to say beforehand what will happen, so AI, a US slump and war are answered [as scenarios](views/answers/README.md).
+Seven [party programmes](views/PROGRAMMES.md) have been read and calculated; that test is not passed either.
 
 **The goal: any country, any policy, any event.** Change a law, a budget, a price, a technology or a war, and see who gains, who loses, by how much,
 and how sure we are. Every answer is a difference ("against today's law") with a range.
@@ -29,8 +30,8 @@ cases. It hands the first one yearly paths of pay, jobs and prices. The househol
 | Question | Can it? | Why |
 | --- | --- | --- |
 | Where does today's pension law lead, and what would change it? | **Yes, with ranges. Built** | The law is exact. People, jobs and pay are ranges. Of 49 official estimates of reforms we meet 28 within 0.2 points of the contribution rate at once. |
-| What would this programme change for a household like mine? | **Today's law yes. Programmes mostly** | Official examples are met to the euro. Of 175 published results for the programmes of 2025, 128 lie within 25 euros a year; the large misses are at low pay and for families. |
-| What does a whole programme cost, and which of two does more for low incomes? | **Income tax only, with a wide range** | A programme that names its numbers can be calculated as well as the institutes do it. One that says "clearly higher" cannot: [our range](views/PROGRAMMES.md) for one party runs from 30 to 136 billion euros a year. Jobs and house prices: not yet. |
+| What would this programme change for a household like mine? | **Today's law yes. Programmes only in part** | Official examples are met to the euro. The exam with a research institute's households is not passed: of 175 published results 128 lie within 25 euros a year, but only one of five household types is close enough on average. Most large misses are at low pay and for families. |
+| What does a whole programme cost, and which of two does more for low incomes? | **Income tax only, with a wide range. Test not passed** | Where the text names all numbers, as for one of seven programmes, we are within 5% of two institutes. Where rates at the top rise, we count too much. Where the text says "clearly higher", [our range](views/PROGRAMMES.md) for one party runs from 30 to 136 billion euros a year. Jobs and house prices: not yet. |
 | What happens if gas stops, a tariff comes, a border closes? | **Experiment** | An industry model got Britain's lockdown right within a point. For German gas the big model alone was ten times too low. |
 | What happens to jobs and pay if AI takes over x% of the work? | **Experiment, as scenarios** | Two leading studies use the same formula and differ tenfold: the inputs decide. |
 | What will growth be in 2028? | Only as background | The IMF beats a ten-year average by 7 to 12%. |
@@ -44,8 +45,8 @@ cases. It hands the first one yearly paths of pay, jobs and prices. The househol
 | District | "Hit about twice as hard as average", with a range |
 | Below | Facts only, no effects |
 
-**Any country, honestly.** Every country gets an answer on one of three levels, and the answer says which: its own rules and figures (38 countries for taxes,
-Germany first for pensions), its own figures with effects from similar countries (about 180), or averages of similar countries.
+**Any country, honestly.** Every country gets an answer on one of three levels, and the answer says which: its own rules and figures (pensions: Germany and
+five others; taxes: Germany here, 38 countries in Zenarios), its own figures with effects from similar countries (about 180), or averages of similar countries.
 
 ## 2. Two calculators
 
@@ -113,12 +114,12 @@ The party's name has no effect. We do not guess coalitions or which promises wil
 | Step | State on 26 December 2026 |
 | --- | --- |
 | 0. Small foundation | done: money labels, figures with two dates, paired runs, scores, `npm run check` |
-| 1. People | works for 39 countries and beats the simple rule; ranges hold in 64 to 72% of later cases, below the target. Too many older people in Germany: the second version of the forecast takes the statistics office's |
+| 1. People | **passed only in part:** works for 39 countries and beats the simple rule; ranges hold in 64 to 72% of later cases, below the target of 70 to 90%. Too many older people in Germany: the second version of the forecast takes the statistics office's |
 | How many work | two better-looking rules failed on [years and countries nobody had seen](replays/work/RULES.md); the simple one stays |
-| 2. German pensions | law passed, first prediction published, [typical lives](views/PENSION-LIVES.md), [the way to 2070](views/LONG-RUN.md), [reforms](views/WHAT-IF.md). Five other countries: Austria, the Netherlands, France and Sweden pass, Denmark is 3.0 points off, and Germany itself 2.3 |
-| 3. Households | official examples to the euro. **The exam with ZEW's households is not passed:** one of five types |
+| 2. German pensions | law passed for the pension value; the contribution rate is checked against the government's reports only. The [forecast](replays/de-pensions/results/locked.md) did not pass its test. First prediction published, [typical lives](views/PENSION-LIVES.md), [the way to 2070](views/LONG-RUN.md), [reforms](views/WHAT-IF.md). Five other countries: Austria, the Netherlands, France and Sweden pass, Denmark is 3.0 points off, and Germany itself 2.3 |
+| 3. Households | official examples to the euro. **The exam with ZEW's households is not passed:** one of five types, and that one only with two readings of ours |
 | 4. Joined questions | **not passed:** in the replay of 2009 three of four comparisons are better than "no downturn". No experiment hands over a path yet |
-| 5. Reading programmes | **not passed:** for two of [seven programmes](views/PROGRAMMES.md) our range holds all numbers of the institutes, and there it is very wide. With the same assumptions we get nearly the same numbers, so the distance lies in the reading. No person has checked the readings yet |
+| 5. Reading programmes | **not passed:** for two of [seven programmes](views/PROGRAMMES.md) our range holds the sums that institutes print, and there it is very wide. Read tax by tax, [none is left](replays/programmes-2025/RESULT.md#tax-by-tax), because we count the end of the solidarity surcharge 10 to 15% too high. With an institute's own assumptions we come within 2.4 billion euros in seven of eleven cases; in the other four rates at the top rise, and we get 3 to 25 billion more than they do; only a part of the reason is known. The paper of the fourth institute, ifo, could not be opened, and the Dutch list has not been tried. No person has checked the readings yet |
 
 Each step ends with something usable, and later versions have to pass its tests again.
 
@@ -158,6 +159,8 @@ trial with ten German events, then all of Germany with several agents at once, t
 
 ## 6. Experiments on the economy and the world
 
+**State on 26 December 2026:** the first three have been scored once on locked countries ([results](experiments/README.md)). No path goes into the first calculator. The experiment on regions has not begun. The table is the plan as it was written before.
+
 | Experiment | Past cases | Has to beat | First hurdle |
 | --- | --- | --- | --- |
 | Budgets and laws: growth, jobs | [324 budget changes](research/data-sources/fiscal-change-records.md) in 31 economies, 1978 to 2020 | "no effect" and "the same effect everywhere" | the list exists only as tables in an IMF paper; commercial reuse needs permission |
@@ -188,13 +191,13 @@ Rules for all of them:
 | What | For | State |
 | --- | --- | --- |
 | Population by single age, 49 countries | step 1 | here, from Eurostat, up to age 99; only in today's revised version, old editions were not kept |
-| Pension value, contribution rate, average pay, life tables since the 1950s | step 2 | in Zenarios. One pay figure was still provisional and made a test look 3 points wrong |
+| Pension value, contribution rate, average pay, life tables since the 1950s | step 2 | here: `data/facts/de-pensions` (from 2000 on) and `timeline/rates/DE-pensions.csv` (rate from 1957, pension value from 1992 on). Life expectancy is worked out from deaths by age, `data/facts/people` |
 | Income and spending of the pension system by year | step 2 | here, 2000 to 2025, from the government's pension reports |
 | German pension and tax rules as code | steps 0, 2, 3 | done, in `rules/de`; the tax and points rules came from Zenarios with the owner's agreement |
 | Benefits | step 3 | done from the laws themselves, in `rules/de/benefits`: basic support, housing benefit, child supplement, child benefit, support in old age, advance on maintenance |
-| Effect sizes | experiments | 1,023 rows of evidence, 74% of them without a range and in 54 units; about 70 ranges proposed in two summaries are the start of the checked list |
-| Who buys from whom: 80 economies, 50 industries | experiments | one free OECD file |
-| Past decisions with date and size | replays | being built in `timeline/` |
+| Effect sizes | experiments | 1,049 rows of evidence, about three quarters of them without a full range and in 56 units; about 70 ranges proposed in two summaries are the start of the checked list |
+| Who buys from whom: 80 economies, 50 industries | experiments | one free OECD file, not used yet |
+| Past decisions with date and size | replays | in `timeline/`: Germany and the United States done, the rest being built |
 | Second place for raw copies | everything | official tables: a private repository, add-only, with checksums. Source documents (papers as PDF): still on one Mac only |
 
 Licences: Eurostat is free with credit, for commercial use without the rows for countries outside the EU, EFTA and the candidates. IMF figures need permission for commercial use.

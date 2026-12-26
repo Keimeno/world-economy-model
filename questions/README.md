@@ -4,9 +4,15 @@ A question is a data file. It says what changes, from what to what, from when, a
 The answer is the difference, with two ranges.
 
 ```bash
-node views/what-if.ts questions/de/retirement-age-68.json          # one answer
+node views/what-if.ts questions/de/retirement-age-68.json          # one answer, written to views/what-if/ (with a 1 at the end: printed only)
+node views/household.ts '{"adults":1,"pay":2100,"rent":520,"heating":90}' questions/de/programme-2025-spd.json   # one household of your own
 node tools/timeline.mjs question DE-2014-05-pension-at-63          # turns an event of the timeline into a question
 ```
+
+| Folder | What is in it |
+| --- | --- |
+| `de/` | 19 questions about pension law ([answers](../views/WHAT-IF.md)) and the seven programmes of 2025 as the institute ZEW read them (`programme-2025-*.json`, [answers](../views/HOUSEHOLDS.md)) |
+| `programmes/` | the same seven programmes as our own readers read them: [rules](programmes/RULES.md), [form](programmes/FORM.md), readings, and the pension part as questions ([answers](../views/PROGRAMMES.md)) |
 
 ## The file
 
@@ -62,7 +68,9 @@ Questions about pensions:
 - **Typical lives** (born 1965, 1980, 1995 and 2010; average, half, one and a half times average pay, part time with children): when the pension starts, how high it is, what is paid in over life and what comes back.
 - For each: today's law, with the change, the difference, its range with uncertain values drawn separately and moving together, and which uncertain value decides. Money in prices of today.
 
-Questions about taxes (`cases/de/households.ts`): income after tax and contributions, in euros a year, of singles and couples with one earner at four levels of pay each, for every year in which something new holds.
+Questions about taxes and benefits (`cases/de/households.ts`): income after tax, contributions and benefits, in euros a year, for every year in which something new holds. The page of a question shows singles and couples
+with one earner and without children, at four levels of pay each at which no benefit is due. **Benefits, children, single parents, two earners, low pay and pensioners are worked out too,** but for one household at a time:
+`views/household.ts`. What it covers, what it refuses and the exam it did not pass: [households](../views/HOUSEHOLDS.md).
 A range only if the question holds readings. A question with both kinds of levers gets both pages.
 
 Both:

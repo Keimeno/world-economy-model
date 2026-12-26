@@ -1,6 +1,6 @@
 # Timeline of decisions and events
 
-What was decided, when, by how much, and what people expected. It delivers the cases for replays: put the engine back to that day and compare.
+What was decided, when, by how much, and what people expected. It delivers the cases for replays: put the calculator back to that day and compare.
 
 | Where | What | Made by |
 | --- | --- | --- |

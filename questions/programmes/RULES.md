@@ -61,3 +61,9 @@ of its own.
     quarter smaller. It is for information and not for the mark.
 23. **What the open tables carry (rule 13):** the curve, the surcharge, child benefit and child allowance, relief for single parents, the flat deduction for work expenses. Not carried, and left out on both sides: how couples are taxed, children in
     the split of family income, the way to work, child care, overtime, work past the pension age, income from capital.
+
+## After the comparison, 26 December 2026
+
+24. **The readings stay as they are.** Two more agents read the programmes against them. What they found wrong or uncertain stands in [readings/second-look.csv](readings/second-look.csv) and on the page of each party, with what hangs on it. No mark
+    changes, and no number of the test is calculated again with it.
+25. **Households are not part of the test,** so one gap was closed afterwards: where a programme ends joint taxation for every couple, each partner is taxed alone in the table of households.

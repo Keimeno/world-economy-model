@@ -1,7 +1,8 @@
 # Building the pension calculator: contract for everybody working on it
 
 Goal: a tested, dated prediction of the German pension system (pension value, contribution rate, pension level, reserve, federal money), better scored than the government's own
-forecasts of the same year where that can honestly be shown. Read [STANDARDS.md](STANDARDS.md) first, then this file. German legal terms stand in brackets where they help.
+forecasts of the same year where that can honestly be shown. **State on 26 December 2026:** built and published; layers 1 and 2 below hold, the forecast (layer 3) did not pass its test
+([result](replays/de-pensions/results/locked.md)). Read [STANDARDS.md](STANDARDS.md) first, then this file. German legal terms stand in brackets where they help.
 
 ## House rules
 
@@ -43,7 +44,7 @@ Shared types are in `rules/de/pension/types.ts` (owned by the lead; propose chan
 | finance | `rules/de/pension/finance.ts` | contribution rate (§ 158), federal money (§ 213), child contributions (§ 177), health share, month of own spending |
 | law | `rules/de/pension/law.ts`, `law.json` | which pension law was known on a day: `lawKnownOn(date)` |
 | tax | `rules/de/tax/` | German income tax and social contributions, moved over from Zenarios (the owner agreed) |
-| benefits | `rules/de/benefits/` | basic support, housing benefit, child supplement, child benefit, support in old age, from the laws |
+| benefits | `rules/de/benefits/` | basic support, housing benefit, child supplement, child benefit, support in old age, advance on maintenance, from the laws |
 | other countries | `rules/<country>/`, `cases/<country>/` | pension law of at, nl, fr, se, dk and of the invented xx ([contract](rules/COUNTRIES.md)); `packages/lives/` runs the same lives |
 | points | `rules/de/pension/points.ts` | what one life earns: points, ages, deductions; from Zenarios |
 | people | `blocks/people/` | population by sex and single age, forward in time, with ranges |
@@ -51,12 +52,14 @@ Shared types are in `rules/de/pension/types.ts` (owned by the lead; propose chan
 | pensioners | `blocks/pensioners/` | volume of pensions in points, from people, retirement ages and points per person |
 | loop | `blocks/pension-money/` | the yearly loop: accounts, rate, value, level, reserve |
 | questions | `packages/questions/` | checks a question ([format](questions/README.md)) and gives every reason for a refusal; `readings.ts` joins what two readers found in a text |
-| levers | `cases/de/levers/` | one file for each thing a question can move in Germany; `cases/de/what-if.ts` (pensions) and `cases/de/households.ts` (taxes) answer |
+| levers | `cases/de/levers/` | one file for each thing a question can move in Germany; `cases/de/what-if.ts` (pensions) and `cases/de/households.ts` (taxes and benefits) answer |
 | case | `cases/de/` | puts law, blocks and figures together for Germany; the only code besides the law and the replays that names it |
 | tax money | `blocks/tax-money/`, `cases/de/tax-money.ts` | what a change of the income tax brings or costs the state, from the income tax statistics; tested in `replays/tax-laws/` |
 | programmes | `cases/de/programmes.ts` | party programmes from the readings to money, households and pensions ([rules](questions/programmes/RULES.md)); compared with the institutes in `replays/programmes-2025/` |
 | pay | `cases/de/forecast.ts`, `middle.ts`, `uncertain.ts` | paths of pay and prices: official by report, our own rule, and the middle case after that with its ranges |
-| replays | `replays/de-pensions/` | put the calculator back to each report's date and score it; `replays/people/` and `replays/work/` do so for the blocks in all countries |
+| replays | `replays/de-pensions/` | put the calculator back to each report's date and score it; `replays/people/` and `replays/work/` do so for the blocks in all countries, `replays/downturn-2009/` for a downturn |
+| scenarios | `paths/ai/`, `paths/shocks/` | what studies say about AI and shocks, as data; used by `views/answers/`, never drawn as a forecast |
+| pages | `views/` | the pages for readers and the scripts that print their tables. Tests compare every table with its page: after a change of a calculator print the tables again |
 
 ## The yearly loop
 
@@ -74,4 +77,4 @@ One year after the other, money in million euros, `t` is the year:
 1. **Law:** with the official inputs of each regulation since 2005, `value` gives the official pension value to the cent.
 2. **Money:** with the assumptions of each pension report since 2005 on pay and jobs, the loop gives the report's own forecast: contribution rate within 0.2 points, level within 0.3 points.
 3. **Forecast:** put back to the date of each report, with only what was known then, our own paths are scored against the report, against "no change" and against what came. Reports up to 2014 may be used
-   to choose rules. **Reports from 2015 on are locked: they are scored once, at the end.**
+   to choose rules. **Reports from 2015 on are locked: they are scored once, at the end.** That was done on 25 December 2026: not passed. They are used up.

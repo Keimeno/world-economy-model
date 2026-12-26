@@ -1,6 +1,7 @@
 # Standards
 
-A rule only counts if a machine checks it. Sections 1 and 2 are step 0 of the [plan](PLAN.md) and not built yet. The rules were tried in throwaway versions with 33 typical mistakes
+A rule only counts if a machine checks it. Most of sections 1 and 2 is built and part of `npm run check`: types, who may use what, figures, add-only, tests.
+**Not built yet:** run records, the short list in `effects/`, a machine check for rule 3 (who takes inflation out), and the nightly run of section 7. The rules were first tried in throwaway versions with 33 typical mistakes
 planted on purpose ([trial](prototypes/standards-trial/README.md)), and against real tax and population data ([checks](backtests/README.md)).
 
 ## 1. Structure
@@ -9,16 +10,19 @@ planted on purpose ([trial](prototypes/standards-trial/README.md)), and against 
 | --- | --- | --- |
 | `data/` | official figures as dated copies ([how](data/README.md)) | nothing |
 | `packages/money` | labels for amounts, price indexes; the only place that takes inflation out | data |
-| `packages/records` | figures with two dates, run records | data |
-| `packages/runner` | checks a question, runs it with and without the change, makes ranges, scores replays | money, records, blocks |
+| `packages/records` | figures with two dates; run records are still to come | data |
+| `packages/questions` | checks a question and says why it is refused; joins what two readers found in a text | nothing |
+| `packages/lives` | the form in which one working life is handed to the pension law of any country | nothing |
+| `packages/runner` | runs a question with and without the change on the same draws, makes ranges, scores replays | nothing |
 | `rules/<country>/` | the law of one country: its own code, its numbers as dated data | money |
-| `blocks/` | people, work and pay, pension money, households | money, the rules it is handed |
+| `blocks/` | people, work, pensioners, pension money, tax money | money, the rules it is handed |
 | `cases/<country>/` | puts the parts together for one country: reads its figures, names it | records, money, runner, blocks, the law of that country, files |
 | `paths/` | yearly paths of pay, jobs, prices, interest, migration: official, low, high, or from an experiment | data, no code |
 | `experiments/` | one folder per experiment on the economy and the world; writes paths | effects, data, its own code |
-| `effects/` | short checked list of effect sizes: range, situation, link to the notes | data, no code |
-| `questions/`, `timeline/` | what changes, by how much, from which source ([format](timeline/HOW-TO-ADD.md)) | data, no code |
-| `views/` | household, country, table | results only |
+| `effects/` (not there yet) | short checked list of effect sizes: range, situation, link to the notes. Until then the scenarios in `paths/` name their studies one by one | data, no code |
+| `questions/`, `timeline/` | what changes, by how much, from which source ([format](timeline/HOW-TO-ADD.md)); `questions/programmes/`: form, rules and readings of party programmes | data, no code |
+| `replays/` | the calculators put back to a past day or held against published results: rules first, locked part run once | everything |
+| `views/` | pages for readers (household, country, reform, programme) and the scripts that print their tables | everything |
 
 Laws differ in structure, not only in numbers: a German tax curve is a formula, Swedish pensions are accounts. So each country's law is its own code. No block and no runner knows a country
 by name.
@@ -95,7 +99,7 @@ Rule 9 does not apply to effect sizes from studies. "A cut of 1% lowers output b
 
 **Currencies**
 
-- From the start every amount carries its currency, and mixing is refused. Converting comes later, in three named ways: yearly average rate (pay, trade), year-end rate (debt, savings), purchasing power
+- From the start every amount carries its currency, and mixing is refused. Converting comes in three named ways (`packages/money/currencies.ts`): yearly average rate (pay, trade), year-end rate (debt, savings), purchasing power
   (only to compare living standards).
 - "Euro" is not enough as a label: prices in France and Germany differ, so the place counts too.
 - Old currencies are converted once, on loading, at the official rate (1 euro = 1.95583 DM). The original figure is kept. Such amounts are right within one country only: comparing or adding up countries before
@@ -127,14 +131,15 @@ Rule 9 does not apply to effect sizes from studies. "A cut of 1% lowers output b
 - **Second source.** Key inputs are compared with another source. A gap above the limit needs a written explanation.
 - **What came.** Every replay names in advance which edition counts as the outcome.
 - **Decisions** are in [DECISIONS.md](DECISIONS.md): reason, evidence, what would change our mind.
-- **Runs:** question, data and engine version, seed, figures used, result.
+- **Runs:** question, data and calculator version, seed, figures used, result.
 - **Predictions:** rows are never changed. Outcomes go into a file of their own.
 - **Where:** small files in the repository. Raw copies stay outside git, each listed with its checksum, and need a second place. One run lives in memory.
 
 ## 7. Tests
 
 - **On every push,** aim under a minute: types, lint, imports, planted mistakes, official examples to the cent, every question with ten draws.
-- **Every night:** all replays and questions with all draws. A worse score needs a reason.
+- **Every night** (not set up yet): all replays and questions with all draws. A worse score needs a reason. Locked parts are never run again.
+- **Only what is in git.** GitHub has no `data/raw/`, no `data/model.db` and no `data/` folder of an experiment. A test that needs them fails there, even if it passes on the Mac. Before a merge, run the check in a fresh clone.
 - Replays call the calculators. They do not rebuild them in another language.
 - Languages: strict TypeScript for rules and people, Python to fetch and explore data, Rust where an experiment needs it.
 

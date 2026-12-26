@@ -3,6 +3,8 @@
 import { readFileSync } from "node:fs";
 import { ends, join, readRows, type Dropped, type Joined, type Point, type Verdict } from "../../packages/questions/readings.ts";
 import { readTable, type CheckedChange } from "../../packages/questions/index.ts";
+import { householdTaxes, type Person } from "../../rules/de/tax/household.ts";
+import { incomeTax, solidaritySurcharge } from "../../rules/de/tax/tariff.ts";
 import type { Sources } from "./forecast.ts";
 import { householdOf, monthOf, plannedRules, type Home } from "./households.ts";
 import { LEVERS } from "./levers/index.ts";
@@ -18,7 +20,15 @@ export type Party = keyof typeof PARTIES;
 
 /** Another promise about public money, in the words of the first reader; `both`: the second one named something on the same page as well. */
 export type Other = { readonly what: string; readonly page: string; readonly both: boolean };
-export type Programme = { readonly party: Party; readonly changes: readonly Joined[]; readonly dropped: readonly Dropped[]; readonly others: readonly Other[] };
+/** What a second look at the text found, written next to the readings, which stay as they are. */
+export type Note = { readonly page: string; readonly note: string };
+export type Programme = {
+  readonly party: Party;
+  readonly changes: readonly Joined[];
+  readonly dropped: readonly Dropped[];
+  readonly others: readonly Other[];
+  readonly notes: readonly Note[];
+};
 
 export function programmeOf(party: Party): Programme {
   const text = (file: string) => readFileSync(new URL(file, FOLDER), "utf8");
@@ -27,7 +37,8 @@ export function programmeOf(party: Party): Programme {
   }));
   const [first, second] = [readTable(text(`${party}-1-others.csv`)), readTable(text(`${party}-2-others.csv`))];
   const others = first.map(({ what, page }): Other => ({ what: what!, page: page!, both: second.some((other) => other.page === page) }));
-  return { party, ...join(readRows(text(`${party}-1.csv`)), readRows(text(`${party}-2.csv`)), third), others };
+  const notes = readTable(text("second-look.csv")).filter((row) => row.party === party).map(({ page, note }): Note => ({ page: page!, note: note! }));
+  return { party, ...join(readRows(text(`${party}-1.csv`)), readRows(text(`${party}-2.csv`)), third), others, notes };
 }
 const value = (text: string): number | string => (text !== "" && Number.isFinite(Number(text)) ? Number(text) : text);
 
@@ -104,6 +115,36 @@ export function settingWith(setting: Setting, values: Values, part: keyof Settin
 export function leftOver(home: Home, values: Values): number {
   return 12 * monthOf(plannedRules(settingWith(settingOn(LAW_OF), values, "households", LAW_OF), YEAR), householdOf(home)).disposable;
 }
+
+/**
+ * The same if each partner is taxed alone and income free of tax that one does not use goes to the other. The household calculator taxes couples together, so
+ * the difference is worked out here from taxable income. Children: child benefit is taken to be worth more than the allowance.
+ */
+export function leftOverTaxedAlone(home: Home, values: Values): number {
+  const { law, step } = plannedRules(settingWith(settingOn(LAW_OF), values, "households", LAW_OF), YEAR).taxes, childless = !home.ages?.length;
+  const person = (salary: number): Person => ({ salary, pension: 0, pensionTaxableShare: 1, childless }), pays = [home.pay, home.secondPay ?? 0] as const;
+  const due = (income: number, couple: boolean) => {
+    const persons = couple ? 2 : 1, extra = persons * step.rate * Math.max(0, Math.min(income / persons, step.to) - step.from);
+    const tax = incomeTax(law, income, couple) + extra;
+    return tax + solidaritySurcharge(law, tax, couple);
+  };
+  const [one, two] = pays.map((pay) => (pay > 0 ? householdTaxes(law, [person(pay)]).taxableIncome : 0)) as [number, number];
+  const unused = (income: number) => Math.max(0, law.basicAllowance - income);
+  const alone = due(Math.max(0, one - unused(two)), false) + due(Math.max(0, two - unused(one)), false);
+  return leftOver(home, values) - (alone - due(householdTaxes(law, [person(pays[0]), person(pays[1])]).taxableIncome, true));
+}
+
+/** Income tax and surcharge that a household pays in a year by today's law. */
+export function taxToday(home: Home): number {
+  const { incomeTax: tax, solidarity } = monthOf(plannedRules(settingOn(LAW_OF), YEAR), householdOf(home));
+  return 12 * (tax + solidarity);
+}
+
+/** The same programme with some readings left out, or with one read another way: what hangs on a single reading. */
+export const without = (programme: Programme, ...levers: readonly string[]): Programme =>
+  ({ ...programme, changes: programme.changes.filter(({ lever }) => !levers.includes(lever)) });
+export const readAs = (programme: Programme, lever: string, value: number): Programme =>
+  ({ ...programme, changes: programme.changes.map((change) => (change.lever === lever ? { ...change, low: value, middle: value, high: value } : change)) });
 
 // --- Pensions, for all who read on: they are not part of the test (rule 17) ---
 

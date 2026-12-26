@@ -1,7 +1,7 @@
 // The numbers behind ai-poor-and-rich-countries.md. Run: node views/answers/ai-poor-and-rich-countries.ts
-// Reads data/model.db (World Bank, copies of 25 December 2026), experiments/technology-and-jobs/ai-world.csv and paths/ai/scenarios.json. No forecast.
+// Reads figures/world-bank.csv (World Bank, CC BY 4.0, taken from the copies of 25 December 2026 in data/model.db),
+// experiments/technology-and-jobs/ai-world.csv and paths/ai/scenarios.json. No forecast.
 import { readFileSync } from "node:fs";
-import { DatabaseSync } from "node:sqlite";
 import scenarios from "../../paths/ai/scenarios.json" with { type: "json" };
 
 const ROOT = new URL("../../", import.meta.url);
@@ -71,19 +71,17 @@ const signed = (value: number, digits = 1): string => `${value > 0 ? "+" : ""}${
 // Figures
 export type Series = Map<string, Map<number, number>>;
 export function openWorldBank(): (measure: string) => Series {
-  const db = new DatabaseSync(new URL("data/model.db", ROOT).pathname, { readOnly: true });
-  const query = db.prepare("select place, year, value from figures where measure = ? and source like 'worldbank/%' order by place, year");
+  const rows = readFileSync(new URL("views/answers/figures/world-bank.csv", ROOT), "utf8").trim().split("\n").slice(1).map((line) => line.split(","));
   const kept = new Map<string, Series>();
   return (measure) => {
     if (kept.has(measure)) return kept.get(measure)!;
     const found: Series = new Map();
     kept.set(measure, found);
-    for (const row of query.all(measure)) {
-      const place = String(row.place);
-      if (!found.has(place)) found.set(place, new Map());
-      found.get(place)!.set(Number(row.year), Number(row.value));
+    for (const [, place, year, value] of rows.filter(([name]) => name === measure)) {
+      if (!found.has(place!)) found.set(place!, new Map());
+      found.get(place!)!.set(Number(year), Number(value));
     }
-    if (found.size === 0) throw new Error(`${measure} is not in data/model.db`);
+    if (found.size === 0) throw new Error(`${measure} is not in views/answers/figures/world-bank.csv`);
     return found;
   };
 }

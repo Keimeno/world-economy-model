@@ -126,7 +126,8 @@ Evidence: people followed by year of birth were 13% worse than the rule in use a
 
 **31. A second version of the pension forecast stands next to the first, in rows of its own.** Proposed.
 It takes older people from the statistics office (1.5% off in the past, ours 3.7%), halfway between both on migration, and a correction made of known parts. The old rows are untouched. It is untested, because all outcomes were known when it was built,
-and it comes close to the government's own numbers ([page](replays/de-pensions/SECOND.md)). The pension value of July 2027 will be the first word on both.
+and it comes close to the government's own numbers ([page](replays/de-pensions/SECOND.md)). The pension value of July 2027 cannot tell the two apart, because no forecast of people is in it. The contribution rate of 2028,
+set in December 2027, is the first sign, and it will not settle it either.
 
 **32. Reforms: one file per lever, one file per question, and no number is changed to meet an official estimate.** Proposed.
 Both runs use the same draws. The main table shows the middle of 500 draws, because in a single run a step of 0.1 points at the wrong moment can decide. Evidence: 28 of 49 official estimates are met within 0.2 points at once, 13 once the
@@ -136,28 +137,31 @@ paper's own assumptions are put in, 8 stay open ([table](views/WHAT-IF.md)). A q
 
 **34. Other countries: each law is code of its own, and an invented country has to run through the same blocks.** Proposed.
 No block learns the name of a country. Evidence: Austria, the Netherlands, France and Sweden come within 0.5 points of the OECD's figure for an average earner. Denmark is 3.0 points off, because its law takes 8% off contributions
-before they are saved and the OECD seems to leave that out; Germany is 2.3 off, because the OECD's average pay is still provisional. Neither was bent to fit ([page](views/COUNTRIES.md)).
+before they are saved and the OECD seems to leave that out; Germany is 2.3 off, 1.5 of it because the OECD uses a provisional figure for average pay. So the mark of 2 points is **not passed** for Denmark and for Germany itself. Neither was bent to fit ([page](views/COUNTRIES.md)).
 
 **35. Benefits come from the laws, and the exam with ZEW's households counts as not passed.**
-Evidence: official examples to the euro; of ZEW's 175 results 128 lie within 25 euros a year, one of five household types passes ([page](views/HOUSEHOLDS.md)). Known gaps are listed and not fitted away, because the study does not print
+Evidence: official examples to the euro; of ZEW's 175 results 128 lie within 25 euros a year, one of five household types passes, and that one only with two readings of ours ([page](views/HOUSEHOLDS.md)). Known gaps are listed and not fitted away, because the study does not print
 how it treats them. What would change our mind: the missing assumptions from ZEW.
 
 **36. No experiment hands over a path, so AI and shocks stay switches.** Follows the rules fixed before the tests.
-Evidence: budget changes 0.4% closer than "no effect", which is chance; use of computers, robots and AI adds nothing to a forecast of jobs; exposure to a foreign shock adds nothing ([results](experiments/README.md)). Scenarios from published
+Evidence: budget changes 0.4% closer than "no effect", which is chance; use of computers, robots and AI adds nothing to a forecast of jobs; exposure to a foreign shock adds nothing ([results](experiments/README.md)). Three of the six scores count as passed by the letter, but through the expectation without the technology or the shock, so there is no effect to hand over. Scenarios from published
 studies stand in `paths/`, each with its page. Their locked countries are used up: a second try needs later years or other countries.
 
-**37. The joined replay of 2009 counts as not passed.** Three of four comparisons are better than "no downturn", the covering rate of April 2009 is far worse ([result](replays/downturn-2009/RESULT.md)).
+**37. The joined replay of 2009 counts as not passed.** Follows the rules fixed before the test. Three of four comparisons are better than "no downturn", the covering rate of April 2009 is far worse ([result](replays/downturn-2009/RESULT.md)).
 
 **38. The check runs the tests of all tools, and a failure without a message counts as one.**
 Why: a new lever broke a test of the timeline and nobody saw it, because those tests were left out. While repairing that we found that a test which fails with an empty message was counted neither as passed nor as failed.
 
 **39. What a tax change costs the state comes from open statistics, and higher top rates are marked as counted too high.** Proposed.
 Evidence: 12 effects printed by the finance ministry for laws passed from 2021 on, calculated once after the choice was committed: 2.5% off on average, 7.9% at most. For changes of the top rate, which no law since 2010 has made, the ministry's
-rules of thumb and its draft of September 2026 are 15 to 25% below us ([test](replays/tax-laws/README.md)). Not repaired, because no unseen law is left to test a repair on. What would change our mind: the next law that moves a rate.
+rules of thumb and its draft of September 2026 say that we count 15 to 25% too much ([test](replays/tax-laws/README.md)). For a top rate of 55% from 88,000 euros on it is far more: 25 billion euros more than an institute has
+([comparison](replays/programmes-2025/RESULT.md)). Not repaired, because no unseen law is left to test a repair on. What would change our mind: the next law that moves a rate.
 
 **40. Party programmes are read by a fixed form, with one scale for vague words, by two readers who see neither each other nor what others made of the text.** Proposed.
-Evidence: 102 of 113 changes were found by both, 564 of 565 quotes stand on their page. **The test counts as not passed:** our range holds all comparable numbers of the institutes for two of seven programmes, and there it is more than three
-times as wide as the distance between them ([result](replays/programmes-2025/RESULT.md)). With the institutes' own assumptions our calculator meets seven of seven numbers within 2.4 billion euros. So the reading decides. The readers were language
-models; until people have read the texts, every such page carries the lowest grade in its first line. What would change our mind about the scale: a study of what parties meant by such words and did later.
+Evidence: 102 of 113 changes were found by both, 564 of 565 quotes stand on their page. **The test counts as not passed.** Our range holds the comparable sums of the institutes for two of seven programmes, and there it is more than three times
+as wide as the distance between them. Read tax by tax it holds them for none, because we count the end of the solidarity surcharge 10 to 15% too high ([result](replays/programmes-2025/RESULT.md)). With the institutes' own assumptions our
+calculator is within 2.4 billion euros in all seven cases in which no rate at the top rises, so there the reading decides; these cases hold only four plans. In the other four it gets 3 to 25 billion more than the institute, and only a part of
+the reason is known. The readers were language models. Until people have read the texts, every such page carries the lowest grade in its first line. What would change our mind about the scale: a study of what parties meant by such words and
+did later.
 
 **41. A range that covers by being wide is not a success.** The page prints how wide our range is next to the distance between the institutes. Why: the vaguer a text, the wider the range, and the easier it is to be right.

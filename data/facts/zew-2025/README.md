@@ -7,6 +7,10 @@ Source: Stichnoth and Hebsaker, "Reformvorschläge der Parteien zur Bundestagswa
 The study shows five household types with five pay levels each, for seven parties: 25 households, 175 results (figures 33 to 37, pages 47 to 51). Each result is the change of
 disposable income in euros a year against the law of the time. Only the first effect counts: nobody works more or less.
 
+**What came of it (26 December 2026).** The calculator for taxes and benefits is built (`rules/de/benefits`, `rules/de/tax`, `cases/de/households.ts`). It was compared with all 175 results, Grüne and Die Linke included: 128 lie within 25 euros,
+one of five household types passes, and that one only with two readings of ours. **The exam is not passed** ([page](../../../views/HOUSEHOLDS.md), `cases/de/zew.test.ts`). The trial described below came before it, was fitted to
+the study and covers five parties. Its numbers are not those of the calculator.
+
 ## Files
 
 | File | What it holds |
@@ -45,6 +49,8 @@ text by script. `counts`: what is included. No basic support, housing benefit, m
 - ZEW's [press release](https://www.zew.de/AM9299-1) names 14 of the results, rounded to 10 euros. All fit.
 - Seven results of BSW have neither a number nor a bar. They are entered as 0 and marked. For one of them the press release says that income "would remain the same".
 - IW: each amount was compared with the percentage printed below it. All 104 fit.
+
+**Rights.** Neither the study nor the paper of IW prints a licence or a word on reuse (searched on 26 December 2026). Taken over are single numbers with their page and quotes of a few words, no pictures and no running text.
 
 ## What a test must know
 
@@ -120,7 +126,7 @@ without the heating amount in housing benefit, 9 without the child supplement, 8
 | Couple with 2 children 120000, FDP | 7893 | 6990 | the same |
 | Couple 180000, SPD | 1791 | 1837 | with 20989 instead of the printed 21189 euros free of the surcharge (page 6) this and four others at 120000 euros fit |
 
-These seven should not be bent into the calculator. A test should name them as known misses, and the rest should pass within 25 euros.
+These seven were not bent into the calculator. `views/HOUSEHOLDS.md` lists every gap of more than 100 euros with its reason; with Grüne and Die Linke, and by the letter of the law, there are 23.
 
 What the study does not say, so that further gaps are likely:
 
@@ -150,6 +156,8 @@ What the study does not say, so that further gaps are likely:
 10. DIW printed no example households in the summary we read (DIW aktuell 106).
 
 ## Assumptions of IW
+
+What IW, DIW, ZEW and ifo print about the state's money is in [programmes-2025](../programmes-2025/README.md).
 
 IW gives its tax curves on pages 23 and 24 in one line each: basic allowance, start of the second zone, start of the top rate, start of the highest rate, top rate, highest rate.
 

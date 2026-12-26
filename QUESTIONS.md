@@ -16,7 +16,7 @@ do it, and what will happen to Germany and its people?
 - **Until 2070,** in the middle case: rate 22.7%, level 44.5%, and two people of working age for each person of 67 or older instead of three. Good and bad cases: [long run](views/LONG-RUN.md).
 - **Is it enough?** After 45 years at average pay the pension is about as high as the poverty threshold for one person living alone, and 320 to 730 euros a month short of 70% of the last net pay:
   [typical lives](views/PENSION-LIVES.md).
-- **How sure is it?** Our middle is not better than the government's. Both were too pessimistic for twenty years: rates came out lower, pensions higher.
+- **How sure is it?** Our forecast did not pass its own test: the middle is not better than the government's, and the ranges were far too narrow ([result](replays/de-pensions/results/locked.md)). Both were too pessimistic for twenty years: rates came out lower, pensions higher.
 - **What would change it?** [Nineteen questions](views/WHAT-IF.md), each against today's law. The labour ministry's draft of November 2026 lowers the contribution rate by about 0.4 points in 2040 and 1.0 in 2060. A level of
   48% for good costs the federal budget about 18 billion euros a year in 2040. No single lever that we tried holds the rate at today's 18.6%.
 - **What do others do?** [Six systems, the same lives](views/COUNTRIES.md): somebody born in 1980 with average pay gets a first pension of about 41% of the last pay in Germany, 58% in France, 71% in Denmark (at 71 and a half),
@@ -67,11 +67,12 @@ So the pressure is real and mostly known. **In past forecasts for Germany the la
 **Countries to compare:** Austria (nearly everybody in one system), Sweden (accounts that adjust by themselves), the Netherlands
 (large funded part), Denmark (retirement age follows life expectancy), France, the United States and Japan, which is older.
 
-**How we know it works** (state of 26 December 2026: 1 passed for the pension value, 2 passed for four of five countries, 3 made)
+**How we know it works** (state of 26 December 2026. 1: passed for the pension value; the contribution rate is checked only against the government's reports, not against the
+real accounts of each year. 2: passed for four of five countries, not for Denmark, and Germany misses it too. 3: made)
 
 1. **The law part against every year.** Fed with the real pay, jobs and people, it has to give the yearly rise of the pension value since 2005 within 0.1 points, and the
    contribution rate in the years in which no law fixed it. A [first try](backtests/design-checks/pension_formula.py) with two inputs, average pay and contribution rate, is
-   0.65 points off on average; the ageing factor, the catching-up of 2011 to 2013 and the 48% floor are still missing in it.
+   0.65 points off on average; the ageing factor, the catching-up of 2011 to 2013 and the 48% floor are missing in it. The finished law has them and is right to the cent.
 2. **Other countries** against the OECD's figures for an average earner, within 2 points.
 3. **Predictions that are due soon:** the pension value of July 2027, known in spring 2027 (the government expects 44.26 euros after 42.52), and the contribution rate of 2028, known
    in autumn 2027. Then both for 2030 and 2035.
@@ -81,8 +82,8 @@ shown, without a pass mark.
 
 ## The other questions, answered on 26 December 2026
 
-2. **What does a party's programme change for my household, and for the state?** [Seven programmes of 2025](views/PROGRAMMES.md), read by two blind readers each, for eight households, the income tax and pensions. Where a programme names its
-   numbers, we come within 5% of the institutes. Where it gives only a direction, the text leaves most of it open. For one household by the reading of ZEW: [households](views/HOUSEHOLDS.md).
+2. **What does a party's programme change for my household, and for the state?** [Seven programmes of 2025](views/PROGRAMMES.md), read by two blind readers each, for eight households, the income tax and pensions. **The test against three institutes is not passed.** For the one programme that names all its numbers
+   (FDP) we come within 5% of two institutes. Where a text gives only a direction, it leaves most of it open; where rates at the top rise, we count too much. For one household by the reading of ZEW: [households](views/HOUSEHOLDS.md), an exam that is not passed either.
 3. **What does AI do to jobs, pay and the state's income, to software engineers and office workers, and to poorer and richer countries?** Scenarios from published studies: [short answers](views/answers/README.md).
 4. **What happens to Germany when the US economy falls, a war starts or a trade route closes?** [Scenarios](views/answers/germany-us-slump-war-trade-route.md).
 5. **How do pensions, AI and migration work together: do robots pay the pensions?** [Not by themselves](views/answers/do-robots-pay-the-pensions.md).

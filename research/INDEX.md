@@ -1,7 +1,7 @@
 <!-- Built by tools/build-index.mjs. Do not edit: change the notes and build again. -->
 # Research index
 
-431 notes, each on one source: what was found, what it means for our engine, and how far to trust it.
+431 notes, each on one source: what was found, what it means for our calculators, and how far to trust it.
 Start with [WHAT-IT-MEANS.md](WHAT-IT-MEANS.md) for the short version. How to add a note: [HOW-TO-ADD.md](HOW-TO-ADD.md).
 
 ## Tables for code

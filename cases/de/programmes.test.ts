@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 import { LEVERS } from "./levers/index.ts";
 import {
-  HOMES, isReplaced, LAW_OF, leftOver, PARTIES, pensionQuestion, programmeOf, STRAIGHT, valuesAt, type Party, type Programme,
+  HOMES, isReplaced, LAW_OF, leftOver, leftOverTaxedAlone, PARTIES, pensionQuestion, programmeOf, STRAIGHT, valuesAt, type Party, type Programme,
 } from "./programmes.ts";
 import { read, settingOn } from "./what-if.ts";
 
@@ -44,6 +44,13 @@ describe("from a reading to the calculators", () => {
   it("leaves out what is replaced by something without an amount, and counts an abolished surcharge as 0", () => {
     assert.ok(isReplaced("fdp", "commuter_allowance_near") && !middle("fdp").has("housing_benefit_exists"));
     assert.equal(middle("fdp").get("solidarity_rate"), 0);
+  });
+  it("taxes couples one by one: no difference for two equal pays, a large one for a single high pay", () => {
+    const gap = (pay: number, secondPay: number) => leftOverTaxedAlone({ adults: 2, pay, secondPay }, new Map()) - leftOver({ adults: 2, pay, secondPay }, new Map());
+    assert.ok(Math.abs(gap(50_000, 50_000)) < 2, String(gap(50_000, 50_000)));
+    // By hand, law of 2025, about 185,000 taxable: 61,700 alone against 55,900 together, and 1,500 more surcharge.
+    assert.ok(gap(200_000, 0) < -7_000 && gap(200_000, 0) > -7_800, String(gap(200_000, 0)));
+    assert.ok(gap(50_000, 25_000) < 0 && gap(50_000, 25_000) > -1_000);
   });
   it("changes nothing for a household where the text names no tax and no benefit", () => {
     for (const home of HOMES) assert.equal(leftOver(home, middle("spd")), leftOver(home, new Map()));

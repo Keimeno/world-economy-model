@@ -79,11 +79,39 @@ export const cases = (): Case[] => [
 /** All these numbers of the institutes hold the surcharge on the income tax of persons only, so ours leaves out the rest of it. */
 export function sameReading(): Same[] {
   const bases = new Map<number, Base>([2024, 2025].map((year) => [year, moneyBase(year)]));
-  return cases().map((one) => {
-    const { parts, total } = taxMoney(one.changes, bases.get(one.law)!);
-    const others = parts.find(({ part }) => part === "surcharge on companies and capital income")?.total ?? 0;
-    return { ...one, ours: (total - others) / 1000 };
-  });
+  return cases().map((one) => ({ ...one, ours: personsOnly(one, bases.get(one.law)!) }));
+}
+function personsOnly({ changes }: Case, base: Base): number {
+  const { parts, total } = taxMoney(changes, base), others = parts.find(({ part }) => part === "surcharge on companies and capital income")?.total ?? 0;
+  return (total - others) / 1000;
+}
+
+// --- Do the two reasons that we name for the misses at the top explain them? ---
+
+/**
+ * The first reason: incomes at the top have grown more slowly than pay since 2022. With what lies above today's start of the top rate this much smaller,
+ * persons pay the 7.8 billion euros of surcharge in 2025 that the finance ministry counts (bmf-2026, page 66), and not the 9.1 of our calculator.
+ */
+export const SMALLER_TOP = 0.855;
+function withSmallerTop({ law: year, people }: Base): Base {
+  const cut = <G extends { readonly couple: boolean; readonly points: readonly { readonly income: number; readonly count: number }[] }>(group: G): G => {
+    const persons = group.couple ? 2 : 1, from = persons * today.topRateFrom;
+    return { ...group, points: group.points.map(({ income, count }) => ({ count, income: income > from ? from + (income - from) * SMALLER_TOP : income })) };
+  };
+  return { law: year, people: { ...people, families: people.families.map(cut), deducting: people.deducting.map(cut) } };
+}
+export type Reason = Same & { readonly smallerTop: number };
+/** The cases of 2025 in which a rate at the top rises. */
+export function reasons(): Reason[] {
+  const risesAtTop = (one: Case) => one.changes.some(({ lever, to }) => lever === "top_rate" && Number(to) > today.topRate);
+  const cut = withSmallerTop(moneyBase(2025));
+  return sameReading().filter(risesAtTop).map((one) => ({ ...one, smallerTop: personsOnly(one, cut) }));
+}
+/** What persons pay in surcharge, billion euros, before and after the cut. */
+export function surchargeOfPersons(): readonly [number, number] {
+  const base = moneyBase(2025), ends = [{ lever: "solidarity_rate", to: 0 }];
+  const of = (which: Base) => -taxMoney(ends, which).parts.find(({ part }) => part === "surcharge")!.total / 1000;
+  return [of(base), of(withSmallerTop(base))];
 }
 
 const signed = (billions: number): string => `${billions > 0 ? "+" : ""}${billions.toFixed(1)}`;
@@ -95,4 +123,10 @@ export function sameTable(rows = sameReading()): string {
   ]);
   return [head, head.map(() => "---"), ...cells].map((row) => `| ${row.join(" | ")} |`).join("\n");
 }
-if (import.meta.main) console.log(sameTable());
+export const reasonTable = (rows = reasons()): string => {
+  const head = ["Programme", "Assumptions of", "Difference", "Difference with smaller incomes at the top"];
+  const cells = rows.map(({ party, institute, variant, printed: theirs, ours, smallerTop }) =>
+    [PARTIES[party], institute + (variant ? `, reading ${variant}` : ""), signed(ours - theirs), signed(smallerTop - theirs)]);
+  return [head, head.map(() => "---"), ...cells].map((row) => `| ${row.join(" | ")} |`).join("\n");
+};
+if (import.meta.main) console.log([sameTable(), reasonTable(), surchargeOfPersons().map((x) => x.toFixed(2)).join(" and ")].join("\n\n"));

@@ -46,7 +46,7 @@ All lines must be there; an empty one means "nothing to say" or "not found".
 | `followed_until` | only if later decisions on the same levers are known or likely but have no entry yet: the last day we vouch for. After it the lookup gives no value instead of an old one. Take it out when the later entries exist |
 | `clouded_by` | ids of events that make its effect hard to see. Everything else nearby is listed by itself in `built/same-time.csv` |
 | `research` | ids of our research notes about the outcome |
-| `status` | `draft` until every row has been compared with its source, then `checked`. The engine ignores drafts |
+| `status` | `draft` until every row has been compared with its source, then `checked`. The calculator ignores drafts |
 | `checked` | day of that comparison, empty for drafts |
 
 Dates are `YYYY-MM-DD`, or `YYYY-MM` or `YYYY` if the source says no more.
@@ -74,7 +74,7 @@ A war, crisis, election, disaster, court ruling, company decision or technology 
 | `who`, `made` | who said it and when |
 | `version` | `draft`, `law`, `similar plan` or `event` |
 | `outcome`, `place`, `for` | what was forecast, for which place (a code from `places/`) and which year |
-| `without`, `with`, `change` | number or `low to high`. All three if given: the difference is what the engine calculates |
+| `without`, `with`, `change` | number or `low to high`. All three if given: the difference is what the calculator works out |
 
 **Sources:** `key`, `what` (with pages), `published`, `read` (`full`, `part`, or `note` if it rests on our research note), `url`. Rows point to the key; text points to it as `[key]`.
 
