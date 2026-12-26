@@ -1,0 +1,66 @@
+{
+  "wave": "computers",
+  "chosen": {
+    "jobs": {
+      "version": 3,
+      "meaning": "richer and poorer half",
+      "missesChoosing": {
+        "1": 0.022160380899221777,
+        "2": 0.021970725307502593,
+        "3": 0.021612842088577496,
+        "4": 0.022160315115413172
+      },
+      "coefficients": [
+        {
+          "name": "constant",
+          "value": -0.004471015537470649,
+          "error": 0.0015213617401239534,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "own trend",
+          "value": 0.24360087520086426,
+          "error": 0.04850501805227743,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "same industry elsewhere",
+          "value": 0.7259097874078759,
+          "error": 0.05371158163232684,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "other industries of the country",
+          "value": 0.3095257524741954,
+          "error": 0.4221495466488443,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "rise in use (dollars per hour), richer half",
+          "value": -0.000008276398712099813,
+          "error": 0.0012115294001568088,
+          "limit": 2.306004133313821
+        },
+        {
+          "name": "rise in use (dollars per hour), poorer half",
+          "value": 0.0011649957575187984,
+          "error": 0.0052850860527662346,
+          "limit": 2.306004133313821
+        }
+      ],
+      "range": {
+        "low": -0.024426415149414012,
+        "high": 0.01887033584617965
+      }
+    }
+  },
+  "checksums": {
+    "technology.ts": "8f0d12aa6553039452188594ed714fba8117f997b6df0702b22f79366d92df09",
+    "report.ts": "f5aa216f6892833e8576dc21137fdecff90a8a00b6b837f99b5d0e72d7d49187",
+    "data.ts": "785acef1a628bc962f64de1763a0e105a774e487dcdda16274144e4008cfe15d",
+    "score.ts": "5a0a83f925c2c0c682103b14e8c1ca9902c8ddfec96f7eeb89025cfacd7f7c26",
+    "computers-countries.csv": "5a257793df4a95ad401cf3b32c9b08bda51a568d0abd2a1d38188c8c13ed4012",
+    "computers-use.csv": "b83ed6acd4e2c14d0cab9059e37408a9420c283229a1b0d97e5e40f37fabef0d",
+    "computers-outcomes.csv": "960ae48a0bf73f34a1ee07ba7fe6ff580a2d31123ea3c7e029da512d3a6c94fe"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "wave": "ai",
+  "chosen": {
+    "jobs": {
+      "version": 4,
+      "meaning": "no effect of use",
+      "missesChoosing": {
+        "1": 0.015184008530541996,
+        "2": 0.016028064554198706,
+        "3": 0.017558945791271936,
+        "4": 0.012376330450628947
+      },
+      "coefficients": [
+        {
+          "name": "constant",
+          "value": -0.010271735959424214,
+          "error": 0.006539033053620352,
+          "limit": 2.1447866920853085
+        },
+        {
+          "name": "own trend",
+          "value": 0.3164120750489041,
+          "error": 0.14370759379912634,
+          "limit": 2.1447866920853085
+        },
+        {
+          "name": "same industry elsewhere",
+          "value": 0.6203949453974058,
+          "error": 0.14007616549409646,
+          "limit": 2.1447866920853085
+        },
+        {
+          "name": "other industries of the country",
+          "value": 0.6838730932928515,
+          "error": 0.13665469363381308,
+          "limit": 2.1447866920853085
+        }
+      ],
+      "range": {
+        "low": -0.027835496169629523,
+        "high": 0.02093715947999904
+      }
+    }
+  },
+  "checksums": {
+    "technology.ts": "8f0d12aa6553039452188594ed714fba8117f997b6df0702b22f79366d92df09",
+    "report.ts": "f5aa216f6892833e8576dc21137fdecff90a8a00b6b837f99b5d0e72d7d49187",
+    "data.ts": "785acef1a628bc962f64de1763a0e105a774e487dcdda16274144e4008cfe15d",
+    "score.ts": "5a0a83f925c2c0c682103b14e8c1ca9902c8ddfec96f7eeb89025cfacd7f7c26",
+    "ai-countries.csv": "d576d62462cc8e1b8ddbca45126541c2bde464bf8ad371cbd6fc7cce4a777d38",
+    "ai-use.csv": "99de72429bad033a055988632e870a2f70841c0bcc06be6a05bdc685f3d5d763",
+    "ai-outcomes.csv": "a68b54d68d67d45118b13199da03699bae3283ef852432c059773eac1461de19"
+  }
+}
